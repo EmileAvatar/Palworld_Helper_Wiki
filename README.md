@@ -1,5 +1,7 @@
 # Palworld Helper Wiki (unofficial)
 
+### 👉 Open the site: **[emileavatar.github.io/Palworld_Helper_Wiki](https://emileavatar.github.io/Palworld_Helper_Wiki/)**
+
 > **Unofficial fan tool. Not an official Palworld product.**
 > This is a free, non-commercial reference tool. It is not affiliated with, endorsed or sponsored by Pocketpair, Inc.
 >
