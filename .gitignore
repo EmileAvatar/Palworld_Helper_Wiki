@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Raw game files never go in this repo (export them locally, see README)
+game_export/
+*.zip
+*.pak
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+
+# local dev copy of index.html (kept for future work, not published)
+mockup.html

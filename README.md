@@ -1,0 +1,47 @@
+# Palworld Helper Wiki (unofficial)
+
+> **Unofficial fan tool. Not an official Palworld product.**
+> This is a free, non-commercial reference tool. It is not affiliated with, endorsed or sponsored by Pocketpair, Inc.
+>
+> *Palworld* and all game data, text, icons and images in this repository (`assets/`) are © Pocketpair, Inc. All rights belong to their respective owners. The data was read from the game's own files in a legally purchased copy of the game, for reference only.
+>
+> If you are a rights holder and want anything changed or removed, please get in touch and it will be done promptly.
+>
+> Built with the help of AI (Claude, by Anthropic). See [AI disclosure](#ai-disclosure).
+
+A single-page reference for Palworld Pals and crafting:
+
+- **Pals** (top-right tab): every Paldeck Pal, filterable by **element**, **work suitability** (best Pals first) and **partner-skill group** (mounts, gliders, combat buffs, ranch drops and more). Alphas and variants can be shown too.
+  - **Right side:** description, work levels, stats, the **partner skill** (with rank 1–5 values and the gear it needs), fixed **passive skills**, **active skills** by level, and drops.
+- **Items** (top-right tab): every item in **crafting order** (an item never appears above something it's made from), by category and type.
+  - **Right side:** the total base resources, the **production chain** from raw material to finished item with the crafting station for each step, which Pals drop it, and what it's used in.
+- **Search** jumps to any Pal or item.
+
+Buildings, Technology, Breeding and a Map are planned.
+
+## Official links
+
+- [Palworld on Steam](https://store.steampowered.com/app/1623730/Palworld/): buy and play the game
+- [Official site](https://www.pocketpair.jp/palworld)
+
+## Using it
+
+Open `index.html` in a browser. There's no server or build step, and it works offline.
+
+## Repository layout
+
+```
+index.html              the whole site (HTML, CSS and JS in one file)
+assets/data.js          generated game data: Pals, items, stations, skills
+assets/icons/           Pal, item and building icons used by the site
+tools/export_data.py    rebuilds assets/ from a local export of the game files
+```
+
+## Refreshing the data after a game update
+
+1. Export the game's data tables and icons with [UnrealExporter](https://github.com/whotookzakum/UnrealExporter) into `..\game_export` (raw game files are never committed).
+2. Run `python tools/export_data.py`. The output is identical on every run, so git only shows real changes.
+
+## AI disclosure
+
+This site was built with the help of AI (Claude, by Anthropic), directed and reviewed by EmileAvatar. The game data and images are not AI-generated: they come straight from the game files. AI can make mistakes, so check in-game if something looks wrong.
