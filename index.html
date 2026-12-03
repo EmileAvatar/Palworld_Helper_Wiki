@@ -157,6 +157,59 @@
   footer .full { padding: 4px 16px 14px; max-width: 120ch; line-height: 1.55; }
   footer .full p { margin: 8px 0; }
   .err { padding: 40px; color: #ffb4a8; }
+
+  /* ---------- phones & small tablets (desktop layout above is unchanged) ----------
+     The page scrolls normally, the topic / filter rows become dropdowns, the list is one column,
+     and the info box opens as a full-screen pop-up with a × to close. */
+  #mnav, .closepanel, .stats-m { display: none; }
+  @media (max-width: 900px) {
+    html, body { height: auto; }
+    body { display: block; overflow: visible; }   /* the browser scrolls the page: pinch-zoom works */
+    header { flex-wrap: wrap; gap: 8px; padding: 10px 12px; }
+    header h1 { width: 100%; margin: 0; font-size: 15px; }
+    .search { width: 100%; }
+    .topics, #subs, #minors, #skillrow { display: none; }
+    /* dropdown rows: LABEL [All] [select ▾] */
+    #mnav { display: flex; flex-direction: column; gap: 6px; width: 100%; }
+    .mrow { display: grid; grid-template-columns: 74px auto 1fr; gap: 6px; align-items: center; }
+    .mrow .lbl { grid-column: 1; }
+    .mrow select { grid-column: 3; min-width: 0; width: 100%; padding: 7px 8px; background: var(--bg); color: var(--muted);
+      border: 1px solid var(--line); border-radius: 4px; font: inherit; }
+    .mrow.noall select { grid-column: 2 / 4; }
+    .mrow select.on { color: var(--text); border-color: var(--glow); background: var(--box); }
+    .mrow select option { background: var(--bg2); color: var(--text); }
+    .mall { padding: 7px 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; color: var(--muted); }
+    .mall.on { color: var(--text); border-color: var(--glow); background: var(--box); box-shadow: 0 0 8px #5fd4c455; }
+    /* one long list */
+    main { display: block; }
+    #listWrap { overflow: visible; padding: 0 12px 20px; border-right: 0; }
+    #filters { flex-wrap: wrap; gap: 4px 10px; }
+    #filters label { margin-left: 0; }
+    .grid { grid-template-columns: 1fr; }
+    /* info box: hidden until something is tapped, then a full-screen pop-up that scrolls on its own */
+    #panel { display: none; position: fixed; inset: 0; z-index: 50; overflow-y: auto; overscroll-behavior: contain;
+      background: var(--bg); padding: 16px 14px 60px; -webkit-overflow-scrolling: touch; }
+    body.sheet { overflow: hidden; }
+    body.sheet #panel { display: block; }
+    body.sheet .closepanel { display: grid; place-items: center; position: fixed; top: 10px; right: 10px; z-index: 51;
+      width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--glow); background: var(--bg2);
+      color: var(--glow); font-size: 26px; line-height: 1; box-shadow: 0 2px 10px #000a; cursor: pointer; }
+    #panel .phead { padding-right: 46px; }   /* keep the title clear of the × */
+    /* everything in the pop-up one under the other */
+    .pinfo { grid-template-columns: 1fr; gap: 12px; }
+    .bigimg { width: 150px; height: 150px; }
+    .phead img { width: 56px; height: 56px; }
+    .phead h2 { font-size: 19px; }
+    .stats-d { display: none; }
+    .stats-m { display: block; }
+    .stats-m td.k { width: 40%; }
+    .stats-m td.v2 { color: var(--text); font-weight: 600; }
+    table.skills td, table.skills th { padding: 4px 3px; }
+    .card { min-width: 0; }
+    .link { flex-wrap: wrap; gap: 10px; margin-left: 14px; padding-left: 14px; }
+    .mach { min-width: 0; }
+    footer .links { margin-left: 0; }
+  }
 </style>
 </head>
 <body>
@@ -164,12 +217,14 @@
   <h1><img class="ico" src="assets/icons/pals/T_SheepBall_icon_normal.png" alt="">Palworld Helper Wiki <span>· unofficial</span></h1>
   <div class="search"><input id="q" placeholder="Search Pals and items…" autocomplete="off"><div class="results" id="results"></div></div>
   <nav class="topics" id="topics"></nav>
+  <nav id="mnav"></nav><!-- phones only: the topic / filter rows as dropdowns -->
 </header>
 <nav class="row" id="subs"></nav>
 <div><nav class="row" id="minors"></nav><nav class="row" id="skillrow"></nav></div>
 <main>
   <div id="listWrap"><div id="filters"></div><div id="list"></div></div>
   <section id="panel"></section>
+  <button class="closepanel" id="closepanel" type="button" aria-label="Close">×</button><!-- phones only -->
 </main>
 <footer>
   <details>
@@ -341,7 +396,10 @@ function statsTable(primary, other, max = 160) {
     rows.push(`<tr>${pl ? `<td class="k">${pl}</td><td class="bar"><i style="width:${Math.min(100, pv / max * 100)}%"></i><b>${pv}</b></td>` : `<td></td><td></td>`}
       ${ol ? `<td class="v">${ov}</td><td class="k r">${ol}</td>` : `<td></td><td></td>`}</tr>`);
   }
-  return `<table class="stats">${rows.join("")}</table>`;
+  // phones: the same stats as two tables one under the other (primary first, then the rest)
+  const phone = `<div class="stats-m"><table class="stats">${primary.map(([l, v]) => `<tr><td class="k">${l}</td><td class="bar"><i style="width:${Math.min(100, v / max * 100)}%"></i><b>${v}</b></td></tr>`).join("")}</table>
+    <table class="stats" style="margin-top:10px">${other.map(([l, v]) => `<tr><td class="k">${l}</td><td class="v2">${v}</td></tr>`).join("")}</table></div>`;
+  return `<table class="stats stats-d">${rows.join("")}</table>${phone}`;
 }
 
 // Skills section of the Pal info box: partner skill, fixed passive skills, active skills by level
@@ -433,7 +491,57 @@ function render() {
   renderTopics();
   if (state.topic === "pals") { renderPalsNav(); renderPalsList(); $("#panel").innerHTML = palPanel(); }
   else { chainIds = chainSet(state.sel.items); renderItemsNav(); renderItemsList(); $("#panel").innerHTML = itemPanel(); }
+  renderMobileNav();
 }
+
+// ---------------- phones: the topic + filter rows as dropdowns ----------------
+// Each row: LABEL [All] [dropdown ▾]. "All" lights up when nothing is picked; picking from the dropdown filters.
+// opts = [[value, label, count?, disabled?], ...]; the dropdown's first entry "Choose…" stands for All.
+function mRow(label, key, opts, allBtn = true) {
+  const cur = state[key], sel = o => o[0] === cur ? " selected" : "";
+  const options = (allBtn ? `<option value="All"${cur === "All" ? " selected" : ""}>Choose…</option>` : "") +
+    opts.map(o => `<option value="${esc(o[0])}"${sel(o)}${o[3] ? " disabled" : ""}>${esc(o[1])}${o[2] != null ? ` (${o[2]})` : ""}</option>`).join("");
+  return `<div class="mrow${allBtn ? "" : " noall"}"><span class="lbl">${label}</span>
+    ${allBtn ? `<button class="mall${cur === "All" ? " on" : ""}" data-mall="${key}">All</button>` : ""}
+    <select data-msel="${key}"${cur !== "All" || !allBtn ? ` class="on"` : ""}>${options}</select></div>`;
+}
+function renderMobileNav() {
+  let html = mRow("Category", "topic", TOPICS.map(t => [t.key, t.name + (t.soon ? " (soon)" : ""), null, t.soon]), false);
+  if (state.topic === "pals") {
+    const ps = palsInScope(), inEl = ps.filter(p => state.sub === "All" || p.elements.includes(state.sub));
+    html += mRow("Element", "sub", ELEMENTS.map(e => [e, e, ps.filter(p => p.elements.includes(e)).length]));
+    html += mRow("Work", "minor", WORK.map(w => [w.key, w.name, inEl.filter(p => p.work[w.key]).length]));
+    if (SKILL_GROUPS.length) html += mRow("Skills", "skill", SKILL_GROUPS.map(g => [g.key, g.name, inEl.filter(p => inGroup(p, g.key)).length]));
+  } else {
+    html += mRow("Group", "sub", ITEM_CATS.map(([c]) => [c, c, D.items.filter(i => catOf(i) === c).length]));
+    const inCat = D.items.filter(i => state.sub === "All" || catOf(i) === state.sub), subs = [...new Set(inCat.map(subtypeLabel))].sort();
+    if (state.sub !== "All" && subs.length > 1) html += mRow("Type", "minor", subs.map(s => [s, s, inCat.filter(i => subtypeLabel(i) === s).length]));
+  }
+  $("#mnav").innerHTML = html;
+}
+function setFilter(key, val) {
+  if (key === "topic") { if (TOPICS.find(t => t.key === val)?.soon) return render(); state.topic = val; state.sub = "All"; state.minor = "All"; state.skill = "All"; }
+  else { state[key] = val; if (key === "sub" && state.topic === "items") state.minor = "All"; }
+  render();
+}
+document.addEventListener("change", ev => { const s = ev.target.closest("[data-msel]"); if (s) setFilter(s.dataset.msel, s.value); });
+
+// ---------------- phones: the info box opens as a full-screen pop-up ----------------
+// Tapping a Pal / item in the list or the search opens it; × or Esc closes it. Pal/item links inside it just
+// change what it shows; Work and skill-group chips filter the list, so they close it and go to the list.
+const isPhone = () => matchMedia("(max-width: 900px)").matches;
+const sheet = open => document.body.classList.toggle("sheet", open);
+document.addEventListener("click", ev => {
+  const a = ev.target.closest("[data-mall]"); if (a) return setFilter(a.dataset.mall, "All");
+  if (!isPhone()) return;
+  if (ev.target.closest("#closepanel")) return sheet(false);
+  if (ev.target.closest("#panel [data-work], #panel [data-skill]")) {
+    sheet(false);
+    return setTimeout(() => $("#listWrap").scrollIntoView({ behavior: "smooth", block: "start" }), 0);
+  }
+  if (ev.target.closest("#list [data-sel], #results [data-go]")) sheet(true);
+}, true);   // capture: check the tapped element before the list re-renders and replaces it
+addEventListener("keydown", ev => { if (ev.key === "Escape") sheet(false); });
 function go(topic, id, keepTab) {
   if (topic !== state.topic) { state.topic = topic; state.sub = "All"; state.minor = "All"; state.skill = "All"; }
   state.sel[topic] = id;
