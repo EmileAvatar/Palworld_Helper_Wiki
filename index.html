@@ -577,6 +577,43 @@ $("#q").addEventListener("keydown", ev => { if (ev.key === "Enter") $("#results 
 const qTopic = location.search.slice(1); if (qTopic === "items" || qTopic === "pals") state.topic = qTopic;
 const h = location.hash.slice(1); if (h) { if (palById[h]) go("pals", h); else if (itemById[h]) go("items", h); }
 render();
+
+// ---------- browser Back / Forward: step through what you looked at instead of leaving the site ----------
+// After every click / change, the view (topic, filters, selected Pal / item, pop-up) is compared with the
+// current history entry; a different view adds a step. The address bar is not changed.
+// Phones: opening the pop-up adds its own step, so Back closes it first.
+const snap = () => ({ topic: state.topic, sub: state.sub, minor: state.minor, skill: state.skill, showAll: state.showAll,
+  pals: state.sel.pals, items: state.sel.items, sheet: document.body.classList.contains("sheet") });
+const VIEW_KEYS = ["topic", "sub", "minor", "skill", "showAll", "pals", "items"];
+const sameView = (a, b) => !!a && !!b && VIEW_KEYS.every(k => a[k] === b[k]);
+let restoring = false;
+function recordStep() {
+  if (restoring) return;
+  const now = snap(), cur = history.state;
+  if (!cur || cur.topic === undefined) return history.replaceState(now, "");
+  if (sameView(now, cur)) {
+    if (now.sheet === cur.sheet) return;
+    if (now.sheet) return history.pushState({ ...now, pair: true }, "");   // pop-up opened on the same item
+    return cur.pair ? history.back() : history.replaceState(now, "");     // × / Esc: same as pressing Back
+  }
+  // pop-up opened together with a new item: first the item without the pop-up, so Back closes the pop-up first.
+  // A link followed inside an open pop-up is one step: Back shows the previous item in the pop-up.
+  if (now.sheet && !cur.sheet) { history.pushState({ ...now, sheet: false }, ""); history.pushState({ ...now, pair: true }, ""); }
+  else history.pushState(now, "");
+}
+for (const t of ["click", "change", "keydown"]) document.addEventListener(t, () => setTimeout(recordStep, 0));
+addEventListener("popstate", ev => {
+  const s = ev.state; if (!s || s.topic === undefined) return;
+  restoring = true;
+  Object.assign(state, { topic: s.topic, sub: s.sub, minor: s.minor, skill: s.skill, showAll: s.showAll });
+  state.sel.pals = s.pals; state.sel.items = s.items;
+  render();
+  sheet(!!s.sheet && isPhone());
+  document.querySelector(".ent.on")?.scrollIntoView({ block: "nearest" });
+  $("#panel").scrollTop = 0;
+  restoring = false;
+});
+history.replaceState(snap(), "", location.pathname + location.search);   // first step; also drops a #item from the address
 </script>
 </body>
 </html>
