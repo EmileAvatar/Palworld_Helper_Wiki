@@ -64,6 +64,8 @@
   .ent:hover { border-color: var(--glow); }
   .ent.on { border-color: var(--glow); background: #2f5560; box-shadow: 0 0 10px #5fd4c466; }
   .ent.chain { border-color: #d4a25e99; }
+  .ent.anc { background: #382e52; border-color: #7a62a8; }           /* unlocked with Ancient Technology points */
+  .ent.anc.on { background: #4a3d6e; border-color: var(--glow); }
   .ent img { width: 48px; height: 48px; flex: none; background: #22313c; border-radius: 4px; }
   .ent .nm { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .ent .nm small { color: var(--muted); margin-right: 5px; }
@@ -141,6 +143,16 @@
   .mach img { width: 30px; height: 30px; }
   .mach .t { color: var(--muted); }
   .mach .alt { display: block; font-size: 11px; color: var(--muted); }
+  .blink { cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; } .blink:hover { color: var(--glow); }
+  .sortby { display: flex; align-items: center; gap: 4px; }
+  .sortby button { padding: 3px 10px; background: var(--box); border: 1px solid var(--line); color: var(--muted); font-size: 12px; cursor: pointer; }
+  .sortby button.on { color: var(--text); border-color: var(--glow); }
+  .pill.anc { color: #d2b8ff; background: #4f3f78; }
+  .sub.ancsub { background: #382e52; border-color: #7a62a8; color: #e6dbff; } .sub.ancsub.on { border-color: var(--glow); }
+  .chip.lock { background: #382e52; border-color: #7a62a8; } .chip.lock .sk { color: #c3aef0; } .chip.lock b { color: #e6dbff; }
+  .chip.lock small { color: #b5a3dc; margin-left: 6px; } .chip.lock[data-go] { cursor: pointer; } .chip.lock[data-go]:hover { border-color: var(--glow); }
+  .chip.lock img { width: 22px; height: 22px; } .pill.pow { color: #ffd23f; }
+  .src { align-self: center; font-size: 11px; color: var(--muted); } .src a { color: var(--glow); }
   .sides { display: flex; flex-direction: column; gap: 6px; }
   .sides .card { min-width: 0; padding: 4px 12px 4px 4px; }
   .sides .card img { width: 30px; height: 30px; }
@@ -215,7 +227,7 @@
 <body>
 <header>
   <h1><img class="ico" src="assets/icons/pals/T_SheepBall_icon_normal.png" alt="">Palworld Helper Wiki <span>· unofficial</span></h1>
-  <div class="search"><input id="q" placeholder="Search Pals and items…" autocomplete="off"><div class="results" id="results"></div></div>
+  <div class="search"><input id="q" placeholder="Search Pals, items, buildings…" autocomplete="off"><div class="results" id="results"></div></div>
   <nav class="topics" id="topics"></nav>
   <nav id="mnav"></nav><!-- phones only: the topic / filter rows as dropdowns -->
 </header>
@@ -237,6 +249,7 @@
     <div class="full">
       <p><b>Unofficial fan tool. Not an official Palworld product.</b> A free, non-commercial reference. Not affiliated with, endorsed or sponsored by Pocketpair, Inc.</p>
       <p><i>Palworld</i> and all game data, text, icons and images shown here are © Pocketpair, Inc. The data was read from the game's own files in a legally purchased copy, for reference only.</p>
+      <p>One value, the Pal work for the Pal Gear Workbench (not stated in the game text), is from <a href="https://palsphere.app" target="_blank" rel="noopener">PalSphere</a>; personal, non-commercial use.</p>
       <p><b>AI disclosure:</b> built with the help of AI (Claude, by Anthropic), directed and reviewed by EmileAvatar. The game data and images are not AI-generated: they come straight from the game files. AI can make mistakes; check in-game if something looks wrong.</p>
       <p>If you are a rights holder and want anything changed or removed, please get in touch and it will be done promptly.</p>
     </div>
@@ -262,7 +275,7 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "
 // placeholder picture for Pals with no icon in the game files (probably not released yet)
 const PH = "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#22313c"/><text x="32" y="43" font-size="32" text-anchor="middle" fill="#91a6b5" font-family="Segoe UI,sans-serif">?</text></svg>`);
 for (const p of D.pals) if (!p.icon) p.icon = "__ph";
-const src = p => p === "__ph" ? PH : p ? BASE + p : "";
+const src = p => p && p !== "__ph" ? BASE + p : PH;   // no icon in the game files -> "?" placeholder
 const fmt = n => Number(n).toLocaleString("en");
 const words = s => String(s).replace(/([a-z])([A-Z])/g, "$1 $2").replace(/_/g, " ");
 const elPills = els => els.map(e => `<span class="pill el el-${e}">${e}</span>`).join("");
@@ -271,7 +284,7 @@ const elPills = els => els.map(e => `<span class="pill el el-${e}">${e}</span>`)
 const TOPICS = [
   { key: "pals", name: "Pals", icon: "pals/T_SheepBall_icon_normal.png" },
   { key: "items", name: "Items", icon: "items/T_itemicon_Material_IronIngot.png" },
-  { key: "buildings", name: "Buildings", soon: true },
+  { key: "buildings", name: "Buildings", icon: "buildings/T_icon_buildObject_WorkBench.png" },
   { key: "tech", name: "Technology", soon: true },
   { key: "breeding", name: "Breeding", soon: true },
   { key: "map", name: "Map", soon: true },
@@ -284,8 +297,16 @@ const ITEM_CATS = [
 const catOf = i => (ITEM_CATS.find(([, a]) => a.includes(i.typeA)) || ["Other"])[0];
 const subtypeLabel = i => words(i.typeB.replace(new RegExp("^" + i.typeA), "").replace(/^SPWeapon/, "") || i.typeB);
 
-const state = { topic: "pals", sub: "All", minor: "All", skill: "All", showAll: false,
-  sel: { pals: (D.pals.find(p => p.kind === "dex") || D.pals[0]).id, items: "IronIngot" } };
+// building categories (sub grouping) from the game's build menu (TypeA), in the game's menu order
+const BUILDINGS = D.buildings || [], bById = Object.fromEntries(BUILDINGS.map(b => [b.id, b]));
+const BUILD_CATS = ["Product", "Pal", "Storage", "Food", "Infrastructure", "Light", "Foundation", "Defense", "Furniture", "Other"]
+  .map(k => BUILDINGS.find(b => b.cat === k)?.catName).filter(Boolean);
+const craftsAt = {}, builtWith = {};   // station id -> items made there; item id -> buildings that cost it
+for (const i of D.items) for (const s of i.recipe?.stations || []) (craftsAt[s] ||= []).push(i.id);
+for (const b of BUILDINGS) for (const [k, n] of Object.entries(b.cost)) (builtWith[k] ||= []).push({ id: b.id, n });
+
+const state = { topic: "pals", sub: "All", minor: "All", skill: "All", showAll: false, bsort: "tech",
+  sel: { pals: (D.pals.find(p => p.kind === "dex") || D.pals[0]).id, items: "IronIngot", buildings: "WorkBench" } };
 
 // ---------------- crafting depth (tier) + chains ----------------
 const recipeOf = id => { const r = itemById[id]?.recipe; return r && Object.keys(r.inputs).length ? r : null; };
@@ -450,8 +471,9 @@ function renderItemsList() {
 function stationHtml(r) {
   if (!r.stations.length) return `<div class="mach"><span>${r.handcraft ? "Hand-crafted" : "Not made at a station <span class='t'>(special item)</span>"} <span class="t">· work ${fmt(r.work)}</span></span></div>`;
   const [m, ...alts] = r.stations.map(s => stById[s]);
-  return `<div class="mach"><img class="ico" src="${src(m.icon)}" alt=""><span>${esc(m.name)} <span class="t">· work ${fmt(r.work)}</span>
-    ${alts.length ? `<span class="alt">also: ${alts.map(a => esc(a.name)).join(", ")}</span>` : ""}</span></div>`;
+  const link = s => bById[s.id] ? `<span class="blink" data-go="buildings:${esc(s.id)}">${esc(s.name)}</span>` : esc(s.name);
+  return `<div class="mach"><img class="ico" src="${src(m.icon)}" alt=""><span>${link(m)} <span class="t">· work ${fmt(r.work)}</span>
+    ${alts.length ? `<span class="alt">also: ${alts.map(link).join(", ")}</span>` : ""}</span></div>`;
 }
 function itemPanel() {
   const i = itemById[state.sel.items]; if (!i) return `<p class="empty">Pick an item.</p>`;
@@ -471,6 +493,7 @@ function itemPanel() {
   const totals = {}; if (recipeOf(i.id)) rawTotals(i.id, 1, totals, new Set());
   const uses = (usedIn[i.id] || []).sort((a, b) => itemName(a.id).localeCompare(itemName(b.id)));
   const drops = (droppedBy[i.id] || []).sort((a, b) => b.rate - a.rate);
+  const builds = (builtWith[i.id] || []).slice().sort((a, b) => bById[a.id].name.localeCompare(bById[b.id].name));
   const meta = [`<span class="pill t">${esc(catOf(i))}</span>`, `<span class="pill">${esc(subtypeLabel(i))}</span>`, i.rarity ? `<span class="pill">${RARITY[i.rarity] || ""}</span>` : "", `<span class="pill">Rank ${i.rank}</span>`].join("");
   return `<div class="pinfo"><div>
       <div class="phead"><img class="ico" src="${src(i.icon)}" alt=""><div><h2>${esc(i.name)}</h2><div class="meta">${meta}</div></div></div>
@@ -482,7 +505,86 @@ function itemPanel() {
     ${i.recipe ? `<div class="chainv">${chain}</div>` : `<p class="empty">Not crafted: ${howRaw(i.id)}.</p>`}
     ${drops.length ? `<h3>Dropped by (${drops.length})</h3><div class="chips">${drops.map(d => goPal(d.id, `<img class="ico" src="${src(palById[d.id]?.icon)}" alt="">${esc(palById[d.id]?.name)} <span style="color:var(--muted)">${d.rate}%</span>`)).join("")}</div>` : ""}
     <h3>Used in (${uses.length})</h3>
-    ${uses.length ? `<div class="chips">${uses.map(u => goItem(u.id, `<img class="ico" src="${itemIcon(u.id)}" alt=""><b>${u.n}×</b>${esc(itemName(u.id))}`)).join("")}</div>` : `<p class="empty">Not an ingredient in anything.</p>`}`;
+    ${uses.length ? `<div class="chips">${uses.map(u => goItem(u.id, `<img class="ico" src="${itemIcon(u.id)}" alt=""><b>${u.n}×</b>${esc(itemName(u.id))}`)).join("")}</div>` : `<p class="empty">Not an ingredient in anything.</p>`}
+    ${builds.length ? `<h3>Used to build (${builds.length})</h3><div class="chips">${builds.map(u => goBuilding(u.id, `<img class="ico" src="${src(bById[u.id].icon)}" alt=""><b>${u.n}×</b>${esc(bById[u.id].name)}`)).join("")}</div>` : ""}`;
+}
+
+// ---- Buildings ----
+const goBuilding = (id, inner, cls = "chip") => `<span class="${cls}" data-go="buildings:${esc(id)}">${inner}</span>`;
+const techLv = b => b.tech ? b.tech.lv : Infinity;
+const ANCIENT = "Ancient Technology";   // extra group across the categories: everything unlocked with Ancient points
+const inBuildGroup = (b, sub) => sub === "All" || (sub === ANCIENT ? !!b.tech?.ancient : b.catName === sub);
+function buildingsIn(sub = state.sub) { return BUILDINGS.filter(b => inBuildGroup(b, sub)); }
+function renderBuildingsNav() {
+  $("#subs").innerHTML = ["All", ...BUILD_CATS, ANCIENT].map(c => `<button class="sub${c === state.sub ? " on" : ""}${c === ANCIENT ? " ancsub" : ""}" data-sub="${esc(c)}">${esc(c)} <span>${buildingsIn(c).length}</span></button>`).join("");
+  const inCat = buildingsIn(), types = [...new Set(inCat.map(b => b.typeName))].sort();
+  $("#minors").innerHTML = state.sub === "All" || types.length < 2 ? "" :
+    `<span class="lbl">Type</span>` + ["All", ...types].map(t => `<button class="minor${t === state.minor ? " on" : ""}" data-minor="${esc(t)}">${esc(t)} <span>${t === "All" ? inCat.length : inCat.filter(b => b.typeName === t).length}</span></button>`).join("");
+  $("#skillrow").innerHTML = "";
+  $("#filters").innerHTML = `<span class="sortby">Order by <button class="${state.bsort === "tech" ? "on" : ""}" data-bsort="tech">Tech level</button><button class="${state.bsort === "name" ? "on" : ""}" data-bsort="name">Name A–Z</button></span>
+    <span>${state.bsort === "tech" ? "When each building unlocks in the technology tree." : ""}</span>`;
+}
+function buildingCard(b) {
+  return `<div class="ent${b.id === state.sel.buildings ? " on" : ""}${b.tech?.ancient ? " anc" : ""}" data-sel="${esc(b.id)}"><img class="ico" src="${src(b.icon)}" alt="" loading="lazy">
+    <div style="min-width:0"><div class="nm">${esc(b.name)}</div><div class="bd">${b.tech ? `<span class="pill t">Lv ${b.tech.lv}</span>` : ""}${b.tech?.ancient ? `<span class="pill anc">Ancient</span>` : ""}<span class="pill">${esc(state.sub === "All" || state.sub === ANCIENT ? b.catName : b.typeName)}</span>${b.electric ? `<span class="pill pow" title="Needs electricity">⚡</span>` : ""}</div></div></div>`;
+}
+function renderBuildingsList() {
+  const list = buildingsIn().filter(b => state.minor === "All" || b.typeName === state.minor);
+  if (state.bsort === "name") {
+    list.sort((a, b) => a.name.localeCompare(b.name));
+    $("#list").innerHTML = list.length ? `<div class="grid" style="margin-top:12px">${list.map(buildingCard).join("")}</div>` : `<p class="empty">No buildings.</p>`;
+    return;
+  }
+  list.sort((a, b) => techLv(a) - techLv(b) || a.name.localeCompare(b.name));
+  let html = "", last = null;
+  for (const b of list) {
+    const lv = techLv(b);
+    if (lv !== last) { if (last !== null) html += `</div>`; last = lv;
+      html += `<div class="tierhead"><b>${lv === Infinity ? "Not in the technology tree · start, schematics, events" : `Tech Lv ${lv}`}</b><span>${list.filter(x => techLv(x) === lv).length}</span></div><div class="grid">`; }
+    html += buildingCard(b);
+  }
+  $("#list").innerHTML = html ? html + `</div>` : `<p class="empty">No buildings.</p>`;
+}
+// What else the technology needs besides level + points (purple "lock" boxes next to the points)
+function locksHtml(t) {
+  if (!t) return "";
+  const out = [];
+  if (t.boss) out.push(`<span class="chip txt lock" title="The tech can only be unlocked after beating this tower's boss"><span class="sk">🔒 Defeat</span><b>${esc(t.boss.tower)}</b>${t.boss.leader ? `<small>${esc(t.boss.leader)}</small>` : ""}</span>`);
+  if (t.research) out.push(`<span class="chip txt lock" title="Research it first at the Pal Labor Research Laboratory"><span class="sk">🔒 Lab research</span><b>${esc(t.research)}</b></span>`);
+  if (t.after && bById[t.after]) out.push(goBuilding(t.after, `<span class="sk">🔒 Unlock first</span><img class="ico" src="${src(bById[t.after].icon)}" alt=""><b>${esc(bById[t.after].name)}</b>`, "chip txt lock"));
+  return out.join("");
+}
+function buildingPanel() {
+  const b = bById[state.sel.buildings]; if (!b) return `<p class="empty">Pick a building.</p>`;
+  const meta = [`<span class="pill t">${esc(b.catName)}</span>`, `<span class="pill">${esc(b.typeName)}</span>`,
+    b.tech && `<span class="pill">Tech Lv ${b.tech.lv}</span>`, b.tech?.ancient && `<span class="pill anc">Ancient Technology</span>`,
+    b.electric && `<span class="pill pow">⚡ Needs electricity</span>`].filter(Boolean).join("");
+  const facts = [["Build work", fmt(b.work)], b.tech && [b.tech.ancient ? "Ancient points" : "Tech points", b.tech.points],
+    b.electric && ["Power use", +b.power], b.maxPerBase && ["Max per base", b.maxPerBase],
+    b.baseOnly && ["", "Base only"], b.indoorOnly && ["", "Indoors only"]].filter(Boolean);
+  const totals = {};
+  for (const [k, n] of Object.entries(b.cost)) rawTotals(k, n, totals, new Set());
+  const sameAsCost = Object.keys(totals).length === Object.keys(b.cost).length && Object.entries(b.cost).every(([k, n]) => Math.abs((totals[k] || 0) - n) < 1e-9);
+  const made = (craftsAt[b.id] || []).map(id => itemById[id]).filter(Boolean)
+    .sort((x, y) => ITEM_CATS.findIndex(c => c[0] === catOf(x)) - ITEM_CATS.findIndex(c => c[0] === catOf(y)) || tier(x.id) - tier(y.id) || x.name.localeCompare(y.name));
+  let crafts = "", lastCat = null;
+  for (const i of made) {
+    if (catOf(i) !== lastCat) { if (lastCat !== null) crafts += `</div>`; lastCat = catOf(i);
+      crafts += `<div class="lbl" style="margin:10px 0 4px">${esc(lastCat)} <span style="color:var(--muted)">${made.filter(x => catOf(x) === lastCat).length}</span></div><div class="chips">`; }
+    crafts += goItem(i.id, `<img class="ico" src="${src(i.icon)}" alt="">${esc(i.name)}`);
+  }
+  if (crafts) crafts += `</div>`;
+  return `<div class="pinfo"><div>
+      <div class="phead"><img class="ico" src="${src(b.icon)}" alt=""><div><h2>${esc(b.name)}</h2><div class="meta">${meta}</div></div></div>
+      ${b.desc ? `<p class="desc">${esc(b.desc)}</p>` : ""}
+    </div><img class="ico bigimg" src="${src(b.icon)}" alt=""></div>
+    <div class="chips" style="margin-top:12px">${facts.map(([k, v]) => `<span class="chip txt">${k ? `<span class="sk">${k}</span>` : ""}<b>${v}</b></span>`).join("")}${locksHtml(b.tech)}</div>
+    ${b.palWork?.length ? `<h3>Pal work needed</h3><div class="chips">${b.palWork.map(k => `<span class="chip txt" data-palwork="${k}" style="cursor:pointer" title="Show the best ${esc(WORK_NAME[k])} Pals">${esc(WORK_NAME[k])}</span>`).join("")}${b.palWorkFrom ? `<span class="src">source: <a href="https://palsphere.app" target="_blank" rel="noopener">PalSphere</a></span>` : ""}</div>` : ""}
+    ${b.blueprint ? `<h3>Needs a schematic</h3><div class="chips">${goItem(b.blueprint, `<img class="ico" src="${itemIcon(b.blueprint)}" alt="">${esc(itemName(b.blueprint))}`)}</div>` : ""}
+    <h3>Build cost</h3>
+    ${Object.keys(b.cost).length ? `<div class="chips">${Object.entries(b.cost).map(([k, n]) => goItem(k, `<img class="ico" src="${itemIcon(k)}" alt=""><b>${n}×</b>${esc(itemName(k))}`)).join("")}</div>` : `<p class="empty">Free.</p>`}
+    ${Object.keys(totals).length && !sameAsCost ? `<h3>Base resources</h3><div class="chips">${Object.entries(totals).sort((x, y) => y[1] - x[1]).map(([k, n]) => goItem(k, `<img class="ico" src="${itemIcon(k)}" alt=""><b>${+n.toFixed(2)}×</b>${esc(itemName(k))}`)).join("")}</div>` : ""}
+    ${b.station ? `<h3>Crafts here (${made.length})</h3>${crafts || `<p class="empty">Nothing listed.</p>`}` : ""}`;
 }
 
 // ---------------- render + interaction ----------------
@@ -490,6 +592,7 @@ function chainSet(id) { const s = new Set(), w = x => { if (s.has(x)) return; s.
 function render() {
   renderTopics();
   if (state.topic === "pals") { renderPalsNav(); renderPalsList(); $("#panel").innerHTML = palPanel(); }
+  else if (state.topic === "buildings") { renderBuildingsNav(); renderBuildingsList(); $("#panel").innerHTML = buildingPanel(); }
   else { chainIds = chainSet(state.sel.items); renderItemsNav(); renderItemsList(); $("#panel").innerHTML = itemPanel(); }
   renderMobileNav();
 }
@@ -512,6 +615,10 @@ function renderMobileNav() {
     html += mRow("Element", "sub", ELEMENTS.map(e => [e, e, ps.filter(p => p.elements.includes(e)).length]));
     html += mRow("Work", "minor", WORK.map(w => [w.key, w.name, inEl.filter(p => p.work[w.key]).length]));
     if (SKILL_GROUPS.length) html += mRow("Skills", "skill", SKILL_GROUPS.map(g => [g.key, g.name, inEl.filter(p => inGroup(p, g.key)).length]));
+  } else if (state.topic === "buildings") {
+    html += mRow("Group", "sub", [...BUILD_CATS, ANCIENT].map(c => [c, c, buildingsIn(c).length]));
+    const inCat = buildingsIn(), types = [...new Set(inCat.map(b => b.typeName))].sort();
+    if (state.sub !== "All" && types.length > 1) html += mRow("Type", "minor", types.map(t => [t, t, inCat.filter(b => b.typeName === t).length]));
   } else {
     html += mRow("Group", "sub", ITEM_CATS.map(([c]) => [c, c, D.items.filter(i => catOf(i) === c).length]));
     const inCat = D.items.filter(i => state.sub === "All" || catOf(i) === state.sub), subs = [...new Set(inCat.map(subtypeLabel))].sort();
@@ -521,7 +628,7 @@ function renderMobileNav() {
 }
 function setFilter(key, val) {
   if (key === "topic") { if (TOPICS.find(t => t.key === val)?.soon) return render(); state.topic = val; state.sub = "All"; state.minor = "All"; state.skill = "All"; }
-  else { state[key] = val; if (key === "sub" && state.topic === "items") state.minor = "All"; }
+  else { state[key] = val; if (key === "sub" && state.topic !== "pals") state.minor = "All"; }
   render();
 }
 document.addEventListener("change", ev => { const s = ev.target.closest("[data-msel]"); if (s) setFilter(s.dataset.msel, s.value); });
@@ -535,7 +642,7 @@ document.addEventListener("click", ev => {
   const a = ev.target.closest("[data-mall]"); if (a) return setFilter(a.dataset.mall, "All");
   if (!isPhone()) return;
   if (ev.target.closest("#closepanel")) return sheet(false);
-  if (ev.target.closest("#panel [data-work], #panel [data-skill]")) {
+  if (ev.target.closest("#panel [data-work], #panel [data-skill], #panel [data-palwork]")) {
     sheet(false);
     return setTimeout(() => $("#listWrap").scrollIntoView({ behavior: "smooth", block: "start" }), 0);
   }
@@ -548,6 +655,10 @@ function go(topic, id, keepTab) {
   if (!keepTab && topic === "items") {                     // jump to the item's category if it's not in view
     const i = itemById[id]; if (i && state.sub !== "All" && catOf(i) !== state.sub) { state.sub = catOf(i); state.minor = "All"; }
   }
+  if (!keepTab && topic === "buildings") {
+    const b = bById[id]; if (b && !inBuildGroup(b, state.sub)) { state.sub = b.catName; state.minor = "All"; }
+    if (b && state.minor !== "All" && b.typeName !== state.minor) state.minor = "All";
+  }
   if (topic === "pals" && palById[id]?.kind !== "dex") state.showAll = true;
   render();
   document.querySelector(".ent.on")?.scrollIntoView({ block: "nearest" });
@@ -556,7 +667,9 @@ function go(topic, id, keepTab) {
 document.addEventListener("click", ev => {
   const t = ev.target.closest("[data-topic]"); if (t) { state.topic = t.dataset.topic; state.sub = "All"; state.minor = "All"; state.skill = "All"; return render(); }
   const k = ev.target.closest("[data-skill]"); if (k) { state.skill = k.dataset.skill; return render(); }
-  const s = ev.target.closest("[data-sub]"); if (s) { state.sub = s.dataset.sub; if (state.topic === "items") state.minor = "All"; return render(); }
+  const pw = ev.target.closest("[data-palwork]"); if (pw) { Object.assign(state, { topic: "pals", sub: "All", skill: "All", minor: pw.dataset.palwork }); return render(); }
+  const bs = ev.target.closest("[data-bsort]"); if (bs) { state.bsort = bs.dataset.bsort; return render(); }
+  const s = ev.target.closest("[data-sub]"); if (s) { state.sub = s.dataset.sub; if (state.topic !== "pals") state.minor = "All"; return render(); }
   const m = ev.target.closest("[data-minor]"); if (m) { state.minor = m.dataset.minor; return render(); }
   const w = ev.target.closest("[data-work]"); if (w) { state.minor = w.dataset.work; return render(); }
   const g = ev.target.closest("[data-go]"); if (g) { const [tp, id] = g.dataset.go.split(":"); $("#results").classList.remove("open"); return go(tp, id); }
@@ -567,15 +680,17 @@ document.addEventListener("change", ev => { if (ev.target.id === "showAll") { st
 $("#q").addEventListener("input", () => {
   const q = $("#q").value.trim().toLowerCase();
   const hits = q ? [...D.pals.filter(p => p.kind === "dex" && p.name.toLowerCase().includes(q)).map(p => ["pals", p]),
-                    ...D.items.filter(i => i.name.toLowerCase().includes(q)).map(i => ["items", i])].slice(0, 30) : [];
-  $("#results").innerHTML = hits.map(([tp, x]) => `<div data-go="${tp}:${esc(x.id)}"><img class="ico" src="${src(x.icon)}" alt="">${esc(x.name)}<small>${tp === "pals" ? "Pal" : catOf(x)}</small></div>`).join("");
+                    ...D.items.filter(i => i.name.toLowerCase().includes(q)).map(i => ["items", i]),
+                    ...BUILDINGS.filter(b => b.name.toLowerCase().includes(q)).map(b => ["buildings", b])].slice(0, 30) : [];
+  $("#results").innerHTML = hits.map(([tp, x]) => `<div data-go="${tp}:${esc(x.id)}"><img class="ico" src="${src(x.icon)}" alt="">${esc(x.name)}<small>${tp === "pals" ? "Pal" : tp === "buildings" ? "Building · " + esc(x.catName) : catOf(x)}</small></div>`).join("");
   $("#results").classList.toggle("open", hits.length > 0);
 });
 $("#q").addEventListener("keydown", ev => { if (ev.key === "Enter") $("#results [data-go]")?.click(); if (ev.key === "Escape") $("#results").classList.remove("open"); });
 
 // deep links for testing: ?items#IronIngot  /  ?pals#Alpaca
-const qTopic = location.search.slice(1); if (qTopic === "items" || qTopic === "pals") state.topic = qTopic;
-const h = location.hash.slice(1); if (h) { if (palById[h]) go("pals", h); else if (itemById[h]) go("items", h); }
+const qTopic = location.search.slice(1).split("&")[0]; if (["items", "pals", "buildings"].includes(qTopic)) state.topic = qTopic;
+const h = location.hash.slice(1);
+if (h) { if (qTopic === "buildings" && bById[h]) go("buildings", h); else if (palById[h]) go("pals", h); else if (itemById[h]) go("items", h); else if (bById[h]) go("buildings", h); }
 render();
 
 // ---------- browser Back / Forward: step through what you looked at instead of leaving the site ----------
@@ -583,8 +698,8 @@ render();
 // current history entry; a different view adds a step. The address bar is not changed.
 // Phones: opening the pop-up adds its own step, so Back closes it first.
 const snap = () => ({ topic: state.topic, sub: state.sub, minor: state.minor, skill: state.skill, showAll: state.showAll,
-  pals: state.sel.pals, items: state.sel.items, sheet: document.body.classList.contains("sheet") });
-const VIEW_KEYS = ["topic", "sub", "minor", "skill", "showAll", "pals", "items"];
+  bsort: state.bsort, pals: state.sel.pals, items: state.sel.items, buildings: state.sel.buildings, sheet: document.body.classList.contains("sheet") });
+const VIEW_KEYS = ["topic", "sub", "minor", "skill", "showAll", "bsort", "pals", "items", "buildings"];
 const sameView = (a, b) => !!a && !!b && VIEW_KEYS.every(k => a[k] === b[k]);
 let restoring = false;
 function recordStep() {
@@ -605,8 +720,8 @@ for (const t of ["click", "change", "keydown"]) document.addEventListener(t, () 
 addEventListener("popstate", ev => {
   const s = ev.state; if (!s || s.topic === undefined) return;
   restoring = true;
-  Object.assign(state, { topic: s.topic, sub: s.sub, minor: s.minor, skill: s.skill, showAll: s.showAll });
-  state.sel.pals = s.pals; state.sel.items = s.items;
+  Object.assign(state, { topic: s.topic, sub: s.sub, minor: s.minor, skill: s.skill, showAll: s.showAll, bsort: s.bsort || "tech" });
+  state.sel.pals = s.pals; state.sel.items = s.items; state.sel.buildings = s.buildings || state.sel.buildings;
   render();
   sheet(!!s.sheet && isPhone());
   document.querySelector(".ent.on")?.scrollIntoView({ block: "nearest" });

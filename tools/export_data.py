@@ -2,7 +2,7 @@
 
 Input:  the UnrealExporter output (JSON data tables + PNG icons), default ..\\..\\game_export
         (see C:\\Exporters_games\\Palworld\\CLAUDE.md for how to make it).
-Output: assets/data.js   - window.PAL_DATA = { pals, items, stations, work, skillGroups, activeSkills, passiveSkills }
+Output: assets/data.js   - window.PAL_DATA = { pals, items, stations, buildings, work, skillGroups, activeSkills, passiveSkills }
         assets/icons/    - only the icons that are used (pals/, items/, buildings/)
 
 Run from the repo folder:  python tools/export_data.py [--game-export DIR] [--out DIR]
@@ -383,15 +383,125 @@ for iid, it in item_rows.items():
     items.append(e)
 items.sort(key=lambda i: (i["typeA"], i["sort"], i["name"], i["id"]))
 
+# ---------------- buildings ----------------
+CAT_TEXT = text_table("DT_BuildObjectCategoryText")
+BUILD_DESC = text_table("DT_BuildObjectDescText_Common")
+tech_rows = rows(os.path.join(DT, "Technology", "DT_TechnologyRecipeUnlock_Common.json")) \
+    or rows(os.path.join(DT, "Technology", "DT_TechnologyRecipeUnlock.json"))
+LAB_TEXT = text_table("DT_LabResearchText")
+lab_rows = rows(os.path.join(DT, "Lab", "DT_LabResearchDataTable.json"))
+
+
+def tech_locks(t):
+    """What else a tech needs besides level + points: a tower boss, a lab research, an earlier tech."""
+    out = {}
+    boss = enum(t.get("RequireDefeatTowerBoss"))
+    if boss and boss != "None":
+        out["boss"] = {"tower": UI_TEXT.get("BOSS_BATTLE_NAME_" + boss) or words_(boss),
+                       # the name table spells two of them differently
+                       "leader": PAL_NAME.get("PAL_NAME_" + {"DesertBoss": "DessertBoss", "ElectricBoss": "VolcanoBoss"}.get(boss, boss))}
+        out["boss"] = {k: v for k, v in out["boss"].items() if v}
+    res = t.get("RequireResearchId")
+    if res and res != "None":
+        out["research"] = LAB_TEXT.get(((lab_rows.get(res) or {}).get("TextId")) or "") or LAB_TEXT.get("NAME_" + res.upper()) or res
+    req = t.get("RequireTechnology")
+    if req and req != "None" and (tech_rows.get(req) or {}).get("UnlockBuildObjects"):
+        out["after"] = tech_rows[req]["UnlockBuildObjects"][0]
+    return out
+
+
+def words_(s):
+    return re.sub(r"([a-z])([A-Z])", r"\1 \2", s)
+
+
+tech_of = {}
+for tid, t in sorted(tech_rows.items()):
+    for b in t.get("UnlockBuildObjects") or []:
+        # lower case: the tech table says "Workbench", the building is "WorkBench"
+        tech_of.setdefault(b.lower(), {"lv": t.get("LevelCap", 0), "points": t.get("Cost", 0), "ancient": bool(t.get("IsBossTechnology")),
+                                       **tech_locks(t)})
+station_ids = {s["id"] for s in stations}
+# The game's building descriptions say which Pal work runs them ("Requires a Fire Pal to light a flame.").
+PAL_WORK_PHRASES = [  # (regex on a description sentence that mentions Pals, work keys)
+    (r"work with their hands|Handiwork", ["handiwork"]), (r"Fire Pal|Kindling", ["kindling"]),
+    (r"plant seeds, water, and harvest", ["planting", "watering", "gathering"]),
+    (r"Planting", ["planting"]), (r"Watering", ["watering"]), (r"Harvesting", ["gathering"]),
+    (r"(?i)\bmining\b", ["mining"]), (r"(?i)\blogging\b|Lumbering", ["lumbering"]),
+    (r"Ice Pal|Cooling", ["cooling"]), (r"Generating Electricity", ["electricity"]),
+    (r"make medicine|Medicine Production|pharmacy", ["medicine"]),
+]
+# Fallback for stations whose description doesn't say: PalSphere's station list (credited on the site as the source)
+PALSPHERE = os.path.join(os.path.dirname(ROOT), "palsphere-data", "data", "recipes.json")
+station_work = {}
+if os.path.isfile(PALSPHERE):
+    with open(PALSPHERE, encoding="utf-8") as fh:
+        for r in json.load(fh).get("recipes") or []:
+            for s in r.get("stations") or []:
+                if s.get("workType"):
+                    station_work[s["displayName"].replace("-", " ").lower()] = s["workType"]
+
+
+def pal_work_from_desc(desc):
+    keys = set()
+    for line in desc.split("\n"):
+        if re.search(r"\bPals?\b", line) and not re.search(r"no ammunition or Pal assignment", line):
+            for rx, ks in PAL_WORK_PHRASES:
+                if re.search(rx, line):
+                    keys.update(ks)
+    return [k for _, k, _ in WORK if k in keys]  # in the game's work order
+
+buildings = []
+for bid, b in build_rows.items():
+    name = OBJ_NAME.get("MAPOBJECT_NAME_" + bid)
+    if not name or "test" in bid.lower() or bid.lower().endswith("_old"):
+        continue
+    a, ui = enum(b.get("TypeA")), enum(b.get("TypeUIDisplay"))
+    desc_key = b.get("OverrideDescMsgID") if b.get("OverrideDescMsgID") not in (None, "None") else "BUILDOBJECT_DESC_" + bid
+    electric = enum(b.get("RequiredEnergyType")) == "Electric"
+    e = {
+        "id": bid, "name": name, "desc": clean(BUILD_DESC.get(desc_key) or ""),
+        "cat": a, "catName": CAT_TEXT.get("CATEGORY_TYPE_A_" + a) or a,
+        "type": ui, "typeName": (lambda t: t if t and t != "-" else ui)(CAT_TEXT.get("CATEGORY_TYPE_UI_" + ui)),
+        "sort": b.get("SortId", 0),
+        "cost": {b[f"Material{i}_Id"]: b[f"Material{i}_Count"] for i in range(1, 6)
+                 if b.get(f"Material{i}_Id") not in (None, "None") and b.get(f"Material{i}_Count", 0) > 0},
+        "work": b.get("RequiredBuildWorkAmount", 0),
+        "power": b.get("ConsumeEnergySpeed", 0) if electric else 0,
+        "electric": electric,
+        "tech": tech_of.get(bid.lower()),
+        "icon": copy_icon(((build_icons.get(bid) or {}).get("SoftIcon") or {}).get("AssetPathName"), "buildings"),
+    }
+    if b.get("BlueprintItemID") not in (None, "None"):
+        e["blueprint"] = b["BlueprintItemID"]
+    if b.get("bIsInstallOnlyOnBase"):
+        e["baseOnly"] = True
+    if b.get("bIsInstallOnlyInDoor"):
+        e["indoorOnly"] = True
+    if b.get("InstallMaxNumInBaseCamp", 0) > 0:
+        e["maxPerBase"] = b["InstallMaxNumInBaseCamp"]
+    work_needed = pal_work_from_desc(e["desc"])
+    if bid in station_ids:
+        e["station"] = True
+        if not work_needed:
+            label = station_work.get(name.replace("-", " ").lower())
+            work_needed = [k for _, k, n in WORK if n == label]
+            if work_needed:
+                e["palWorkFrom"] = "PalSphere"
+    if work_needed:
+        e["palWork"] = work_needed
+    buildings.append(e)
+buildings.sort(key=lambda x: (x["cat"], x["sort"], x["name"], x["id"]))
+
 # ---------------- write ----------------
 os.makedirs(OUT, exist_ok=True)
 with open(os.path.join(OUT, "data.js"), "w", encoding="utf-8", newline="\n") as f:
     f.write("window.PAL_DATA = ")
-    json.dump({"pals": pals, "items": items, "stations": stations,
+    json.dump({"pals": pals, "items": items, "stations": stations, "buildings": buildings,
                "work": [{"key": k, "name": n} for _, k, n in WORK],
                "skillGroups": [{"key": k, "name": n} for k, n, _ in SKILL_GROUPS],
                "activeSkills": active_skills, "passiveSkills": passive_skills}, f, indent=1, sort_keys=True, ensure_ascii=False)
     f.write(";\n")
 icons = sum(len(files) for _, _, files in os.walk(os.path.join(OUT, "icons")))
 print(f"pals {len(pals)} ({sum(p['kind'] == 'dex' for p in pals)} Paldeck) | items {len(items)} "
-      f"({sum('recipe' in i for i in items)} craftable) | stations {len(stations)} | icons {icons} -> {OUT}")
+      f"({sum('recipe' in i for i in items)} craftable) | stations {len(stations)} | buildings {len(buildings)} "
+      f"({sum(bool(b['tech']) for b in buildings)} in tech tree, {sum('palWork' in b for b in buildings)} with Pal work) | icons {icons} -> {OUT}")

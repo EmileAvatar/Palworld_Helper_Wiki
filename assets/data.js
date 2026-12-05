@@ -2537,6 +2537,11722 @@ window.PAL_DATA = {
    "power": 200
   }
  },
+ "buildings": [
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "Stone": 5,
+    "Wood": 10
+   },
+   "desc": "Trap that catches Pals passing through it.\nPals caught in the trap are easier to catch with Spheres.\nOnly effective on small Pals.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Trap_Noose.png",
+   "id": "Trap_Noose",
+   "name": "Hanging Trap",
+   "power": 0,
+   "sort": 0,
+   "tech": {
+    "ancient": false,
+    "lv": 8,
+    "points": 1
+   },
+   "type": "Interception",
+   "typeName": "Defensive Structures",
+   "work": 0.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "CopperIngot": 5
+   },
+   "desc": "Trap that immobilizes Pals who step on it. The capture rate with the sphere increases when a Pal is trapped. Only effective on small Pals.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Trap_LegHold.png",
+   "id": "Trap_LegHold",
+   "name": "Bear Trap (Small)",
+   "power": 0,
+   "sort": 1,
+   "tech": {
+    "ancient": false,
+    "lv": 10,
+    "points": 1
+   },
+   "type": "Interception",
+   "typeName": "Defensive Structures",
+   "work": 0.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "CopperIngot": 20
+   },
+   "desc": "A bear trap to immobilize large Pals. The capture rate with the sphere increases when a Pal is trapped. Only effective on large Pals, small Pals will not be caught.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Trap_LegHold_Big.png",
+   "id": "Trap_LegHold_Big",
+   "name": "Bear Trap (Large)",
+   "power": 0,
+   "sort": 2,
+   "tech": {
+    "ancient": false,
+    "lv": 21,
+    "points": 2
+   },
+   "type": "Interception",
+   "typeName": "Defensive Structures",
+   "work": 0.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "CopperIngot": 5,
+    "FireOrgan": 2
+   },
+   "desc": "Trap that explodes when a Pal steps on it. It deals damage to a wide area.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Trap_MineAttack.png",
+   "id": "Trap_MineAttack",
+   "name": "Mine",
+   "power": 0,
+   "sort": 3,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 2
+   },
+   "type": "Interception",
+   "typeName": "Defensive Structures",
+   "work": 0.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "CopperIngot": 5,
+    "ElectricOrgan": 2
+   },
+   "desc": "Trap that electrocutes the Pal that steps on it. The electrocuted Pal has a higher capture rate with the sphere.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Trap_MineElecShock.png",
+   "id": "Trap_MineElecShock",
+   "name": "Electric Mine",
+   "power": 0,
+   "sort": 4,
+   "tech": {
+    "ancient": false,
+    "lv": 33,
+    "points": 2
+   },
+   "type": "Interception",
+   "typeName": "Defensive Structures",
+   "work": 0.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "CopperIngot": 5,
+    "IceOrgan": 2
+   },
+   "desc": "Trap that freezes the Pal that steps on it. The frozen Pal has a higher capture rate with the sphere.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Trap_MineFreeze.png",
+   "id": "Trap_MineFreeze",
+   "name": "Ice Mine",
+   "power": 0,
+   "sort": 5,
+   "tech": {
+    "ancient": false,
+    "lv": 38,
+    "points": 2
+   },
+   "type": "Interception",
+   "typeName": "Defensive Structures",
+   "work": 0.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "Stone": 10,
+    "Wood": 10
+   },
+   "desc": "A defensive installation for protecting a base from enemies.\nWhen a Pal is assigned, it will stop other work and stay on lookout and prepare for combat.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_DefenseWait.png",
+   "id": "DefenseWait",
+   "name": "Sandbag",
+   "power": 0,
+   "sort": 6,
+   "tech": {
+    "ancient": false,
+    "lv": 7,
+    "points": 2
+   },
+   "type": "Interception",
+   "typeName": "Defensive Structures",
+   "work": 3000.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "CopperIngot": 10,
+    "MachineParts": 5,
+    "Processed_Wood": 3,
+    "Stone": 15
+   },
+   "desc": "A defensive installation for protecting a base from enemies.\nWhen a Pal with Handiwork suitability is assigned, it will continuously defend the base using a crossbow.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_efenseBulletLauncher_BowGun.png",
+   "id": "DefenseBowGun",
+   "name": "Mounted Crossbow",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 0,
+   "sort": 7,
+   "tech": {
+    "ancient": false,
+    "lv": 26,
+    "points": 2
+   },
+   "type": "Interception",
+   "typeName": "Defensive Structures",
+   "work": 10000.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "Cement": 15,
+    "CopperIngot": 15,
+    "MachineParts": 10
+   },
+   "desc": "A defensive installation for protecting a base from enemies.\nWhen a Pal with Handiwork suitability is assigned, it will continuously defend the base using a machine gun.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_DefenseMachinegun.png",
+   "id": "DefenseMachinegun",
+   "name": "Mounted Machine Gun",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 0,
+   "sort": 8,
+   "tech": {
+    "ancient": false,
+    "lv": 40,
+    "points": 3
+   },
+   "type": "Interception",
+   "typeName": "Defensive Structures",
+   "work": 50000.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "Bio_Battery": 3,
+    "Cement": 30,
+    "Computer": 5,
+    "IronIngot": 20
+   },
+   "desc": "A defensive installation for protecting a base from enemies.\nWhen a Pal with Handiwork suitability is assigned, it will continuously defend the base using a missile launcher.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_efenseBulletLauncher_Missile.png",
+   "id": "DefenseMissile",
+   "name": "Mounted Missile Launcher",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 1000.0,
+   "sort": 9,
+   "tech": {
+    "ancient": false,
+    "lv": 50,
+    "points": 3
+   },
+   "type": "Interception",
+   "typeName": "Defensive Structures",
+   "work": 150000.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "Cement": 15,
+    "CopperIngot": 30,
+    "MachineParts": 10
+   },
+   "desc": "An unmanned turret of ancient technology equipped with rocket launcher–level size and firepower.\nIt requires no ammunition or Pal assignment, and performs fully automated interception using only electricity.\nHowever, despite its immense power, it requires a massive amount of electricity to operate.",
+   "electric": true,
+   "icon": null,
+   "id": "DefenseMachinegun_AutoTurret",
+   "name": "Ancient Turret",
+   "power": 10.0,
+   "sort": 10,
+   "tech": null,
+   "type": "Interception",
+   "typeName": "Defensive Structures",
+   "work": 1000000.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "Pal_crystal_S": 5,
+    "Stone": 20
+   },
+   "desc": "Bell that sets the alert status for Pals on base.\nChange Pal behavior to either attack invading enemies, or focus entirely on work whenever you like.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_BaseCampBattleDirector.png",
+   "id": "BaseCampBattleDirector",
+   "name": "Alarm Bell",
+   "power": 0,
+   "sort": 11,
+   "tech": {
+    "ancient": false,
+    "lv": 7,
+    "points": 1
+   },
+   "type": "Interception",
+   "typeName": "Defensive Structures",
+   "work": 3000.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "Pal_crystal_S": 50
+   },
+   "desc": "A description of the moving panel",
+   "electric": false,
+   "icon": null,
+   "id": "Trap_MovingPanel",
+   "name": "Moving Panels",
+   "power": 0,
+   "sort": 12,
+   "tech": null,
+   "type": "Interception",
+   "typeName": "Defensive Structures",
+   "work": 0.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "Wood": 10
+   },
+   "desc": "Massive defensive wall to prevent enemy intrusions.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_DefenseWall_Wood.png",
+   "id": "DefenseWall_Wood",
+   "name": "Wooden Defensive Wall",
+   "power": 0,
+   "sort": 13,
+   "tech": {
+    "ancient": false,
+    "lv": 8,
+    "points": 1
+   },
+   "type": "Barieer",
+   "typeName": "Defensive Walls",
+   "work": 0.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "Stone": 10
+   },
+   "desc": "Massive defensive wall to prevent enemy intrusions.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_DefenseWall.png",
+   "id": "DefenseWall",
+   "name": "Stone Defensive Wall",
+   "power": 0,
+   "sort": 14,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 2
+   },
+   "type": "Barieer",
+   "typeName": "Defensive Walls",
+   "work": 0.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "CopperIngot": 10,
+    "cement": 1
+   },
+   "desc": "Massive defensive wall to prevent enemy intrusions.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_DefenseWall_Metal.png",
+   "id": "DefenseWall_Metal",
+   "name": "Metal Defensive Wall",
+   "power": 0,
+   "sort": 15,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 1
+   },
+   "type": "Barieer",
+   "typeName": "Defensive Walls",
+   "work": 0.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "Wood": 10
+   },
+   "desc": "Gate large enough for big Pals to pass through.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wood_Gate.png",
+   "id": "Wood_Gate",
+   "name": "Wooden Gate",
+   "power": 0,
+   "sort": 16,
+   "tech": {
+    "ancient": false,
+    "lv": 8,
+    "points": 2
+   },
+   "type": "Barieer",
+   "typeName": "Defensive Walls",
+   "work": 2000.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "Stone": 10
+   },
+   "desc": "Gate large enough for big Pals to pass through.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_Gate.png",
+   "id": "Stone_Gate",
+   "name": "Stone Gate",
+   "power": 0,
+   "sort": 17,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 2
+   },
+   "type": "Barieer",
+   "typeName": "Defensive Walls",
+   "work": 5000.0
+  },
+  {
+   "cat": "Defense",
+   "catName": "Defenses",
+   "cost": {
+    "CopperIngot": 10,
+    "cement": 1
+   },
+   "desc": "Gate large enough for big Pals to pass through.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Metal_Gate.png",
+   "id": "Metal_Gate",
+   "name": "Iron Gate",
+   "power": 0,
+   "sort": 18,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 2
+   },
+   "type": "Barieer",
+   "typeName": "Defensive Walls",
+   "work": 15000.0
+  },
+  {
+   "cat": "Food",
+   "catName": "Food",
+   "cost": {
+    "Wood": 10
+   },
+   "desc": "Needed for cooking food.\nIt can only be used to grill simple ingredients.\nRequires a Fire Pal to light a flame.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_CampFire.png",
+   "id": "CampFire",
+   "name": "Campfire",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 0,
+   "sort": 0,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 1
+   },
+   "type": "Cooking",
+   "typeName": "Cooking",
+   "work": 1000.0
+  },
+  {
+   "cat": "Food",
+   "catName": "Food",
+   "cost": {
+    "CopperIngot": 15,
+    "FireOrgan": 3,
+    "Processed_Wood": 5
+   },
+   "desc": "Needed for cooking food.\nUse of a cooking pot allows for a wider variety of meal preparation.\nRequires a Fire Pal to light a flame.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_CookingStove.png",
+   "id": "CookingStove",
+   "name": "Cooking Pot",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 0,
+   "sort": 1,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 17,
+    "points": 2
+   },
+   "type": "Cooking",
+   "typeName": "Cooking",
+   "work": 10000.0
+  },
+  {
+   "cat": "Food",
+   "catName": "Food",
+   "cost": {
+    "Charcoal": 20,
+    "FireOrgan": 5,
+    "IronIngot": 30,
+    "MachineParts2": 5
+   },
+   "desc": "Needed for cooking food.\nIt requires electricity to run, but allows a large amount of meals to be prepared rapidly.\nRequires a Fire Pal to light a flame.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_ElectricKitchen.png",
+   "id": "ElectricKitchen",
+   "name": "Electric Kitchen",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 50.0,
+   "sort": 2,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 41,
+    "points": 3
+   },
+   "type": "Cooking",
+   "typeName": "Cooking",
+   "work": 70000.0
+  },
+  {
+   "cat": "Food",
+   "catName": "Food",
+   "cost": {
+    "Bio_Coolant": 13,
+    "Cement": 200,
+    "Charcoal": 200,
+    "HighGrade_Processed_Wood": 25
+   },
+   "desc": "Needed for cooking food.\nBy becoming larger, multiple Pals can cooperate to cook together.\nRequires a Fire Pal to light a flame.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_HugeKitchen.png",
+   "id": "HugeKitchen",
+   "name": "Large-Scale Stone Oven",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 0,
+   "sort": 3,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 5
+   },
+   "type": "Cooking",
+   "typeName": "Cooking",
+   "work": 200000.0
+  },
+  {
+   "cat": "Food",
+   "catName": "Food",
+   "cost": {
+    "AncientParts2": 10,
+    "Bio_Coolant": 50,
+    "SkyislandIngot": 80,
+    "Thermal_Core": 30
+   },
+   "desc": "A special kitchen based on ancient technology that can create everything from existing dishes to entirely new recipes.\nIt retains heat through fire and completes cooking with manual preparation, allowing it to prepare any kind of cuisine.\nIt requires Pals with high-level Kindling and Handiwork suitability.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_AncientCookingStove.png",
+   "id": "AncientCookingStove",
+   "name": "Ancient Kitchen",
+   "palWork": [
+    "kindling",
+    "handiwork"
+   ],
+   "power": 0,
+   "sort": 4,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 70,
+    "points": 4
+   },
+   "type": "Cooking",
+   "typeName": "Cooking",
+   "work": 1000000.0
+  },
+  {
+   "cat": "Food",
+   "catName": "Food",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "A box for storing Pal food.\nPals can feed from it when hungry.\nMake sure to keep it well-stocked to keep your Pals happy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_PalFoodBox.png",
+   "id": "PalFoodBox",
+   "name": "Feed Box",
+   "power": 0,
+   "sort": 5,
+   "tech": {
+    "ancient": false,
+    "lv": 4,
+    "points": 2
+   },
+   "type": "FeedBox",
+   "typeName": "Feed Box",
+   "work": 1000.0
+  },
+  {
+   "cat": "Food",
+   "catName": "Food",
+   "cost": {
+    "Bio_Coolant": 15,
+    "Plastic": 20,
+    "StealIngot": 20
+   },
+   "desc": "A feeding box that can be kept cold.\nAssign an Ice Pal to it and\nthe food inside will be less likely to spoil.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_CoolerPalFoodBox.png",
+   "id": "CoolerPalFoodBox",
+   "name": "Cold Food Box",
+   "palWork": [
+    "cooling"
+   ],
+   "power": 0,
+   "sort": 6,
+   "tech": {
+    "ancient": false,
+    "lv": 51,
+    "points": 2
+   },
+   "type": "FeedBox",
+   "typeName": "Feed Box",
+   "work": 50000.0
+  },
+  {
+   "cat": "Food",
+   "catName": "Food",
+   "cost": {
+    "BerrySeeds": 3,
+    "Wood": 10,
+    "stone": 10
+   },
+   "desc": "A farm that can grow Red Berries.\nHarvest time is quick, but eating them doesn't provide much sustenance.\nRequires a few Pals to plant seeds, water, and harvest the crops.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FarmBlockV2_Berries.png",
+   "id": "FarmBlockV2_Berries",
+   "name": "Berry Plantation",
+   "palWork": [
+    "watering",
+    "planting",
+    "gathering"
+   ],
+   "power": 0,
+   "sort": 7,
+   "tech": {
+    "ancient": false,
+    "lv": 5,
+    "points": 2
+   },
+   "type": "Farm",
+   "typeName": "Farming",
+   "work": 3000.0
+  },
+  {
+   "cat": "Food",
+   "catName": "Food",
+   "cost": {
+    "WheatSeeds": 3,
+    "Wood": 15,
+    "stone": 15
+   },
+   "desc": "A farm that can grow Wheat.\nIt requires an average amount of time to harvest.\nRequires a few Pals to plant seeds, water, and harvest crops.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FarmBlockV2_wheet.png",
+   "id": "FarmBlockV2_wheet",
+   "name": "Wheat Plantation",
+   "palWork": [
+    "watering",
+    "planting",
+    "gathering"
+   ],
+   "power": 0,
+   "sort": 8,
+   "tech": {
+    "ancient": false,
+    "lv": 15,
+    "points": 2
+   },
+   "type": "Farm",
+   "typeName": "Farming",
+   "work": 8000.0
+  },
+  {
+   "cat": "Food",
+   "catName": "Food",
+   "cost": {
+    "PalFluid": 5,
+    "TomatoSeeds": 3,
+    "Wood": 70,
+    "stone": 50
+   },
+   "desc": "A farm that can grow Tomato.\nThey take time to harvest, but increase the variety of meals you can prepare.\nRequires a few Pals to plant seeds, water, and harvest the crops.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FarmBlockV2_tomato.png",
+   "id": "FarmBlockV2_tomato",
+   "name": "Tomato Plantation",
+   "palWork": [
+    "watering",
+    "planting",
+    "gathering"
+   ],
+   "power": 0,
+   "sort": 9,
+   "tech": {
+    "ancient": false,
+    "lv": 21,
+    "points": 2
+   },
+   "type": "Farm",
+   "typeName": "Farming",
+   "work": 20000.0
+  },
+  {
+   "cat": "Food",
+   "catName": "Food",
+   "cost": {
+    "LettuceSeeds": 3,
+    "PalFluid": 10,
+    "Wood": 100,
+    "stone": 70
+   },
+   "desc": "A farm that can grow Lettuce.\nIt takes time to harvest, but increases the variety of meals you can prepare.\nRequires a few Pals to plant seeds, water, and harvest the crops.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FarmBlockV2_Lettuce.png",
+   "id": "FarmBlockV2_Lettuce",
+   "name": "Lettuce Plantation",
+   "palWork": [
+    "watering",
+    "planting",
+    "gathering"
+   ],
+   "power": 0,
+   "sort": 10,
+   "tech": {
+    "ancient": false,
+    "lv": 25,
+    "points": 2
+   },
+   "type": "Farm",
+   "typeName": "Farming",
+   "work": 40000.0
+  },
+  {
+   "cat": "Food",
+   "catName": "Food",
+   "cost": {
+    "PalFluid": 3,
+    "PotatoSeeds": 3,
+    "Wood": 30,
+    "stone": 20
+   },
+   "desc": "A farm where you can grow Potato.\nIt takes time to harvest, but increases the variety of meals you can prepare.\nRequires a few Pals to plant seeds, water, and harvest the crops.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FarmBlockV2_Potato.png",
+   "id": "FarmBlockV2_Potato",
+   "name": "Potato Plantation",
+   "palWork": [
+    "watering",
+    "planting",
+    "gathering"
+   ],
+   "power": 0,
+   "sort": 11,
+   "tech": {
+    "ancient": false,
+    "lv": 29,
+    "points": 2
+   },
+   "type": "Farm",
+   "typeName": "Farming",
+   "work": 20000.0
+  },
+  {
+   "cat": "Food",
+   "catName": "Food",
+   "cost": {
+    "CarrotSeeds": 3,
+    "PalFluid": 1,
+    "Wood": 30,
+    "stone": 20
+   },
+   "desc": "A farm where you can grow Carrot.\nIt takes time to harvest, but increases the variety of meals you can prepare.\nRequires a few Pals to plant seeds, water, and harvest the crops.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FarmBlockV2_Carrot.png",
+   "id": "FarmBlockV2_Carrot",
+   "name": "Carrot Plantation",
+   "palWork": [
+    "watering",
+    "planting",
+    "gathering"
+   ],
+   "power": 0,
+   "sort": 12,
+   "tech": {
+    "ancient": false,
+    "lv": 32,
+    "points": 2
+   },
+   "type": "Farm",
+   "typeName": "Farming",
+   "work": 20000.0
+  },
+  {
+   "cat": "Food",
+   "catName": "Food",
+   "cost": {
+    "OnionSeeds": 3,
+    "PalFluid": 2,
+    "Wood": 30,
+    "stone": 20
+   },
+   "desc": "A farm where you can grow Onion.\nIt takes time to harvest, but increases the variety of meals you can prepare.\nRequires a few Pals to plant seeds, water, and harvest the crops.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FarmBlockV2_Onion.png",
+   "id": "FarmBlockV2_Onion",
+   "name": "Onion Plantation",
+   "palWork": [
+    "watering",
+    "planting",
+    "gathering"
+   ],
+   "power": 0,
+   "sort": 13,
+   "tech": {
+    "ancient": false,
+    "lv": 36,
+    "points": 2
+   },
+   "type": "Farm",
+   "typeName": "Farming",
+   "work": 20000.0
+  },
+  {
+   "cat": "Food",
+   "catName": "Food",
+   "cost": {
+    "Pal_crystal_S": 500,
+    "SkyIslandOre": 150,
+    "Wood_WorldTree": 200
+   },
+   "desc": "A farm where Skillfruits can be cultivated.\nBy planting the original fruit in the ground,\nmultiple fruits of the same type can be harvested.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Farm_SkillFruits.png",
+   "id": "Farm_SkillFruits",
+   "name": "Skillfruit Orchard",
+   "power": 0,
+   "sort": 14,
+   "tech": {
+    "ancient": false,
+    "lv": 71,
+    "points": 3
+   },
+   "type": "Farm",
+   "typeName": "Farming",
+   "work": 100000.0
+  },
+  {
+   "cat": "Food",
+   "catName": "Food",
+   "cost": {
+    "AncientParts2": 10,
+    "Wood_WorldTree": 100,
+    "WorldTreeHolyWater": 50,
+    "WorldTreeIngot": 50
+   },
+   "desc": "A special cultivation device based on ancient technology that harnesses the power of the World Tree to grow all kinds of plants on Palpagos Island.\nSmaller than a berry plantation and suitable for indoor placement, it still follows the same cultivation process as standard plots.\nIt requires Pals with high-level Planting, Watering, and Harvesting suitability.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_AncientFarmBlock.png",
+   "id": "AncientFarmBlock",
+   "name": "Ancient Farm",
+   "palWork": [
+    "watering",
+    "planting",
+    "gathering"
+   ],
+   "power": 0,
+   "sort": 15,
+   "tech": {
+    "ancient": false,
+    "lv": 78,
+    "points": 4
+   },
+   "type": "Farm",
+   "typeName": "Farming",
+   "work": 1000000.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "A foundation for building walls or facilities on.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wood_Foundation.png",
+   "id": "Wooden_foundation",
+   "name": "Wooden Foundation",
+   "power": 0,
+   "sort": 0,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "A triangular foundation for building walls or facilities on.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wooden_TriangleFoundation.png",
+   "id": "Wooden_TriangleFoundation",
+   "name": "Wooden Triangular Foundation",
+   "power": 0,
+   "sort": 1,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "Walls built on foundations for keeping out intruders.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wood_Wall_V2.png",
+   "id": "Wooden_wall",
+   "name": "Wooden Wall",
+   "power": 0,
+   "sort": 2,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "Wall built on a foundation for keeping out intruders. Includes a window.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wood_WindowWall.png",
+   "id": "Wood_WindowWall",
+   "name": "Wooden Wall and Window",
+   "power": 0,
+   "sort": 3,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "Door built on a foundation. Becomes an entrance.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wood_DoorWall.png",
+   "id": "Wooden_DoorWall",
+   "name": "Wooden Door",
+   "power": 0,
+   "sort": 4,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "An angled wall built on triangular foundations for keeping out intruders.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wooden_DiagonalWall.png",
+   "id": "Wooden_DiagonalWall",
+   "name": "Wooden Diagonal Wall",
+   "power": 0,
+   "sort": 5,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "Triangular wall built on a foundation for keeping out intruders.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wood_TriangleWall.png",
+   "id": "Wood_TriangleWall",
+   "name": "Wooden Triangular Wall",
+   "power": 0,
+   "sort": 6,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "An inverted triangular wall built on a foundation for keeping out intruders.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wood_TriangleWallReverse.png",
+   "id": "Wood_TriangleWallReverse",
+   "name": "Wooden Triangular Wall (Inverted)",
+   "power": 0,
+   "sort": 7,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "A roof built on top of walls to keep out the rain and wind.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wood_Roof.png",
+   "id": "Wooden_roof",
+   "name": "Wooden Roof",
+   "power": 0,
+   "sort": 8,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "A triangular roof built on top of walls to keep out the rain and wind.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wooden_TriangleRoof.png",
+   "id": "Wooden_TriangleRoof",
+   "name": "Wooden Triangular Roof",
+   "power": 0,
+   "sort": 9,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "Slanted roof built on top of walls to keep out the rain and wind.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wood_SlantedRoof.png",
+   "id": "Wood_SlantedRoof",
+   "name": "Wooden Slanted Roof",
+   "power": 0,
+   "sort": 10,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "A slanted triangular roof built on top of diagonal walls to keep out the rain and wind.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wooden_SlopedRoofCorner.png",
+   "id": "Wooden_SlopedRoofCorner",
+   "name": "Wooden Slanted Triangular Roof",
+   "power": 0,
+   "sort": 11,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "An inverted slanted triangular roof built on top of walls to keep out the rain and wind.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wooden_SlopedRoofCornerReverse.png",
+   "id": "Wooden_SlopedRoofCornerReverse",
+   "name": "Wooden Slanted Corner Roof (Inverted)",
+   "power": 0,
+   "sort": 12,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "A corner roof built on top of walls to keep out the rain and wind.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wooden_TriangleStairsCorner.png",
+   "id": "Wooden_TriangleStairsCorner",
+   "name": "Wooden Corner Roof",
+   "power": 0,
+   "sort": 13,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "A pyramidal roof built on top of walls to keep out the rain and wind.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wooden_PyramidRoof.png",
+   "id": "Wooden_PyramidRoof",
+   "name": "Wooden Pyramid Roof",
+   "power": 0,
+   "sort": 14,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "Stairs placed below a foundation or roof for climbing up.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wood_Stair.png",
+   "id": "Wooden_stair",
+   "name": "Wooden Stairs",
+   "power": 0,
+   "sort": 15,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "Column for structural support.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wooden_pillar.png",
+   "id": "Wooden_pillar",
+   "name": "Wooden Pillar",
+   "power": 0,
+   "sort": 16,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "An entrance to a Pal passage built on a foundation.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wooden_WallGate.png",
+   "id": "Wooden_WallGate",
+   "name": "Wooden Pal Passage Entrance",
+   "power": 0,
+   "sort": 17,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 3
+   },
+   "desc": "Fence built on foundations or roofs to prevent falls.\nMade from wood, it breaks easily.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wood_Fence.png",
+   "id": "Wood_Fence",
+   "name": "Wooden Fence",
+   "power": 0,
+   "sort": 18,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 2
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood": 10
+   },
+   "desc": "A ladder that allows you to climb to a slightly higher place.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wooden_Ladder.png",
+   "id": "Wooden_ladder",
+   "name": "Ladder",
+   "power": 0,
+   "sort": 19,
+   "tech": {
+    "ancient": false,
+    "lv": 10,
+    "points": 1
+   },
+   "type": "Wood",
+   "typeName": "Wood",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "A foundation for building walls or facilities on.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": null,
+   "id": "Stone_foundation",
+   "name": "Stone Foundation",
+   "power": 0,
+   "sort": 20,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "A triangular foundation for building walls or facilities on.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_TriangleFoundation.png",
+   "id": "Stone_TriangleFoundation",
+   "name": "Stone Triangular Foundation",
+   "power": 0,
+   "sort": 21,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "Walls built on foundations for keeping out intruders.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_Wall_V2.png",
+   "id": "Stone_wall",
+   "name": "Stone Wall",
+   "power": 0,
+   "sort": 22,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "Wall built on a foundation for keeping out intruders. Includes a window.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_WindowWall.png",
+   "id": "Stone_WindowWall",
+   "name": "Stone Wall and Window",
+   "power": 0,
+   "sort": 23,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "Door built on a foundation. Becomes an entrance.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_DoorWall.png",
+   "id": "Stone_DoorWall",
+   "name": "Stone Door",
+   "power": 0,
+   "sort": 24,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "An angled wall built on triangular foundations for keeping out intruders.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_DiagonalWall.png",
+   "id": "Stone_DiagonalWall",
+   "name": "Stone Diagonal Wall",
+   "power": 0,
+   "sort": 25,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "Triangular wall built on a foundation for keeping out intruders.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_TriangleWall.png",
+   "id": "Stone_TriangleWall",
+   "name": "Stone Triangular Wall",
+   "power": 0,
+   "sort": 26,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "An inverted triangular wall built on a foundation for keeping out intruders.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_TriangleWallReverse.png",
+   "id": "Stone_TriangleWallReverse",
+   "name": "Stone Triangular Wall (Inverted)",
+   "power": 0,
+   "sort": 27,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "A roof built on top of walls to keep out the rain and wind.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": null,
+   "id": "Stone_roof",
+   "name": "Stone Roof",
+   "power": 0,
+   "sort": 28,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "A triangular roof built on top of walls to keep out the rain and wind.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_TriangleRoof.png",
+   "id": "Stone_TriangleRoof",
+   "name": "Stone Triangular Roof",
+   "power": 0,
+   "sort": 29,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "Slanted roof built on top of walls to keep out the rain and wind.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_SlantedRoof.png",
+   "id": "Stone_SlantedRoof",
+   "name": "Stone Slanted Roof",
+   "power": 0,
+   "sort": 30,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "A slanted triangular roof built on top of diagonal walls to keep out the rain and wind.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_SlopedRoofCorner.png",
+   "id": "Stone_SlopedRoofCorner",
+   "name": "Stone Slanted Triangular Roof",
+   "power": 0,
+   "sort": 31,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "An inverted slanted triangular roof built on top of walls to keep out the rain and wind.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_SlopedRoofCornerReverse.png",
+   "id": "Stone_SlopedRoofCornerReverse",
+   "name": "Stone Slanted Corner Roof (Inverted)",
+   "power": 0,
+   "sort": 32,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "A corner roof built on top of walls to keep out the rain and wind.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_TriangleStairsCorner.png",
+   "id": "Stone_TriangleStairsCorner",
+   "name": "Stone Corner Roof",
+   "power": 0,
+   "sort": 33,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "A pyramidal roof built on top of walls to keep out the rain and wind.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_PyramidRoof.png",
+   "id": "Stone_PyramidRoof",
+   "name": "Stone Pyramid Roof",
+   "power": 0,
+   "sort": 34,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "Stairs placed below a foundation or roof for climbing up.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": null,
+   "id": "Stone_stair",
+   "name": "Stone Stairs",
+   "power": 0,
+   "sort": 35,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "Column for structural support.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_pillar.png",
+   "id": "Stone_pillar",
+   "name": "Stone Pillar",
+   "power": 0,
+   "sort": 36,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "An entrance to a Pal passage built on a foundation.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_WallGate.png",
+   "id": "Stone_WallGate",
+   "name": "Stone Pal Passage Entrance",
+   "power": 0,
+   "sort": 37,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Stone": 3
+   },
+   "desc": "Fence built on foundations or roofs to prevent falls.\nMade from stone, it is reasonably sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stone_Fence.png",
+   "id": "Stone_Fence",
+   "name": "Stone Fence",
+   "power": 0,
+   "sort": 38,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 3
+   },
+   "type": "Stone",
+   "typeName": "Stone",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "Stone": 2
+   },
+   "desc": "A foundation for building walls or facilities on.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": null,
+   "id": "Metal_foundation",
+   "name": "Metal Foundation",
+   "power": 0,
+   "sort": 39,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "stone": 2
+   },
+   "desc": "A triangular foundation for building walls or facilities on.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Iron_TriangleFoundation.png",
+   "id": "Iron_TriangleFoundation",
+   "name": "Metal Triangular Foundation",
+   "power": 0,
+   "sort": 40,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "Stone": 2
+   },
+   "desc": "Walls built on foundations for keeping out intruders.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Metal_Wall_V2.png",
+   "id": "Metal_wall",
+   "name": "Metal Wall",
+   "power": 0,
+   "sort": 41,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "Stone": 2
+   },
+   "desc": "Wall built on a foundation for keeping out intruders. Includes a window.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Metal_WindowWall.png",
+   "id": "Metal_WindowWall",
+   "name": "Metal Wall and Window",
+   "power": 0,
+   "sort": 42,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "Stone": 2
+   },
+   "desc": "Door built on a foundation. Becomes an entrance.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Metal_DoorWall.png",
+   "id": "Metal_DoorWall",
+   "name": "Metal Door",
+   "power": 0,
+   "sort": 43,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "stone": 2
+   },
+   "desc": "An angled wall built on triangular foundations for keeping out intruders.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Iron_DiagonalWall.png",
+   "id": "Iron_DiagonalWall",
+   "name": "Metal Diagonal Wall",
+   "power": 0,
+   "sort": 44,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "Stone": 2
+   },
+   "desc": "Triangular wall built on a foundation for keeping out intruders.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Metal_TriangleWall.png",
+   "id": "Metal_TriangleWall",
+   "name": "Metal Triangular Wall",
+   "power": 0,
+   "sort": 45,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "stone": 2
+   },
+   "desc": "An inverted triangular wall built on a foundation for keeping out intruders.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Iron_TriangleWallReverse.png",
+   "id": "Iron_TriangleWallReverse",
+   "name": "Metal Triangular Wall (Inverted)",
+   "power": 0,
+   "sort": 46,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "Stone": 2
+   },
+   "desc": "A roof built on top of walls to keep out the rain and wind.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": null,
+   "id": "Metal_roof",
+   "name": "Metal Roof",
+   "power": 0,
+   "sort": 47,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "stone": 2
+   },
+   "desc": "A triangular roof built on top of walls to keep out the rain and wind.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Iron_TriangleRoof.png",
+   "id": "Iron_TriangleRoof",
+   "name": "Metal Triangular Roof",
+   "power": 0,
+   "sort": 48,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "Stone": 2
+   },
+   "desc": "Slanted roof built on top of walls to keep out the rain and wind.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Metal_SlantedRoof.png",
+   "id": "Metal_SlantedRoof",
+   "name": "Metal Slanted Roof",
+   "power": 0,
+   "sort": 49,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "stone": 2
+   },
+   "desc": "A slanted triangular roof built on top of diagonal walls to keep out the rain and wind.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Iron_SlopedRoofCorner.png",
+   "id": "Iron_SlopedRoofCorner",
+   "name": "Metal Slanted Triangular Roof",
+   "power": 0,
+   "sort": 50,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "stone": 2
+   },
+   "desc": "An inverted slanted triangular roof built on top of walls to keep out the rain and wind.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Iron_SlopedRoofCornerReverse.png",
+   "id": "Iron_SlopedRoofCornerReverse",
+   "name": "Metal Slanted Corner Roof (Inverted)",
+   "power": 0,
+   "sort": 51,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "stone": 2
+   },
+   "desc": "A corner roof built on top of walls to keep out the rain and wind.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Iron_TriangleStairsCorner.png",
+   "id": "Iron_TriangleStairsCorner",
+   "name": "Metal Corner Roof",
+   "power": 0,
+   "sort": 52,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "stone": 2
+   },
+   "desc": "A pyramidal roof built on top of walls to keep out the rain and wind.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Iron_PyramidRoof.png",
+   "id": "Iron_PyramidRoof",
+   "name": "Metal Pyramid Roof",
+   "power": 0,
+   "sort": 53,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "Stone": 2
+   },
+   "desc": "Stairs placed below a foundation or roof for climbing up.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": null,
+   "id": "Metal_stair",
+   "name": "Metal Stairs",
+   "power": 0,
+   "sort": 54,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "Stone": 2
+   },
+   "desc": "Column for structural support.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Metal_pillar.png",
+   "id": "Metal_pillars",
+   "name": "Metal Pillar",
+   "power": 0,
+   "sort": 55,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 1,
+    "stone": 2
+   },
+   "desc": "An entrance to a Pal passage built on a foundation.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Iron_WallGate.png",
+   "id": "Iron_WallGate",
+   "name": "Metal Pal Passage Entrance",
+   "power": 0,
+   "sort": 56,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "CopperIngot": 3
+   },
+   "desc": "Fence built on foundations or roofs to prevent falls.\nMade from metal, it is extremely durable.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Iron_Fence.png",
+   "id": "Iron_Fence",
+   "name": "Metal Fence",
+   "power": 0,
+   "sort": 57,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 4
+   },
+   "type": "Metal",
+   "typeName": "Metal",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "A foundation for building walls or facilities on.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_foundation.png",
+   "id": "Glass_foundation",
+   "name": "Glass Foundation",
+   "power": 0,
+   "sort": 58,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "A triangular foundation for building walls or facilities on.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_TriangleFoundation.png",
+   "id": "Glass_TriangleFoundation",
+   "name": "Glass Triangular Foundation",
+   "power": 0,
+   "sort": 59,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "Walls built on foundations for keeping out intruders.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_wall.png",
+   "id": "Glass_wall",
+   "name": "Glass Wall",
+   "power": 0,
+   "sort": 60,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "Wall with windows, built on foundations for keeping out intruders.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_WindowWall.png",
+   "id": "Glass_WindowWall",
+   "name": "Glass Wall and Window",
+   "power": 0,
+   "sort": 61,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "Door built on a foundation. Becomes an entrance.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_DoorWall.png",
+   "id": "Glass_DoorWall",
+   "name": "Glass Wall and Door",
+   "power": 0,
+   "sort": 62,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "An angled wall built on triangular foundations for keeping out intruders.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_DiagonalWall.png",
+   "id": "Glass_DiagonalWall",
+   "name": "Glass Diagonal Wall",
+   "power": 0,
+   "sort": 63,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "Triangular wall built on a foundation for keeping out intruders.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_TriangleWall.png",
+   "id": "Glass_TriangleWall",
+   "name": "Glass Triangular Wall",
+   "power": 0,
+   "sort": 64,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "An inverted triangular wall built on a foundation for keeping out intruders.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_TriangleWallReverse.png",
+   "id": "Glass_TriangleWallReverse",
+   "name": "Glass Triangular Wall (Inverted)",
+   "power": 0,
+   "sort": 65,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "A roof built on top of walls to keep out the rain and wind.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_roof.png",
+   "id": "Glass_roof",
+   "name": "Glass Roof",
+   "power": 0,
+   "sort": 66,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "A triangular roof built on top of walls to keep out the rain and wind.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_TriangleRoof.png",
+   "id": "Glass_TriangleRoof",
+   "name": "Glass Triangular Roof",
+   "power": 0,
+   "sort": 67,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "Slanted roof built on top of walls to keep out the rain and wind.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_SlantedRoof.png",
+   "id": "Glass_SlantedRoof",
+   "name": "Glass Slanted Roof",
+   "power": 0,
+   "sort": 68,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "A slanted triangular roof built on top of diagonal walls to keep out the rain and wind.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_SlopedRoofCorner.png",
+   "id": "Glass_SlopedRoofCorner",
+   "name": "Glass Slanted Triangular Roof",
+   "power": 0,
+   "sort": 69,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "An inverted slanted triangular roof built on top of walls to keep out the rain and wind.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_SlopedRoofCornerReverse.png",
+   "id": "Glass_SlopedRoofCornerReverse",
+   "name": "Glass Slanted Corner Roof (Inverted)",
+   "power": 0,
+   "sort": 70,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "A corner roof built on top of walls to keep out the rain and wind.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_TriangleStairsCorner.png",
+   "id": "Glass_TriangleStairsCorner",
+   "name": "Glass Corner Roof",
+   "power": 0,
+   "sort": 71,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "A pyramidal roof built on top of walls to keep out the rain and wind.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_PyramidRoof.png",
+   "id": "Glass_PyramidRoof",
+   "name": "Glass Pyramid Roof",
+   "power": 0,
+   "sort": 72,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "Stairs placed below a foundation or roof for climbing up.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_stair.png",
+   "id": "Glass_stair",
+   "name": "Glass Stairs",
+   "power": 0,
+   "sort": 73,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "Column for structural support.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_pillar.png",
+   "id": "Glass_pillars",
+   "name": "Glass Pillar",
+   "power": 0,
+   "sort": 74,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 1
+   },
+   "desc": "An entrance to a Pal passage built on a foundation.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_WallGate.png",
+   "id": "Glass_WallGate",
+   "name": "Glass Pal Passage Entrance",
+   "power": 0,
+   "sort": 75,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Pal_crystal_S": 1,
+    "Stone": 3
+   },
+   "desc": "Fence built on foundations or roofs to prevent falls.\nMade of industrial-strength glass, it's quite sturdy.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Glass_Fence.png",
+   "id": "Glass_Fence",
+   "name": "Glass Fence",
+   "power": 0,
+   "sort": 76,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 2
+   },
+   "type": "Glass",
+   "typeName": "Glass",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "A foundation for building walls or facilities on.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_foundation.png",
+   "id": "JapaneseStyle_foundation",
+   "name": "Japanese-Style Foundation",
+   "power": 0,
+   "sort": 77,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "A triangular foundation for building walls or facilities on.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_TriangleFoundation.png",
+   "id": "JapaneseStyle_TriangleFoundation",
+   "name": "Japanese-Style Triangular Foundation",
+   "power": 0,
+   "sort": 78,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "Walls built on foundations for keeping out intruders.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_wall_01.png",
+   "id": "JapaneseStyle_wall_01",
+   "name": "Japanese-Style Wall",
+   "power": 0,
+   "sort": 79,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "Wall with windows, built on foundations for keeping out intruders.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_WindowWall.png",
+   "id": "JapaneseStyle_WindowWall",
+   "name": "Japanese-Style Wall and Window",
+   "power": 0,
+   "sort": 80,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "Door built on a foundation. Becomes an entrance.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_DoorWall_01.png",
+   "id": "JapaneseStyle_DoorWall_01",
+   "name": "Japanese-Style Door A",
+   "power": 0,
+   "sort": 81,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "Japanese sliding door (shoji) built on a foundation. Becomes an indoor entrance.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_DoorWall_02.png",
+   "id": "JapaneseStyle_DoorWall_02",
+   "name": "Japanese-Style Door B",
+   "power": 0,
+   "sort": 82,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "Japanese sliding door (fusuma) built on a foundation. Becomes an indoor entrance.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_DoorWall_03.png",
+   "id": "JapaneseStyle_DoorWall_03",
+   "name": "Japanese-Style Door C",
+   "power": 0,
+   "sort": 83,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "An angled wall built on triangular foundations for keeping out intruders.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_DiagonalWall.png",
+   "id": "JapaneseStyle_DiagonalWall",
+   "name": "Japanese-Style Diagonal Wall",
+   "power": 0,
+   "sort": 84,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "Triangular wall built on a foundation for keeping out intruders.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_TriangleWall.png",
+   "id": "JapaneseStyle_TriangleWall",
+   "name": "Japanese-Style Triangular Wall",
+   "power": 0,
+   "sort": 85,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "An inverted triangular wall built on a foundation for keeping out intruders.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_TriangleWallReverse.png",
+   "id": "JapaneseStyle_TriangleWallReverse",
+   "name": "Japanese-Style Triangular Wall (Inverted)",
+   "power": 0,
+   "sort": 86,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "A roof built on top of walls to keep out the rain and wind.\nThe top is covered with tatami mats.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_roof_01.png",
+   "id": "JapaneseStyle_roof_01",
+   "name": "Japanese-Style Roof A",
+   "power": 0,
+   "sort": 87,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "A roof built on top of walls to keep out the rain and wind.\nThe top is covered with tiles.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_roof_02.png",
+   "id": "JapaneseStyle_roof_02",
+   "name": "Japanese-Style Roof B",
+   "power": 0,
+   "sort": 88,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "A triangular roof built on top of walls to keep out the rain and wind.\nThe top is covered with tatami mats.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_TriangleRoof_01.png",
+   "id": "JapaneseStyle_TriangleRoof_01",
+   "name": "Japanese-Style Triangular Roof A",
+   "power": 0,
+   "sort": 89,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "A triangular roof built on top of walls to keep out the rain and wind.\nThe top is covered with tiles.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_TriangleRoof_02.png",
+   "id": "JapaneseStyle_TriangleRoof_02",
+   "name": "Japanese-Style Triangular Roof B",
+   "power": 0,
+   "sort": 90,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "Slanted roof built on top of walls to keep out the rain and wind.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_SlantedRoof.png",
+   "id": "JapaneseStyle_SlantedRoof",
+   "name": "Japanese-Style Slanted Roof",
+   "power": 0,
+   "sort": 91,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "A slanted triangular roof built on top of diagonal walls to keep out the rain and wind.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_SlopedRoofCorner.png",
+   "id": "JapaneseStyle_SlopedRoofCorner",
+   "name": "Japanese-Style Slanted Triangular Roof",
+   "power": 0,
+   "sort": 92,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "An inverted slanted triangular roof built on top of walls to keep out the rain and wind.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_SlopedRoofCornerReverse.png",
+   "id": "JapaneseStyle_SlopedRoofCornerReverse",
+   "name": "Japanese-Style Slanted Corner Roof (Inverted)",
+   "power": 0,
+   "sort": 93,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "A corner roof built on top of walls to keep out the rain and wind.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_TriangleStairsCorner.png",
+   "id": "JapaneseStyle_TriangleStairsCorner_01",
+   "name": "Japanese-Style Corner Roof",
+   "power": 0,
+   "sort": 94,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "A pyramidal roof built on top of walls to keep out the rain and wind.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_PyramidRoof.png",
+   "id": "JapaneseStyle_PyramidRoof",
+   "name": "Japanese-Style Pyramid Roof",
+   "power": 0,
+   "sort": 96,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "Stairs placed below a foundation or roof for climbing up.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_stair.png",
+   "id": "JapaneseStyle_stair",
+   "name": "Japanese-Style Stairs",
+   "power": 0,
+   "sort": 97,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "Column for structural support.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_Pillar.png",
+   "id": "JapaneseStyle_Pillar",
+   "name": "Japanese-Style Pillar",
+   "power": 0,
+   "sort": 98,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 4
+   },
+   "desc": "An entrance to a Pal passage built on a foundation.\nYou can create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_WallGate.png",
+   "id": "JapaneseStyle_WallGate",
+   "name": "Japanese-Style Pal Passage Entrance",
+   "power": 0,
+   "sort": 99,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Wood_Fine": 5
+   },
+   "desc": "Fence built on foundations or roofs to prevent falls.\nCan be used to create stylish Japanese-style architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JapaneseStyle_Fence.png",
+   "id": "JapaneseStyle_Fence",
+   "name": "Japanese-Style Fence",
+   "power": 0,
+   "sort": 100,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 2
+   },
+   "type": "JapaneseStyle",
+   "typeName": "Japanese-Style",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "A foundation for building walls or facilities.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_foundation.png",
+   "id": "SF_foundation",
+   "name": "Clean Foundation",
+   "power": 0,
+   "sort": 101,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "A triangular foundation for building walls or facilities.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_TriangleFoundation.png",
+   "id": "SF_TriangleFoundation",
+   "name": "Clean Triangular Foundation",
+   "power": 0,
+   "sort": 102,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "Walls built on foundations to keep out intruders.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_wall.png",
+   "id": "SF_wall",
+   "name": "Clean Wall",
+   "power": 0,
+   "sort": 103,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "Wall with windows, built on a foundation to keep out intruders.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_WindowWall.png",
+   "id": "SF_WindowWall",
+   "name": "Clean Wall and Window",
+   "power": 0,
+   "sort": 104,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "Door built on a foundation. Becomes an entrance.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_DoorWall.png",
+   "id": "SF_DoorWall",
+   "name": "Clean Wall and Door",
+   "power": 0,
+   "sort": 105,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "An angled wall built on triangular foundations to keep out intruders.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_DiagonalWall.png",
+   "id": "SF_DiagonalWall",
+   "name": "Clean Diagonal Wall",
+   "power": 0,
+   "sort": 106,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "Triangular wall built on a foundation to keep out intruders.\nCan be used to create create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_TriangleWall.png",
+   "id": "SF_TriangleWall",
+   "name": "Clean Triangular Wall",
+   "power": 0,
+   "sort": 107,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "An inverted triangular wall built on a foundation to keep out intruders.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_TriangleWallReverse.png",
+   "id": "SF_TriangleWallReverse",
+   "name": "Clean Triangular Wall (Inverted)",
+   "power": 0,
+   "sort": 108,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "A roof built on top of walls to keep out the rain and wind.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_roof.png",
+   "id": "SF_roof",
+   "name": "Clean Roof",
+   "power": 0,
+   "sort": 109,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "A triangular roof built on top of walls to keep out the rain and wind.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_TriangleRoof.png",
+   "id": "SF_TriangleRoof",
+   "name": "Clean Triangular Roof",
+   "power": 0,
+   "sort": 110,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "Slanted roof built on top of walls to keep out the rain and wind.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_SlantedRoof.png",
+   "id": "SF_SlantedRoof",
+   "name": "Clean Slanted Roof",
+   "power": 0,
+   "sort": 111,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "A slanted triangular roof built on top of diagonal walls to keep out the rain and wind.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_SlopedRoofCorner.png",
+   "id": "SF_SlopedRoofCorner",
+   "name": "Clean Slanted Triangular Roof",
+   "power": 0,
+   "sort": 112,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "An inverted slanted triangular roof built on top of walls to keep out the rain and wind.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_SlopedRoofCornerReverse.png",
+   "id": "SF_SlopedRoofCornerReverse",
+   "name": "Clean Slanted Corner Roof (Inverted)",
+   "power": 0,
+   "sort": 113,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "A corner roof built on top of walls to keep out the rain and wind.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_TriangleStairsCorner.png",
+   "id": "SF_TriangleStairsCorner",
+   "name": "Clean Corner Roof",
+   "power": 0,
+   "sort": 114,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "A pyramidal roof built on top of walls to keep out the rain and wind.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_PyramidRoof.png",
+   "id": "SF_PyramidRoof",
+   "name": "Clean Pyramid Roof",
+   "power": 0,
+   "sort": 115,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "Stairs placed below a foundation or roof to climb up.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_stair.png",
+   "id": "SF_stair",
+   "name": "Clean Stairs",
+   "power": 0,
+   "sort": 116,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "Column for structural support.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": null,
+   "id": "SF_pillars",
+   "name": "Clean Pillar",
+   "power": 0,
+   "sort": 117,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "An entrance to a Pal passage built on a foundation.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_WallGate.png",
+   "id": "SF_WallGate",
+   "name": "Clean Pal Passage Entrance",
+   "power": 0,
+   "sort": 118,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "Polymer": 2
+   },
+   "desc": "Fence built on foundations or roofs to prevent falls.\nCan be used to create clean, futuristic architecture.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_Fence.png",
+   "id": "SF_Fence",
+   "name": "Clean Fence",
+   "power": 0,
+   "sort": 119,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 2
+   },
+   "type": "Clean",
+   "typeName": "Clean",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "A foundation for building walls or facilities.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_foundation.png",
+   "id": "Ancient_foundation",
+   "name": "Ancient Foundation",
+   "power": 0,
+   "sort": 120,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "A triangular foundation for building walls or facilities.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_TriangleFoundation.png",
+   "id": "Ancient_TriangleFoundation",
+   "name": "Ancient Triangular Foundation",
+   "power": 0,
+   "sort": 121,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "Walls built on foundations to keep out intruders.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_wall.png",
+   "id": "Ancient_wall",
+   "name": "Ancient Wall",
+   "power": 0,
+   "sort": 122,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "Wall with windows, built on a foundation to keep out intruders.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_WindowWall.png",
+   "id": "Ancient_WindowWall",
+   "name": "Ancient Wall and Window",
+   "power": 0,
+   "sort": 123,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "Door built on a foundation. Becomes an entrance.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_DoorWall.png",
+   "id": "Ancient_DoorWall",
+   "name": "Ancient Wall and Door",
+   "power": 0,
+   "sort": 124,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "An angled wall built on triangular foundations to keep out intruders.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_DiagonalWall.png",
+   "id": "Ancient_DiagonalWall",
+   "name": "Ancient Diagonal Wall",
+   "power": 0,
+   "sort": 125,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "Triangular wall built on a foundation to keep out intruders.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_TriangleWall.png",
+   "id": "Ancient_TriangleWall",
+   "name": "Ancient Triangular Wall",
+   "power": 0,
+   "sort": 126,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "An inverted triangular wall built on a foundation to keep out intruders.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_TriangleWallReverse.png",
+   "id": "Ancient_TriangleWallReverse",
+   "name": "Ancient Triangular Wall (Inverted)",
+   "power": 0,
+   "sort": 127,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "A roof built on top of walls to keep out the rain and wind.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_roof.png",
+   "id": "Ancient_roof",
+   "name": "Ancient Roof",
+   "power": 0,
+   "sort": 128,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "A triangular roof built on top of walls to keep out the rain and wind.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_TriangleRoof.png",
+   "id": "Ancient_TriangleRoof",
+   "name": "Ancient Triangular Roof",
+   "power": 0,
+   "sort": 129,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "Slanted roof built on top of walls to keep out the rain and wind.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_SlantedRoof.png",
+   "id": "Ancient_SlantedRoof",
+   "name": "Ancient Slanted Roof",
+   "power": 0,
+   "sort": 130,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "A slanted triangular roof built on top of diagonal walls to keep out the rain and wind.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_SlopedRoofCorner.png",
+   "id": "Ancient_SlopedRoofCorner",
+   "name": "Ancient Slanted Triangular Roof",
+   "power": 0,
+   "sort": 131,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "An inverted slanted triangular roof built on top of walls to keep out the rain and wind.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_SlopedRoofCornerReverse.png",
+   "id": "Ancient_SlopedRoofCornerReverse",
+   "name": "Ancient Slanted Triangular Roof (Inverted)",
+   "power": 0,
+   "sort": 132,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "A corner roof built on top of walls to keep out the rain and wind.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_TriangleStairsCorner.png",
+   "id": "Ancient_TriangleStairsCorner",
+   "name": "Ancient Corner Roof",
+   "power": 0,
+   "sort": 133,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "A pyramidal roof built on top of walls to keep out the rain and wind.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_PyramidRoof.png",
+   "id": "Ancient_PyramidRoof",
+   "name": "Ancient Pyramid Roof",
+   "power": 0,
+   "sort": 134,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "Stairs placed below a foundation or roof to climb up.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_stair.png",
+   "id": "Ancient_stair",
+   "name": "Ancient Stairs",
+   "power": 0,
+   "sort": 135,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "Column for structural support.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_Pillars.png",
+   "id": "Ancient_Pillars",
+   "name": "Ancient Pillar",
+   "power": 0,
+   "sort": 136,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "An entrance to a Pal passage built on a foundation.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_WallGate.png",
+   "id": "Ancient_WallGate",
+   "name": "Ancient Pal Passage Entrance",
+   "power": 0,
+   "sort": 137,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Foundation",
+   "catName": "Foundations",
+   "cost": {
+    "SkyislandIngot": 2
+   },
+   "desc": "Fencing built on foundations and roofs for keeping out intruders.\nRecreates the architectural style of ancient civilizations.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_Fence.png",
+   "id": "Ancient_Fence",
+   "name": "Ancient Fence",
+   "power": 0,
+   "sort": 138,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 3
+   },
+   "type": "Ancient",
+   "typeName": "Ancient Civilization",
+   "work": 0.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Berries": 5,
+    "Wood": 20
+   },
+   "desc": "Decorative square table.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TableSquare_Wood.png",
+   "id": "TableSquare_Wood",
+   "name": "Square Table",
+   "power": 0,
+   "sort": 0,
+   "tech": {
+    "ancient": false,
+    "lv": 5,
+    "points": 1
+   },
+   "type": "Desk",
+   "typeName": "Tables",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "Decorative square table with a clean surface.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TableSquare_Wood_None.png",
+   "id": "TableSquare_Wood_None",
+   "name": "Tidy Square Table",
+   "power": 0,
+   "sort": 1,
+   "tech": {
+    "ancient": false,
+    "lv": 12,
+    "points": 1
+   },
+   "type": "Desk",
+   "typeName": "Tables",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Berries": 5,
+    "Wood": 20
+   },
+   "desc": "Decorative round table.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TableCircular_Wood.png",
+   "id": "TableCircular_Wood",
+   "name": "Round Table",
+   "power": 0,
+   "sort": 2,
+   "tech": {
+    "ancient": false,
+    "lv": 5,
+    "points": 1
+   },
+   "type": "Desk",
+   "typeName": "Tables",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "Decorative round table with a clean surface.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TableCircular_Wood_None.png",
+   "id": "TableCircular_Wood_None",
+   "name": "Tidy Round Table",
+   "power": 0,
+   "sort": 3,
+   "tech": {
+    "ancient": false,
+    "lv": 12,
+    "points": 1
+   },
+   "type": "Desk",
+   "typeName": "Tables",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Stone": 5,
+    "Wood": 30
+   },
+   "desc": "Decorative wooden counter.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Counter_Wood.png",
+   "id": "Counter_Wood",
+   "name": "Wooden Counter",
+   "power": 0,
+   "sort": 4,
+   "tech": {
+    "ancient": false,
+    "lv": 5,
+    "points": 1
+   },
+   "type": "Desk",
+   "typeName": "Tables",
+   "work": 10000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 5,
+    "Stone": 5,
+    "Wood": 20
+   },
+   "desc": "Decorative antique desk.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Desk01_Stone.png",
+   "id": "Desk01_Stone",
+   "name": "Antique Desk",
+   "power": 0,
+   "sort": 5,
+   "tech": {
+    "ancient": false,
+    "lv": 14,
+    "points": 1
+   },
+   "type": "Desk",
+   "typeName": "Tables",
+   "work": 5000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 5,
+    "Stone": 2,
+    "Wood": 20
+   },
+   "desc": "Decorative antique round table.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TableCircular01_Stone.png",
+   "id": "TableCircular01_Stone",
+   "name": "Antique Round Table",
+   "power": 0,
+   "sort": 6,
+   "tech": {
+    "ancient": false,
+    "lv": 14,
+    "points": 1
+   },
+   "type": "Desk",
+   "typeName": "Tables",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 5
+   },
+   "desc": "Decorative round iron table.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TableCircular01_Iron.png",
+   "id": "TableCircular01_Iron",
+   "name": "Round Iron Table",
+   "power": 0,
+   "sort": 7,
+   "tech": {
+    "ancient": false,
+    "lv": 22,
+    "points": 1
+   },
+   "type": "Desk",
+   "typeName": "Tables",
+   "work": 4000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 15,
+    "Processed_Wood": 2
+   },
+   "desc": "Decorative iron desk.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Desk01_Iron.png",
+   "id": "Desk01_Iron",
+   "name": "Iron Desk",
+   "power": 0,
+   "sort": 8,
+   "tech": {
+    "ancient": false,
+    "lv": 22,
+    "points": 1
+   },
+   "type": "Desk",
+   "typeName": "Tables",
+   "work": 8000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 2,
+    "Processed_Wood": 1
+   },
+   "desc": "Decorative ironwood side table.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TableSide01_Iron.png",
+   "id": "TableSide01_Iron",
+   "name": "Ironwood Side Table",
+   "power": 0,
+   "sort": 9,
+   "tech": {
+    "ancient": false,
+    "lv": 35,
+    "points": 1
+   },
+   "type": "Desk",
+   "typeName": "Tables",
+   "work": 1500.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Berries": 2,
+    "CopperIngot": 5,
+    "Processed_Wood": 2
+   },
+   "desc": "Decorative ironwood table.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TableSquare01_Iron.png",
+   "id": "TableSquare01_Iron",
+   "name": "Ironwood Table",
+   "power": 0,
+   "sort": 10,
+   "tech": {
+    "ancient": false,
+    "lv": 35,
+    "points": 1
+   },
+   "type": "Desk",
+   "typeName": "Tables",
+   "work": 5000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 2,
+    "Processed_Wood": 2
+   },
+   "desc": "Decorative ironwood low table.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TableSquare02_Iron.png",
+   "id": "TableSquare02_Iron",
+   "name": "Ironwood Low Table",
+   "power": 0,
+   "sort": 11,
+   "tech": {
+    "ancient": false,
+    "lv": 35,
+    "points": 1
+   },
+   "type": "Desk",
+   "typeName": "Tables",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood_Fine": 10
+   },
+   "desc": "Decorative Ornamental Writing Table.\nPerfect for Japanese-style buildings.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Fudukue.png",
+   "id": "Fudukue",
+   "name": "Japanese Writing Table",
+   "power": 0,
+   "sort": 12,
+   "tech": {
+    "ancient": false,
+    "lv": 55,
+    "points": 2
+   },
+   "type": "Desk",
+   "typeName": "Tables",
+   "work": 2000.0
+  },
+  {
+   "blueprint": "Blueprint_SF_Desk",
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Polymer": 15
+   },
+   "desc": "Decorative laboratory desk.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_Desk.png",
+   "id": "SF_Desk",
+   "name": "Laboratory Desk",
+   "power": 0,
+   "sort": 13,
+   "tech": null,
+   "type": "Desk",
+   "typeName": "Tables",
+   "work": 5000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 10
+   },
+   "desc": "Decorative wooden bench.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Bench_Wood.png",
+   "id": "Bench_Wood",
+   "name": "Wooden Bench",
+   "power": 0,
+   "sort": 14,
+   "tech": {
+    "ancient": false,
+    "lv": 5,
+    "points": 1
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 1000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 5
+   },
+   "desc": "Decorative wooden stool.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stool_Wood.png",
+   "id": "Stool_Wood",
+   "name": "Wooden Stool",
+   "power": 0,
+   "sort": 15,
+   "tech": {
+    "ancient": false,
+    "lv": 5,
+    "points": 1
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 1000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 8
+   },
+   "desc": "Decorative bar stool.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stool_High_Wood.png",
+   "id": "Stool_High_Wood",
+   "name": "Wooden Bar Stool",
+   "power": 0,
+   "sort": 16,
+   "tech": {
+    "ancient": false,
+    "lv": 5,
+    "points": 1
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 1000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 10
+   },
+   "desc": "Decorative wooden chair.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Chair01_Wood.png",
+   "id": "Chair01_Wood",
+   "name": "Wooden Chair",
+   "power": 0,
+   "sort": 17,
+   "tech": {
+    "ancient": false,
+    "lv": 5,
+    "points": 1
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 1000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 10
+   },
+   "desc": "Decorative antique wooden chair.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Chair01_Stone.png",
+   "id": "Chair01_Stone",
+   "name": "Antique Wooden Chair",
+   "power": 0,
+   "sort": 18,
+   "tech": {
+    "ancient": false,
+    "lv": 11,
+    "points": 1
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Venom": 1,
+    "Wood": 10
+   },
+   "desc": "Decorative antique green wooden chair.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Chair02_Stone.png",
+   "id": "Chair02_Stone",
+   "name": "Antique Green Wooden Chair",
+   "power": 0,
+   "sort": 19,
+   "tech": {
+    "ancient": false,
+    "lv": 11,
+    "points": 1
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 10
+   },
+   "desc": "Decorative antique stool.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stool01_Stone.png",
+   "id": "Stool01_Stone",
+   "name": "Antique Stool",
+   "power": 0,
+   "sort": 20,
+   "tech": {
+    "ancient": false,
+    "lv": 11,
+    "points": 1
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 1000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 2,
+    "FireOrgan": 1,
+    "Wood": 10
+   },
+   "desc": "Decorative antique armchair.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Sofa01_Stone.png",
+   "id": "Sofa01_Stone",
+   "name": "Antique Armchair",
+   "power": 0,
+   "sort": 21,
+   "tech": {
+    "ancient": false,
+    "lv": 20,
+    "points": 1
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 2500.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 3,
+    "FireOrgan": 2,
+    "Wood": 20
+   },
+   "desc": "Decorative antique couch.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Sofa02_Stone.png",
+   "id": "Sofa02_Stone",
+   "name": "Antique Couch",
+   "power": 0,
+   "sort": 22,
+   "tech": {
+    "ancient": false,
+    "lv": 20,
+    "points": 1
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 5000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 1,
+    "FireOrgan": 1,
+    "Wood": 10
+   },
+   "desc": "Decorative antique ottoman.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Sofa03_Stone.png",
+   "id": "Sofa03_Stone",
+   "name": "Antique Ottoman",
+   "power": 0,
+   "sort": 23,
+   "tech": {
+    "ancient": false,
+    "lv": 20,
+    "points": 1
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 1500.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 3
+   },
+   "desc": "Decorative iron stool.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stool01_Iron.png",
+   "id": "Stool01_Iron",
+   "name": "Iron Stool",
+   "power": 0,
+   "sort": 24,
+   "tech": {
+    "ancient": false,
+    "lv": 22,
+    "points": 1
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 3
+   },
+   "desc": "Decorative iron chair.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Chair02_Iron.png",
+   "id": "Chair02_Iron",
+   "name": "Iron Chair",
+   "power": 0,
+   "sort": 25,
+   "tech": {
+    "ancient": false,
+    "lv": 22,
+    "points": 1
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 2,
+    "Leather": 1
+   },
+   "desc": "Decorative leather chair.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Chair01_Iron.png",
+   "id": "Chair01_Iron",
+   "name": "Leather Chair",
+   "power": 0,
+   "sort": 26,
+   "tech": {
+    "ancient": false,
+    "lv": 38,
+    "points": 1
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 1000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 1,
+    "Leather": 2,
+    "Wood": 10
+   },
+   "desc": "Decorative leather armchair.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Sofa01_Iron.png",
+   "id": "Sofa01_Iron",
+   "name": "Leather Armchair",
+   "power": 0,
+   "sort": 27,
+   "tech": {
+    "ancient": false,
+    "lv": 38,
+    "points": 1
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Leather": 3,
+    "Wood": 20
+   },
+   "desc": "Decorative leather couch.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Sofa02_Iron.png",
+   "id": "Sofa02_Iron",
+   "name": "Leather Couch",
+   "power": 0,
+   "sort": 28,
+   "tech": {
+    "ancient": false,
+    "lv": 38,
+    "points": 1
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 4000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 2,
+    "Leather": 2
+   },
+   "desc": "Cute decorative chair.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Chair01_Pal.png",
+   "id": "Chair01_Pal",
+   "name": "Frog Chair",
+   "power": 0,
+   "sort": 29,
+   "tech": {
+    "ancient": false,
+    "lv": 38,
+    "points": 1
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 1000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 3,
+    "Fiber": 10,
+    "Wood_Fine": 15
+   },
+   "desc": "Decorative floor chair.\nPerfect for Japanese-style buildings.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Zaisu.png",
+   "id": "Zaisu",
+   "name": "Japanese Floor Chair",
+   "power": 0,
+   "sort": 30,
+   "tech": {
+    "ancient": false,
+    "lv": 55,
+    "points": 2
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 3,
+    "Fiber": 10
+   },
+   "desc": "Decorative floor cushion.\nPerfect for Japanese-style buildings.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Zabuton.png",
+   "id": "Zabuton",
+   "name": "Japanese Floor Cushion",
+   "power": 0,
+   "sort": 31,
+   "tech": {
+    "ancient": false,
+    "lv": 55,
+    "points": 2
+   },
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 2000.0
+  },
+  {
+   "blueprint": "Blueprint_SF_Chair",
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Polymer": 10
+   },
+   "desc": "Decorative laboratory chair.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SF_Chair.png",
+   "id": "SF_Chair",
+   "name": "Laboratory Chair",
+   "power": 0,
+   "sort": 32,
+   "tech": null,
+   "type": "Chair",
+   "typeName": "Chairs",
+   "work": 1000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 3,
+    "Venom": 1
+   },
+   "desc": "Decorative antique carpet.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Rug01_Stone.png",
+   "id": "Rug01_Stone",
+   "name": "Antique Carpet",
+   "power": 0,
+   "sort": 33,
+   "tech": {
+    "ancient": false,
+    "lv": 9,
+    "points": 1
+   },
+   "type": "Carpet",
+   "typeName": "Carpets (Floor Coverings)",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 2,
+    "FireOrgan": 1
+   },
+   "desc": "Decorative antique red carpet.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Rug02_Stone.png",
+   "id": "Rug02_Stone",
+   "name": "Antique Red Carpet",
+   "power": 0,
+   "sort": 34,
+   "tech": {
+    "ancient": false,
+    "lv": 9,
+    "points": 1
+   },
+   "type": "Carpet",
+   "typeName": "Carpets (Floor Coverings)",
+   "work": 1500.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 2,
+    "PalOil": 1
+   },
+   "desc": "Decorative antique green carpet.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Rug03_Stone.png",
+   "id": "Rug03_Stone",
+   "name": "Antique Green Carpet",
+   "power": 0,
+   "sort": 35,
+   "tech": {
+    "ancient": false,
+    "lv": 9,
+    "points": 1
+   },
+   "type": "Carpet",
+   "typeName": "Carpets (Floor Coverings)",
+   "work": 1500.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 1,
+    "FireOrgan": 1
+   },
+   "desc": "Decorative antique long carpet.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Rug04_Stone.png",
+   "id": "Rug04_Stone",
+   "name": "Antique Long Carpet",
+   "power": 0,
+   "sort": 36,
+   "tech": {
+    "ancient": false,
+    "lv": 9,
+    "points": 1
+   },
+   "type": "Carpet",
+   "typeName": "Carpets (Floor Coverings)",
+   "work": 1000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 1
+   },
+   "desc": "",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Rug_Wood.png",
+   "id": "Rug_Wood",
+   "name": "Fur rug",
+   "power": 0,
+   "sort": 37,
+   "tech": null,
+   "type": "Carpet",
+   "typeName": "Carpets (Floor Coverings)",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Stone": 5,
+    "Wood": 5
+   },
+   "desc": "Decorative wooden shelf.\nCan be placed on a wall.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf_Hang02_Wood.png",
+   "id": "Shelf_Hang02_Wood",
+   "name": "Wooden Decorative Wall Shelf",
+   "power": 0,
+   "sort": 38,
+   "tech": {
+    "ancient": false,
+    "lv": 5,
+    "points": 1
+   },
+   "type": "WallDecoration",
+   "typeName": "Wall & Ceiling Decor",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 10,
+    "Wood": 10
+   },
+   "desc": "Decorative antique wall mirror.\nCan be placed on walls.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Mirror01_Wall_Stone.png",
+   "id": "Mirror01_Wall_Stone",
+   "name": "Antique Wall Mirror",
+   "power": 0,
+   "sort": 39,
+   "tech": {
+    "ancient": false,
+    "lv": 16,
+    "points": 1
+   },
+   "type": "WallDecoration",
+   "typeName": "Wall & Ceiling Decor",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 3,
+    "CopperIngot": 1,
+    "Wood": 10
+   },
+   "desc": "Decorative antique curtain.\nCan be placed on walls.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Curtain01_Wall_Stone.png",
+   "id": "Curtain01_Wall_Stone",
+   "name": "Antique Curtain",
+   "power": 0,
+   "sort": 40,
+   "tech": {
+    "ancient": false,
+    "lv": 18,
+    "points": 1
+   },
+   "type": "WallDecoration",
+   "typeName": "Wall & Ceiling Decor",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 5,
+    "Pal_crystal_S": 3
+   },
+   "desc": "Decorative wall clock.\nBroken, it doesn't tell time.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Clock01_Wall_Iron.png",
+   "id": "Clock01_Wall_Iron",
+   "name": "Wall Clock",
+   "power": 0,
+   "sort": 41,
+   "tech": {
+    "ancient": false,
+    "lv": 22,
+    "points": 1
+   },
+   "type": "WallDecoration",
+   "typeName": "Wall & Ceiling Decor",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 5
+   },
+   "desc": "Decorative small ivy.\nCan be placed on a wall.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ivy02.png",
+   "id": "Ivy02",
+   "name": "Small Wall Ivy",
+   "power": 0,
+   "sort": 42,
+   "tech": {
+    "ancient": false,
+    "lv": 7,
+    "points": 1
+   },
+   "type": "WallDecoration",
+   "typeName": "Wall & Ceiling Decor",
+   "work": 0.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 10
+   },
+   "desc": "Decorative large ivy.\nCan be placed on a wall.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ivy01.png",
+   "id": "Ivy01",
+   "name": "Big Wall Ivy",
+   "power": 0,
+   "sort": 43,
+   "tech": {
+    "ancient": false,
+    "lv": 7,
+    "points": 1
+   },
+   "type": "WallDecoration",
+   "typeName": "Wall & Ceiling Decor",
+   "work": 0.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 5
+   },
+   "desc": "Decorative horizontal ivy.\nCan be placed on a wall.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ivy03.png",
+   "id": "Ivy03",
+   "name": "Horizontal Wall Ivy",
+   "power": 0,
+   "sort": 44,
+   "tech": {
+    "ancient": false,
+    "lv": 7,
+    "points": 1
+   },
+   "type": "WallDecoration",
+   "typeName": "Wall & Ceiling Decor",
+   "work": 0.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "ElectricOrgan": 1,
+    "Polymer": 1
+   },
+   "desc": "Decorative emergency exit sign.\nCan be placed on walls.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SignExit_Wall_Iron.png",
+   "id": "SignExit_Wall_Iron",
+   "name": "Emergency Exit Wall Sign",
+   "power": 0,
+   "sort": 45,
+   "tech": {
+    "ancient": false,
+    "lv": 47,
+    "points": 1
+   },
+   "type": "WallDecoration",
+   "typeName": "Wall & Ceiling Decor",
+   "work": 1000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "ElectricOrgan": 1,
+    "Polymer": 1
+   },
+   "desc": "Decorative emergency exit sign.\nCan be placed on ceilings.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SignExit_Ceiling_Iron.png",
+   "id": "SignExit_Ceiling_Iron",
+   "name": "Emergency Exit Ceiling Sign",
+   "power": 0,
+   "sort": 46,
+   "tech": {
+    "ancient": false,
+    "lv": 47,
+    "points": 1
+   },
+   "type": "WallDecoration",
+   "typeName": "Wall & Ceiling Decor",
+   "work": 1000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 10,
+    "Wood_Fine": 10
+   },
+   "desc": "Decorative hanging scroll.\nPerfect for Japanese-style buildings.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Kakejiku.png",
+   "id": "Kakejiku",
+   "name": "Hanging Scroll",
+   "power": 0,
+   "sort": 47,
+   "tech": {
+    "ancient": false,
+    "lv": 55,
+    "points": 2
+   },
+   "type": "WallDecoration",
+   "typeName": "Wall & Ceiling Decor",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 5,
+    "Wood": 10
+   },
+   "desc": "Decorative houseplant.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Plant01_Plant.png",
+   "id": "Plant01_Plant",
+   "name": "Houseplant",
+   "power": 0,
+   "sort": 49,
+   "tech": {
+    "ancient": false,
+    "lv": 6,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 5,
+    "Wood": 10
+   },
+   "desc": "Decorative houseplant and chair.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Plant02_Plant.png",
+   "id": "Plant02_Plant",
+   "name": "Houseplant and Chair",
+   "power": 0,
+   "sort": 50,
+   "tech": {
+    "ancient": false,
+    "lv": 6,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 5,
+    "Stone": 10
+   },
+   "desc": "Decorative tabletop houseplant.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Plant03_Plant.png",
+   "id": "Plant03_Plant",
+   "name": "Tabletop Houseplant",
+   "power": 0,
+   "sort": 51,
+   "tech": {
+    "ancient": false,
+    "lv": 6,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 5,
+    "Stone": 5
+   },
+   "desc": "Decorative potted houseplant.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Plant04_Plant.png",
+   "id": "Plant04_Plant",
+   "name": "Potted Houseplant",
+   "power": 0,
+   "sort": 52,
+   "tech": {
+    "ancient": false,
+    "lv": 6,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 1000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Pal_crystal_S": 1,
+    "Wood_Fine": 10
+   },
+   "desc": "Decorative Bonsai.\nPerfect for Japanese-style buildings.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Bonsai.png",
+   "id": "Bonsai",
+   "name": "Bonsai",
+   "power": 0,
+   "sort": 53,
+   "tech": {
+    "ancient": false,
+    "lv": 55,
+    "points": 2
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Poppy": 1,
+    "Wood_Fine": 10
+   },
+   "desc": "Decorative Flower Arrangement.\nPerfect for Japanese-style buildings.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Seika.png",
+   "id": "Seika",
+   "name": "Flower Arrangement",
+   "power": 0,
+   "sort": 54,
+   "tech": {
+    "ancient": false,
+    "lv": 55,
+    "points": 2
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "A realistic replication of some greenery.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree01_Green.png",
+   "id": "FurnitureTree01_Green",
+   "name": "Faux Greenery A",
+   "power": 0,
+   "sort": 55,
+   "tech": {
+    "ancient": false,
+    "lv": 12,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "A realistic replication of some greenery.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree02_Green.png",
+   "id": "FurnitureTree02_Green",
+   "name": "Faux Greenery B",
+   "power": 0,
+   "sort": 56,
+   "tech": {
+    "ancient": false,
+    "lv": 12,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "A realistic replication of some greenery.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree03_Green.png",
+   "id": "FurnitureTree03_Green",
+   "name": "Faux Greenery C",
+   "power": 0,
+   "sort": 57,
+   "tech": {
+    "ancient": false,
+    "lv": 12,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "A realistic replication of some crimson foliage.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree01_Red.png",
+   "id": "FurnitureTree01_Red",
+   "name": "Faux Crimson Foliage A",
+   "power": 0,
+   "sort": 58,
+   "tech": {
+    "ancient": false,
+    "lv": 14,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "A realistic replication of some crimson foliage.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree02_Red.png",
+   "id": "FurnitureTree02_Red",
+   "name": "Faux Crimson Foliage B",
+   "power": 0,
+   "sort": 59,
+   "tech": {
+    "ancient": false,
+    "lv": 14,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "A realistic replication of some crimson foliage.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree03_Red.png",
+   "id": "FurnitureTree03_Red",
+   "name": "Faux Crimson Foliage C",
+   "power": 0,
+   "sort": 60,
+   "tech": {
+    "ancient": false,
+    "lv": 14,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "A realistic replication of some golden foliage.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree01_Yellow.png",
+   "id": "FurnitureTree01_Yellow",
+   "name": "Faux Golden Foliage A",
+   "power": 0,
+   "sort": 61,
+   "tech": {
+    "ancient": false,
+    "lv": 16,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "A realistic replication of some golden foliage.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree02_Yellow.png",
+   "id": "FurnitureTree02_Yellow",
+   "name": "Faux Golden Foliage B",
+   "power": 0,
+   "sort": 62,
+   "tech": {
+    "ancient": false,
+    "lv": 16,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "A realistic replication of some golden foliage.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree03_Yellow.png",
+   "id": "FurnitureTree03_Yellow",
+   "name": "Faux Golden Foliage C",
+   "power": 0,
+   "sort": 63,
+   "tech": {
+    "ancient": false,
+    "lv": 16,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood_Fine": 20
+   },
+   "desc": "A realistic replication of some cherry blossoms.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree01_Cherry.png",
+   "id": "FurnitureTree01_Cherry",
+   "name": "Faux Cherry Blossoms A",
+   "power": 0,
+   "sort": 64,
+   "tech": {
+    "ancient": false,
+    "lv": 56,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood_Fine": 20
+   },
+   "desc": "A realistic replication of some cherry blossoms.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree02_Cherry.png",
+   "id": "FurnitureTree02_Cherry",
+   "name": "Faux Cherry Blossoms B",
+   "power": 0,
+   "sort": 65,
+   "tech": {
+    "ancient": false,
+    "lv": 56,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood_Fine": 20
+   },
+   "desc": "A realistic replication of some cherry blossoms.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree03_Cherry.png",
+   "id": "FurnitureTree03_Cherry",
+   "name": "Faux Cherry Blossoms C",
+   "power": 0,
+   "sort": 66,
+   "tech": {
+    "ancient": false,
+    "lv": 56,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood_Fine": 20
+   },
+   "desc": "A realistic replication of some tropical greenery.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree01_Tropical.png",
+   "id": "FurnitureTree01_Tropical",
+   "name": "Faux Tropical Greenery A",
+   "power": 0,
+   "sort": 67,
+   "tech": {
+    "ancient": false,
+    "lv": 27,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood_Fine": 20
+   },
+   "desc": "A realistic replication of some tropical greenery.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree02_Tropical.png",
+   "id": "FurnitureTree02_Tropical",
+   "name": "Faux Tropical Greenery B",
+   "power": 0,
+   "sort": 68,
+   "tech": {
+    "ancient": false,
+    "lv": 27,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood_Fine": 20
+   },
+   "desc": "A realistic replication of some tropical greenery.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree03_Tropical.png",
+   "id": "FurnitureTree03_Tropical",
+   "name": "Faux Tropical Greenery C",
+   "power": 0,
+   "sort": 69,
+   "tech": {
+    "ancient": false,
+    "lv": 27,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood_Fine": 20
+   },
+   "desc": "A realistic replication of some snow-covered greenery.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree01_Snow.png",
+   "id": "FurnitureTree01_Snow",
+   "name": "Faux Snowy Greenery A",
+   "power": 0,
+   "sort": 70,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood_Fine": 20
+   },
+   "desc": "A realistic replication of some snow-covered greenery.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree02_Snow.png",
+   "id": "FurnitureTree02_Snow",
+   "name": "Faux Snowy Greenery B",
+   "power": 0,
+   "sort": 71,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood_Fine": 20
+   },
+   "desc": "A realistic replication of some snow-covered greenery.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree03_Snow.png",
+   "id": "FurnitureTree03_Snow",
+   "name": "Faux Snowy Greenery C",
+   "power": 0,
+   "sort": 72,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood_Fine": 20
+   },
+   "desc": "A realistic replication of some desert greenery.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree01_Desert.png",
+   "id": "FurnitureTree01_Desert",
+   "name": "Faux Desert Greenery A",
+   "power": 0,
+   "sort": 73,
+   "tech": {
+    "ancient": false,
+    "lv": 37,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood_Fine": 20
+   },
+   "desc": "A realistic replication of some desert greenery.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree02_Desert.png",
+   "id": "FurnitureTree02_Desert",
+   "name": "Faux Desert Greenery B",
+   "power": 0,
+   "sort": 74,
+   "tech": {
+    "ancient": false,
+    "lv": 37,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood_Fine": 20
+   },
+   "desc": "A realistic replication of some desert greenery.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree03_Desert.png",
+   "id": "FurnitureTree03_Desert",
+   "name": "Faux Desert Greenery C",
+   "power": 0,
+   "sort": 75,
+   "tech": {
+    "ancient": false,
+    "lv": 37,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "A realistic replication of some bamboo.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree01_Bamboo.png",
+   "id": "FurnitureTree01_Bamboo",
+   "name": "Faux Bamboo A",
+   "power": 0,
+   "sort": 76,
+   "tech": {
+    "ancient": false,
+    "lv": 23,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "A realistic replication of some bamboo.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree02_Bamboo.png",
+   "id": "FurnitureTree02_Bamboo",
+   "name": "Faux Bamboo B",
+   "power": 0,
+   "sort": 77,
+   "tech": {
+    "ancient": false,
+    "lv": 23,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "A realistic replication of some bamboo.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureTree03_Bamboo.png",
+   "id": "FurnitureTree03_Bamboo",
+   "name": "Faux Bamboo C",
+   "power": 0,
+   "sort": 78,
+   "tech": {
+    "ancient": false,
+    "lv": 23,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "A realistic replication of a bush.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureBush01_Green.png",
+   "id": "FurnitureBush01_Green",
+   "name": "Faux Bush",
+   "power": 0,
+   "sort": 79,
+   "tech": {
+    "ancient": false,
+    "lv": 12,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 20
+   },
+   "desc": "A realistic replication of a golden bush.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureBush01_Yellow.png",
+   "id": "FurnitureBush01_Yellow",
+   "name": "Faux Golden Bush",
+   "power": 0,
+   "sort": 80,
+   "tech": {
+    "ancient": false,
+    "lv": 16,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 20,
+    "Processed_Wood": 20,
+    "Stone": 30
+   },
+   "desc": "Dresser useful for giving yourself a remake.\nAllows players to edit their appearance.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TableDresser01_Stone.png",
+   "id": "TableDresser01_Stone",
+   "name": "Antique Dresser",
+   "power": 0,
+   "sort": 81,
+   "tech": {
+    "ancient": true,
+    "lv": 21,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2500.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 20
+   },
+   "desc": "A realistic replication of a flowering bush.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureBush01_Flower.png",
+   "id": "FurnitureBush01_Flower",
+   "name": "Faux Flowering Bush A",
+   "power": 0,
+   "sort": 81,
+   "tech": {
+    "ancient": false,
+    "lv": 23,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 1,
+    "CopperIngot": 1,
+    "Stone": 20
+   },
+   "desc": "Decorative antique bathtub.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_BathTub_Stone.png",
+   "id": "BathTub_Stone",
+   "name": "Antique Bathtub",
+   "power": 0,
+   "sort": 82,
+   "tech": {
+    "ancient": false,
+    "lv": 16,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 4000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 20
+   },
+   "desc": "A realistic replication of a flowering bush.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureBush02_Flower.png",
+   "id": "FurnitureBush02_Flower",
+   "name": "Faux Flowering Bush B",
+   "power": 0,
+   "sort": 82,
+   "tech": {
+    "ancient": false,
+    "lv": 23,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 10
+   },
+   "desc": "Decorative antique braided basket.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Box01_Stone.png",
+   "id": "Box01_Stone",
+   "name": "Antique Braided Basket",
+   "power": 0,
+   "sort": 83,
+   "tech": {
+    "ancient": false,
+    "lv": 16,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 1500.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 20
+   },
+   "desc": "A realistic replication of a tropical bush.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureBush01_Tropical.png",
+   "id": "FurnitureBush01_Tropical",
+   "name": "Faux Tropical Bush",
+   "power": 0,
+   "sort": 83,
+   "tech": {
+    "ancient": false,
+    "lv": 27,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 20
+   },
+   "desc": "Decorative antique partition.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Partition_Stone.png",
+   "id": "Partition_Stone",
+   "name": "Antique Partition",
+   "power": 0,
+   "sort": 84,
+   "tech": {
+    "ancient": false,
+    "lv": 16,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 20
+   },
+   "desc": "A realistic replication of a snow-covered bush.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureBush01_Snow.png",
+   "id": "FurnitureBush01_Snow",
+   "name": "Faux White Bush",
+   "power": 0,
+   "sort": 84,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 1
+   },
+   "type": "Houseplants",
+   "typeName": "Plants",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 2,
+    "CopperIngot": 1
+   },
+   "desc": "Decorative antique towel rack.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TowlRack01_Stone.png",
+   "id": "TowlRack01_Stone",
+   "name": "Antique Towel Rack",
+   "power": 0,
+   "sort": 85,
+   "tech": {
+    "ancient": false,
+    "lv": 16,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Pal_crystal_S": 2,
+    "Stone": 10,
+    "Wood": 10
+   },
+   "desc": "Decorative antique oval mirror.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Mirror01_Stone.png",
+   "id": "Mirror01_Stone",
+   "name": "Antique Oval Mirror",
+   "power": 0,
+   "sort": 86,
+   "tech": {
+    "ancient": false,
+    "lv": 16,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Pal_crystal_S": 1,
+    "Stone": 8,
+    "Wood": 10
+   },
+   "desc": "Decorative antique mirror.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Mirror02_Stone.png",
+   "id": "Mirror02_Stone",
+   "name": "Antique Mirror",
+   "power": 0,
+   "sort": 87,
+   "tech": {
+    "ancient": false,
+    "lv": 16,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 5,
+    "Fiber": 20,
+    "Processed_Wood": 10
+   },
+   "desc": "Decorative grand piano.\nCannot be played.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Piano01_Stone.png",
+   "id": "Piano01_Stone",
+   "name": "Grand Piano",
+   "power": 0,
+   "sort": 88,
+   "tech": {
+    "ancient": false,
+    "lv": 17,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 10000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 5,
+    "Fiber": 20,
+    "Processed_Wood": 10
+   },
+   "desc": "Decorative upright piano.\nCannot be played.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Piano02_Stone.png",
+   "id": "Piano02_Stone",
+   "name": "Upright Piano",
+   "power": 0,
+   "sort": 89,
+   "tech": {
+    "ancient": false,
+    "lv": 17,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 10000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 1,
+    "Pal_crystal_S": 2,
+    "Stone": 10,
+    "Wood": 30
+   },
+   "desc": "Decorative antique washstand.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TableSink01_Stone.png",
+   "id": "TableSink01_Stone",
+   "name": "Antique Washstand",
+   "power": 0,
+   "sort": 90,
+   "tech": {
+    "ancient": false,
+    "lv": 18,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 5000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 2,
+    "Stone": 20,
+    "Wood": 10
+   },
+   "desc": "Decorative antique toilet.\nCannot be used for its original purpose.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Toilet01_Stone.png",
+   "id": "Toilet01_Stone",
+   "name": "Antique Toilet",
+   "power": 0,
+   "sort": 91,
+   "tech": {
+    "ancient": false,
+    "lv": 18,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 1,
+    "Fiber": 3
+   },
+   "desc": "Decorative antique toilet paper holder.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_ToiletHolder01_Stone.png",
+   "id": "ToiletHolder01_Stone",
+   "name": "Antique Toilet Paper Holder",
+   "power": 0,
+   "sort": 92,
+   "tech": {
+    "ancient": false,
+    "lv": 18,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 500.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 1,
+    "Wood": 50
+   },
+   "desc": "Decorative antique globe.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Globe01_Stone.png",
+   "id": "Globe01_Stone",
+   "name": "Antique Globe",
+   "power": 0,
+   "sort": 93,
+   "tech": {
+    "ancient": false,
+    "lv": 18,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 5000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Charcoal": 5,
+    "CopperIngot": 20
+   },
+   "desc": "Decorative antique stove.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stove01_Stone.png",
+   "id": "Stove01_Stone",
+   "name": "Antique Stove",
+   "power": 0,
+   "sort": 94,
+   "tech": {
+    "ancient": false,
+    "lv": 18,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 8000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 5,
+    "Wood": 30
+   },
+   "desc": "Decorative antique grandfather clock.\nBroken, it doesn't tell time.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Clock01_Stone.png",
+   "id": "Clock01_Stone",
+   "name": "Antique Grandfather Clock",
+   "power": 0,
+   "sort": 95,
+   "tech": {
+    "ancient": false,
+    "lv": 22,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 4000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 10,
+    "Wood": 20
+   },
+   "desc": "Decorative cable reel.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_CableCoil01_Iron.png",
+   "id": "CableCoil01_Iron",
+   "name": "Cable Reel",
+   "power": 0,
+   "sort": 96,
+   "tech": {
+    "ancient": false,
+    "lv": 37,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 6000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 5,
+    "Stone": 5,
+    "Wood": 5
+   },
+   "desc": "Decorative garbage bag.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_GarbageBag_Iron.png",
+   "id": "GarbageBag_Iron",
+   "name": "Garbage Bag",
+   "power": 0,
+   "sort": 97,
+   "tech": {
+    "ancient": false,
+    "lv": 37,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cement": 5
+   },
+   "desc": "Decorative earthen pipe.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_PipeClay01_Iron.png",
+   "id": "PipeClay01_Iron",
+   "name": "Earthen Pipe",
+   "power": 0,
+   "sort": 98,
+   "tech": {
+    "ancient": false,
+    "lv": 37,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "PalFluid": 2,
+    "PalOil": 2
+   },
+   "desc": "Decorative tire.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Tire01_Iron.png",
+   "id": "Tire01_Iron",
+   "name": "Tire",
+   "power": 0,
+   "sort": 99,
+   "tech": {
+    "ancient": false,
+    "lv": 37,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 10,
+    "PalFluid": 1
+   },
+   "desc": "Decorative red metal barrel.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Barrel01_Iron.png",
+   "id": "Barrel01_Iron",
+   "name": "Red Metal Barrel",
+   "power": 0,
+   "sort": 100,
+   "tech": {
+    "ancient": false,
+    "lv": 34,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 10,
+    "PalFluid": 1
+   },
+   "desc": "Decorative blue metal barrel.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Barrel02_Iron.png",
+   "id": "Barrel02_Iron",
+   "name": "Blue Metal Barrel",
+   "power": 0,
+   "sort": 101,
+   "tech": {
+    "ancient": false,
+    "lv": 34,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 10,
+    "PalFluid": 1
+   },
+   "desc": "Decorative green metal barrel.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Barrel03_Iron.png",
+   "id": "Barrel03_Iron",
+   "name": "Green Metal Barrel",
+   "power": 0,
+   "sort": 102,
+   "tech": {
+    "ancient": false,
+    "lv": 34,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 20,
+    "Fiber": 20
+   },
+   "desc": "Decorative soccer goal.\nKicking a Lamball into it will get you no points.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_GoalSoccer_Iron.png",
+   "id": "GoalSoccer_Iron",
+   "name": "Soccer Goal",
+   "power": 0,
+   "sort": 103,
+   "tech": {
+    "ancient": false,
+    "lv": 46,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 10000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 5,
+    "CopperIngot": 30
+   },
+   "desc": "Decorative claw crane.\nBroken, it can't be played.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_MachineGame01_Iron.png",
+   "id": "MachineGame01_Iron",
+   "name": "Claw Machine",
+   "power": 0,
+   "sort": 104,
+   "tech": {
+    "ancient": false,
+    "lv": 46,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 12000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 30
+   },
+   "desc": "Decorative arcade machine.\nBroken, it can't be played.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_ArcadeVideoGame.png",
+   "id": "ArcadeVideoGame",
+   "name": "Arcade Game Cabinet",
+   "power": 0,
+   "sort": 105,
+   "tech": {
+    "ancient": false,
+    "lv": 46,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 30,
+    "IceOrgan": 2
+   },
+   "desc": "Decorative cola vending machine.\nCannot be used to buy items.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_MachineVending01_Iron.png",
+   "id": "MachineVending01_Iron",
+   "name": "Cola Vending Machine",
+   "power": 0,
+   "sort": 106,
+   "tech": {
+    "ancient": false,
+    "lv": 46,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 10000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "MachineParts2": 1,
+    "Wood": 20
+   },
+   "desc": "Decorative old TV.\nLeft behind by an ancient civilization.\nNow it only shows images of Pengullet.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Television01_Iron.png",
+   "id": "Television01_Iron",
+   "name": "Old TV",
+   "power": 0,
+   "sort": 107,
+   "tech": {
+    "ancient": false,
+    "lv": 46,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 5000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "Decorative traffic cone.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TrafficCone01_Iron.png",
+   "id": "TrafficCone01_Iron",
+   "name": "Traffic Cone",
+   "power": 0,
+   "sort": 108,
+   "tech": {
+    "ancient": false,
+    "lv": 48,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Polymer": 2
+   },
+   "desc": "Decorative fat traffic cone.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TrafficCone02_Iron.png",
+   "id": "TrafficCone02_Iron",
+   "name": "Fat Traffic Cone",
+   "power": 0,
+   "sort": 109,
+   "tech": {
+    "ancient": false,
+    "lv": 48,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Polymer": 1
+   },
+   "desc": "Decorative skinny traffic cone.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TrafficCone03_Iron.png",
+   "id": "TrafficCone03_Iron",
+   "name": "Skinny Traffic Cone",
+   "power": 0,
+   "sort": 110,
+   "tech": {
+    "ancient": false,
+    "lv": 48,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 1000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 20,
+    "ElectricOrgan": 2
+   },
+   "desc": "Decorative traffic light.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TrafficLight01_Iron.png",
+   "id": "TrafficLight01_Iron",
+   "name": "Traffic Light",
+   "power": 0,
+   "sort": 111,
+   "tech": {
+    "ancient": false,
+    "lv": 48,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 6000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 5
+   },
+   "desc": "Decorative No Pals Beyond sign.\nUsed in ancient times, it now serves no real purpose.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TrafficSign01_Iron.png",
+   "id": "TrafficSign01_Iron",
+   "name": "No Pals Beyond Sign",
+   "power": 0,
+   "sort": 112,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 5
+   },
+   "desc": "Decorative Stop sign.\nUsed in ancient times, it now serves no real purpose.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TrafficSign02_Iron.png",
+   "id": "TrafficSign02_Iron",
+   "name": "Stop Sign",
+   "power": 0,
+   "sort": 113,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 5
+   },
+   "desc": "Decorative Beware of Eikthyrdeer sign.\nIn ancient times, collisions between Eikthyrdeer and other Pals were frequent.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TrafficSign03_Iron.png",
+   "id": "TrafficSign03_Iron",
+   "name": "Beware of Eikthyrdeer Sign",
+   "power": 0,
+   "sort": 114,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 5
+   },
+   "desc": "Decorative Beware of Mammorest sign.\nIn ancient times, those who angered a Mammorest were often killed.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TrafficSign04_Iron.png",
+   "id": "TrafficSign04_Iron",
+   "name": "Beware of Mammorest Sign",
+   "power": 0,
+   "sort": 115,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 5
+   },
+   "desc": "Decorative barricade.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TrafficBarricade01_Iron.png",
+   "id": "TrafficBarricade01_Iron",
+   "name": "Barricade",
+   "power": 0,
+   "sort": 116,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 3,
+    "Polymer": 1
+   },
+   "desc": "Decorative orange barricade.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TrafficBarricade02_Iron.png",
+   "id": "TrafficBarricade02_Iron",
+   "name": "Orange Barricade",
+   "power": 0,
+   "sort": 117,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 5,
+    "FireOrgan": 1
+   },
+   "desc": "Decorative red barricade.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TrafficBarricade03_Iron.png",
+   "id": "TrafficBarricade03_Iron",
+   "name": "Red Iron Barricade",
+   "power": 0,
+   "sort": 118,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 5
+   },
+   "desc": "Decorative white barricade.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TrafficBarricade04_Iron.png",
+   "id": "TrafficBarricade04_Iron",
+   "name": "White Iron Barricade",
+   "power": 0,
+   "sort": 119,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 5
+   },
+   "desc": "Decorative iron fence.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TrafficBarricade05_Iron.png",
+   "id": "TrafficBarricade05_Iron",
+   "name": "Iron Fence",
+   "power": 0,
+   "sort": 120,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 3000.0
+  },
+  {
+   "blueprint": "Blueprint_Wire_Fence",
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 5,
+    "Stone": 10
+   },
+   "desc": "Decorative wired fence.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Wire_Fence.png",
+   "id": "Wire_Fence",
+   "name": "Wire Fence",
+   "power": 0,
+   "sort": 121,
+   "tech": null,
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "blueprint": "Blueprint_WoodenBarricade",
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 10,
+    "Wood": 10
+   },
+   "desc": "Decorative wooden barricade.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_WoodenBarricade.png",
+   "id": "WoodenBarricade",
+   "name": "Wooden Barricade",
+   "power": 0,
+   "sort": 122,
+   "tech": null,
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 10,
+    "Wood_Fine": 10
+   },
+   "desc": "Decorative folding screen.\nPerfect for Japanese-style buildings.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Byobu.png",
+   "id": "Byobu",
+   "name": "Folding Screen",
+   "power": 0,
+   "sort": 123,
+   "tech": {
+    "ancient": false,
+    "lv": 55,
+    "points": 2
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Charcoal": 2,
+    "CopperIngot": 3,
+    "Wood_Fine": 10
+   },
+   "desc": "Decorative Hearth.\nPerfect for Japanese-style buildings.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Irori.png",
+   "id": "Irori",
+   "name": "Japanese Hearth",
+   "power": 0,
+   "sort": 124,
+   "tech": {
+    "ancient": false,
+    "lv": 55,
+    "points": 2
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Stone": 15
+   },
+   "desc": "Decorative Stone Lantern.\nPerfect for Japanese-style buildings.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Toro.png",
+   "id": "Toro",
+   "name": "Stone Lantern",
+   "power": 0,
+   "sort": 125,
+   "tech": {
+    "ancient": false,
+    "lv": 55,
+    "points": 2
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "PalFluid": 3,
+    "Wood_Fine": 10
+   },
+   "desc": "Decorative Deer Scare.\nPerfect for Japanese-style buildings.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shishiodoshi.png",
+   "id": "Shishiodoshi",
+   "name": "Deer Scare",
+   "power": 0,
+   "sort": 126,
+   "tech": {
+    "ancient": false,
+    "lv": 55,
+    "points": 2
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "CopperIngot": 3,
+    "Wood": 5
+   },
+   "desc": "Decorative Incense Burner.\nPerfect for Japanese-style buildings.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Koro.png",
+   "id": "Koro",
+   "name": "Incense Burner",
+   "power": 0,
+   "sort": 127,
+   "tech": {
+    "ancient": false,
+    "lv": 55,
+    "points": 2
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Stone": 20
+   },
+   "desc": "A realistic replication of a boulder.\nFor decoration only.\nCannot be harvested for materials.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FurnitureStone01.png",
+   "id": "FurnitureStone01",
+   "name": "Faux Rock",
+   "power": 0,
+   "sort": 128,
+   "tech": {
+    "ancient": false,
+    "lv": 14,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Stone": 100
+   },
+   "desc": "Decorative Jetragon statue.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_JetDragonStatue.png",
+   "id": "JetDragonStatue",
+   "name": "Jetragon Statue",
+   "power": 0,
+   "sort": 129,
+   "tech": {
+    "ancient": false,
+    "lv": 70,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 3000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Stone": 100
+   },
+   "desc": "Decorative Frostallion statue.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_IceHorseStatue.png",
+   "id": "IceHorseStatue",
+   "name": "Frostallion Statue",
+   "power": 0,
+   "sort": 130,
+   "tech": {
+    "ancient": false,
+    "lv": 64,
+    "points": 1
+   },
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 3000.0
+  },
+  {
+   "blueprint": "Blueprint_GuardianDogStatue",
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Stone": 70
+   },
+   "desc": "Decorative Yakumo statue.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_GuardianDogStatue.png",
+   "id": "GuardianDogStatue",
+   "name": "Yakumo Statue",
+   "power": 0,
+   "sort": 131,
+   "tech": null,
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "blueprint": "Blueprint_LilyQueenStatue",
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Stone": 100
+   },
+   "desc": "Decorative Lyleen statue.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_LilyQueenStatue.png",
+   "id": "LilyQueenStatue",
+   "name": "Lyleen Statue",
+   "power": 0,
+   "sort": 132,
+   "tech": null,
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "blueprint": "Blueprint_YakushimaBoss002_Relic",
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "YakushimaIngot001": 100
+   },
+   "desc": "[Tides of Terraria]\nA gleaming golden statue of the Moon Lord.\nProof of those strong enough to overcome a hopeless battle.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_YakushimaBoss002_Relic.png",
+   "id": "YakushimaBoss002_Relic",
+   "name": "Moon Lord Statue",
+   "power": 0,
+   "sort": 133,
+   "tech": null,
+   "type": "Ornament",
+   "typeName": "Decorations",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 20,
+    "CopperIngot": 20,
+    "Fiber": 10
+   },
+   "desc": "Decorative Rayne Syndicate Standard.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Hunter_Flag.png",
+   "id": "Hunter_Flag",
+   "name": "Rayne Syndicate Standard",
+   "power": 0,
+   "sort": 134,
+   "tech": {
+    "ancient": false,
+    "boss": {
+     "leader": "Zoe & Grizzbolt",
+     "tower": "Rayne Syndicate Tower"
+    },
+    "lv": 11,
+    "points": 1
+   },
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 20,
+    "CopperIngot": 10,
+    "Fiber": 10
+   },
+   "desc": "Decorative Rayne Syndicate Vertical Banner.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Hunter_Banner.png",
+   "id": "Hunter_Banner",
+   "name": "Rayne Syndicate Vertical Banner",
+   "power": 0,
+   "sort": 135,
+   "tech": {
+    "ancient": false,
+    "boss": {
+     "leader": "Zoe & Grizzbolt",
+     "tower": "Rayne Syndicate Tower"
+    },
+    "lv": 11,
+    "points": 1
+   },
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "blueprint": "Blueprint_Hunter_GangFlag",
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 2,
+    "Wood": 10
+   },
+   "desc": "Decorative Rayne Syndicate flag.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Hunter_GangFlag.png",
+   "id": "Hunter_GangFlag",
+   "name": "Rayne Syndicate Flag",
+   "power": 0,
+   "sort": 136,
+   "tech": null,
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 20,
+    "Fiber": 10,
+    "Wood": 20
+   },
+   "desc": "Decorative Free Pal Alliance Standard.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Believer_Flag.png",
+   "id": "Believer_Flag",
+   "name": "Free Pal Alliance Standard",
+   "power": 0,
+   "sort": 137,
+   "tech": {
+    "ancient": false,
+    "boss": {
+     "leader": "Lily & Lyleen",
+     "tower": "Free Pal Alliance Tower"
+    },
+    "lv": 20,
+    "points": 1
+   },
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 20,
+    "CopperIngot": 10,
+    "Fiber": 10
+   },
+   "desc": "Decorative Free Pal Alliance Vertical Banner.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Believer_Banner.png",
+   "id": "Believer_Banner",
+   "name": "Free Pal Alliance Vertical Banner",
+   "power": 0,
+   "sort": 138,
+   "tech": {
+    "ancient": false,
+    "boss": {
+     "leader": "Lily & Lyleen",
+     "tower": "Free Pal Alliance Tower"
+    },
+    "lv": 20,
+    "points": 1
+   },
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "blueprint": "Blueprint_ConservationGroupBannerA",
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 10,
+    "Fiber": 5,
+    "Wood": 10
+   },
+   "desc": "Decorative Free Pal Alliance flag.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_ConservationGroupBannerA.png",
+   "id": "ConservationGroupBannerA",
+   "name": "Free Pal Alliance Flag",
+   "power": 0,
+   "sort": 139,
+   "tech": null,
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "blueprint": "Blueprint_ConservationGroupBannerB",
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 10,
+    "Fiber": 10
+   },
+   "desc": "Decorative Free Pal Alliance horizontal banner.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_ConservationGroupBannerB.png",
+   "id": "ConservationGroupBannerB",
+   "name": "Free Pal Alliance Horizontal Banner",
+   "power": 0,
+   "sort": 140,
+   "tech": null,
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 20,
+    "CopperIngot": 20,
+    "Fiber": 10
+   },
+   "desc": "Decorative Brothers of the Eternal Pyre Standard.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FireCult_Flag.png",
+   "id": "FireCult_Flag",
+   "name": "Brothers of the Eternal Pyre Standard",
+   "power": 0,
+   "sort": 141,
+   "tech": {
+    "ancient": false,
+    "boss": {
+     "leader": "Axel & Orserk",
+     "tower": "Brothers of the Eternal Pyre Tower"
+    },
+    "lv": 28,
+    "points": 1
+   },
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 20,
+    "CopperIngot": 10,
+    "Fiber": 10
+   },
+   "desc": "Decorative Brothers of the Eternal Pyre Vertical Banner.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FireCult_Banner.png",
+   "id": "FireCult_Banner",
+   "name": "Brothers of the Eternal Pyre Vertical Banner",
+   "power": 0,
+   "sort": 142,
+   "tech": {
+    "ancient": false,
+    "boss": {
+     "leader": "Axel & Orserk",
+     "tower": "Brothers of the Eternal Pyre Tower"
+    },
+    "lv": 28,
+    "points": 1
+   },
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 20,
+    "Fiber": 10,
+    "IronIngot": 20
+   },
+   "desc": "Decorative PIDF Standard.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Police_Flag.png",
+   "id": "Police_Flag",
+   "name": "PIDF Standard",
+   "power": 0,
+   "sort": 143,
+   "tech": {
+    "ancient": false,
+    "boss": {
+     "leader": "Marcus & Faleris",
+     "tower": "PIDF Tower"
+    },
+    "lv": 39,
+    "points": 1
+   },
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth": 20,
+    "Fiber": 10,
+    "IronIngot": 10
+   },
+   "desc": "Decorative PIDF Vertical Banner.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Police_Banner.png",
+   "id": "Police_Banner",
+   "name": "PIDF Vertical Banner",
+   "power": 0,
+   "sort": 144,
+   "tech": {
+    "ancient": false,
+    "boss": {
+     "leader": "Marcus & Faleris",
+     "tower": "PIDF Tower"
+    },
+    "lv": 39,
+    "points": 1
+   },
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth2": 20,
+    "Fiber": 10,
+    "IronIngot": 20
+   },
+   "desc": "Decorative PAL Genetic Research Unit Standard.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Scientist_Flag.png",
+   "id": "Scientist_Flag",
+   "name": "PAL Genetic Research Unit Standard",
+   "power": 0,
+   "sort": 145,
+   "tech": {
+    "ancient": false,
+    "boss": {
+     "leader": "Victor & Shadowbeak",
+     "tower": "PAL Genetic Research Unit Tower"
+    },
+    "lv": 50,
+    "points": 1
+   },
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth2": 20,
+    "Fiber": 10,
+    "IronIngot": 10
+   },
+   "desc": "Decorative PAL Genetic Research Unit Vertical Banner.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Scientist_Banner.png",
+   "id": "Scientist_Banner",
+   "name": "PAL Genetic Research Unit Vertical Banner",
+   "power": 0,
+   "sort": 146,
+   "tech": {
+    "ancient": false,
+    "boss": {
+     "leader": "Victor & Shadowbeak",
+     "tower": "PAL Genetic Research Unit Tower"
+    },
+    "lv": 50,
+    "points": 1
+   },
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth2": 20,
+    "Fiber": 10,
+    "IronIngot": 20
+   },
+   "desc": "Decorative Moonflower Standard.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ninja_Flag.png",
+   "id": "Ninja_Flag",
+   "name": "Moonflower Standard",
+   "power": 0,
+   "sort": 147,
+   "tech": {
+    "ancient": false,
+    "boss": {
+     "leader": "Saya & Selyne",
+     "tower": "Moonflower Tower"
+    },
+    "lv": 55,
+    "points": 1
+   },
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth2": 20,
+    "Fiber": 10,
+    "IronIngot": 10
+   },
+   "desc": "Decorative Moonflower Vertical Banner.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ninja_Banner.png",
+   "id": "Ninja_Banner",
+   "name": "Moonflower Vertical Banner",
+   "power": 0,
+   "sort": 148,
+   "tech": {
+    "ancient": false,
+    "boss": {
+     "leader": "Saya & Selyne",
+     "tower": "Moonflower Tower"
+    },
+    "lv": 55,
+    "points": 1
+   },
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth2": 20,
+    "Fiber": 10,
+    "IronIngot": 20
+   },
+   "desc": "Decorative Feybreak flag.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_DarkIsland_Flag.png",
+   "id": "DarkIsland_Flag",
+   "name": "Feybreak Flag",
+   "power": 0,
+   "sort": 149,
+   "tech": {
+    "ancient": false,
+    "boss": {
+     "leader": "Bjorn & Bastigor",
+     "tower": "Feybreak Tower"
+    },
+    "lv": 60,
+    "points": 1
+   },
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth2": 20,
+    "Fiber": 10,
+    "IronIngot": 10
+   },
+   "desc": "Decorative Feybreak banner.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_DarkIsland_Banner.png",
+   "id": "DarkIsland_Banner",
+   "name": "Feybreak Banner",
+   "power": 0,
+   "sort": 150,
+   "tech": {
+    "ancient": false,
+    "boss": {
+     "leader": "Bjorn & Bastigor",
+     "tower": "Feybreak Tower"
+    },
+    "lv": 60,
+    "points": 1
+   },
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth2": 20,
+    "Fiber": 10,
+    "IronIngot": 20
+   },
+   "desc": "Decorative Azure Covenant flag.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SkyIsland_Flag.png",
+   "id": "SkyIsland_Flag",
+   "name": "Azure Covenant Flag",
+   "power": 0,
+   "sort": 151,
+   "tech": {
+    "ancient": false,
+    "boss": {
+     "leader": "Auri & Shaolong",
+     "tower": "Azure Covenant Tower"
+    },
+    "lv": 71,
+    "points": 1
+   },
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Cloth2": 20,
+    "Fiber": 10,
+    "IronIngot": 10
+   },
+   "desc": "Decorative Azure Covenant banner.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SkyIsland_Banner.png",
+   "id": "SkyIsland_Banner",
+   "name": "Azure Covenant Banner",
+   "power": 0,
+   "sort": 152,
+   "tech": {
+    "ancient": false,
+    "boss": {
+     "leader": "Auri & Shaolong",
+     "tower": "Azure Covenant Tower"
+    },
+    "lv": 71,
+    "points": 1
+   },
+   "type": "Flag",
+   "typeName": "Flags",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Wood": 1
+   },
+   "desc": "",
+   "electric": false,
+   "icon": null,
+   "id": "Decal_PalSticker_PinkCat",
+   "name": "Tuppanyan sticker",
+   "power": 0,
+   "sort": 154,
+   "tech": null,
+   "type": "Other",
+   "typeName": "Other",
+   "work": 2000.0
+  },
+  {
+   "cat": "Furniture",
+   "catName": "Furniture",
+   "cost": {
+    "Fiber": 10,
+    "Wood": 10
+   },
+   "desc": "Decorative aerial cage.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_PalCage.png",
+   "id": "PalCage",
+   "name": "Aerial Cage",
+   "power": 0,
+   "sort": 155,
+   "tech": null,
+   "type": "Other",
+   "typeName": "Other",
+   "work": 2000.0
+  },
+  {
+   "baseOnly": true,
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "Fiber": 5,
+    "Wood": 20,
+    "Wool": 1
+   },
+   "desc": "A shoddy bed for humans.\nUse it when injured or to sleep at night.\nYou won't be able to sleep soundly without a roof over your head.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_PlayerBed_02.png",
+   "id": "PlayerBed_02",
+   "name": "Shoddy Bed",
+   "power": 0,
+   "sort": 0,
+   "tech": {
+    "ancient": false,
+    "lv": 3,
+    "points": 1
+   },
+   "type": "Bed",
+   "typeName": "Bedding",
+   "work": 2000.0
+  },
+  {
+   "baseOnly": true,
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "Cloth": 10,
+    "Fiber": 20,
+    "MachineParts": 10,
+    "Wood": 50
+   },
+   "desc": "A fluffy bed for humans.\nUse it when injured or to sleep at night.\nYou won't be able to sleep soundly without a roof over your head.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_PlayerBed_03.png",
+   "id": "PlayerBed_03",
+   "name": "Fine Bed",
+   "power": 0,
+   "sort": 1,
+   "tech": {
+    "ancient": false,
+    "lv": 28,
+    "points": 2
+   },
+   "type": "Bed",
+   "typeName": "Bedding",
+   "work": 20000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "Fiber": 5,
+    "Wood": 10
+   },
+   "desc": "A straw bed for Pals.\nPals can rest on it when injured, or to sleep at night.\nIt isn't soft, but it's better than nothing.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_MedicalPalBed_02.png",
+   "id": "MedicalPalBed_02",
+   "name": "Straw Pal Bed",
+   "power": 0,
+   "sort": 2,
+   "tech": {
+    "ancient": false,
+    "lv": 3,
+    "points": 2
+   },
+   "type": "Bed",
+   "typeName": "Bedding",
+   "work": 2000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "Cloth": 5,
+    "Fiber": 10,
+    "MachineParts": 5,
+    "Processed_Wood": 3
+   },
+   "desc": "A fluffy bed that Pals can get a good rest on.\nPals can rest on it when injured, or to sleep at night.\nPals love sleeping on fluffy beds like this.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_MedicalPalBed_03.png",
+   "id": "MedicalPalBed_03",
+   "name": "Fluffy Pal Bed",
+   "power": 0,
+   "sort": 3,
+   "tech": {
+    "ancient": false,
+    "lv": 24,
+    "points": 2
+   },
+   "type": "Bed",
+   "typeName": "Bedding",
+   "work": 10000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "Cloth2": 5,
+    "Fiber": 20,
+    "MachineParts": 20,
+    "Wood_Fine": 5
+   },
+   "desc": "A fluffy bed that Pals can get a good rest on.\nPals can rest on it when injured, or to sleep at night.\nEven large Pals can sleep soundly on a bed like this.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_MedicalPalBed_04.png",
+   "id": "MedicalPalBed_04",
+   "name": "Large Pal Bed",
+   "power": 0,
+   "sort": 4,
+   "tech": {
+    "ancient": false,
+    "lv": 36,
+    "points": 2
+   },
+   "type": "Bed",
+   "typeName": "Bedding",
+   "work": 50000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "Bio_Coolant": 6,
+    "Computer": 3,
+    "StealIngot": 10
+   },
+   "desc": "A healing pod for Pals.\nUsed when Pals are injured or to rest at night.\nThanks to technological advancements, the healing amount has increased.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_MedicalPalBed_05.png",
+   "id": "MedicalPalBed_05",
+   "name": "Pal Pod",
+   "power": 0,
+   "sort": 5,
+   "tech": {
+    "ancient": false,
+    "lv": 56,
+    "points": 5
+   },
+   "type": "Bed",
+   "typeName": "Bedding",
+   "work": 50000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "SkyislandIngot": 10,
+    "Wood_WorldTree": 3,
+    "WorldTreeHolyWater": 2
+   },
+   "desc": "An ultimate Pal Bed made from ancient recovery pod with soft matress.\nIt offers one of the highest SAN recovery rates of all Pal beds, quickly relieving fatigue.\nIt is the same size as a Large Pal Bed, allowing large Pals to rest comfortably.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_MedicalPalBed.png",
+   "id": "Ancient_MedicalPalBed",
+   "name": "Ancient Pal Bed",
+   "power": 0,
+   "sort": 6,
+   "tech": {
+    "ancient": false,
+    "lv": 73,
+    "points": 3
+   },
+   "type": "Bed",
+   "typeName": "Bedding",
+   "work": 100000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "ElectricOrgan": 5,
+    "Processed_Wood": 5
+   },
+   "desc": "A facility that converts rotational motion into electrical energy.\nThe efficiency is low, and the Pals working here will experience a decrease in SAN value, but they will gain experience points.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_ManualElectricGenerator.png",
+   "id": "ManualElectricGenerator",
+   "name": "Human-Powered Generator",
+   "power": 0,
+   "sort": 7,
+   "tech": {
+    "ancient": false,
+    "lv": 26,
+    "points": 1
+   },
+   "type": "Electricity",
+   "typeName": "Electricity",
+   "work": 5000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "CopperIngot": 50,
+    "ElectricOrgan": 20
+   },
+   "desc": "A power generator fueled by Electric Pals.\nElectric equipment won't run without this.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_EnergyGenerator_Electric.png",
+   "id": "ElectricGenerator",
+   "name": "Power Generator",
+   "power": 0,
+   "sort": 8,
+   "tech": {
+    "ancient": false,
+    "lv": 26,
+    "points": 3
+   },
+   "type": "Electricity",
+   "typeName": "Electricity",
+   "work": 50000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "ElectricOrgan": 150,
+    "StealIngot": 150
+   },
+   "desc": "A power generator fueled by Electric Pals.\nLarger and with improved power generation efficiency.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_ElectricGenerator_Large.png",
+   "id": "ElectricGenerator_Large",
+   "name": "Large Power Generator",
+   "power": 0,
+   "sort": 9,
+   "tech": {
+    "ancient": true,
+    "lv": 50,
+    "points": 4
+   },
+   "type": "Electricity",
+   "typeName": "Electricity",
+   "work": 500000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "AncientParts2": 10,
+    "ElectricOrgan": 200,
+    "WorldTreeIngot": 100
+   },
+   "desc": "A highly efficient power generator restored from lost ancient technology.\nIt produces massive amounts of electricity, but is prone to overheating while in operation.\nIt requires Pals with high-level Generating Electricity and any level of Watering suitability.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_AncientElectricGenerator.png",
+   "id": "AncientElectricGenerator",
+   "name": "Ancient Power Generator",
+   "palWork": [
+    "watering",
+    "electricity"
+   ],
+   "power": 0,
+   "sort": 10,
+   "tech": {
+    "ancient": false,
+    "lv": 75,
+    "points": 5
+   },
+   "type": "Electricity",
+   "typeName": "Electricity",
+   "work": 1000000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "Bio_Coolant": 5,
+    "CopperIngot": 50,
+    "Corrosive_Solvent": 5,
+    "ElectricOrgan": 20
+   },
+   "desc": "A facility for storing excess electricity generated by the Power Generator.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_EnergyStorage_Electric.png",
+   "id": "EnergyStorage_Electric",
+   "name": "Accumulator",
+   "power": 0,
+   "sort": 11,
+   "tech": {
+    "ancient": false,
+    "lv": 37,
+    "points": 2
+   },
+   "type": "Electricity",
+   "typeName": "Electricity",
+   "work": 50000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "Charcoal": 10,
+    "CopperIngot": 20,
+    "FireOrgan": 5
+   },
+   "desc": "A device that blows warm air, raising the temperature of a base.\nIt doesn't provide much warmth, but helps one to endure somewhat cold environments.\nRequires a Fire Pal to light a flame.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_HeaterMedieval.png",
+   "id": "Heater",
+   "name": "Heater",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 0,
+   "sort": 12,
+   "tech": {
+    "ancient": false,
+    "lv": 17,
+    "points": 2
+   },
+   "type": "Electricity",
+   "typeName": "Electricity",
+   "work": 10000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "CopperIngot": 20,
+    "IceOrgan": 5,
+    "Stone": 20
+   },
+   "desc": "A device that blows cool air, lowering the temperature of a base.\nIt doesn't provide much relief from the heat, but helps one to endure somewhat hot environments.\nRequires an Ice Pal for cooling.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_CoolerMedieval.png",
+   "id": "Cooler",
+   "name": "Cooler",
+   "palWork": [
+    "cooling"
+   ],
+   "power": 0,
+   "sort": 13,
+   "tech": {
+    "ancient": false,
+    "lv": 18,
+    "points": 2
+   },
+   "type": "Electricity",
+   "typeName": "Electricity",
+   "work": 10000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "Bio_Coolant": 5,
+    "FireOrgan": 10,
+    "IronIngot": 30,
+    "MachineParts2": 10
+   },
+   "desc": "A device that blows warm air, raising the temperature of a base.\nUsing electricity, it can really heat things up.\nRequires a Fire Pal to light a flame.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_HeaterElectric.png",
+   "id": "ElectricHeater",
+   "name": "Electric Heater",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 100.0,
+   "sort": 14,
+   "tech": {
+    "ancient": false,
+    "lv": 41,
+    "points": 3
+   },
+   "type": "Electricity",
+   "typeName": "Electricity",
+   "work": 100000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "Bio_Coolant": 10,
+    "IronIngot": 30,
+    "MachineParts2": 10
+   },
+   "desc": "A device that blows cool air, lowering the temperature of a base.\nUsing electricity, it can really lower the temperature.\nRequires an Ice Pal for cooling.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_CoolerElectric.png",
+   "id": "ElectricCooler",
+   "name": "Electric Cooler",
+   "palWork": [
+    "cooling"
+   ],
+   "power": 100.0,
+   "sort": 15,
+   "tech": {
+    "ancient": false,
+    "lv": 42,
+    "points": 3
+   },
+   "type": "Electricity",
+   "typeName": "Electricity",
+   "work": 100000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "AIcore": 10,
+    "Bio_Coolant": 5,
+    "Thermal_Core": 5,
+    "WorldTreeIngot": 30
+   },
+   "desc": "",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_AirConditioner.png",
+   "id": "Ancient_AirConditioner",
+   "name": "Ancient Air Conditioner",
+   "power": 500.0,
+   "sort": 16,
+   "tech": null,
+   "type": "Electricity",
+   "typeName": "Electricity",
+   "work": 100000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "PalFluid": 3,
+    "Pal_crystal_S": 7,
+    "Stone": 15,
+    "Wood": 20
+   },
+   "desc": "Facility where Pals on base can rest.\nRestores SAN after a long day of hard work.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Spa.png",
+   "id": "Spa",
+   "name": "Hot Spring",
+   "power": 0,
+   "sort": 17,
+   "tech": {
+    "ancient": false,
+    "lv": 9,
+    "points": 2
+   },
+   "type": "Health",
+   "typeName": "Health Care",
+   "work": 8000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "Bio_Coolant": 3,
+    "Cement": 10,
+    "Stone": 50,
+    "Wood": 50
+   },
+   "desc": "Facility where Pals on base can rest.\nNow comfier and restores more SAN.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Spa_2.png",
+   "id": "Spa2",
+   "name": "High Quality Hot Spring",
+   "power": 0,
+   "sort": 18,
+   "tech": {
+    "ancient": false,
+    "lv": 31,
+    "points": 3
+   },
+   "type": "Health",
+   "typeName": "Health Care",
+   "work": 50000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "ManganeseIngot": 30,
+    "Pal_crystal_S": 20,
+    "Thermal_Core": 10,
+    "Wood_Fine": 20
+   },
+   "desc": "Facility where Pals on base can rest.\nIts calming, traditional Japanese design offers an extra boost to SAN recovery.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Spa3.png",
+   "id": "Spa3",
+   "name": "Japanese-Style Hot Spring",
+   "power": 0,
+   "sort": 19,
+   "tech": {
+    "ancient": false,
+    "lv": 64,
+    "points": 3
+   },
+   "type": "Health",
+   "typeName": "Health Care",
+   "work": 50000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "Bio_Coolant": 20,
+    "Thermal_Core": 20,
+    "WorldTreeHolyWater": 10,
+    "WorldTreeIngot": 100
+   },
+   "desc": "A hot spring built with ancient technology, filled with special water infused with Paldium.\nIt offers the highest SAN recovery of all hot springs and also restores Health.\nIt is the same size as a standard hot spring, and can fully heal injured Pals.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_Spa.png",
+   "id": "Ancient_Spa",
+   "name": "Ancient Hot Spring",
+   "power": 0,
+   "sort": 20,
+   "tech": {
+    "ancient": false,
+    "lv": 76,
+    "points": 5
+   },
+   "type": "Health",
+   "typeName": "Health Care",
+   "work": 100000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "Cloth": 20,
+    "MachineParts": 15,
+    "Processed_Wood": 10
+   },
+   "desc": "A basic medical facility for managing the health of Pals working at the base.\nAssigning a Pal with Medicine Production suitability helps reduce SAN depletion and prevent illness and injury.\nWhile sanitation has its limits, it plays a crucial role in early base development.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Clinic.png",
+   "id": "Clinic",
+   "name": "Clinic",
+   "palWork": [
+    "medicine"
+   ],
+   "power": 0,
+   "sort": 21,
+   "tech": {
+    "ancient": false,
+    "lv": 24,
+    "points": 2
+   },
+   "type": "Health",
+   "typeName": "Health Care",
+   "work": 2000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "AncientParts2": 10,
+    "Computer": 15,
+    "SkyislandIngot": 50,
+    "WorldTreeHolyWater": 45
+   },
+   "desc": "A top-tier medical facility that reproduces advanced ancient medical technology.\nIt offers significantly greater protective capability than a standard clinic.\nBy assigning a Pal with Medicine Production suitability, even bases with harsh working conditions can maintain the highest level of hygiene.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Ancient_Clinic.png",
+   "id": "Ancient_Clinic",
+   "name": "Ancient Clinic",
+   "palWork": [
+    "medicine"
+   ],
+   "power": 0,
+   "sort": 22,
+   "tech": {
+    "ancient": false,
+    "lv": 73,
+    "points": 4
+   },
+   "type": "Health",
+   "typeName": "Health Care",
+   "work": 1000000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "Cloth": 5,
+    "CopperIngot": 20,
+    "Processed_Wood": 3
+   },
+   "desc": "A shelf for storing medicine. Sick Pals will come here to take their medicine. Be sure to keep the medicine stocked.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_PalMedicineBox.png",
+   "id": "PalMedicineBox",
+   "name": "Medicine Rack",
+   "power": 0,
+   "sort": 23,
+   "tech": {
+    "ancient": false,
+    "lv": 24,
+    "points": 2
+   },
+   "type": "Health",
+   "typeName": "Health Care",
+   "work": 10000.0
+  },
+  {
+   "cat": "Infrastructure",
+   "catName": "Infrastructure",
+   "cost": {
+    "Pal_crystal_S": 5,
+    "Stone": 10
+   },
+   "desc": "A stone monument in the shape of a Chikipi.\nAllows fast travel to the location where it is placed.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FastTravelPoint.png",
+   "id": "FastTravelPoint",
+   "name": "Great Eagle Statue",
+   "power": 0,
+   "sort": 24,
+   "tech": null,
+   "type": "Other",
+   "typeName": "Other",
+   "work": 1000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "Stone": 2,
+    "Wood": 5
+   },
+   "desc": "A light source that provides illumination to a base even at night.\nRequires a Fire Pal to light a flame.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TorchStand.png",
+   "id": "Torch",
+   "name": "Mounted Torch",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 0,
+   "sort": 0,
+   "tech": {
+    "ancient": false,
+    "lv": 6,
+    "points": 2
+   },
+   "type": "Freestanding",
+   "typeName": "Placeables",
+   "work": 1000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "CopperIngot": 10,
+    "ElectricOrgan": 3,
+    "MachineParts": 3,
+    "Wood": 20
+   },
+   "desc": "A light source that provides illumination to a base even at night.\nRequires electricity, but lights up a larger area.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_LampStand.png",
+   "id": "Lamp",
+   "name": "Lamp",
+   "power": 10.0,
+   "sort": 1,
+   "tech": {
+    "ancient": false,
+    "lv": 26,
+    "points": 1
+   },
+   "type": "Freestanding",
+   "typeName": "Placeables",
+   "work": 7000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "Bio_Battery": 1,
+    "IronIngot": 30,
+    "MachineParts": 5,
+    "MachineParts2": 5
+   },
+   "desc": "A light source that provides illumination to a base even at night.\nRequires a significant amount of electricity, but lights up an even larger area.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_LampStandLarge.png",
+   "id": "LargeLamp",
+   "name": "Large Mounted Lamp",
+   "power": 20.0,
+   "sort": 2,
+   "tech": {
+    "ancient": false,
+    "lv": 46,
+    "points": 2
+   },
+   "type": "Freestanding",
+   "typeName": "Placeables",
+   "work": 30000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "Stone": 15,
+    "Wood": 30
+   },
+   "desc": "Brick fireplace that provides illumination.\nMust be lit with fire from a Fire Pal.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Light_FirePlace01.png",
+   "id": "Light_FirePlace01",
+   "name": "Brick Fireplace",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 0,
+   "sort": 3,
+   "tech": {
+    "ancient": false,
+    "lv": 8,
+    "points": 1
+   },
+   "type": "Freestanding",
+   "typeName": "Placeables",
+   "work": 10000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "Stone": 30,
+    "Wood": 15
+   },
+   "desc": "Fireplace that provides illumination.\nMust be lit with fire from a Fire Pal.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Light_FirePlace02.png",
+   "id": "Light_FirePlace02",
+   "name": "Fireplace",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 0,
+   "sort": 4,
+   "tech": {
+    "ancient": false,
+    "lv": 8,
+    "points": 1
+   },
+   "type": "Freestanding",
+   "typeName": "Placeables",
+   "work": 10000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "CopperIngot": 20,
+    "ElectricOrgan": 3,
+    "MachineParts": 3
+   },
+   "desc": "Simple street lamp that provides illumination.\nRequires electricity to light.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_Light_LightPole01.png",
+   "id": "Light_LightPole01",
+   "name": "Simple Street Lamp",
+   "power": 10.0,
+   "sort": 5,
+   "tech": {
+    "ancient": false,
+    "lv": 46,
+    "points": 1
+   },
+   "type": "Freestanding",
+   "typeName": "Placeables",
+   "work": 10000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "CopperIngot": 20,
+    "ElectricOrgan": 3,
+    "MachineParts": 3
+   },
+   "desc": "Double street lamp that provides illumination.\nRequires electricity to light.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_Light_LightPole02.png",
+   "id": "Light_LightPole02",
+   "name": "Double Street Lamp",
+   "power": 10.0,
+   "sort": 6,
+   "tech": {
+    "ancient": false,
+    "lv": 46,
+    "points": 1
+   },
+   "type": "Freestanding",
+   "typeName": "Placeables",
+   "work": 10000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "CopperIngot": 20,
+    "ElectricOrgan": 3,
+    "MachineParts": 3
+   },
+   "desc": "Retro street lamp that provides illumination.\nRequires electricity to light.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_Light_LightPole03.png",
+   "id": "Light_LightPole03",
+   "name": "Retro Street Lamp",
+   "power": 10.0,
+   "sort": 7,
+   "tech": {
+    "ancient": false,
+    "lv": 46,
+    "points": 1
+   },
+   "type": "Freestanding",
+   "typeName": "Placeables",
+   "work": 10000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "CopperIngot": 20,
+    "ElectricOrgan": 3,
+    "MachineParts": 3
+   },
+   "desc": "Stylish street lamp that provides illumination.\nRequires electricity to light.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_Light_LightPole04.png",
+   "id": "Light_LightPole04",
+   "name": "Stylish Street Lamp",
+   "power": 10.0,
+   "sort": 8,
+   "tech": {
+    "ancient": false,
+    "lv": 46,
+    "points": 1
+   },
+   "type": "Freestanding",
+   "typeName": "Placeables",
+   "work": 10000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "ElectricOrgan": 3,
+    "MachineParts": 3,
+    "Wood": 30
+   },
+   "desc": "Antique brown floor lamp that provides illumination.\nRequires electricity to light.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_Light_FloorLamp01.png",
+   "id": "Light_FloorLamp01",
+   "name": "Antique Brown Floor Lamp",
+   "power": 10.0,
+   "sort": 9,
+   "tech": {
+    "ancient": false,
+    "lv": 26,
+    "points": 1
+   },
+   "type": "Freestanding",
+   "typeName": "Placeables",
+   "work": 7000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "ElectricOrgan": 3,
+    "MachineParts": 3,
+    "Wood": 30
+   },
+   "desc": "Antique red floor lamp that provides illumination.\nRequires electricity to light.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_Light_FloorLamp02.png",
+   "id": "Light_FloorLamp02",
+   "name": "Antique Red Floor Lamp",
+   "power": 10.0,
+   "sort": 10,
+   "tech": {
+    "ancient": false,
+    "lv": 26,
+    "points": 1
+   },
+   "type": "Freestanding",
+   "typeName": "Placeables",
+   "work": 7000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "FireOrgan": 3,
+    "Wood_Fine": 10
+   },
+   "desc": "Decorative Paper Lantern.\nPerfect for Japanese-style buildings.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Andon.png",
+   "id": "Andon",
+   "name": "Japanese Paper Lantern",
+   "power": 0,
+   "sort": 11,
+   "tech": {
+    "ancient": false,
+    "lv": 55,
+    "points": 2
+   },
+   "type": "Freestanding",
+   "typeName": "Placeables",
+   "work": 2000.0
+  },
+  {
+   "blueprint": "Blueprint_Shrine_Lantern",
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "CopperIngot": 10,
+    "ElectricOrgan": 3,
+    "Stone": 10
+   },
+   "desc": "Decorative red wooden lantern.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shrine_Lantern.png",
+   "id": "Shrine_Lantern",
+   "name": "Red Wooden Lantern",
+   "power": 0,
+   "sort": 12,
+   "tech": null,
+   "type": "Freestanding",
+   "typeName": "Placeables",
+   "work": 7000.0
+  },
+  {
+   "blueprint": "Blueprint_CandleStand",
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "CopperIngot": 5,
+    "FireOrgan": 2
+   },
+   "desc": "An imposing candlestick lit by the Brothers of the Eternal Pyre and revered as sacred.\nIt can be placed on the ground. Requires a Fire Pal to light a flame.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_CandleStand.png",
+   "id": "CandleStand",
+   "name": "Majestic Candlestick",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 0,
+   "sort": 13,
+   "tech": null,
+   "type": "Freestanding",
+   "typeName": "Placeables",
+   "work": 1000.0
+  },
+  {
+   "blueprint": "Blueprint_FireStand",
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "Charcoal": 2,
+    "CopperIngot": 5,
+    "FireOrgan": 2
+   },
+   "desc": "An imposing ceremonial candlestick lit by the Brothers of the Eternal Pyre and revered as sacred.\nIt can be placed on the ground. Requires a Fire Pal to light a flame.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FireStand.png",
+   "id": "FireStand",
+   "name": "Ceremonial Candlestick",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 0,
+   "sort": 14,
+   "tech": null,
+   "type": "Freestanding",
+   "typeName": "Placeables",
+   "work": 1000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "Stone": 2,
+    "Wood": 5
+   },
+   "desc": "A light source that provides illumination to a base even at night.\nIt can be placed on walls.\nRequires a Fire Pal to light a flame.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TorchHang.png",
+   "id": "WallTorch",
+   "name": "Wall Torch",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 0,
+   "sort": 15,
+   "tech": {
+    "ancient": false,
+    "lv": 14,
+    "points": 2
+   },
+   "type": "WallHanging",
+   "typeName": "Wall Mounts",
+   "work": 1000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "CopperIngot": 10,
+    "ElectricOrgan": 2,
+    "MachineParts": 2
+   },
+   "desc": "Wall lamp that provides illumination.\nRequires electricity to light.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_Light_CandleSticks_Wall.png",
+   "id": "Light_CandleSticks_Wall",
+   "name": "Wall Lamp",
+   "power": 7.0,
+   "sort": 16,
+   "tech": {
+    "ancient": false,
+    "lv": 26,
+    "points": 1
+   },
+   "type": "WallHanging",
+   "typeName": "Wall Mounts",
+   "work": 7000.0
+  },
+  {
+   "blueprint": "Blueprint_WallTorch02",
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "FireOrgan": 2,
+    "Stone": 2,
+    "Wood": 5
+   },
+   "desc": "An imposing torch lit by the Brothers of the Eternal Pyre and revered as sacred.\nIt can be placed on walls. Requires a Fire Pal to light a flame.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_WallTorch02.png",
+   "id": "WallTorch02",
+   "name": "Majestic Wall Torch",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 0,
+   "sort": 17,
+   "tech": null,
+   "type": "WallHanging",
+   "typeName": "Wall Mounts",
+   "work": 1000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "CopperIngot": 20,
+    "ElectricOrgan": 3,
+    "MachineParts": 3
+   },
+   "desc": "A light source that provides illumination to a base even at night.\nIt can be placed on a ceiling.\nRequires electricity, but lights up a larger area.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_LampTop.png",
+   "id": "CeilingLamp",
+   "name": "Ceiling Lamp",
+   "power": 10.0,
+   "sort": 18,
+   "tech": {
+    "ancient": false,
+    "lv": 27,
+    "points": 1
+   },
+   "type": "Ceiling",
+   "typeName": "Ceilings",
+   "work": 7000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "Bio_Battery": 1,
+    "IronIngot": 30,
+    "MachineParts": 5,
+    "MachineParts2": 5
+   },
+   "desc": "A light source that provides illumination to a base even at night.\nIt can be placed on a ceiling.\nRequires a significant amount of electricity, but lights up an even larger area.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_LampTopLarge.png",
+   "id": "LargeCeilingLamp",
+   "name": "Large Ceiling Lamp",
+   "power": 20.0,
+   "sort": 19,
+   "tech": {
+    "ancient": false,
+    "lv": 47,
+    "points": 2
+   },
+   "type": "Ceiling",
+   "typeName": "Ceilings",
+   "work": 30000.0
+  },
+  {
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "CopperIngot": 20,
+    "ElectricOrgan": 3,
+    "MachineParts": 3
+   },
+   "desc": "Chandelier that provides illumination.\nRequires electricity to light.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_Light_CandleSticks_Top.png",
+   "id": "Light_CandleSticks_Top",
+   "name": "Chandelier",
+   "power": 10.0,
+   "sort": 20,
+   "tech": {
+    "ancient": false,
+    "lv": 26,
+    "points": 1
+   },
+   "type": "Ceiling",
+   "typeName": "Ceilings",
+   "work": 10000.0
+  },
+  {
+   "blueprint": "Blueprint_LanternTop",
+   "cat": "Light",
+   "catName": "Lighting",
+   "cost": {
+    "CopperIngot": 5,
+    "ElectricOrgan": 2
+   },
+   "desc": "Decorative paper lantern.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_LanternTop.png",
+   "id": "LanternTop",
+   "name": "Paper Lantern",
+   "power": 0,
+   "sort": 21,
+   "tech": null,
+   "type": "Ceiling",
+   "typeName": "Ceilings",
+   "work": 7000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "CopperIngot": 20,
+    "PalFluid": 8,
+    "Stone": 50
+   },
+   "desc": "Place in base to improve watering speed.\nPlacing more than one has no additional effect.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Fountain.png",
+   "id": "Fountain",
+   "name": "Water Fountain",
+   "power": 0,
+   "sort": 0,
+   "tech": {
+    "ancient": false,
+    "lv": 23,
+    "points": 2,
+    "research": "Fountain Development"
+   },
+   "type": "EfficiencEnhancement",
+   "typeName": "Efficiency Enhancement",
+   "work": 20000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "Cement": 20,
+    "Poppy": 10,
+    "Stone": 50,
+    "Wood": 30
+   },
+   "desc": "Place in base to improve gathering speed.\nPlacing more than one has no additional effect.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FlowerBed.png",
+   "id": "FlowerBed",
+   "name": "Flower Bed",
+   "power": 0,
+   "sort": 1,
+   "tech": {
+    "ancient": false,
+    "lv": 24,
+    "points": 2,
+    "research": "Flower Bed Development"
+   },
+   "type": "EfficiencEnhancement",
+   "typeName": "Efficiency Enhancement",
+   "work": 32000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "Cement": 10,
+    "Fiber": 30,
+    "Stone": 20,
+    "Wood": 30
+   },
+   "desc": "Place in base to improve planting speed.\nPlacing more than one has no additional effect.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Silo.png",
+   "id": "Silo",
+   "name": "Silo",
+   "power": 0,
+   "sort": 2,
+   "tech": {
+    "ancient": false,
+    "lv": 25,
+    "points": 2,
+    "research": "Silo Development"
+   },
+   "type": "EfficiencEnhancement",
+   "typeName": "Efficiency Enhancement",
+   "work": 40000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "CopperIngot": 10,
+    "Stone": 30,
+    "Wood": 50
+   },
+   "desc": "Place in base to improve logging speed.\nPlacing more than one has no additional effect.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Stump.png",
+   "id": "Stump",
+   "name": "Stump and Axe",
+   "power": 0,
+   "sort": 3,
+   "tech": {
+    "ancient": false,
+    "lv": 28,
+    "points": 2,
+    "research": "Stump and Axe Development"
+   },
+   "type": "EfficiencEnhancement",
+   "typeName": "Efficiency Enhancement",
+   "work": 32000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "CopperIngot": 15,
+    "Stone": 50,
+    "Wood": 20
+   },
+   "desc": "Place in base to improve mining speed.\nPlacing more than one has no additional effect.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_MiningTool.png",
+   "id": "MiningTool",
+   "name": "Mining Cart",
+   "power": 0,
+   "sort": 4,
+   "tech": {
+    "ancient": false,
+    "lv": 30,
+    "points": 2,
+    "research": "Mining Cart Development"
+   },
+   "type": "EfficiencEnhancement",
+   "typeName": "Efficiency Enhancement",
+   "work": 48000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "Bio_Coolant": 5,
+    "CopperIngot": 10,
+    "PalOil": 3,
+    "Stone": 20
+   },
+   "desc": "Place in base to improve medicine manufacturing speed.\nPlacing more than one has no additional effect.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Cauldron.png",
+   "id": "Cauldron",
+   "name": "Witch Cauldron",
+   "power": 0,
+   "sort": 5,
+   "tech": {
+    "ancient": false,
+    "lv": 32,
+    "points": 2,
+    "research": "Witch's Cauldron Development"
+   },
+   "type": "EfficiencEnhancement",
+   "typeName": "Efficiency Enhancement",
+   "work": 60000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "Cloth": 5,
+    "IceOrgan": 5,
+    "Wood": 10
+   },
+   "desc": "Place in base to improve cooling speed.\nPlacing more than one has no additional effect.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Snowman.png",
+   "id": "Snowman",
+   "name": "Snowman",
+   "power": 0,
+   "sort": 6,
+   "tech": {
+    "ancient": false,
+    "lv": 33,
+    "points": 2,
+    "research": "Snowman Development"
+   },
+   "type": "EfficiencEnhancement",
+   "typeName": "Efficiency Enhancement",
+   "work": 40000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "Bio_Battery": 2,
+    "CopperIngot": 20,
+    "MachineParts2": 5
+   },
+   "desc": "Place in base to improve electricity generating speed.\nPlacing more than one has no additional effect.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_TransmissionTower.png",
+   "id": "TransmissionTower",
+   "name": "Electric Pylon",
+   "power": 0,
+   "sort": 7,
+   "tech": {
+    "ancient": false,
+    "lv": 48,
+    "points": 2,
+    "research": "Electric Pylon Development"
+   },
+   "type": "EfficiencEnhancement",
+   "typeName": "Efficiency Enhancement",
+   "work": 60000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "CopperIngot": 10,
+    "MachineParts": 15,
+    "Wood": 50
+   },
+   "desc": "Place in base to improve handiwork speed.\nPlacing more than one has no additional effect.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_ToolBoxV1.png",
+   "id": "ToolBoxV1",
+   "name": "Large Toolbox",
+   "power": 0,
+   "sort": 8,
+   "tech": {
+    "ancient": false,
+    "lv": 20,
+    "points": 2,
+    "research": "Large Toolbox Development"
+   },
+   "type": "EfficiencEnhancement",
+   "typeName": "Efficiency Enhancement",
+   "work": 12000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "CopperIngot": 20,
+    "FireOrgan": 5,
+    "Wood": 30
+   },
+   "desc": "Place in base to improve fire-making speed.\nPlacing more than one has no additional effect.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_OlympicCauldron.png",
+   "id": "OlympicCauldron",
+   "name": "Flame Cauldron",
+   "power": 0,
+   "sort": 9,
+   "tech": {
+    "ancient": false,
+    "lv": 21,
+    "points": 2,
+    "research": "Flame Cauldron Development"
+   },
+   "type": "EfficiencEnhancement",
+   "typeName": "Efficiency Enhancement",
+   "work": 16000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "Corrosive_Solvent": 10,
+    "IronIngot": 40,
+    "MachineParts2": 20,
+    "Pal_crystal_S": 20
+   },
+   "desc": "A device that emits alpha waves to help Pals relax.\nSlows the rate at which the SAN value of Base Pals decreases.\nPlacing more than one has no additional effect.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SanityDecrease1.png",
+   "id": "SanityDecrease1",
+   "name": "Alpha Wave Generator",
+   "power": 0,
+   "sort": 10,
+   "tech": {
+    "ancient": false,
+    "lv": 41,
+    "points": 3
+   },
+   "type": "EfficiencEnhancement",
+   "typeName": "Efficiency Enhancement",
+   "work": 50000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "Bio_Battery": 5,
+    "MachineParts2": 30,
+    "StealIngot": 40
+   },
+   "desc": "A device that emits beta waves to energize Pals.\nIncreases the work speed of Base Pals.\nPlacing more than one has no additional effect.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_WorkSpeedIncrease1.png",
+   "id": "WorkSpeedIncrease1",
+   "name": "Beta Wave Generator",
+   "power": 0,
+   "sort": 11,
+   "tech": {
+    "ancient": false,
+    "lv": 46,
+    "points": 3
+   },
+   "type": "EfficiencEnhancement",
+   "typeName": "Efficiency Enhancement",
+   "work": 120000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "CopperIngot": 20,
+    "Pal_crystal_S": 5,
+    "Processed_Wood": 4
+   },
+   "desc": "A facility for selling Pals.\nBy setting Pals in the sales list, you can sell them to other players.\nAssign an Ice Pal to it and the food inside will be less likely to spoil.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_PalBooth.png",
+   "id": "PalBooth",
+   "name": "Flea Market (Pals)",
+   "palWork": [
+    "cooling"
+   ],
+   "power": 0,
+   "sort": 12,
+   "tech": {
+    "ancient": false,
+    "lv": 22,
+    "points": 2
+   },
+   "type": "Other",
+   "typeName": "Other",
+   "work": 9000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "Cloth": 3,
+    "CopperIngot": 20,
+    "Processed_Wood": 4
+   },
+   "desc": "A facility for selling items.\nBy setting products in the sales list, you can sell items to other players.\nAssign an Ice Pal to it and the food inside will be less likely to spoil.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_ItemBooth.png",
+   "id": "ItemBooth",
+   "name": "Flea Market (Items)",
+   "palWork": [
+    "cooling"
+   ],
+   "power": 0,
+   "sort": 13,
+   "tech": {
+    "ancient": false,
+    "lv": 22,
+    "points": 2
+   },
+   "type": "Other",
+   "typeName": "Other",
+   "work": 9000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "Fiber": 5,
+    "Pal_crystal_S": 5,
+    "Wood": 20
+   },
+   "desc": "Training dummy shaped like a Pengullet.\nCan only be placed in wide open areas.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_DamagedScarecrow.png",
+   "id": "DamagedScarecrow",
+   "name": "Training Dummy",
+   "power": 0,
+   "sort": 14,
+   "tech": {
+    "ancient": false,
+    "lv": 13,
+    "points": 2
+   },
+   "type": "Other",
+   "typeName": "Other",
+   "work": 2000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "Wood": 10
+   },
+   "desc": "Can be written on.\nUse for memos or to communicate with others.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Signboard.png",
+   "id": "Signboard",
+   "name": "Sign",
+   "power": 0,
+   "sort": 15,
+   "tech": {
+    "ancient": false,
+    "lv": 6,
+    "points": 1
+   },
+   "type": "Other",
+   "typeName": "Other",
+   "work": 1000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "Wood": 10
+   },
+   "desc": "A signboard to write on.\nCan be hung on walls.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_WallSignboard.png",
+   "id": "WallSignboard",
+   "name": "Wall-Mounted Sign",
+   "power": 0,
+   "sort": 16,
+   "tech": {
+    "ancient": false,
+    "lv": 6,
+    "points": 2
+   },
+   "type": "Other",
+   "typeName": "Other",
+   "work": 1000.0
+  },
+  {
+   "cat": "Other",
+   "catName": "Other",
+   "cost": {
+    "Stone": 10
+   },
+   "desc": "A gravestone that can be inscribed with text.\nUse it for recording purposes.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Headstone.png",
+   "id": "Headstone",
+   "name": "Tombstone",
+   "power": 0,
+   "sort": 17,
+   "tech": {
+    "ancient": false,
+    "lv": 17,
+    "points": 1
+   },
+   "type": "Other",
+   "typeName": "Other",
+   "work": 1000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "Pal_crystal_S": 1,
+    "Stone": 3,
+    "Wood": 8
+   },
+   "desc": "Facility for storing captured Pals.\nPals inside gradually recover Health.\nArea around this facility becomes a base.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_PalBoxV2.png",
+   "id": "PalBoxV2",
+   "maxPerBase": 1,
+   "name": "Palbox",
+   "power": 0,
+   "sort": 0,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 1
+   },
+   "type": "PalManagement",
+   "typeName": "Pal Management",
+   "work": 1000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "Pal_crystal_S": 3,
+    "Stone": 15,
+    "Wood": 5
+   },
+   "desc": "A facility that can store the genetic data of Pals\nand allows you to reconstruct them from this data.\nThe stored genetic data can also be transferred to other worlds.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_GlobalPalStorage.png",
+   "id": "GlobalPalStorage",
+   "name": "Global Palbox",
+   "power": 0,
+   "sort": 1,
+   "tech": {
+    "ancient": false,
+    "lv": 3,
+    "points": 1
+   },
+   "type": "PalManagement",
+   "typeName": "Pal Management",
+   "work": 1000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "CopperIngot": 20,
+    "PalCrystal_Ex": 5,
+    "Pal_crystal_S": 40
+   },
+   "desc": "A facility for storing a large number of captured Pals.\nAny guild member can deposit or withdraw Pals.\nIf you set it to private, it can serve as your personal Pal storage.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_DimensionPalStorage.png",
+   "id": "DimensionPalStorage",
+   "name": "Dimensional Pal Storage",
+   "power": 0,
+   "sort": 2,
+   "tech": {
+    "ancient": true,
+    "lv": 20,
+    "points": 2
+   },
+   "type": "PalManagement",
+   "typeName": "Pal Management",
+   "work": 20000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "CopperIngot": 20,
+    "Pal_crystal_S": 30
+   },
+   "desc": "A remote-access terminal for the Palbox.\nSet it up wherever you'd like and build a base of your own design.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_BaseCampWorkerExtraStation.png",
+   "id": "BaseCampWorkerExtraStation",
+   "name": "Palbox Control Device",
+   "power": 0,
+   "sort": 3,
+   "tech": {
+    "ancient": false,
+    "lv": 32,
+    "points": 3
+   },
+   "type": "PalManagement",
+   "typeName": "Pal Management",
+   "work": 10000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "Stone": 10,
+    "Wood": 30
+   },
+   "desc": "Command your Pals to work on various things inside a base.\nYou can allow or prohibit individual kinds of work.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_BaseCampWorkHard.png",
+   "id": "BaseCampWorkHard",
+   "name": "Monitoring Stand",
+   "power": 0,
+   "sort": 4,
+   "tech": {
+    "ancient": false,
+    "lv": 7,
+    "points": 2
+   },
+   "type": "PalManagement",
+   "typeName": "Pal Management",
+   "work": 2000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "Cement": 30,
+    "CopperIngot": 100
+   },
+   "desc": "A refined monitoring station with improved materials and structure.\nIn addition to being able to issue work orders, the system also lowers the SAN cost for Pals working at the base.\nWorking conditions are slightly improved, making Pals less likely to become dissatisfied.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_BaseCampWorkHard02.png",
+   "id": "BaseCampWorkHard02",
+   "name": "High Quality Monitoring Stand",
+   "power": 0,
+   "sort": 5,
+   "tech": {
+    "ancient": false,
+    "lv": 28,
+    "points": 3
+   },
+   "type": "PalManagement",
+   "typeName": "Pal Management",
+   "work": 30000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "AncientParts2": 5,
+    "SkyislandIngot": 100
+   },
+   "desc": "A monitoring station based on ancient technology, embedded with Red Paldium.\nIt issues commands across the entire base through a holographic interface, reducing SAN depletion in Pals.\nA special wavelength surrounds the base, keeping Pals calm even in harsh working environments.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_BaseCampWorkHard03.png",
+   "id": "BaseCampWorkHard03",
+   "name": "Ancient Monitoring Stand",
+   "power": 0,
+   "sort": 6,
+   "tech": {
+    "ancient": false,
+    "lv": 71,
+    "points": 5
+   },
+   "type": "PalManagement",
+   "typeName": "Pal Management",
+   "work": 1000000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "CopperIngot": 30,
+    "Pal_crystal_S": 30
+   },
+   "desc": "A facility for conducting research on the various tasks of Pals.\nBy assigning tasks to Pals in this facility, research progresses, granting various benefits.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Lab.png",
+   "id": "Lab",
+   "name": "Pal Labor Research Lab",
+   "power": 0,
+   "sort": 7,
+   "tech": {
+    "ancient": false,
+    "lv": 19,
+    "points": 2
+   },
+   "type": "PalManagement",
+   "typeName": "Pal Management",
+   "work": 5000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "Cement": 20,
+    "Pal_crystal_S": 20,
+    "Processed_Wood": 10,
+    "Stone": 100
+   },
+   "desc": "A facility that allows Pals to be sent on expeditions to places like dungeons.\nThe dispatched Pals engage in battles and gather items, bringing back resources to the base.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Expedition.png",
+   "id": "Expedition",
+   "maxPerBase": 1,
+   "name": "Pal Expedition Station",
+   "power": 0,
+   "sort": 8,
+   "tech": {
+    "ancient": false,
+    "lv": 22,
+    "points": 2
+   },
+   "type": "PalManagement",
+   "typeName": "Pal Management",
+   "work": 10000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "Pal_crystal_S": 10,
+    "Stone": 20
+   },
+   "desc": "Stone statue spoken of in legends on Palpagos Island.\nOffer up Lifmunk Effigy to receive strange powers.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_BuildableGoddessStatue.png",
+   "id": "BuildableGoddessStatue",
+   "name": "Statue of Power",
+   "power": 0,
+   "sort": 9,
+   "tech": {
+    "ancient": false,
+    "lv": 9,
+    "points": 2
+   },
+   "type": "PalTraining",
+   "typeName": "Pal Training",
+   "work": 5000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "CopperIngot": 20,
+    "PalCrystal_Ex": 5,
+    "Pal_crystal_S": 20
+   },
+   "desc": "A chamber for increasing a Pal's rank.\nPals can surpass their physical limitations if given\na concentrated extract taken from a Pal of the same type.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_CharacterRankUp.png",
+   "id": "CharacterRankUp",
+   "name": "Pal Essence Condenser",
+   "power": 0,
+   "sort": 10,
+   "tech": {
+    "ancient": true,
+    "lv": 14,
+    "points": 2
+   },
+   "type": "PalTraining",
+   "typeName": "Pal Training",
+   "work": 30000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "Cloth2": 20,
+    "Corrosive_Solvent": 10,
+    "IronIngot": 30
+   },
+   "desc": "A facility where surgery can be performed on Pals to change their gender or passive skills.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_OperatingTable.png",
+   "id": "OperatingTable",
+   "name": "Pal Surgery Table",
+   "power": 0,
+   "sort": 11,
+   "tech": {
+    "ancient": false,
+    "lv": 38,
+    "points": 3
+   },
+   "type": "PalTraining",
+   "typeName": "Pal Training",
+   "work": 1000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "Fiber": 50,
+    "Processed_Wood": 10,
+    "Stone": 20
+   },
+   "desc": "Assign one male and one female Pal to produce eggs.\nPlacing Cake in the facility is required for production.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_BreedFarm.png",
+   "id": "BreedFarm",
+   "name": "Breeding Farm",
+   "power": 0,
+   "sort": 12,
+   "tech": {
+    "ancient": true,
+    "boss": {
+     "leader": "Lily & Lyleen",
+     "tower": "Free Pal Alliance Tower"
+    },
+    "lv": 19,
+    "points": 2
+   },
+   "type": "PalTraining",
+   "typeName": "Pal Training",
+   "work": 15000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "Fiber": 30,
+    "Stone": 20,
+    "Wood": 30
+   },
+   "desc": "Farm for raising sheep and fowl-like Pals.\nAssign a Pal with the appropriate Partner Skill to a farm\nto produce items.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_MonsterFarm.png",
+   "id": "MonsterFarm",
+   "name": "Ranch",
+   "power": 0,
+   "sort": 13,
+   "tech": {
+    "ancient": false,
+    "lv": 5,
+    "points": 2
+   },
+   "type": "PalTraining",
+   "typeName": "Pal Training",
+   "work": 15000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "Cloth": 5,
+    "PalCrystal_Ex": 2,
+    "Pal_crystal_S": 10,
+    "Stone": 30
+   },
+   "desc": "Used for incubating a Pal Egg.\nIf a Pal Egg is left in it, it will automatically hatch after some time has passed.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_HatchingPalEgg.png",
+   "id": "HatchingPalEgg",
+   "name": "Egg Incubator",
+   "power": 0,
+   "sort": 14,
+   "tech": {
+    "ancient": true,
+    "boss": {
+     "leader": "Zoe & Grizzbolt",
+     "tower": "Rayne Syndicate Tower"
+    },
+    "lv": 10,
+    "points": 1
+   },
+   "type": "PalTraining",
+   "typeName": "Pal Training",
+   "work": 5000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "AncientParts2": 2,
+    "IronIngot": 50,
+    "MachineParts2": 15,
+    "PalCrystal_Ex": 5
+   },
+   "desc": "Device for incubating Pal eggs.\nRequires electricity, but automatically keeps the\ninside of the incubator at appropriate temperatures.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_ElectricHatchingPalEgg.png",
+   "id": "ElectricHatchingPalEgg",
+   "name": "Electric Egg Incubator",
+   "power": 200.0,
+   "sort": 15,
+   "tech": {
+    "after": "HatchingPalEgg",
+    "ancient": true,
+    "boss": {
+     "leader": "Marcus & Faleris",
+     "tower": "PIDF Tower"
+    },
+    "lv": 36,
+    "points": 5
+   },
+   "type": "PalTraining",
+   "typeName": "Pal Training",
+   "work": 5000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "AncientParts2": 4,
+    "Cloth2": 20,
+    "PalCrystal_Ex": 20,
+    "StealIngot": 50
+   },
+   "desc": "Device for incubating Pal eggs.\nIt automatically maintains a suitable temperature and can hatch multiple eggs at once.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_MultiHatchingPalEgg.png",
+   "id": "MultiHatchingPalEgg",
+   "name": "Large Incubator",
+   "power": 0,
+   "sort": 16,
+   "tech": {
+    "ancient": true,
+    "boss": {
+     "leader": "Victor & Shadowbeak",
+     "tower": "PAL Genetic Research Unit Tower"
+    },
+    "lv": 48,
+    "points": 5
+   },
+   "type": "PalTraining",
+   "typeName": "Pal Training",
+   "work": 5000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "AncientParts2": 20,
+    "MachineParts2": 50,
+    "PalCrystal_Ex": 30,
+    "StainlessSteel": 100
+   },
+   "desc": "Device for incubating Pal eggs.\nWhile power supply is required, it allows multiple eggs to be incubated simultaneously at the optimal temperature.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_MultiElectricHatchingPalEgg.png",
+   "id": "MultiElectricHatchingPalEgg",
+   "name": "Large-Scale Electric Egg Incubator",
+   "power": 800.0,
+   "sort": 17,
+   "tech": {
+    "ancient": true,
+    "boss": {
+     "leader": "Bjorn & Bastigor",
+     "tower": "Feybreak Tower"
+    },
+    "lv": 58,
+    "points": 5
+   },
+   "type": "PalTraining",
+   "typeName": "Pal Training",
+   "work": 5000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "AIcore": 50,
+    "AncientParts2": 20,
+    "PalCrystal_Ex": 30,
+    "WorldTreeIngot": 100
+   },
+   "desc": "An advanced breeding facility of ancient civilization technology, enclosed in electronic glass.\nIt fully automates everything from egg production to incubation at high speed, and increases the inheritance rate of rare skills.\nPals are managed through holograms, it requires minimal pasture space.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_MultiElectricHatchingPalEggWithBreed.png",
+   "id": "MultiElectricHatchingPalEggWithBreed",
+   "name": "Ancient Hatchery",
+   "power": 1200.0,
+   "sort": 18,
+   "tech": {
+    "ancient": true,
+    "lv": 76,
+    "points": 8
+   },
+   "type": "PalTraining",
+   "typeName": "Pal Training",
+   "work": 1000000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "Pal_crystal_S": 10,
+    "Stone": 10
+   },
+   "desc": "Pal Dressing Facility.\nGive your Pals a new look!\nSkins obtained inside and outside the game can be applied here!",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SkinChange.png",
+   "id": "SkinChange",
+   "name": "Pal Dressing Facility",
+   "power": 0,
+   "sort": 19,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 1
+   },
+   "type": "PalOther",
+   "typeName": "Pal (Other)",
+   "work": 3000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "Pal_crystal_S": 10,
+    "Stone": 20,
+    "Wood": 10
+   },
+   "desc": "Container for observing captured Pals.\nPals inside cannot participate in battle or production,\nbut they do not become hungry.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_DisplayCharacter.png",
+   "id": "DisplayCharacter",
+   "name": "Viewing Cage",
+   "power": 0,
+   "sort": 20,
+   "tech": {
+    "ancient": false,
+    "lv": 15,
+    "points": 2
+   },
+   "type": "PalOther",
+   "typeName": "Pal (Other)",
+   "work": 5000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "Computer": 15,
+    "MachineParts": 30,
+    "Plastic": 30,
+    "StealIngot": 100
+   },
+   "desc": "A dream-like facility that automatically butchers any Pal that is placed inside.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_DismantlingConveyor.png",
+   "id": "DismantlingConveyor",
+   "name": "Pal Disassembly Conveyor",
+   "power": 0,
+   "sort": 21,
+   "tech": {
+    "ancient": false,
+    "lv": 56,
+    "points": 5
+   },
+   "type": "PalOther",
+   "typeName": "Pal (Other)",
+   "work": 120000.0
+  },
+  {
+   "cat": "Pal",
+   "catName": "Pal",
+   "cost": {
+    "Pal_crystal_S": 20,
+    "Stone": 100
+   },
+   "desc": "Offer a Slab depicting a Pal\nto summon a powerful Pal to your base.\nAdequate caution and battle readiness is paramount.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Altar.png",
+   "id": "Altar",
+   "maxPerBase": 1,
+   "name": "Summoning Altar",
+   "power": 0,
+   "sort": 22,
+   "tech": {
+    "ancient": true,
+    "lv": 33,
+    "points": 3
+   },
+   "type": "PalOther",
+   "typeName": "Pal (Other)",
+   "work": 10000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Wood": 2
+   },
+   "desc": "A Primitive Workbench for producing simple items.\nRequires a Pal that can work with their hands.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_WorkBench.png",
+   "id": "WorkBench",
+   "name": "Primitive Workbench",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 0,
+   "sort": 0,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 1,
+    "points": 1
+   },
+   "type": "Product_Repair",
+   "typeName": "Crafting/Repair",
+   "work": 500.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Stone": 10,
+    "Wood": 10
+   },
+   "desc": "Workbench for repairing broken tools.\nMaterials are needed to make repairs.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_RepairBench.png",
+   "id": "RepairBench",
+   "name": "Repair Bench",
+   "power": 0,
+   "sort": 1,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 1
+   },
+   "type": "Product_Repair",
+   "typeName": "Crafting/Repair",
+   "work": 3000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Cloth": 2,
+    "Pal_crystal_S": 10,
+    "Wood": 30
+   },
+   "desc": "A Primitive Workbench for producing Pal tools.\nMake a saddle to ride Pals, or make a gun for Pals to use.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_WorkBench_SkillUnlock.png",
+   "id": "WorkBench_SkillUnlock",
+   "name": "Pal Gear Workbench",
+   "palWork": [
+    "handiwork"
+   ],
+   "palWorkFrom": "PalSphere",
+   "power": 0,
+   "sort": 2,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 6,
+    "points": 2
+   },
+   "type": "Product_Repair",
+   "typeName": "Crafting/Repair",
+   "work": 5000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "CopperIngot": 8,
+    "MachineParts": 10,
+    "Wood": 20
+   },
+   "desc": "An Assembly Line for producing items and gear.\nA small workspace limits production speeds.\nRequires Pals that can work with their hands.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Factory_Hard_01.png",
+   "id": "Factory_Hard_01",
+   "name": "High-Quality Workbench",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 0,
+   "sort": 3,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 11,
+    "points": 3
+   },
+   "type": "Product_Repair",
+   "typeName": "Crafting/Repair",
+   "work": 3000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Cement": 10,
+    "CopperIngot": 100,
+    "MachineParts": 20,
+    "Processed_Wood": 5
+   },
+   "desc": "An Assembly Line for producing items and gear.\nBy splitting Pals into groups, production speeds have somewhat increased.\nRequires Pals that can work with their hands.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_Factory_Hard_02.png",
+   "id": "Factory_Hard_02",
+   "name": "Production Assembly Line",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 200.0,
+   "sort": 4,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 29,
+    "points": 3
+   },
+   "type": "Product_Repair",
+   "typeName": "Crafting/Repair",
+   "work": 10000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Cement": 30,
+    "Corrosive_Solvent": 5,
+    "IronIngot": 100,
+    "MachineParts2": 10
+   },
+   "desc": "An Assembly Line for producing items and gear.\nThrough clever management, production speeds have greatly increased.\nRequires Pals that can work with their hands.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_Factory_Hard_03.png",
+   "id": "Factory_Hard_03",
+   "name": "Production Assembly Line II",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 400.0,
+   "sort": 5,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 42,
+    "points": 5
+   },
+   "type": "Product_Repair",
+   "typeName": "Crafting/Repair",
+   "work": 50000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Bio_Battery": 20,
+    "Computer": 30,
+    "ManganeseIngot": 50,
+    "StainlessSteel": 50
+   },
+   "desc": "An Assembly Line for producing items and gear.\nAdvanced machinery has been introduced, enabling high-speed production.\nRequires Pals that can work with their hands.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_Factory_Hard_04.png",
+   "id": "Factory_Hard_04",
+   "name": "Advanced Workshop",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 1000.0,
+   "sort": 6,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 62,
+    "points": 5
+   },
+   "type": "Product_Repair",
+   "typeName": "Crafting/Repair",
+   "work": 500000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "AIcore": 5,
+    "Bio_Battery": 20,
+    "SkyislandIngot": 50
+   },
+   "desc": "A Pal-exclusive workbench that is capable of crafting any item in one place.\nIt cannot be used by the player, and operates at the same speed as a regular workbench.\nDue to its advanced equipment, it requires Pals with high-level Handiwork and Medicine Production suitability.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_AncientWorkBench.png",
+   "id": "AncientWorkBench",
+   "name": "Ancient Workbench",
+   "palWork": [
+    "handiwork",
+    "medicine"
+   ],
+   "power": 2000.0,
+   "sort": 7,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 67,
+    "points": 5
+   },
+   "type": "Product_Repair",
+   "typeName": "Crafting/Repair",
+   "work": 1000000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Charcoal": 30,
+    "HighGrade_Processed_Wood": 10,
+    "IronIngot": 20
+   },
+   "desc": "A facility that lets you combine multiple schematics to create more advanced ones.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_CompositeDesk.png",
+   "id": "CompositeDesk",
+   "name": "Drafting Table",
+   "power": 0,
+   "sort": 8,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 45,
+    "points": 4
+   },
+   "type": "Product_Repair",
+   "typeName": "Crafting/Repair",
+   "work": 20000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "AIcore": 10,
+    "AncientParts2": 5,
+    "PalCrystal_Ex": 20,
+    "SkyislandIngot": 100
+   },
+   "desc": "An Assembly Line that manufactures Gold Coin.\nThe work puts a strain on the mind, causing a decrease in Pal's SAN value.\nRequires Pals that can work with their hands.\nWarning: building this facility may draw severe scrutiny from the PIDF.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_Factory_Money.png",
+   "id": "Factory_Money",
+   "name": "Gold Coin Assembly Line",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 200.0,
+   "sort": 9,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 73,
+    "points": 4
+   },
+   "type": "Product_Repair",
+   "typeName": "Crafting/Repair",
+   "work": 10000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "AncientParts2": 20,
+    "PalCrystal_Ex": 30,
+    "Wood_WorldTree": 50,
+    "WorldTreeIngot": 50
+   },
+   "desc": "An ancient civilization device that converts materials using repurposed technology from a lost civilization.\nIt deciphers the technology left within Ancient Relics and refines them into new forms.\nA highly specialized facility designed for the efficient use of relics without waste.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_AncientRelicRecycler.png",
+   "id": "AncientRelicRecycler",
+   "name": "Ancient Relic Recycler",
+   "power": 800.0,
+   "sort": 10,
+   "tech": {
+    "ancient": false,
+    "lv": 74,
+    "points": 3
+   },
+   "type": "Product_Repair",
+   "typeName": "Crafting/Repair",
+   "work": 1000000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "CopperIngot": 20,
+    "MachineParts": 10,
+    "Pal_crystal_S": 10,
+    "Wood": 30
+   },
+   "desc": "A Primitive Workbench for producing spheres used for capturing Pals.\nA small workspace keeps the production speed slow.\nRequires Pals that can work with their hands.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SphereFactory_Black_01.png",
+   "id": "SphereFactory_Black_01",
+   "name": "Sphere Workbench",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 0,
+   "sort": 11,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 14,
+    "points": 3
+   },
+   "type": "PalCaptureItem",
+   "typeName": "Spheres",
+   "work": 5000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "CopperIngot": 100,
+    "MachineParts": 20,
+    "Pal_crystal_S": 30,
+    "Processed_Wood": 5
+   },
+   "desc": "An Assembly Line for producing spheres used for capturing Pals.\nBy splitting Pals into groups, production speeds have somewhat increased.\nRequires Pals that can work with their hands.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_SphereFactory_Black_02.png",
+   "id": "SphereFactory_Black_02",
+   "name": "Sphere Assembly Line",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 200.0,
+   "sort": 12,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 27,
+    "points": 3
+   },
+   "type": "PalCaptureItem",
+   "typeName": "Spheres",
+   "work": 30000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "IronIngot": 100,
+    "MachineParts": 30,
+    "MachineParts2": 10,
+    "Pal_crystal_S": 50
+   },
+   "desc": "An Assembly Line for producing spheres used for capturing Pals.\nThrough clever management, production speeds have greatly increased.\nRequires Pals that can work with their hands.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_SphereFactory_Black_03.png",
+   "id": "SphereFactory_Black_03",
+   "name": "Sphere Assembly Line II",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 400.0,
+   "sort": 13,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 35,
+    "points": 5
+   },
+   "type": "PalCaptureItem",
+   "typeName": "Spheres",
+   "work": 120000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Bio_Battery": 10,
+    "Computer": 10,
+    "Plastic": 50,
+    "StainlessSteel": 50
+   },
+   "desc": "An Assembly Line for producing spheres used for capturing Pals.\nAdvanced machinery has been introduced, allowing for the production of spheres at high speed.\nRequires Pals that can work with their hands.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_SphereFactory_Black_04.png",
+   "id": "SphereFactory_Black_04",
+   "name": "Advanced Sphere Assembly Line",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 1000.0,
+   "sort": 14,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 58,
+    "points": 5
+   },
+   "type": "PalCaptureItem",
+   "typeName": "Spheres",
+   "work": 500000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "CopperIngot": 15,
+    "MachineParts": 10,
+    "Processed_Wood": 10
+   },
+   "desc": "A Primitive Workbench for producing weapons and ammunition.\nA small workspace prevents the production of high quality weapons.\nRequires Pals that can work with their hands.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_WeaponFactory_Dirty_01.png",
+   "id": "WeaponFactory_Dirty_01",
+   "name": "Weapon Workbench",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 0,
+   "sort": 15,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 20,
+    "points": 3
+   },
+   "type": "Weapon",
+   "typeName": "Weapons",
+   "work": 5000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "CopperIngot": 100,
+    "MachineParts": 20,
+    "PalOil": 10,
+    "Processed_Wood": 20
+   },
+   "desc": "An Assembly Line for producing weapons and ammunition.\nBy splitting Pals into groups, production speeds have somewhat increased.\nRequires Pals that can work with their hands.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_WeaponFactory_Dirty_02.png",
+   "id": "WeaponFactory_Dirty_02",
+   "name": "Weapon Assembly Line",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 200.0,
+   "sort": 16,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 32,
+    "points": 3
+   },
+   "type": "Weapon",
+   "typeName": "Weapons",
+   "work": 30000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Bio_Battery": 5,
+    "Corrosive_Solvent": 5,
+    "IronIngot": 100,
+    "MachineParts2": 10
+   },
+   "desc": "An Assembly Line for producing weapons and ammunition.\nThrough clever management, production speeds have greatly increased.\nRequires Pals that can work with their hands.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_WeaponFactory_Dirty_03.png",
+   "id": "WeaponFactory_Dirty_03",
+   "name": "Weapon Assembly Line II",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 400.0,
+   "sort": 17,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 47,
+    "points": 5
+   },
+   "type": "Weapon",
+   "typeName": "Weapons",
+   "work": 120000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Corrosive_Solvent": 30,
+    "ManganeseIngot": 50,
+    "Thermal_Core": 10
+   },
+   "desc": "An Assembly Line for producing weapons and ammunition.\nAdvanced machinery has been introduced, enabling high-speed weapon production.\nRequires Pals that can work with their hands.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_WeaponFactory_Dirty_04.png",
+   "id": "WeaponFactory_Dirty_04",
+   "name": "Advanced Weapon Assembly Line",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 1000.0,
+   "sort": 18,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 63,
+    "points": 5
+   },
+   "type": "Weapon",
+   "typeName": "Weapons",
+   "work": 600000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Pal_crystal_S": 10,
+    "Stone": 20,
+    "Wood": 50
+   },
+   "desc": "A facility for producing Wood.\nCutting wood is hard work that requires much physical endurance.\nLeave it to Pals skilled in logging.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_StationDeforest2.png",
+   "id": "StationDeforest2",
+   "name": "Logging Site",
+   "palWork": [
+    "lumbering"
+   ],
+   "power": 0,
+   "sort": 19,
+   "tech": {
+    "ancient": false,
+    "lv": 7,
+    "points": 2
+   },
+   "type": "Deforest_Mining",
+   "typeName": "Lumbering/Mining",
+   "work": 10000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "PalCrystal_Ex": 5,
+    "Pal_crystal_S": 20,
+    "Stone": 50,
+    "Wood_Fine": 100
+   },
+   "desc": "Facility for producing Hardwood.\nCutting wood is hard work that requires much physical endurance.\nLeave it to Pals skilled in logging.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_StationDeforest3.png",
+   "id": "StationDeforest3",
+   "name": "Logging Site II",
+   "palWork": [
+    "lumbering"
+   ],
+   "power": 0,
+   "sort": 20,
+   "tech": {
+    "ancient": true,
+    "lv": 43,
+    "points": 3
+   },
+   "type": "Deforest_Mining",
+   "typeName": "Lumbering/Mining",
+   "work": 30000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Pal_crystal_S": 10,
+    "Stone": 50,
+    "Wood": 20
+   },
+   "desc": "A facility for producing Stone.\nMining Stone is hard work that requires much physical endurance.\nLeave it to Pals skilled at mining.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_StonePit.png",
+   "id": "StonePit",
+   "name": "Stone Pit",
+   "palWork": [
+    "mining"
+   ],
+   "power": 0,
+   "sort": 21,
+   "tech": {
+    "ancient": false,
+    "lv": 7,
+    "points": 2
+   },
+   "type": "Deforest_Mining",
+   "typeName": "Lumbering/Mining",
+   "work": 10000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "CopperIngot": 25,
+    "PalCrystal_Ex": 5,
+    "Pal_crystal_S": 20,
+    "Stone": 50
+   },
+   "desc": "Facility for producing Ore.\nMining Ore is hard work that requires physical endurance.\nLeave it to Pals skilled at mining.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_CopperPit.png",
+   "id": "CopperPit",
+   "name": "Ore Mining Site",
+   "palWork": [
+    "mining"
+   ],
+   "power": 0,
+   "sort": 22,
+   "tech": {
+    "ancient": true,
+    "lv": 24,
+    "points": 2
+   },
+   "type": "Deforest_Mining",
+   "typeName": "Lumbering/Mining",
+   "work": 10000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "CopperIngot": 50,
+    "PalCrystal_Ex": 10,
+    "Pal_crystal_S": 40,
+    "Stone": 100
+   },
+   "desc": "Facility for producing large quantities of Ore.\nMining Ore is hard work that requires physical endurance.\nLeave it to Pals skilled at mining.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_CopperPit_2.png",
+   "id": "CopperPit_2",
+   "name": "Ore Mining Site II",
+   "palWork": [
+    "mining"
+   ],
+   "power": 0,
+   "sort": 23,
+   "tech": {
+    "after": "CopperPit",
+    "ancient": true,
+    "lv": 39,
+    "points": 3
+   },
+   "type": "Deforest_Mining",
+   "typeName": "Lumbering/Mining",
+   "work": 10000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Coal": 100,
+    "PalCrystal_Ex": 10,
+    "Pal_crystal_S": 30,
+    "Stone": 70
+   },
+   "desc": "Facility for producing Coal.\nDigging Coal is grueling physical work.\nLeave it to a Pal that is good at mining.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_CoalPit.png",
+   "id": "CoalPit",
+   "name": "Coal Quarry",
+   "palWork": [
+    "mining"
+   ],
+   "power": 0,
+   "sort": 24,
+   "tech": {
+    "ancient": true,
+    "lv": 37,
+    "points": 5
+   },
+   "type": "Deforest_Mining",
+   "typeName": "Lumbering/Mining",
+   "work": 30000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "PalCrystal_Ex": 10,
+    "Pal_crystal_S": 30,
+    "Stone": 70,
+    "Sulfur": 100
+   },
+   "desc": "Facility for producing Sulfur.\nDigging Sulfur is grueling physical work.\nLeave it to a Pal that is good at mining.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SulfurPit.png",
+   "id": "SulfurPit",
+   "name": "Sulfur Quarry",
+   "palWork": [
+    "mining"
+   ],
+   "power": 0,
+   "sort": 25,
+   "tech": {
+    "ancient": true,
+    "lv": 46,
+    "points": 5
+   },
+   "type": "Deforest_Mining",
+   "typeName": "Lumbering/Mining",
+   "work": 30000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "PalCrystal_Ex": 10,
+    "Pal_crystal_S": 30,
+    "Quartz": 100,
+    "Stone": 70
+   },
+   "desc": "A facility for producing Pure Quartz.\nMining Pure Quartz is grueling physical work.\nLeave it to Pals skilled at mining.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_QuartzPit.png",
+   "id": "QuartzPit",
+   "name": "Pure Quartz Quarry",
+   "palWork": [
+    "mining"
+   ],
+   "power": 0,
+   "sort": 26,
+   "tech": {
+    "ancient": true,
+    "lv": 52,
+    "points": 5
+   },
+   "type": "Deforest_Mining",
+   "typeName": "Lumbering/Mining",
+   "work": 50000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "MachineParts2": 25,
+    "StealIngot": 125
+   },
+   "desc": "Equipment required to extract Crude Oil from oil fields.\nRequires a power supply to operate.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_OilPump.png",
+   "id": "OilPump",
+   "name": "Crude Oil Extractor",
+   "power": 2000.0,
+   "sort": 27,
+   "tech": {
+    "ancient": false,
+    "lv": 50,
+    "points": 2
+   },
+   "type": "Deforest_Mining",
+   "typeName": "Lumbering/Mining",
+   "work": 500000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Bio_Battery": 25,
+    "MachineParts2": 25,
+    "PalCrystal_Ex": 10,
+    "StealIngot": 150
+   },
+   "desc": "A device that pumps and extracts Crude Oil from deep underground.\nIt can produce Crude Oil even in areas without oil fields, but it can only be placed on open ground with no structures beneath it.\nIt requires a far greater supply of electricity than the Crude Oil Extractor.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_OilPump02.png",
+   "id": "OilPump02",
+   "name": "High-Pressure Crude Oil Extractor",
+   "power": 3000.0,
+   "sort": 28,
+   "tech": {
+    "ancient": true,
+    "lv": 51,
+    "points": 4
+   },
+   "type": "Deforest_Mining",
+   "typeName": "Lumbering/Mining",
+   "work": 500000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "PalCrystal_Ex": 10,
+    "RainbowCrystal": 100,
+    "Stone": 70
+   },
+   "desc": "Facility for producing Hexolite Quartzs.\nDigging Hexolite Quartzs is grueling physical work.\nLeave it to a Pal that is good at mining.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_CrystalPit.png",
+   "id": "CrystalPit",
+   "name": "Hexolite Quartz Mine",
+   "palWork": [
+    "mining"
+   ],
+   "power": 0,
+   "sort": 29,
+   "tech": {
+    "ancient": true,
+    "lv": 62,
+    "points": 5
+   },
+   "type": "Deforest_Mining",
+   "typeName": "Lumbering/Mining",
+   "work": 50000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "PalCrystal_Ex": 10,
+    "SkyIslandOre": 100,
+    "Stone": 70
+   },
+   "desc": "Facility for producing Soralite.\nDigging Soralite is grueling physical work.\nLeave it to a Pal that is good at mining.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_SkyIslandOrePit.png",
+   "id": "SkyIslandOrePit",
+   "name": "Soralite Quarry",
+   "palWork": [
+    "mining"
+   ],
+   "power": 0,
+   "sort": 30,
+   "tech": {
+    "ancient": true,
+    "lv": 72,
+    "points": 7
+   },
+   "type": "Deforest_Mining",
+   "typeName": "Lumbering/Mining",
+   "work": 100000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "AncientParts2": 10,
+    "WorldTreeIngot": 50
+   },
+   "desc": "A special generator based on ancient technology that uses the power of the World Tree to produce all kinds of wood and ore.\nDue to its complex structure, only one Pal can be assigned to it.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_AncientMultiProduct.png",
+   "id": "AncientMultiProduct",
+   "name": "Ancient Material Synthesizer",
+   "power": 800.0,
+   "sort": 31,
+   "tech": {
+    "ancient": false,
+    "lv": 78,
+    "points": 5
+   },
+   "type": "Deforest_Mining",
+   "typeName": "Lumbering/Mining",
+   "work": 1000000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "FireOrgan": 3,
+    "Stone": 40,
+    "Wood": 20
+   },
+   "desc": "Allows refinement of Ingot.\nThe quality leaves much to desire, and processing is slow.\nRequires a Fire Pal to light a flame.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_BlastFurnace.png",
+   "id": "BlastFurnace",
+   "name": "Primitive Furnace",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 0,
+   "sort": 32,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 10,
+    "points": 3
+   },
+   "type": "Refine",
+   "typeName": "Refinement",
+   "work": 5000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Bio_Coolant": 5,
+    "Cement": 30,
+    "FireOrgan": 15,
+    "Stone": 100
+   },
+   "desc": "Allows refinement of Refined Ingot.\nThe quality has improved, but the processing speed is still unsatisfactory.\nRequires a Fire Pal to light a flame.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_BlastFurnace_2.png",
+   "id": "BlastFurnace2",
+   "name": "Improved Furnace",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 0,
+   "sort": 33,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 34,
+    "points": 4
+   },
+   "type": "Refine",
+   "typeName": "Refinement",
+   "work": 30000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Bio_Battery": 4,
+    "Bio_Coolant": 10,
+    "IronIngot": 50,
+    "Polymer": 20
+   },
+   "desc": "Allows refinement of Pal Metal Ingot.\nIt requires electricity to use, but is quicker to process.\nRequires a Fire Pal to light a flame.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_BlastFurnace3.png",
+   "id": "BlastFurnace3",
+   "name": "Electric Furnace",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 500.0,
+   "sort": 34,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 44,
+    "points": 5
+   },
+   "type": "Refine",
+   "typeName": "Refinement",
+   "work": 100000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Computer": 12,
+    "FireOrgan": 200,
+    "Plastic": 150,
+    "Polymer": 100
+   },
+   "desc": "Allows refinement of Hexolite.\nBy growing in size, multiple Pals can collaborate to perform smelting.\nRequires a Fire Pal to light a flame.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_BlastFurnace4.png",
+   "id": "BlastFurnace4",
+   "name": "Gigantic Furnace",
+   "palWork": [
+    "kindling"
+   ],
+   "power": 1500.0,
+   "sort": 35,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 58,
+    "points": 5
+   },
+   "type": "Refine",
+   "typeName": "Refinement",
+   "work": 600000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "AncientParts2": 10,
+    "Computer": 30,
+    "ManganeseIngot": 100,
+    "Thermal_Core": 20
+   },
+   "desc": "A special furnace based on ancient technology that can smelt all types of ingots.\nMaterials are melted with fire, then quickly cooled and solidified using ice.\nIt requires Pals with high-level Kindling and Cooling suitability.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_AncientBlastFurnace.png",
+   "id": "AncientBlastFurnace",
+   "name": "Ancient Furnace",
+   "palWork": [
+    "kindling",
+    "cooling"
+   ],
+   "power": 3000.0,
+   "sort": 36,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 66,
+    "points": 5
+   },
+   "type": "Refine",
+   "typeName": "Refinement",
+   "work": 1000000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "CopperIngot": 10,
+    "Processed_Wood": 10,
+    "Stone": 40
+   },
+   "desc": "Facility for milling Wheat to produce Flour.\nRequires Pal with the Watering trait to spin the water turbine.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FlourMill.png",
+   "id": "FlourMill",
+   "name": "Mill",
+   "palWork": [
+    "watering"
+   ],
+   "power": 0,
+   "sort": 37,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 15,
+    "points": 2
+   },
+   "type": "Milling_Crusher",
+   "typeName": "Milling/Crushing",
+   "work": 8000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Pal_crystal_S": 10,
+    "Stone": 20,
+    "Wood": 50
+   },
+   "desc": "Facility for breaking down Stone and Wood to exchange them for other materials.\nRequires Pal with the Watering trait to spin the water turbine.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Crusher.png",
+   "id": "Crusher",
+   "name": "Crusher",
+   "palWork": [
+    "watering"
+   ],
+   "power": 0,
+   "sort": 38,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 8,
+    "points": 2
+   },
+   "type": "Milling_Crusher",
+   "typeName": "Milling/Crushing",
+   "work": 8000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Bio_Coolant": 25,
+    "Corrosive_Solvent": 20,
+    "Plastic": 30,
+    "StealIngot": 50
+   },
+   "desc": "Facility that crushes Ore and\nconverts it into other materials.\nRequires a power supply and a Pal with Cooling suitability, but it's very efficient.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_IceCrusher.png",
+   "id": "IceCrusher",
+   "name": "Cryogenic Crusher",
+   "palWork": [
+    "cooling"
+   ],
+   "power": 300.0,
+   "sort": 39,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 54,
+    "points": 2
+   },
+   "type": "Milling_Crusher",
+   "typeName": "Milling/Crushing",
+   "work": 100000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "MachineParts": 5,
+    "Pal_crystal_S": 10,
+    "Wood": 30
+   },
+   "desc": "A facility for making Pal medicine.\nIt can only produce simple medicines.\nLeave its operation to a Pal that can make medicine.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_MedicineFacility_01.png",
+   "id": "MedicineFacility_01",
+   "name": "Medieval Medicine Workbench",
+   "palWork": [
+    "medicine"
+   ],
+   "power": 0,
+   "sort": 40,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 12,
+    "points": 2
+   },
+   "type": "Medicine",
+   "typeName": "Medicine Production",
+   "work": 3000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "CarbonFiber": 10,
+    "IronIngot": 40,
+    "MachineParts2": 10
+   },
+   "desc": "A facility for making Pal medicine.\nIt requires electricity, but can produce high quality medicine.\nLeave its operation to a Pal that can make medicine.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_MedicineFacility_02.png",
+   "id": "MedicineFacility_02",
+   "name": "Electric Medicine Workbench",
+   "palWork": [
+    "medicine"
+   ],
+   "power": 50.0,
+   "sort": 41,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 43,
+    "points": 3
+   },
+   "type": "Medicine",
+   "typeName": "Medicine Production",
+   "work": 50000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "MachineParts2": 30,
+    "Plastic": 50,
+    "StainlessSteel": 50
+   },
+   "desc": "A facility for making medicine to cure Pals' illnesses.\nWith advanced technology, it can also create unknown medicines.\nAssign the task to a Pal capable of pharmacy work.",
+   "electric": true,
+   "icon": "icons/buildings/T_icon_buildObject_MedicineFacility_03.png",
+   "id": "MedicineFacility_03",
+   "name": "Advanced Medicine Workbench",
+   "palWork": [
+    "medicine"
+   ],
+   "power": 1000.0,
+   "sort": 42,
+   "station": true,
+   "tech": {
+    "ancient": false,
+    "lv": 61,
+    "points": 4
+   },
+   "type": "Medicine",
+   "typeName": "Medicine Production",
+   "work": 500000.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "Bio_Coolant": 3,
+    "Cement": 30,
+    "Processed_Wood": 15
+   },
+   "desc": "A ready-to-use fishing pond.\nAssign a Pal to fish here at their own leisure.\nRequires Pals that can work with their hands.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FishingPond1.png",
+   "id": "FishingPond1",
+   "name": "Fishing Pond",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 0,
+   "sort": 43,
+   "tech": {
+    "ancient": false,
+    "lv": 31,
+    "points": 3
+   },
+   "type": "FishingPond",
+   "typeName": "Fishing Holes",
+   "work": 23500.0
+  },
+  {
+   "cat": "Product",
+   "catName": "Production",
+   "cost": {
+    "HighGrade_Processed_Wood": 20,
+    "ManganeseIngot": 10,
+    "PalOil": 20,
+    "Stone": 30
+   },
+   "desc": "A ready-to-use large fishing pond.\nThe expanded body of water makes it possible to catch even larger Pals.\nRequires Pals that can work with their hands.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_FishingPond2.png",
+   "id": "FishingPond2",
+   "name": "Large Fishing Pond",
+   "palWork": [
+    "handiwork"
+   ],
+   "power": 0,
+   "sort": 44,
+   "tech": {
+    "ancient": false,
+    "lv": 69,
+    "points": 4
+   },
+   "type": "FishingPond",
+   "typeName": "Fishing Holes",
+   "work": 85000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "Stone": 5,
+    "Wood": 15
+   },
+   "desc": "Stores items.\nMade from wood, it breaks easily.\nIt's probably not the best thing to store valuables in.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_ItemChest.png",
+   "id": "ItemChest",
+   "name": "Wooden Chest",
+   "power": 0,
+   "sort": 0,
+   "tech": {
+    "ancient": false,
+    "lv": 2,
+    "points": 1
+   },
+   "type": "Chest",
+   "typeName": "Chests",
+   "work": 1000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "CopperIngot": 5,
+    "Wood": 10
+   },
+   "desc": "Stores items.\nReinforced with metal, it is somewhat durable.\nThe increased size allows for the storage of more things.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_ItemChest_02.png",
+   "id": "ItemChest_02",
+   "name": "Metal Chest",
+   "power": 0,
+   "sort": 1,
+   "tech": {
+    "ancient": false,
+    "lv": 13,
+    "points": 2
+   },
+   "type": "Chest",
+   "typeName": "Chests",
+   "work": 8000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "IronIngot": 5,
+    "MachineParts": 10,
+    "Wood_Fine": 10
+   },
+   "desc": "Stores items.\nMade of iron, it is extremely durable.\nIt is useful as a large, secure storage box.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_ItemChest_03.png",
+   "id": "ItemChest_03",
+   "name": "Refined Metal Chest",
+   "power": 0,
+   "sort": 2,
+   "tech": {
+    "ancient": false,
+    "lv": 39,
+    "points": 3
+   },
+   "type": "Chest",
+   "typeName": "Chests",
+   "work": 50000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "CopperIngot": 10,
+    "IceOrgan": 2,
+    "Stone": 10
+   },
+   "desc": "Small food vault.\nAssign an Ice Pal to help prevent\nfood stored inside from spoiling.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_CoolerBox.png",
+   "id": "CoolerBox",
+   "name": "Cooler Box",
+   "palWork": [
+    "cooling"
+   ],
+   "power": 0,
+   "sort": 3,
+   "tech": {
+    "ancient": false,
+    "lv": 13,
+    "points": 2
+   },
+   "type": "Chest",
+   "typeName": "Chests",
+   "work": 5000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "Bio_Coolant": 10,
+    "IronIngot": 50,
+    "MachineParts2": 5,
+    "Polymer": 20
+   },
+   "desc": "Large food vault.\nAssign an Ice Pal to help prevent\nfood stored inside from spoiling.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Refrigerator.png",
+   "id": "Refrigerator",
+   "name": "Refrigerator",
+   "palWork": [
+    "cooling"
+   ],
+   "power": 0,
+   "sort": 4,
+   "tech": {
+    "ancient": false,
+    "lv": 38,
+    "points": 2
+   },
+   "type": "Chest",
+   "typeName": "Chests",
+   "work": 50000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "IronIngot": 50,
+    "PalCrystal_Ex": 10,
+    "Pal_crystal_S": 100
+   },
+   "desc": "A chest that can instantly send and receive items through subspace.\nThe items inside are shared across all bases where it is placed.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_GuildChest.png",
+   "id": "GuildChest",
+   "maxPerBase": 1,
+   "name": "Guild Chest",
+   "power": 0,
+   "sort": 5,
+   "tech": {
+    "ancient": true,
+    "lv": 41,
+    "points": 4
+   },
+   "type": "Chest",
+   "typeName": "Chests",
+   "work": 120000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "Bio_Battery": 4,
+    "Pal_crystal_S": 30,
+    "StealIngot": 100
+   },
+   "desc": "A device that lets you freely access items from all chests in the base.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_BaseCampItemDispenser.png",
+   "id": "BaseCampItemDispenser",
+   "name": "Item Retrieval Machine",
+   "power": 0,
+   "sort": 6,
+   "tech": {
+    "ancient": false,
+    "lv": 49,
+    "points": 5
+   },
+   "type": "Chest",
+   "typeName": "Chests",
+   "work": 30000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "CarbonFiber": 20,
+    "Computer": 2,
+    "StainlessSteel": 20
+   },
+   "desc": "Stores items.\nQuite sturdy, with plenty of storage space.\nIt is useful as a large, secure storage box.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_ItemChest_04.png",
+   "id": "ItemChest_04",
+   "name": "Advanced Chest",
+   "power": 0,
+   "sort": 7,
+   "tech": {
+    "ancient": false,
+    "lv": 59,
+    "points": 4
+   },
+   "type": "Chest",
+   "typeName": "Chests",
+   "work": 50000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "Stone": 5,
+    "Wood": 30
+   },
+   "desc": "Wooden box for storing items.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Box_Wood.png",
+   "id": "Box_Wood",
+   "name": "Wooden Box",
+   "power": 0,
+   "sort": 8,
+   "tech": {
+    "ancient": false,
+    "lv": 5,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 2000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "Stone": 5,
+    "Wood": 30
+   },
+   "desc": "Wooden barrel for storing items.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Barrel_Wood.png",
+   "id": "Barrel_Wood",
+   "name": "Wooden Barrel",
+   "power": 0,
+   "sort": 9,
+   "tech": {
+    "ancient": false,
+    "lv": 5,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 2000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "Stone": 2,
+    "Wood": 40
+   },
+   "desc": "Wooden shelf for storing items.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf_Wood.png",
+   "id": "Shelf_Wood",
+   "name": "Wooden Shelf",
+   "power": 0,
+   "sort": 10,
+   "tech": {
+    "ancient": false,
+    "lv": 5,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 5000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "Stone": 10,
+    "Wood": 70
+   },
+   "desc": "Wooden barrel shelf for storing items.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf_Cask_Wood.png",
+   "id": "Shelf_Cask_Wood",
+   "name": "Wooden Barrel Shelf",
+   "power": 0,
+   "sort": 11,
+   "tech": {
+    "ancient": false,
+    "lv": 5,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 5000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "Stone": 5,
+    "Wood": 20
+   },
+   "desc": "Wooden shelf for storing items.\nCan be placed on a wall.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf_Hang01_Wood.png",
+   "id": "Shelf_Hang01_Wood",
+   "name": "Wooden Wall Shelf",
+   "power": 0,
+   "sort": 12,
+   "tech": {
+    "ancient": false,
+    "lv": 5,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 2000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "MachineParts": 2,
+    "Wood": 40
+   },
+   "desc": "Antique bookshelf for storing items.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf01_Stone.png",
+   "id": "Shelf01_Stone",
+   "name": "Antique Bookshelf",
+   "power": 0,
+   "sort": 13,
+   "tech": {
+    "ancient": false,
+    "lv": 10,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 5000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "MachineParts": 5,
+    "Wood": 70
+   },
+   "desc": "Antique wardrobe for storing items.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf02_Stone.png",
+   "id": "Shelf02_Stone",
+   "name": "Antique Wardrobe",
+   "power": 0,
+   "sort": 14,
+   "tech": {
+    "ancient": false,
+    "lv": 10,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 10000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "CopperIngot": 10,
+    "Wood": 30
+   },
+   "desc": "Antique chest for storing items.\nAdorned with a photo of a Pal.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf03_Stone.png",
+   "id": "Shelf03_Stone",
+   "name": "Antique Chest",
+   "power": 0,
+   "sort": 15,
+   "tech": {
+    "ancient": false,
+    "lv": 10,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 5000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "CopperIngot": 3,
+    "Wood": 10
+   },
+   "desc": "Antique side chest for storing items.\nAdorned with a photo of a Pal.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf04_Stone.png",
+   "id": "Shelf04_Stone",
+   "name": "Antique Side Chest",
+   "power": 0,
+   "sort": 16,
+   "tech": {
+    "ancient": false,
+    "lv": 10,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 2500.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "Fiber": 10,
+    "Wood": 30
+   },
+   "desc": "Antique cabinet for storing items.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf05_Stone.png",
+   "id": "Shelf05_Stone",
+   "name": "Antique Cabinet",
+   "power": 0,
+   "sort": 17,
+   "tech": {
+    "ancient": false,
+    "lv": 13,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 5000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "Fiber": 10,
+    "Wood": 40
+   },
+   "desc": "Antique long cabinet for storing items.\nAdorned with a photo of a Pal.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf06_Stone.png",
+   "id": "Shelf06_Stone",
+   "name": "Antique Long Cabinet",
+   "power": 0,
+   "sort": 18,
+   "tech": {
+    "ancient": false,
+    "lv": 13,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 7000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "CopperIngot": 3,
+    "Fiber": 10,
+    "Wood": 40
+   },
+   "desc": "Large antique cabinet for storing items.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf07_Stone.png",
+   "id": "Shelf07_Stone",
+   "name": "Large Antique Cabinet",
+   "power": 0,
+   "sort": 19,
+   "tech": {
+    "ancient": false,
+    "lv": 13,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 8000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "Berries": 3,
+    "Stone": 5,
+    "Wood": 20
+   },
+   "desc": "Antique cabinet for storing items.\nCan be placed on walls.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf01_Wall_Stone.png",
+   "id": "Shelf01_Wall_Stone",
+   "name": "Antique Wall Cabinet",
+   "power": 0,
+   "sort": 20,
+   "tech": {
+    "ancient": false,
+    "lv": 13,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 2000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "CopperIngot": 20,
+    "MachineParts": 1
+   },
+   "desc": "Iron shelf for storing items.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf01_Iron.png",
+   "id": "Shelf01_Iron",
+   "name": "Iron Shelf",
+   "power": 0,
+   "sort": 21,
+   "tech": {
+    "ancient": false,
+    "lv": 17,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 8000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "CopperIngot": 20,
+    "MachineParts": 2
+   },
+   "desc": "Long iron shelf for storing items.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf02_Iron.png",
+   "id": "Shelf02_Iron",
+   "name": "Long Iron Shelf",
+   "power": 0,
+   "sort": 22,
+   "tech": {
+    "ancient": false,
+    "lv": 17,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 8000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "CopperIngot": 10,
+    "Wood": 5
+   },
+   "desc": "Iron wall shelf for storing items.\nCan be placed on a wall.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf01_Wall_Iron.png",
+   "id": "Shelf01_Wall_Iron",
+   "name": "Iron Wall Shelf",
+   "power": 0,
+   "sort": 23,
+   "tech": {
+    "ancient": false,
+    "lv": 10,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 4000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "CopperIngot": 30,
+    "MachineParts": 3
+   },
+   "desc": "Orange locker for storing items.\nDecorated with Pal stickers.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf03_Iron.png",
+   "id": "Shelf03_Iron",
+   "name": "Orange Locker",
+   "power": 0,
+   "sort": 24,
+   "tech": {
+    "ancient": false,
+    "lv": 17,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 12000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "CopperIngot": 30,
+    "MachineParts": 3
+   },
+   "desc": "Locker for storing items.\nDecorated with Pal stickers.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Shelf04_Iron.png",
+   "id": "Shelf04_Iron",
+   "name": "Locker",
+   "power": 0,
+   "sort": 25,
+   "tech": {
+    "ancient": false,
+    "lv": 17,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 12000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "CopperIngot": 100
+   },
+   "desc": "Large container for storing items.\nImitates the designs left behind by an ancient and prosperous civilization.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Container01_Iron.png",
+   "id": "Container01_Iron",
+   "name": "Large Container",
+   "power": 0,
+   "sort": 26,
+   "tech": {
+    "ancient": false,
+    "lv": 23,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 50000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "CopperIngot": 10,
+    "Wood": 20
+   },
+   "desc": "Small container for storing items.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Box01_Iron.png",
+   "id": "Box01_Iron",
+   "name": "Small Container",
+   "power": 0,
+   "sort": 27,
+   "tech": {
+    "ancient": false,
+    "lv": 23,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 2000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "Cloth": 2,
+    "CopperIngot": 10,
+    "Wood": 15
+   },
+   "desc": "Cloth covered container for storing items.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Box02_Iron.png",
+   "id": "Box02_Iron",
+   "name": "Cloth Covered Container",
+   "power": 0,
+   "sort": 28,
+   "tech": {
+    "ancient": false,
+    "lv": 23,
+    "points": 1
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 2000.0
+  },
+  {
+   "cat": "Storage",
+   "catName": "Storage",
+   "cost": {
+    "Stone": 5,
+    "Wood_Fine": 15
+   },
+   "desc": "Stores items.\nPerfect for Japanese-style buildings.",
+   "electric": false,
+   "icon": "icons/buildings/T_icon_buildObject_Tansu.png",
+   "id": "Tansu",
+   "name": "Japanese-Style Chest",
+   "power": 0,
+   "sort": 29,
+   "tech": {
+    "ancient": false,
+    "lv": 55,
+    "points": 2
+   },
+   "type": "StorageFurniture",
+   "typeName": "Storage",
+   "work": 2000.0
+  }
+ ],
  "items": [
   {
    "desc": "An accessory that slightly raises Health.",
