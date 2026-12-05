@@ -155,7 +155,8 @@
   .sth { margin: 18px 0 2px; } .sth span { color: var(--muted); font-weight: normal; letter-spacing: 0; text-transform: none; margin-left: 6px; }
   .stsub { margin: 0 0 8px; font-size: 12px; color: var(--muted); }
   table.stor { border-collapse: collapse; width: 100%; max-width: 760px; font-size: 14px; table-layout: fixed; }
-  table.stor th:first-child { width: 52px; } table.stor th:nth-child(2) { width: 36%; }
+  table.stor th:first-child { width: 52px; } table.stor th:nth-child(2) { width: 32%; }
+  table.stor td.lv { color: var(--muted); } .srow.anc td.lv { color: #d2b8ff; }
   table.stor th { text-align: left; font-size: 11px; color: var(--muted); font-weight: normal; padding: 4px 10px; border-bottom: 1px solid var(--line); }
   table.stor td { padding: 4px 10px; border-bottom: 1px solid var(--line); }
   table.stor td.n { text-align: right; } table.stor th:nth-child(n+3) { text-align: right; }
@@ -535,7 +536,8 @@ const STORAGE_INFO = "Storage Info";    // special page after Storage: how many 
 const STORAGE_CAT = bById.ItemChest?.catName || "Storage";
 const BUILD_GROUPS = () => ["All", ...BUILD_CATS.flatMap(c => c === STORAGE_CAT ? [c, STORAGE_INFO] : [c]), ANCIENT];
 // the containers in the Storage Info tables (your picks), and the special ones
-const STORE_NONFOOD = ["ItemChest", "Box_Wood", "Shelf02_Stone", "Shelf04_Iron", "Shelf03_Iron", "ItemChest_02", "Container01_Iron", "ItemChest_03", "ItemChest_04"];
+// shown in this order (roughly by unlock level)
+const STORE_NONFOOD = ["ItemChest", "Box_Wood", "Shelf02_Stone", "ItemChest_02", "Shelf04_Iron", "Shelf03_Iron", "Container01_Iron", "ItemChest_03", "ItemChest_04"];
 const STORE_FOOD = ["CoolerBox", "Refrigerator"];           // keep food fresh
 const FEED_BOXES = ["PalFoodBox", "CoolerPalFoodBox"];         // Pals eat from these; food and ingredients only
 const FOOD_ONLY = new Set([...STORE_FOOD, ...FEED_BOXES]);
@@ -554,12 +556,12 @@ const STORE = {
 const groupBreakdown = list => Object.entries(list.reduce((a, i) => (a[catOf(i)] = (a[catOf(i)] || 0) + 1, a), {}))
   .sort((a, b) => b[1] - a[1]).map(([c, n]) => `${n} ${c.toLowerCase()}`).join(" · ");
 function storageTable(title, sub, items, ids) {
-  const rows = ids.map(id => bById[id]).filter(b => b?.slots).sort((a, b) => a.slots - b.slots || a.name.localeCompare(b.name));
+  const rows = ids.map(id => bById[id]).filter(b => b?.slots);   // in the order of the list
   const need = b => Math.ceil(items / b.slots), best = Math.min(...rows.map(need));
   return `<h3 class="sth">${title} <span>${items} items</span></h3><p class="stsub">${sub}</p>
-    <table class="stor"><tr><th></th><th>Container</th><th>Slots</th><th>Needed</th><th>Total slots</th><th>Spare</th></tr>
-    ${rows.map(b => `<tr class="srow${b.id === state.sel.buildings ? " on" : ""}${need(b) === best ? " best" : ""}" data-sel="${esc(b.id)}">
-      <td><img class="ico" src="${src(b.icon)}" alt=""></td><td>${esc(b.name)}</td><td class="n">${b.slots}</td><td class="n big">${need(b)}</td>
+    <table class="stor"><tr><th></th><th>Container</th><th title="Technology level it unlocks at">Lv</th><th>Slots</th><th>Needed</th><th>Total slots</th><th>Spare</th></tr>
+    ${rows.map(b => `<tr class="srow${b.id === state.sel.buildings ? " on" : ""}${need(b) === best ? " best" : ""}${b.tech?.ancient ? " anc" : ""}" data-sel="${esc(b.id)}">
+      <td><img class="ico" src="${src(b.icon)}" alt=""></td><td>${esc(b.name)}</td><td class="n lv">${b.tech ? b.tech.lv : "–"}</td><td class="n">${b.slots}</td><td class="n big">${need(b)}</td>
       <td class="n">${need(b) * b.slots}</td><td class="n">${need(b) * b.slots - items}</td></tr>`).join("")}</table>`;
 }
 function renderStorageInfo() {
