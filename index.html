@@ -149,6 +149,22 @@
   .sortby button.on { color: var(--text); border-color: var(--glow); }
   .pill.anc { color: #d2b8ff; background: #4f3f78; }
   .nm .slots { color: var(--glow); font-weight: 600; }
+  /* Storage Info page */
+  .sub.infosub { border-style: dashed; }
+  .stintro { color: var(--muted); font-size: 13px; line-height: 1.5; max-width: 90ch; }
+  .sth { margin: 18px 0 2px; } .sth span { color: var(--muted); font-weight: normal; letter-spacing: 0; text-transform: none; margin-left: 6px; }
+  .stsub { margin: 0 0 8px; font-size: 12px; color: var(--muted); }
+  table.stor { border-collapse: collapse; width: 100%; max-width: 760px; font-size: 14px; table-layout: fixed; }
+  table.stor th:first-child { width: 52px; } table.stor th:nth-child(2) { width: 36%; }
+  table.stor th { text-align: left; font-size: 11px; color: var(--muted); font-weight: normal; padding: 4px 10px; border-bottom: 1px solid var(--line); }
+  table.stor td { padding: 4px 10px; border-bottom: 1px solid var(--line); }
+  table.stor td.n { text-align: right; } table.stor th:nth-child(n+3) { text-align: right; }
+  table.stor td.big { font-weight: 700; color: var(--glow); font-size: 16px; }
+  table.stor img { width: 36px; height: 36px; display: block; }
+  .srow { cursor: pointer; } .srow:hover td { background: var(--box); }
+  .srow.best td { background: #2a4a3f; } .srow.on td { background: #2f5560; box-shadow: inset 0 1px 0 var(--glow), inset 0 -1px 0 var(--glow); }
+  .stnote { display: flex; align-items: center; gap: 10px; max-width: 760px; margin: 8px 0 0; padding: 6px 10px; border: 1px dashed var(--line); font-size: 13px; cursor: pointer; }
+  .stnote img { width: 32px; height: 32px; } .stnote:hover, .stnote.on { border-color: var(--glow); }
   .sub.ancsub { background: #382e52; border-color: #7a62a8; color: #e6dbff; } .sub.ancsub.on { border-color: var(--glow); }
   .chip.lock { background: #382e52; border-color: #7a62a8; } .chip.lock .sk { color: #c3aef0; } .chip.lock b { color: #e6dbff; }
   .chip.lock small { color: #b5a3dc; margin-left: 6px; } .chip.lock[data-go] { cursor: pointer; } .chip.lock[data-go]:hover { border-color: var(--glow); }
@@ -278,7 +294,7 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "
 const PH = "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#22313c"/><text x="32" y="43" font-size="32" text-anchor="middle" fill="#91a6b5" font-family="Segoe UI,sans-serif">?</text></svg>`);
 for (const p of D.pals) if (!p.icon) p.icon = "__ph";
 const src = p => p && p !== "__ph" ? BASE + p : PH;   // no icon in the game files -> "?" placeholder
-const fmt = n => Number(n).toLocaleString("en");
+const fmt = n => String(+Number(n).toFixed(2));   // plain numbers, no thousands commas: 9999, 1500
 const words = s => String(s).replace(/([a-z])([A-Z])/g, "$1 $2").replace(/_/g, " ");
 const elPills = els => els.map(e => `<span class="pill el el-${e}">${e}</span>`).join("");
 
@@ -307,7 +323,7 @@ const craftsAt = {}, builtWith = {};   // station id -> items made there; item i
 for (const i of D.items) for (const s of i.recipe?.stations || []) (craftsAt[s] ||= []).push(i.id);
 for (const b of BUILDINGS) for (const [k, n] of Object.entries(b.cost)) (builtWith[k] ||= []).push({ id: b.id, n });
 
-const state = { topic: "pals", sub: "All", minor: "All", skill: "All", showAll: false, bsort: "tech",
+const state = { topic: "pals", sub: "All", minor: "All", skill: "All", showAll: false, bsort: "tech", storeAll: false,
   sel: { pals: (D.pals.find(p => p.kind === "dex") || D.pals[0]).id, items: "IronIngot", buildings: "WorkBench" } };
 
 // ---------------- crafting depth (tier) + chains ----------------
@@ -515,14 +531,71 @@ function itemPanel() {
 const goBuilding = (id, inner, cls = "chip") => `<span class="${cls}" data-go="buildings:${esc(id)}">${inner}</span>`;
 const techLv = b => b.tech ? b.tech.lv : Infinity;
 const ANCIENT = "Ancient Technology";   // extra group across the categories: everything unlocked with Ancient points
-const inBuildGroup = (b, sub) => sub === "All" || (sub === ANCIENT ? !!b.tech?.ancient : b.catName === sub);
+const STORAGE_INFO = "Storage Info";    // special page after Storage: how many containers it takes to store everything
+const STORAGE_CAT = bById.ItemChest?.catName || "Storage";
+const BUILD_GROUPS = () => ["All", ...BUILD_CATS.flatMap(c => c === STORAGE_CAT ? [c, STORAGE_INFO] : [c]), ANCIENT];
+// the containers in the Storage Info tables (your picks), and the special ones
+const STORE_NONFOOD = ["ItemChest", "Box_Wood", "Shelf02_Stone", "Shelf04_Iron", "Shelf03_Iron", "ItemChest_02", "Container01_Iron", "ItemChest_03", "ItemChest_04"];
+const STORE_FOOD = ["CoolerBox", "Refrigerator"];           // keep food fresh
+const FEED_BOXES = ["PalFoodBox", "CoolerPalFoodBox"];         // Pals eat from these; food and ingredients only
+const FOOD_ONLY = new Set([...STORE_FOOD, ...FEED_BOXES]);
+const inBuildGroup = (b, sub) => sub === "All" || (sub === ANCIENT ? !!b.tech?.ancient
+  : sub === STORAGE_INFO ? STORE_NONFOOD.includes(b.id) || STORE_FOOD.includes(b.id)
+  : b.catName === sub || (sub === STORAGE_CAT && FEED_BOXES.includes(b.id)));
+
+// What has to be stored (counted live from the item data). Key items (Pal gear, implants…) live in the
+// key-items inventory, so they aren't counted.
+const storable = D.items.filter(i => i.typeA !== "Essential");
+const STORE = {
+  nonfood: storable.filter(i => i.stack > 1 && i.typeA !== "Food"),
+  nonstack: storable.filter(i => i.stack <= 1),
+  food: storable.filter(i => i.typeA === "Food"),
+};
+const groupBreakdown = list => Object.entries(list.reduce((a, i) => (a[catOf(i)] = (a[catOf(i)] || 0) + 1, a), {}))
+  .sort((a, b) => b[1] - a[1]).map(([c, n]) => `${n} ${c.toLowerCase()}`).join(" · ");
+function storageTable(title, sub, items, ids) {
+  const rows = ids.map(id => bById[id]).filter(b => b?.slots).sort((a, b) => a.slots - b.slots || a.name.localeCompare(b.name));
+  const need = b => Math.ceil(items / b.slots), best = Math.min(...rows.map(need));
+  return `<h3 class="sth">${title} <span>${items} items</span></h3><p class="stsub">${sub}</p>
+    <table class="stor"><tr><th></th><th>Container</th><th>Slots</th><th>Needed</th><th>Total slots</th><th>Spare</th></tr>
+    ${rows.map(b => `<tr class="srow${b.id === state.sel.buildings ? " on" : ""}${need(b) === best ? " best" : ""}" data-sel="${esc(b.id)}">
+      <td><img class="ico" src="${src(b.icon)}" alt=""></td><td>${esc(b.name)}</td><td class="n">${b.slots}</td><td class="n big">${need(b)}</td>
+      <td class="n">${need(b) * b.slots}</td><td class="n">${need(b) * b.slots - items}</td></tr>`).join("")}</table>`;
+}
+function renderStorageInfo() {
+  const n = STORE.nonfood.length + (state.storeAll ? STORE.nonstack.length : 0);
+  const guild = bById.GuildChest;
+  $("#list").innerHTML = `<p class="stintro">One slot per item. Key items (Pal gear, implants, boss rewards) stay in your key-items inventory and aren't counted.
+      ${state.storeAll ? "" : "Items that don't stack (armor, most weapons, accessories, eggs…) aren't counted; tick the box above to add them."}
+      Anything you keep more than 9999 of needs an extra slot.</p>
+    ${storageTable("Non-food", state.storeAll ? `${STORE.nonfood.length} that stack (${groupBreakdown(STORE.nonfood)}) + ${STORE.nonstack.length} that don't (${groupBreakdown(STORE.nonstack)})` : groupBreakdown(STORE.nonfood), n, STORE_NONFOOD)}
+    ${guild ? `<p class="stnote${state.sel.buildings === "GuildChest" ? " on" : ""}" data-sel="GuildChest"><img class="ico" src="${src(guild.icon)}" alt=""><span><b>Guild Chest</b>: only one per base, ${guild.slots} items. Food doesn't spoil in it.</span></p>` : ""}
+    ${storageTable("Food", "Food and ingredients. The Cooler Box and Refrigerator keep them fresh.", STORE.food.length, STORE_FOOD)}`;
+}
+
+// Info panel row for storage buildings: how many of this container it takes to store everything
+function storageNeedHtml(b) {
+  if (b.id === "BaseCampItemDispenser") return `<div class="chips"><span class="chip txt"><b>No storage of its own</b><span class="sk" style="margin:0 0 0 8px">takes items from every storage in the base</span></span></div>`;
+  if (b.id === "GuildChest") return `<div class="chips"><span class="chip txt"><span class="sk">Only 1 per base · stores</span><b>${b.slots} items</b><span class="sk" style="margin:0 0 0 8px">food doesn't spoil</span></span></div>`;
+  if (!b.slots) return "";
+  const box = (label, items, tip) => `<span class="chip txt" title="${items} items ÷ ${b.slots} slots${tip ? " · " + tip : ""}"><span class="sk">${label}</span><b>${Math.ceil(items / b.slots)}</b></span>`;
+  const boxes = FOOD_ONLY.has(b.id) ? [box("Food", STORE.food.length, FEED_BOXES.includes(b.id) ? "Pals eat from it; food and ingredients only" : "")]
+    : [box("Non-food", STORE.nonfood.length), box("Non-stacking", STORE.nonstack.length), box("Food", STORE.food.length, "food spoils here; a Cooler Box or Refrigerator keeps it fresh")];
+  return `<div class="lbl" style="margin:0 0 4px">Containers needed to store everything</div><div class="chips">${boxes.join("")}</div>`;
+}
 function buildingsIn(sub = state.sub) { return BUILDINGS.filter(b => inBuildGroup(b, sub)); }
 function renderBuildingsNav() {
-  $("#subs").innerHTML = ["All", ...BUILD_CATS, ANCIENT].map(c => `<button class="sub${c === state.sub ? " on" : ""}${c === ANCIENT ? " ancsub" : ""}" data-sub="${esc(c)}">${esc(c)} <span>${buildingsIn(c).length}</span></button>`).join("");
+  $("#subs").innerHTML = BUILD_GROUPS().map(c => `<button class="sub${c === state.sub ? " on" : ""}${c === ANCIENT ? " ancsub" : ""}${c === STORAGE_INFO ? " infosub" : ""}" data-sub="${esc(c)}">${esc(c)}${c === STORAGE_INFO ? "" : ` <span>${buildingsIn(c).length}</span>`}</button>`).join("");
+  $("#skillrow").innerHTML = "";
+  if (state.sub === STORAGE_INFO) {
+    $("#minors").innerHTML = "";
+    $("#filters").innerHTML = `<span>Containers needed to keep one stack of every item.</span>
+      <label><input type="checkbox" id="storeAll" ${state.storeAll ? "checked" : ""}> Include items that don't stack</label>`;
+    return;
+  }
   const inCat = buildingsIn(), types = [...new Set(inCat.map(b => b.typeName))].sort();
   $("#minors").innerHTML = state.sub === "All" || types.length < 2 ? "" :
     `<span class="lbl">Type</span>` + ["All", ...types].map(t => `<button class="minor${t === state.minor ? " on" : ""}" data-minor="${esc(t)}">${esc(t)} <span>${t === "All" ? inCat.length : inCat.filter(b => b.typeName === t).length}</span></button>`).join("");
-  $("#skillrow").innerHTML = "";
   $("#filters").innerHTML = `<span class="sortby">Order by <button class="${state.bsort === "tech" ? "on" : ""}" data-bsort="tech">Tech level</button><button class="${state.bsort === "name" ? "on" : ""}" data-bsort="name">Name A–Z</button></span>
     <span>${state.bsort === "tech" ? "When each building unlocks in the technology tree." : ""}</span>`;
 }
@@ -580,7 +653,8 @@ function buildingPanel() {
       <div class="phead"><img class="ico" src="${src(b.icon)}" alt=""><div><h2>${esc(b.name)}</h2><div class="meta">${meta}</div></div></div>
       ${b.desc ? `<p class="desc">${esc(b.desc)}</p>` : ""}
     </div><img class="ico bigimg" src="${src(b.icon)}" alt=""></div>
-    <div class="chips" style="margin-top:12px">${facts.map(([k, v]) => `<span class="chip txt">${k ? `<span class="sk">${k}</span>` : ""}<b>${v}</b>${k === "Slots" && b.slotsFrom ? `<span class="src" style="margin-left:8px">source: <a href="${esc(b.slotsFrom)}" target="_blank" rel="noopener">Palworld Wiki</a></span>` : ""}</span>`).join("")}${locksHtml(b.tech)}</div>
+    <div class="chips" style="margin-top:12px">${facts.map(([k, v]) => `<span class="chip txt">${k ? `<span class="sk">${k}</span>` : ""}<b>${v}</b>${k === "Slots" && b.slotsFrom ? `<span class="src" style="margin-left:8px">${b.slotsFrom.startsWith("http") ? `source: <a href="${esc(b.slotsFrom)}" target="_blank" rel="noopener">Palworld Wiki</a>` : "checked in-game"}</span>` : ""}</span>`).join("")}${locksHtml(b.tech)}</div>
+    <div style="margin-top:12px">${storageNeedHtml(b)}</div>
     ${b.palWork?.length ? `<h3>Pal work needed</h3><div class="chips">${b.palWork.map(k => `<span class="chip txt" data-palwork="${k}" style="cursor:pointer" title="Show the best ${esc(WORK_NAME[k])} Pals">${esc(WORK_NAME[k])}</span>`).join("")}${b.palWorkFrom ? `<span class="src">source: <a href="https://palsphere.app" target="_blank" rel="noopener">PalSphere</a></span>` : ""}</div>` : ""}
     ${b.blueprint ? `<h3>Needs a schematic</h3><div class="chips">${goItem(b.blueprint, `<img class="ico" src="${itemIcon(b.blueprint)}" alt="">${esc(itemName(b.blueprint))}`)}</div>` : ""}
     <h3>Build cost</h3>
@@ -594,7 +668,13 @@ function chainSet(id) { const s = new Set(), w = x => { if (s.has(x)) return; s.
 function render() {
   renderTopics();
   if (state.topic === "pals") { renderPalsNav(); renderPalsList(); $("#panel").innerHTML = palPanel(); }
-  else if (state.topic === "buildings") { renderBuildingsNav(); renderBuildingsList(); $("#panel").innerHTML = buildingPanel(); }
+  else if (state.topic === "buildings") {
+    if (state.sub === STORAGE_INFO) {   // the panel shows one of this page's containers (Advanced Chest by default)
+      if (!inBuildGroup(bById[state.sel.buildings] || {}, STORAGE_INFO) && state.sel.buildings !== "GuildChest") state.sel.buildings = "ItemChest_04";
+      renderBuildingsNav(); renderStorageInfo();
+    } else { renderBuildingsNav(); renderBuildingsList(); }
+    $("#panel").innerHTML = buildingPanel();
+  }
   else { chainIds = chainSet(state.sel.items); renderItemsNav(); renderItemsList(); $("#panel").innerHTML = itemPanel(); }
   renderMobileNav();
 }
@@ -618,9 +698,9 @@ function renderMobileNav() {
     html += mRow("Work", "minor", WORK.map(w => [w.key, w.name, inEl.filter(p => p.work[w.key]).length]));
     if (SKILL_GROUPS.length) html += mRow("Skills", "skill", SKILL_GROUPS.map(g => [g.key, g.name, inEl.filter(p => inGroup(p, g.key)).length]));
   } else if (state.topic === "buildings") {
-    html += mRow("Group", "sub", [...BUILD_CATS, ANCIENT].map(c => [c, c, buildingsIn(c).length]));
+    html += mRow("Group", "sub", BUILD_GROUPS().slice(1).map(c => [c, c, c === STORAGE_INFO ? null : buildingsIn(c).length]));
     const inCat = buildingsIn(), types = [...new Set(inCat.map(b => b.typeName))].sort();
-    if (state.sub !== "All" && types.length > 1) html += mRow("Type", "minor", types.map(t => [t, t, inCat.filter(b => b.typeName === t).length]));
+    if (state.sub !== "All" && state.sub !== STORAGE_INFO && types.length > 1) html += mRow("Type", "minor", types.map(t => [t, t, inCat.filter(b => b.typeName === t).length]));
   } else {
     html += mRow("Group", "sub", ITEM_CATS.map(([c]) => [c, c, D.items.filter(i => catOf(i) === c).length]));
     const inCat = D.items.filter(i => state.sub === "All" || catOf(i) === state.sub), subs = [...new Set(inCat.map(subtypeLabel))].sort();
@@ -678,7 +758,10 @@ document.addEventListener("click", ev => {
   const sel = ev.target.closest("[data-sel]"); if (sel) { state.sel[state.topic] = sel.dataset.sel; return render(); }
   if (!ev.target.closest(".search")) $("#results").classList.remove("open");
 });
-document.addEventListener("change", ev => { if (ev.target.id === "showAll") { state.showAll = ev.target.checked; render(); } });
+document.addEventListener("change", ev => {
+  if (ev.target.id === "showAll") { state.showAll = ev.target.checked; render(); }
+  if (ev.target.id === "storeAll") { state.storeAll = ev.target.checked; render(); }
+});
 $("#q").addEventListener("input", () => {
   const q = $("#q").value.trim().toLowerCase();
   const hits = q ? [...D.pals.filter(p => p.kind === "dex" && p.name.toLowerCase().includes(q)).map(p => ["pals", p]),
@@ -700,8 +783,8 @@ render();
 // current history entry; a different view adds a step. The address bar is not changed.
 // Phones: opening the pop-up adds its own step, so Back closes it first.
 const snap = () => ({ topic: state.topic, sub: state.sub, minor: state.minor, skill: state.skill, showAll: state.showAll,
-  bsort: state.bsort, pals: state.sel.pals, items: state.sel.items, buildings: state.sel.buildings, sheet: document.body.classList.contains("sheet") });
-const VIEW_KEYS = ["topic", "sub", "minor", "skill", "showAll", "bsort", "pals", "items", "buildings"];
+  bsort: state.bsort, storeAll: state.storeAll, pals: state.sel.pals, items: state.sel.items, buildings: state.sel.buildings, sheet: document.body.classList.contains("sheet") });
+const VIEW_KEYS = ["topic", "sub", "minor", "skill", "showAll", "bsort", "storeAll", "pals", "items", "buildings"];
 const sameView = (a, b) => !!a && !!b && VIEW_KEYS.every(k => a[k] === b[k]);
 let restoring = false;
 function recordStep() {
@@ -722,7 +805,7 @@ for (const t of ["click", "change", "keydown"]) document.addEventListener(t, () 
 addEventListener("popstate", ev => {
   const s = ev.state; if (!s || s.topic === undefined) return;
   restoring = true;
-  Object.assign(state, { topic: s.topic, sub: s.sub, minor: s.minor, skill: s.skill, showAll: s.showAll, bsort: s.bsort || "tech" });
+  Object.assign(state, { topic: s.topic, sub: s.sub, minor: s.minor, skill: s.skill, showAll: s.showAll, bsort: s.bsort || "tech", storeAll: !!s.storeAll });
   state.sel.pals = s.pals; state.sel.items = s.items; state.sel.buildings = s.buildings || state.sel.buildings;
   render();
   sheet(!!s.sheet && isPhone());

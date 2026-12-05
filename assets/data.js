@@ -3129,6 +3129,8 @@ window.PAL_DATA = {
    "id": "PalFoodBox",
    "name": "Feed Box",
    "power": 0,
+   "slots": 6,
+   "slotsFrom": "in-game",
    "sort": 5,
    "tech": {
     "ancient": false,

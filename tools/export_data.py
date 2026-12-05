@@ -424,7 +424,10 @@ station_ids = {s["id"] for s in stations}
 # Storage slots: each storage blueprint (BuildObject/ and BuildObject/Furniture/) has an item-chest component;
 # its SlotNum is set there, or left out = the game's built-in default of 10 (Wooden Chest; checked on paldb.cc).
 DEFAULT_CHEST_SLOTS = 10
-SLOTS_NOT_IN_DATA = {"GuildChest": (54, "https://palworld.wiki.gg/wiki/Guild_Chest")}  # (slots, source page)
+SLOTS_NOT_IN_DATA = {  # (slots, source: a page, or "in-game" when checked in the game)
+    "GuildChest": (54, "https://palworld.wiki.gg/wiki/Guild_Chest"),
+    "PalFoodBox": (6, "in-game"),   # Feed Box: its blueprint uses a code default (not 10); checked in game 2026-12-05
+}
 # (The Item Retrieval Machine has no slots of its own: it fetches from every storage in the base.)
 slots_by_bp = {}
 for f in sorted(glob.glob(os.path.join(SRC, "Pal", "Blueprint", "MapObject", "BuildObject", "**", "BP_BuildObject_*.json"), recursive=True)):
