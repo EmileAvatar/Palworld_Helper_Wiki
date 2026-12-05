@@ -421,6 +421,18 @@ for tid, t in sorted(tech_rows.items()):
         tech_of.setdefault(b.lower(), {"lv": t.get("LevelCap", 0), "points": t.get("Cost", 0), "ancient": bool(t.get("IsBossTechnology")),
                                        **tech_locks(t)})
 station_ids = {s["id"] for s in stations}
+# Storage slots: each storage blueprint (BuildObject/ and BuildObject/Furniture/) has an item-chest component;
+# its SlotNum is set there, or left out = the game's built-in default of 10 (Wooden Chest; checked on paldb.cc).
+DEFAULT_CHEST_SLOTS = 10
+slots_by_bp = {}
+for f in sorted(glob.glob(os.path.join(SRC, "Pal", "Blueprint", "MapObject", "BuildObject", "**", "BP_BuildObject_*.json"), recursive=True)):
+    with open(f, encoding="utf-8") as fh:
+        for o in json.load(fh):
+            p, t = o.get("Properties") or {}, str(o.get("Type", ""))
+            if "SlotNum" in p:
+                slots_by_bp[os.path.basename(f)[:-5]] = p["SlotNum"]
+            elif t == "PalMapObjectItemChestParameterComponent":
+                slots_by_bp.setdefault(os.path.basename(f)[:-5], DEFAULT_CHEST_SLOTS)
 # The game's building descriptions say which Pal work runs them ("Requires a Fire Pal to light a flame.").
 PAL_WORK_PHRASES = [  # (regex on a description sentence that mentions Pals, work keys)
     (r"work with their hands|Handiwork", ["handiwork"]), (r"Fire Pal|Kindling", ["kindling"]),
@@ -477,6 +489,9 @@ for bid, b in build_rows.items():
         e["baseOnly"] = True
     if b.get("bIsInstallOnlyInDoor"):
         e["indoorOnly"] = True
+    slots = slots_by_bp.get((master.get(bid) or {}).get("BlueprintClassName"))
+    if slots:
+        e["slots"] = slots
     if b.get("InstallMaxNumInBaseCamp", 0) > 0:
         e["maxPerBase"] = b["InstallMaxNumInBaseCamp"]
     work_needed = pal_work_from_desc(e["desc"])

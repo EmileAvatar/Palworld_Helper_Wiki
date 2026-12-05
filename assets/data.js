@@ -3156,6 +3156,7 @@ window.PAL_DATA = {
     "cooling"
    ],
    "power": 0,
+   "slots": 30,
    "sort": 6,
    "tech": {
     "ancient": false,
@@ -13559,6 +13560,7 @@ window.PAL_DATA = {
    "id": "ItemChest",
    "name": "Wooden Chest",
    "power": 0,
+   "slots": 10,
    "sort": 0,
    "tech": {
     "ancient": false,
@@ -13582,6 +13584,7 @@ window.PAL_DATA = {
    "id": "ItemChest_02",
    "name": "Metal Chest",
    "power": 0,
+   "slots": 24,
    "sort": 1,
    "tech": {
     "ancient": false,
@@ -13606,6 +13609,7 @@ window.PAL_DATA = {
    "id": "ItemChest_03",
    "name": "Refined Metal Chest",
    "power": 0,
+   "slots": 40,
    "sort": 2,
    "tech": {
     "ancient": false,
@@ -13633,6 +13637,7 @@ window.PAL_DATA = {
     "cooling"
    ],
    "power": 0,
+   "slots": 10,
    "sort": 3,
    "tech": {
     "ancient": false,
@@ -13661,6 +13666,7 @@ window.PAL_DATA = {
     "cooling"
    ],
    "power": 0,
+   "slots": 25,
    "sort": 4,
    "tech": {
     "ancient": false,
@@ -13734,6 +13740,7 @@ window.PAL_DATA = {
    "id": "ItemChest_04",
    "name": "Advanced Chest",
    "power": 0,
+   "slots": 54,
    "sort": 7,
    "tech": {
     "ancient": false,
@@ -13757,6 +13764,7 @@ window.PAL_DATA = {
    "id": "Box_Wood",
    "name": "Wooden Box",
    "power": 0,
+   "slots": 10,
    "sort": 8,
    "tech": {
     "ancient": false,
@@ -13780,6 +13788,7 @@ window.PAL_DATA = {
    "id": "Barrel_Wood",
    "name": "Wooden Barrel",
    "power": 0,
+   "slots": 8,
    "sort": 9,
    "tech": {
     "ancient": false,
@@ -13803,6 +13812,7 @@ window.PAL_DATA = {
    "id": "Shelf_Wood",
    "name": "Wooden Shelf",
    "power": 0,
+   "slots": 10,
    "sort": 10,
    "tech": {
     "ancient": false,
@@ -13826,6 +13836,7 @@ window.PAL_DATA = {
    "id": "Shelf_Cask_Wood",
    "name": "Wooden Barrel Shelf",
    "power": 0,
+   "slots": 15,
    "sort": 11,
    "tech": {
     "ancient": false,
@@ -13849,6 +13860,7 @@ window.PAL_DATA = {
    "id": "Shelf_Hang01_Wood",
    "name": "Wooden Wall Shelf",
    "power": 0,
+   "slots": 2,
    "sort": 12,
    "tech": {
     "ancient": false,
@@ -13872,6 +13884,7 @@ window.PAL_DATA = {
    "id": "Shelf01_Stone",
    "name": "Antique Bookshelf",
    "power": 0,
+   "slots": 10,
    "sort": 13,
    "tech": {
     "ancient": false,
@@ -13895,6 +13908,7 @@ window.PAL_DATA = {
    "id": "Shelf02_Stone",
    "name": "Antique Wardrobe",
    "power": 0,
+   "slots": 20,
    "sort": 14,
    "tech": {
     "ancient": false,
@@ -13918,6 +13932,7 @@ window.PAL_DATA = {
    "id": "Shelf03_Stone",
    "name": "Antique Chest",
    "power": 0,
+   "slots": 10,
    "sort": 15,
    "tech": {
     "ancient": false,
@@ -13941,6 +13956,7 @@ window.PAL_DATA = {
    "id": "Shelf04_Stone",
    "name": "Antique Side Chest",
    "power": 0,
+   "slots": 7,
    "sort": 16,
    "tech": {
     "ancient": false,
@@ -13964,6 +13980,7 @@ window.PAL_DATA = {
    "id": "Shelf05_Stone",
    "name": "Antique Cabinet",
    "power": 0,
+   "slots": 12,
    "sort": 17,
    "tech": {
     "ancient": false,
@@ -13987,6 +14004,7 @@ window.PAL_DATA = {
    "id": "Shelf06_Stone",
    "name": "Antique Long Cabinet",
    "power": 0,
+   "slots": 15,
    "sort": 18,
    "tech": {
     "ancient": false,
@@ -14011,6 +14029,7 @@ window.PAL_DATA = {
    "id": "Shelf07_Stone",
    "name": "Large Antique Cabinet",
    "power": 0,
+   "slots": 15,
    "sort": 19,
    "tech": {
     "ancient": false,
@@ -14035,6 +14054,7 @@ window.PAL_DATA = {
    "id": "Shelf01_Wall_Stone",
    "name": "Antique Wall Cabinet",
    "power": 0,
+   "slots": 3,
    "sort": 20,
    "tech": {
     "ancient": false,
@@ -14058,6 +14078,7 @@ window.PAL_DATA = {
    "id": "Shelf01_Iron",
    "name": "Iron Shelf",
    "power": 0,
+   "slots": 15,
    "sort": 21,
    "tech": {
     "ancient": false,
@@ -14081,6 +14102,7 @@ window.PAL_DATA = {
    "id": "Shelf02_Iron",
    "name": "Long Iron Shelf",
    "power": 0,
+   "slots": 15,
    "sort": 22,
    "tech": {
     "ancient": false,
@@ -14104,6 +14126,7 @@ window.PAL_DATA = {
    "id": "Shelf01_Wall_Iron",
    "name": "Iron Wall Shelf",
    "power": 0,
+   "slots": 3,
    "sort": 23,
    "tech": {
     "ancient": false,
@@ -14127,6 +14150,7 @@ window.PAL_DATA = {
    "id": "Shelf03_Iron",
    "name": "Orange Locker",
    "power": 0,
+   "slots": 20,
    "sort": 24,
    "tech": {
     "ancient": false,
@@ -14150,6 +14174,7 @@ window.PAL_DATA = {
    "id": "Shelf04_Iron",
    "name": "Locker",
    "power": 0,
+   "slots": 20,
    "sort": 25,
    "tech": {
     "ancient": false,
@@ -14172,6 +14197,7 @@ window.PAL_DATA = {
    "id": "Container01_Iron",
    "name": "Large Container",
    "power": 0,
+   "slots": 40,
    "sort": 26,
    "tech": {
     "ancient": false,
@@ -14195,6 +14221,7 @@ window.PAL_DATA = {
    "id": "Box01_Iron",
    "name": "Small Container",
    "power": 0,
+   "slots": 10,
    "sort": 27,
    "tech": {
     "ancient": false,
@@ -14219,6 +14246,7 @@ window.PAL_DATA = {
    "id": "Box02_Iron",
    "name": "Cloth Covered Container",
    "power": 0,
+   "slots": 10,
    "sort": 28,
    "tech": {
     "ancient": false,
@@ -14242,6 +14270,7 @@ window.PAL_DATA = {
    "id": "Tansu",
    "name": "Japanese-Style Chest",
    "power": 0,
+   "slots": 10,
    "sort": 29,
    "tech": {
     "ancient": false,

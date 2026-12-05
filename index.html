@@ -148,6 +148,7 @@
   .sortby button { padding: 3px 10px; background: var(--box); border: 1px solid var(--line); color: var(--muted); font-size: 12px; cursor: pointer; }
   .sortby button.on { color: var(--text); border-color: var(--glow); }
   .pill.anc { color: #d2b8ff; background: #4f3f78; }
+  .nm .slots { color: var(--glow); font-weight: 600; }
   .sub.ancsub { background: #382e52; border-color: #7a62a8; color: #e6dbff; } .sub.ancsub.on { border-color: var(--glow); }
   .chip.lock { background: #382e52; border-color: #7a62a8; } .chip.lock .sk { color: #c3aef0; } .chip.lock b { color: #e6dbff; }
   .chip.lock small { color: #b5a3dc; margin-left: 6px; } .chip.lock[data-go] { cursor: pointer; } .chip.lock[data-go]:hover { border-color: var(--glow); }
@@ -526,7 +527,7 @@ function renderBuildingsNav() {
 }
 function buildingCard(b) {
   return `<div class="ent${b.id === state.sel.buildings ? " on" : ""}${b.tech?.ancient ? " anc" : ""}" data-sel="${esc(b.id)}"><img class="ico" src="${src(b.icon)}" alt="" loading="lazy">
-    <div style="min-width:0"><div class="nm">${esc(b.name)}</div><div class="bd">${b.tech ? `<span class="pill t">Lv ${b.tech.lv}</span>` : ""}${b.tech?.ancient ? `<span class="pill anc">Ancient</span>` : ""}<span class="pill">${esc(state.sub === "All" || state.sub === ANCIENT ? b.catName : b.typeName)}</span>${b.electric ? `<span class="pill pow" title="Needs electricity">⚡</span>` : ""}</div></div></div>`;
+    <div style="min-width:0"><div class="nm">${esc(b.name)}${b.slots ? ` <span class="slots" title="${b.slots} storage slots">– ${b.slots}</span>` : ""}</div><div class="bd">${b.tech ? `<span class="pill t">Lv ${b.tech.lv}</span>` : ""}${b.tech?.ancient ? `<span class="pill anc">Ancient</span>` : ""}<span class="pill">${esc(state.sub === "All" || state.sub === ANCIENT ? b.catName : b.typeName)}</span>${b.electric ? `<span class="pill pow" title="Needs electricity">⚡</span>` : ""}</div></div></div>`;
 }
 function renderBuildingsList() {
   const list = buildingsIn().filter(b => state.minor === "All" || b.typeName === state.minor);
@@ -559,7 +560,7 @@ function buildingPanel() {
   const meta = [`<span class="pill t">${esc(b.catName)}</span>`, `<span class="pill">${esc(b.typeName)}</span>`,
     b.tech && `<span class="pill">Tech Lv ${b.tech.lv}</span>`, b.tech?.ancient && `<span class="pill anc">Ancient Technology</span>`,
     b.electric && `<span class="pill pow">⚡ Needs electricity</span>`].filter(Boolean).join("");
-  const facts = [["Build work", fmt(b.work)], b.tech && [b.tech.ancient ? "Ancient points" : "Tech points", b.tech.points],
+  const facts = [["Build work", fmt(b.work)], b.tech && [b.tech.ancient ? "Ancient points" : "Tech points", b.tech.points], b.slots && ["Slots", b.slots],
     b.electric && ["Power use", +b.power], b.maxPerBase && ["Max per base", b.maxPerBase],
     b.baseOnly && ["", "Base only"], b.indoorOnly && ["", "Indoors only"]].filter(Boolean);
   const totals = {};
