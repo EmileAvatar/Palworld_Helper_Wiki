@@ -424,6 +424,8 @@ station_ids = {s["id"] for s in stations}
 # Storage slots: each storage blueprint (BuildObject/ and BuildObject/Furniture/) has an item-chest component;
 # its SlotNum is set there, or left out = the game's built-in default of 10 (Wooden Chest; checked on paldb.cc).
 DEFAULT_CHEST_SLOTS = 10
+SLOTS_NOT_IN_DATA = {"GuildChest": (54, "https://palworld.wiki.gg/wiki/Guild_Chest")}  # (slots, source page)
+# (The Item Retrieval Machine has no slots of its own: it fetches from every storage in the base.)
 slots_by_bp = {}
 for f in sorted(glob.glob(os.path.join(SRC, "Pal", "Blueprint", "MapObject", "BuildObject", "**", "BP_BuildObject_*.json"), recursive=True)):
     with open(f, encoding="utf-8") as fh:
@@ -492,6 +494,8 @@ for bid, b in build_rows.items():
     slots = slots_by_bp.get((master.get(bid) or {}).get("BlueprintClassName"))
     if slots:
         e["slots"] = slots
+    elif bid in SLOTS_NOT_IN_DATA:   # set in game code, not data: value + source from a community wiki
+        e["slots"], e["slotsFrom"] = SLOTS_NOT_IN_DATA[bid]
     if b.get("InstallMaxNumInBaseCamp", 0) > 0:
         e["maxPerBase"] = b["InstallMaxNumInBaseCamp"]
     work_needed = pal_work_from_desc(e["desc"])

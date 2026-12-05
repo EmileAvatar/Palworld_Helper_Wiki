@@ -17,12 +17,15 @@ A single-page reference for Palworld Pals and crafting:
   - **Right side:** description, work levels, stats, the **partner skill** (with rank 1–5 values and the gear it needs), fixed **passive skills**, **active skills** by level, and drops.
 - **Items** (top-right tab): every item in **crafting order** (an item never appears above something it's made from), by category and type.
   - **Right side:** the total base resources, the **production chain** from raw material to finished item with the crafting station for each step, which Pals drop it, and what it's used in.
-- **Search** jumps to any Pal or item.
+- **Buildings** (top-right tab): every building, by build-menu category and type, plus an **Ancient Technology** group; ordered by tech level or name. Storage shows its slot count.
+  - **Right side:** build cost and base resources, tech level and points, power use, the **Pal work** it needs, what has to be done first (tower boss, lab research, earlier tech), and for crafting stations everything made there.
+- **Search** jumps to any Pal, item or building.
 
-Buildings, Technology, Breeding and a Map are planned.
+Technology, Breeding and a Map are planned.
 
-## Official links
+## Links
 
+- [Palworld Wiki](https://palworld.wiki.gg/): the main community wiki for the game
 - [Palworld on Steam](https://store.steampowered.com/app/1623730/Palworld/): buy and play the game
 - [Official site](https://www.pocketpair.jp/palworld)
 

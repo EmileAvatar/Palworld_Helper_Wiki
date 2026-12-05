@@ -244,7 +244,8 @@
     <summary>
       <span><b>Unofficial fan tool</b>, not affiliated with Pocketpair · <i>Palworld</i> © Pocketpair, Inc.</span>
       <span class="more">Disclaimer, credits &amp; AI use ▼</span>
-      <span class="links"><a href="https://www.pocketpair.jp/palworld" target="_blank" rel="noopener">Official site</a>
+      <span class="links"><a href="https://palworld.wiki.gg/" target="_blank" rel="noopener" title="The main community wiki for Palworld">Palworld Wiki</a>
+        <a href="https://www.pocketpair.jp/palworld" target="_blank" rel="noopener">Official site</a>
         <a href="https://store.steampowered.com/app/1623730/Palworld/" target="_blank" rel="noopener">Palworld on Steam</a></span>
     </summary>
     <div class="full">
@@ -579,7 +580,7 @@ function buildingPanel() {
       <div class="phead"><img class="ico" src="${src(b.icon)}" alt=""><div><h2>${esc(b.name)}</h2><div class="meta">${meta}</div></div></div>
       ${b.desc ? `<p class="desc">${esc(b.desc)}</p>` : ""}
     </div><img class="ico bigimg" src="${src(b.icon)}" alt=""></div>
-    <div class="chips" style="margin-top:12px">${facts.map(([k, v]) => `<span class="chip txt">${k ? `<span class="sk">${k}</span>` : ""}<b>${v}</b></span>`).join("")}${locksHtml(b.tech)}</div>
+    <div class="chips" style="margin-top:12px">${facts.map(([k, v]) => `<span class="chip txt">${k ? `<span class="sk">${k}</span>` : ""}<b>${v}</b>${k === "Slots" && b.slotsFrom ? `<span class="src" style="margin-left:8px">source: <a href="${esc(b.slotsFrom)}" target="_blank" rel="noopener">Palworld Wiki</a></span>` : ""}</span>`).join("")}${locksHtml(b.tech)}</div>
     ${b.palWork?.length ? `<h3>Pal work needed</h3><div class="chips">${b.palWork.map(k => `<span class="chip txt" data-palwork="${k}" style="cursor:pointer" title="Show the best ${esc(WORK_NAME[k])} Pals">${esc(WORK_NAME[k])}</span>`).join("")}${b.palWorkFrom ? `<span class="src">source: <a href="https://palsphere.app" target="_blank" rel="noopener">PalSphere</a></span>` : ""}</div>` : ""}
     ${b.blueprint ? `<h3>Needs a schematic</h3><div class="chips">${goItem(b.blueprint, `<img class="ico" src="${itemIcon(b.blueprint)}" alt="">${esc(itemName(b.blueprint))}`)}</div>` : ""}
     <h3>Build cost</h3>

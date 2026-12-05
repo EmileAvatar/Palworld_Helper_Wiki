@@ -13692,6 +13692,8 @@ window.PAL_DATA = {
    "maxPerBase": 1,
    "name": "Guild Chest",
    "power": 0,
+   "slots": 54,
+   "slotsFrom": "https://palworld.wiki.gg/wiki/Guild_Chest",
    "sort": 5,
    "tech": {
     "ancient": true,
