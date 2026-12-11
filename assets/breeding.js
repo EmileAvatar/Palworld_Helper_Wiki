@@ -4,7 +4,8 @@
 //
 // The rule (game data: DT_PalMonsterParameter_Common + DT_PalCombiUnique):
 //  1. Special pairs (breedUnique) win. A few need a male / female parent (Katress x Wixen).
-//  2. Two Pals of the same species give that species.
+//  2. (Two of the same species give that species only through the special pairs, or because the rank rule
+//     lands on it; there is no separate rule. Panthalus + Panthalus gives Aegidron.)
 //  3. Otherwise: target = floor((rank A + rank B + 1) / 2); the child is the breedable Pal whose
 //     breeding rank is closest to it. Ties: lower breedPriority wins.
 //     Not breedable this way: Pals flagged breedIgnore (they only come from special pairs).
@@ -56,9 +57,11 @@
         const h = gendered[0] || plain[0];
         if (h) return { child: h.child, how: "unique", gender: h.ga || h.gb ? { a: h.ga, b: h.gb } : undefined };
       }
-      if (ta === tb) return { child: (byTribe[ta] || byId[a]).id, how: "same" };
+      // no general "same species -> same species" rule: the game only does that through the special-pair
+      // table (X + X rows). Two of a Pal that isn't in it (e.g. Panthalus, Astralym) follow the rank rule.
+      // Checked against paldb.gg for all 288 Pals (2026-12-11).
       const c = byRank(Math.floor((rankOf(a) + rankOf(b) + 1) / 2));
-      return c ? { child: c.id, how: "rank" } : null;
+      return c ? { child: c.id, how: ta === tb && c.id === (byTribe[ta] || byId[a]).id ? "same" : "rank" } : null;
     }
 
     // every unordered pair of Paldeck Pals -> its child (or each gender option). Cached.

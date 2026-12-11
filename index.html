@@ -770,7 +770,7 @@ function breedPanel(p0) {
       <div class="meta"><span class="pill t">Breeding power ${p.breedRank}</span><span class="pill">♂ ${male}% · ♀ ${100 - male}%</span>${p0.id !== p.id ? `<span class="pill">Alphas breed as their normal Pal</span>` : ""}</div></div></div>
     <p class="note">Lower breeding power = rarer, stronger Pal. A child's power lands between its parents', so you need at least one parent at or below ${p.breedRank} (unless a special pair makes it).</p>
     <button class="bbtn" data-bplan="${esc(p.id)}" style="margin-top:10px">Plan a way to breed ${esc(p.name)} →</button>
-    ${p.breedIgnore ? `<p class="note warnline">${esc(p.name)} can't come from normal breeding: only from the pairs below.</p>` : ""}
+    ${p.breedIgnore ? `<p class="note warnline">${esc(p.name)} can't come from normal breeding${pairs.length ? ": only from the pairs below" : ", and no pair makes it: catch it instead"}.</p>` : ""}
     ${spec.length ? `<h3>Special pairs (${spec.length})</h3><div class="bpairs">${spec.map(t => pairRow(t.a, t.b, null, t.gender, "unique")).join("")}</div>` : ""}
     ${same.length ? `<h3>Same species</h3><div class="bpairs">${same.map(t => pairRow(t.a, t.b)).join("")}</div>` : ""}
     ${rank.length ? `<h3>Parent pairs (${rank.length})</h3>
@@ -869,6 +869,23 @@ function pathHtml(steps) {
   return gens.map(g => `<div class="bgen"><span class="gen">Gen ${g}</span><div class="bpairs">${steps.filter(s => s.gen === g).map(s => {
     const r = BR.child(s.a, s.b), gd = r?.options?.find(o => o.child === s.child)?.gender;
     return pairRow(s.a, s.b, s.child, gd); }).join("")}</div></div>`).join("");
+}
+// The wanted Pal is shared by the Calculator (Want) and the Path finder (Target). Choosing one also puts
+// the best pair that makes it into Parent A + B: one where you have both parents, else one, else any
+// (special pairs count like any other). If the current parents already make it, they stay.
+function setWant(id) {
+  if (!palById[id]) return;
+  Object.assign(state, { bchild: id, btarget: id, bsug: null, bmore: false });
+  state.sel.pals = id;
+  const cur = BR.child(state.ba, state.bb, state.bga || undefined, state.bgb || undefined);
+  if (cur && (cur.child === id || cur.options?.some(o => o.child === id))) {
+    const o = cur.options?.find(x => x.child === id);
+    if (o) { state.bga = o.gender.a || null; state.bgb = o.gender.b || null; }
+    return;
+  }
+  const own = t => myPals.has(t.a) + myPals.has(t.b);
+  const best = BR.parentsOf(id).map((t, i) => [t, i]).sort((x, y) => own(y[0]) - own(x[0]) || x[1] - y[1])[0]?.[0];
+  if (best) Object.assign(state, { ba: best.a, bb: best.b, bga: best.gender?.a || null, bgb: best.gender?.b || null });
 }
 const SUGGEST = new Map();     // cached suggestions: "target|my pals" -> list
 // a collapsible bar: the headline is the bar, the content folds away so the Pal list below shows again.
@@ -1055,22 +1072,21 @@ document.addEventListener("click", ev => {
   if (bst) { const [side, id] = bst.dataset.bset.split(":"); state[side === "a" ? "ba" : "bb"] = id; state.bga = state.bgb = null; state.bopen = null; state.bchild = null; state.bmore = false; state.sel.pals = id; return render(); }
   if (state.bopen && !ev.target.closest(".bdrop")) { state.bopen = null; render(); }
   const bc = ev.target.closest("[data-bchild]");
-  if (bc) { state.bchild = bc.dataset.bchild || null; state.bmore = false; if (state.bchild) state.sel.pals = state.bchild; return render(); }
+  if (bc) { if (bc.dataset.bchild) setWant(bc.dataset.bchild); else { state.bchild = null; state.bmore = false; } return render(); }
   const bpr = ev.target.closest("[data-bpair]");
-  if (bpr) { const [a, b] = bpr.dataset.bpair.split("|"); Object.assign(state, { ba: a, bb: b, bga: null, bgb: null, bchild: null, bmore: false }); return render(); }
+  if (bpr) { const [a, b] = bpr.dataset.bpair.split("|"); Object.assign(state, { ba: a, bb: b, bga: null, bgb: null }); return render(); }   // keep the wanted Pal and its list
   const bsg = ev.target.closest("[data-bsug]"); if (bsg) { state.bsug = state.bsug === bsg.dataset.bsug ? null : bsg.dataset.bsug; state.sel.pals = bsg.dataset.bsug; return render(); }
   const bp = ev.target.closest("[data-bpick]");
   if (bp) {
     const id = bp.dataset.bpick;
     if (state.bsub === "mine") { myPals.has(id) ? myPals.delete(id) : myPals.add(id); saveMine(); }
-    else if (state.bsub === "path") { state.btarget = id; state.bsug = null; }
-    else { state.bchild = id; state.bmore = false; }      // calculator: which parents make this Pal?
+    else setWant(id);      // calculator and path finder share the wanted Pal
     state.sel.pals = id; return render();
   }
   const bg = ev.target.closest("[data-bgender]");
   if (bg) { const [side, g] = bg.dataset.bgender.split(":"), o = g === "m" ? "f" : "m"; state.bga = side === "a" ? g : o; state.bgb = side === "a" ? o : g; return render(); }
   const br = ev.target.closest("[data-bres]"); if (br) { state.sel.pals = br.dataset.bres; state.ptab = "info"; return render(); }
-  const bpl = ev.target.closest("[data-bplan]"); if (bpl) { Object.assign(state, { topic: "breeding", bsub: "path", btarget: bpl.dataset.bplan }); return render(); }
+  const bpl = ev.target.closest("[data-bplan]"); if (bpl) { Object.assign(state, { topic: "breeding", bsub: "path" }); setWant(bpl.dataset.bplan); return render(); }
   const bfl = ev.target.closest("[data-bfilter]"); if (bfl) { state.bfilter = bfl.dataset.bfilter; state.bmore = false; return render(); }
   if (ev.target.closest("[data-bmore]")) { state.bmore = true; return render(); }
   const sv = ev.target.closest("[data-bsave]");
