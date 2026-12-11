@@ -22,7 +22,7 @@ A single-page reference for Palworld Pals and crafting:
 - **Breeding** (top-right tab), using the game's own breeding data (breeding power, tie-breakers and the special parent pairs):
   - **Calculator:** Parent A + Parent B = child (with ♂/♀ for the pairs where gender matters). Click any Pal to see every pair that makes it, the ones you can breed now first.
   - **Path finder:** the fewest generations from the Pals you have to a target. If it can't be reached yet, it suggests Pals to catch.
-  - **My Pals:** tick the Pals you have (saved in your browser only). **Special pairs:** every combination that overrides the normal rule.
+  - **My Pals:** tick the Pals you have (saved in your browser only), or **import them from your save file**: pick `Level.sav` (and `GlobalPalStorage.sav` for the global Palbox) from `%LOCALAPPDATA%\Pal\Saved\SaveGames\<SteamID>\<world>\`. The save is read on your own PC; nothing is uploaded. **Special pairs:** every combination that overrides the normal rule.
   - Every Pal's info box also has a **Breed** tab listing the pairs that make it.
 - **Search** jumps to any Pal, item or building.
 
@@ -44,7 +44,10 @@ Open `index.html` in a browser. There's no server or build step, and it works of
 index.html              the whole site (HTML, CSS and JS in one file)
 assets/data.js          generated game data: Pals, items, stations, skills
 assets/breeding.js      the breeding calculator (game rule), used by the site and the check script
+assets/LoadSave.js      reads the Pals out of a Palworld save file (in the browser)
+assets/OodleDecode.js   Oodle (Kraken) decoder for the saves: ooz-wasm, GPL-3.0-or-later (built by tools/build_oodle_decode.py)
 assets/icons/           Pal, item and building icons used by the site
+vendor/ooz-wasm/        ooz-wasm: licence (GPL v3), full source code and the original build
 tools/export_data.py    rebuilds assets/ from a local export of the game files
 tools/check_breeding.js   checks assets/breeding.js against a local copy of paldb.gg's breeding answers
 tools/fetch_paldb_breeding.py  makes that local copy (slowly, once per Pal; not published)
@@ -54,6 +57,10 @@ tools/fetch_paldb_breeding.py  makes that local copy (slowly, once per Pal; not 
 
 1. Export the game's data tables and icons with [UnrealExporter](https://github.com/whotookzakum/UnrealExporter) into `..\game_export` (raw game files are never committed).
 2. Run `python tools/export_data.py`. The output is identical on every run, so git only shows real changes.
+
+## Third-party code
+
+- **ooz-wasm** by Alexander Drozdov (https://github.com/SnosMe/ooz-wasm), the WebAssembly build of **ooz** by Powzix (https://github.com/powzix/ooz), an open-source Oodle Kraken decompressor. Licence: **GNU General Public License v3 or later** ([vendor/ooz-wasm/LICENSE](vendor/ooz-wasm/LICENSE)). Used, unchanged except for being turned into a plain script, in `assets/OodleDecode.js` to read Palworld save files. Full source code: [vendor/ooz-wasm/source/](vendor/ooz-wasm/source/).
 
 ## AI disclosure
 
