@@ -2537,6 +2537,1302 @@ window.PAL_DATA = {
    "power": 200
   }
  },
+ "breedUnique": [
+  {
+   "a": "LazyDragon",
+   "b": "ElecCat",
+   "child": "LazyDragon_Electric"
+  },
+  {
+   "a": "Baphomet",
+   "b": "GhostBeast",
+   "child": "Baphomet_Dark"
+  },
+  {
+   "a": "Bastet",
+   "b": "Penguin",
+   "child": "Bastet_Ice"
+  },
+  {
+   "a": "BirdDragon",
+   "b": "IceFox",
+   "child": "BirdDragon_Ice"
+  },
+  {
+   "a": "Deer",
+   "b": "WindChimes",
+   "child": "Deer_Ground"
+  },
+  {
+   "a": "FairyDragon",
+   "b": "Serpent",
+   "child": "FairyDragon_Water"
+  },
+  {
+   "a": "FireKirin",
+   "b": "CatMage",
+   "child": "FireKirin_Dark"
+  },
+  {
+   "a": "GrassMammoth",
+   "b": "Yeti",
+   "child": "GrassMammoth_Ice"
+  },
+  {
+   "a": "GrassPanda",
+   "b": "ElecPanda",
+   "child": "GrassPanda_Electric"
+  },
+  {
+   "a": "FlowerDinosaur",
+   "b": "ThunderDog",
+   "child": "FlowerDinosaur_Electric"
+  },
+  {
+   "a": "Hedgehog",
+   "b": "Penguin",
+   "child": "Hedgehog_Ice"
+  },
+  {
+   "a": "IceHorse",
+   "b": "HadesBird",
+   "child": "IceHorse_Dark"
+  },
+  {
+   "a": "KingAlpaca",
+   "b": "IceDeer",
+   "child": "KingAlpaca_Ice"
+  },
+  {
+   "a": "LilyQueen",
+   "b": "DarkScorpion",
+   "child": "LilyQueen_Dark"
+  },
+  {
+   "a": "LizardMan",
+   "b": "LavaGirl",
+   "child": "LizardMan_Fire"
+  },
+  {
+   "a": "Manticore",
+   "b": "CatVampire",
+   "child": "Manticore_Dark"
+  },
+  {
+   "a": "RobinHood",
+   "b": "CuteMole",
+   "child": "RobinHood_Ground"
+  },
+  {
+   "a": "SakuraSaurus",
+   "b": "Blueplatypus",
+   "child": "SakuraSaurus_Water"
+  },
+  {
+   "a": "Serpent",
+   "b": "LazyCatfish",
+   "child": "Serpent_Ground"
+  },
+  {
+   "a": "SharkKid",
+   "b": "FlameBambi",
+   "child": "SharkKid_Fire"
+  },
+  {
+   "a": "Suzaku",
+   "b": "Umihebi",
+   "child": "Suzaku_Water"
+  },
+  {
+   "a": "VolcanicMonster",
+   "b": "IceFox",
+   "child": "VolcanicMonster_Ice"
+  },
+  {
+   "a": "WindChimes",
+   "b": "MopBaby",
+   "child": "WindChimes_Ice"
+  },
+  {
+   "a": "IceHorse",
+   "b": "IceHorse",
+   "child": "IceHorse"
+  },
+  {
+   "a": "JetDragon",
+   "b": "JetDragon",
+   "child": "JetDragon"
+  },
+  {
+   "a": "SaintCentaur",
+   "b": "SaintCentaur",
+   "child": "SaintCentaur"
+  },
+  {
+   "a": "BlackCentaur",
+   "b": "BlackCentaur",
+   "child": "BlackCentaur"
+  },
+  {
+   "a": "LilyQueen",
+   "b": "LilyQueen",
+   "child": "LilyQueen"
+  },
+  {
+   "a": "Horus",
+   "b": "Horus",
+   "child": "Horus"
+  },
+  {
+   "a": "ElecPanda",
+   "b": "ElecPanda",
+   "child": "ElecPanda"
+  },
+  {
+   "a": "ThunderDragonMan",
+   "b": "ThunderDragonMan",
+   "child": "ThunderDragonMan"
+  },
+  {
+   "a": "BlackGriffon",
+   "b": "BlackGriffon",
+   "child": "BlackGriffon"
+  },
+  {
+   "a": "Umihebi_Fire",
+   "b": "Umihebi_Fire",
+   "child": "Umihebi_Fire"
+  },
+  {
+   "a": "LazyDragon_Electric",
+   "b": "LazyDragon_Electric",
+   "child": "LazyDragon_Electric"
+  },
+  {
+   "a": "Baphomet_Dark",
+   "b": "Baphomet_Dark",
+   "child": "Baphomet_Dark"
+  },
+  {
+   "a": "Bastet_Ice",
+   "b": "Bastet_Ice",
+   "child": "Bastet_Ice"
+  },
+  {
+   "a": "BirdDragon_Ice",
+   "b": "BirdDragon_Ice",
+   "child": "BirdDragon_Ice"
+  },
+  {
+   "a": "Deer_Ground",
+   "b": "Deer_Ground",
+   "child": "Deer_Ground"
+  },
+  {
+   "a": "FairyDragon_Water",
+   "b": "FairyDragon_Water",
+   "child": "FairyDragon_Water"
+  },
+  {
+   "a": "FireKirin_Dark",
+   "b": "FireKirin_Dark",
+   "child": "FireKirin_Dark"
+  },
+  {
+   "a": "GrassMammoth_Ice",
+   "b": "GrassMammoth_Ice",
+   "child": "GrassMammoth_Ice"
+  },
+  {
+   "a": "GrassPanda_Electric",
+   "b": "GrassPanda_Electric",
+   "child": "GrassPanda_Electric"
+  },
+  {
+   "a": "FlowerDinosaur_Electric",
+   "b": "FlowerDinosaur_Electric",
+   "child": "FlowerDinosaur_Electric"
+  },
+  {
+   "a": "Hedgehog_Ice",
+   "b": "Hedgehog_Ice",
+   "child": "Hedgehog_Ice"
+  },
+  {
+   "a": "IceHorse_Dark",
+   "b": "IceHorse_Dark",
+   "child": "IceHorse_Dark"
+  },
+  {
+   "a": "KingAlpaca_Ice",
+   "b": "KingAlpaca_Ice",
+   "child": "KingAlpaca_Ice"
+  },
+  {
+   "a": "LilyQueen_Dark",
+   "b": "LilyQueen_Dark",
+   "child": "LilyQueen_Dark"
+  },
+  {
+   "a": "LizardMan_Fire",
+   "b": "LizardMan_Fire",
+   "child": "LizardMan_Fire"
+  },
+  {
+   "a": "Manticore_Dark",
+   "b": "Manticore_Dark",
+   "child": "Manticore_Dark"
+  },
+  {
+   "a": "RobinHood_Ground",
+   "b": "RobinHood_Ground",
+   "child": "RobinHood_Ground"
+  },
+  {
+   "a": "SakuraSaurus_Water",
+   "b": "SakuraSaurus_Water",
+   "child": "SakuraSaurus_Water"
+  },
+  {
+   "a": "Serpent_Ground",
+   "b": "Serpent_Ground",
+   "child": "Serpent_Ground"
+  },
+  {
+   "a": "SharkKid_Fire",
+   "b": "SharkKid_Fire",
+   "child": "SharkKid_Fire"
+  },
+  {
+   "a": "Suzaku_Water",
+   "b": "Suzaku_Water",
+   "child": "Suzaku_Water"
+  },
+  {
+   "a": "VolcanicMonster_Ice",
+   "b": "VolcanicMonster_Ice",
+   "child": "VolcanicMonster_Ice"
+  },
+  {
+   "a": "WindChimes_Ice",
+   "b": "WindChimes_Ice",
+   "child": "WindChimes_Ice"
+  },
+  {
+   "a": "PinkKangaroo",
+   "b": "PinkKangaroo",
+   "child": "PinkKangaroo"
+  },
+  {
+   "a": "BeardedDragon",
+   "b": "BeardedDragon",
+   "child": "BeardedDragon"
+  },
+  {
+   "a": "BlackFurDragon",
+   "b": "BlackFurDragon",
+   "child": "BlackFurDragon"
+  },
+  {
+   "a": "WaterLizard",
+   "b": "WaterLizard",
+   "child": "WaterLizard"
+  },
+  {
+   "a": "ElecLion",
+   "b": "ElecLion",
+   "child": "ElecLion"
+  },
+  {
+   "a": "GrassDragon",
+   "b": "GrassDragon",
+   "child": "GrassDragon"
+  },
+  {
+   "a": "DarkMutant",
+   "b": "DarkMutant",
+   "child": "DarkMutant"
+  },
+  {
+   "a": "Umihebi",
+   "b": "Manticore",
+   "child": "Umihebi_Fire"
+  },
+  {
+   "a": "NightLady",
+   "b": "NightLady",
+   "child": "NightLady"
+  },
+  {
+   "a": "NightLady_Dark",
+   "b": "NightLady_Dark",
+   "child": "NightLady_Dark"
+  },
+  {
+   "a": "NightLady",
+   "b": "NightLady_Dark",
+   "child": "NightLady"
+  },
+  {
+   "a": "Gorilla_Ground",
+   "b": "Gorilla_Ground",
+   "child": "Gorilla_Ground"
+  },
+  {
+   "a": "KingBahamut_Dragon",
+   "b": "KingBahamut_Dragon",
+   "child": "KingBahamut_Dragon"
+  },
+  {
+   "a": "FoxMage_Dark",
+   "b": "FoxMage_Dark",
+   "child": "FoxMage_Dark"
+  },
+  {
+   "a": "CatMage_Fire",
+   "b": "CatMage_Fire",
+   "child": "CatMage_Fire"
+  },
+  {
+   "a": "HerculesBeetle_Ground",
+   "b": "HerculesBeetle_Ground",
+   "child": "HerculesBeetle_Ground"
+  },
+  {
+   "a": "WeaselDragon_Fire",
+   "b": "WeaselDragon_Fire",
+   "child": "WeaselDragon_Fire"
+  },
+  {
+   "a": "SkyDragon_Grass",
+   "b": "SkyDragon_Grass",
+   "child": "SkyDragon_Grass"
+  },
+  {
+   "a": "HadesBird_Electric",
+   "b": "HadesBird_Electric",
+   "child": "HadesBird_Electric"
+  },
+  {
+   "a": "Ronin_Dark",
+   "b": "Ronin_Dark",
+   "child": "Ronin_Dark"
+  },
+  {
+   "a": "DarkScorpion_Ground",
+   "b": "DarkScorpion_Ground",
+   "child": "DarkScorpion_Ground"
+  },
+  {
+   "a": "MimicDog",
+   "b": "MimicDog",
+   "child": "MimicDog"
+  },
+  {
+   "a": "CatMage",
+   "b": "FoxMage",
+   "child": "FoxMage_Dark",
+   "ga": "m",
+   "gb": "f"
+  },
+  {
+   "a": "CatMage",
+   "b": "FoxMage",
+   "child": "CatMage_Fire",
+   "ga": "f",
+   "gb": "m"
+  },
+  {
+   "a": "Gorilla",
+   "b": "SmallArmadillo",
+   "child": "Gorilla_Ground"
+  },
+  {
+   "a": "WeaselDragon",
+   "b": "FlameBuffalo",
+   "child": "WeaselDragon_Fire"
+  },
+  {
+   "a": "SkyDragon",
+   "b": "LeafPrincess",
+   "child": "SkyDragon_Grass"
+  },
+  {
+   "a": "HadesBird",
+   "b": "ThunderBird",
+   "child": "HadesBird_Electric"
+  },
+  {
+   "a": "Ronin",
+   "b": "CandleGhost",
+   "child": "Ronin_Dark"
+  },
+  {
+   "a": "DarkScorpion",
+   "b": "WingGolem",
+   "child": "DarkScorpion_Ground"
+  },
+  {
+   "a": "MoonQueen",
+   "b": "MoonQueen",
+   "child": "MoonQueen"
+  },
+  {
+   "a": "DarkAlien",
+   "b": "DarkAlien",
+   "child": "DarkAlien"
+  },
+  {
+   "a": "WhiteAlienDragon",
+   "b": "WhiteAlienDragon",
+   "child": "WhiteAlienDragon"
+  },
+  {
+   "a": "DarkMechaDragon",
+   "b": "DarkMechaDragon",
+   "child": "DarkMechaDragon"
+  },
+  {
+   "a": "SnowTigerBeastman",
+   "b": "SnowTigerBeastman",
+   "child": "SnowTigerBeastman"
+  },
+  {
+   "a": "Kitsunebi",
+   "b": "IceFox",
+   "child": "Kitsunebi_Ice"
+  },
+  {
+   "a": "RaijinDaughter",
+   "b": "MysteryMask",
+   "child": "RaijinDaughter_Water"
+  },
+  {
+   "a": "WhiteTiger",
+   "b": "FeatherOstrich",
+   "child": "WhiteTiger_Ground"
+  },
+  {
+   "a": "FengyunDeeper",
+   "b": "BlueThunderHorse",
+   "child": "FengyunDeeper_Electric"
+  },
+  {
+   "a": "BerryGoat",
+   "b": "PurpleSpider",
+   "child": "BerryGoat_Dark"
+  },
+  {
+   "a": "Werewolf",
+   "b": "MopKing",
+   "child": "Werewolf_Ice"
+  },
+  {
+   "a": "Horus",
+   "b": "Umihebi",
+   "child": "Horus_Water"
+  },
+  {
+   "a": "PinkRabbit",
+   "b": "LittleBriarRose",
+   "child": "PinkRabbit_Grass"
+  },
+  {
+   "a": "HerculesBeetle",
+   "b": "DrillGame",
+   "child": "HerculesBeetle_Ground"
+  },
+  {
+   "a": "AmaterasuWolf",
+   "b": "BadCatgirl",
+   "child": "AmaterasuWolf_Dark"
+  },
+  {
+   "a": "Kitsunebi_Ice",
+   "b": "Kitsunebi_Ice",
+   "child": "Kitsunebi_Ice"
+  },
+  {
+   "a": "RaijinDaughter_Water",
+   "b": "RaijinDaughter_Water",
+   "child": "RaijinDaughter_Water"
+  },
+  {
+   "a": "WhiteTiger_Ground",
+   "b": "WhiteTiger_Ground",
+   "child": "WhiteTiger_Ground"
+  },
+  {
+   "a": "FengyunDeeper_Electric",
+   "b": "FengyunDeeper_Electric",
+   "child": "FengyunDeeper_Electric"
+  },
+  {
+   "a": "BerryGoat_Dark",
+   "b": "BerryGoat_Dark",
+   "child": "BerryGoat_Dark"
+  },
+  {
+   "a": "Werewolf_Ice",
+   "b": "Werewolf_Ice",
+   "child": "Werewolf_Ice"
+  },
+  {
+   "a": "Horus_Water",
+   "b": "Horus_Water",
+   "child": "Horus_Water"
+  },
+  {
+   "a": "PinkRabbit_Grass",
+   "b": "PinkRabbit_Grass",
+   "child": "PinkRabbit_Grass"
+  },
+  {
+   "a": "HerculesBeetle_Ground",
+   "b": "HerculesBeetle_Ground",
+   "child": "HerculesBeetle_Ground"
+  },
+  {
+   "a": "AmaterasuWolf_Dark",
+   "b": "AmaterasuWolf_Dark",
+   "child": "AmaterasuWolf_Dark"
+  },
+  {
+   "a": "GoldenHorse",
+   "b": "Deer_Ground",
+   "child": "WhiteDeer"
+  },
+  {
+   "a": "WhiteDeer",
+   "b": "WhiteDeer",
+   "child": "WhiteDeer"
+  },
+  {
+   "a": "YakushimaMonster001",
+   "b": "YakushimaMonster001",
+   "child": "YakushimaMonster001"
+  },
+  {
+   "a": "YakushimaMonster001",
+   "b": "YakushimaMonster001_Blue",
+   "child": "YakushimaMonster001_Blue"
+  },
+  {
+   "a": "YakushimaMonster001",
+   "b": "YakushimaMonster001_Red",
+   "child": "YakushimaMonster001_Red"
+  },
+  {
+   "a": "YakushimaMonster001",
+   "b": "YakushimaMonster001_Purple",
+   "child": "YakushimaMonster001_Purple"
+  },
+  {
+   "a": "YakushimaMonster001",
+   "b": "YakushimaMonster001_Pink",
+   "child": "YakushimaMonster001_Pink"
+  },
+  {
+   "a": "YakushimaMonster001",
+   "b": "YakushimaMonster001_Rainbow",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001",
+   "b": "YakushimaMonster002",
+   "child": "YakushimaMonster002"
+  },
+  {
+   "a": "YakushimaMonster001",
+   "b": "YakushimaMonster003",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001",
+   "b": "YakushimaMonster003_Purple",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001",
+   "b": "YakushimaBoss001",
+   "child": "YakushimaBoss001"
+  },
+  {
+   "a": "YakushimaMonster001",
+   "b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small"
+  },
+  {
+   "a": "YakushimaMonster001_Blue",
+   "b": "YakushimaMonster001_Blue",
+   "child": "YakushimaMonster001_Blue"
+  },
+  {
+   "a": "YakushimaMonster001_Blue",
+   "b": "YakushimaMonster001_Red",
+   "child": "YakushimaMonster001_Purple"
+  },
+  {
+   "a": "YakushimaMonster001_Blue",
+   "b": "YakushimaMonster001_Purple",
+   "child": "YakushimaMonster001_Purple"
+  },
+  {
+   "a": "YakushimaMonster001_Blue",
+   "b": "YakushimaMonster001_Pink",
+   "child": "YakushimaMonster001_Pink"
+  },
+  {
+   "a": "YakushimaMonster001_Blue",
+   "b": "YakushimaMonster001_Rainbow",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001_Blue",
+   "b": "YakushimaMonster002",
+   "child": "YakushimaMonster002"
+  },
+  {
+   "a": "YakushimaMonster001_Blue",
+   "b": "YakushimaMonster003",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001_Blue",
+   "b": "YakushimaMonster003_Purple",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001_Blue",
+   "b": "YakushimaBoss001",
+   "child": "YakushimaBoss001"
+  },
+  {
+   "a": "YakushimaMonster001_Blue",
+   "b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small"
+  },
+  {
+   "a": "YakushimaMonster001_Red",
+   "b": "YakushimaMonster001_Red",
+   "child": "YakushimaMonster001_Red"
+  },
+  {
+   "a": "YakushimaMonster001_Red",
+   "b": "YakushimaMonster001_Purple",
+   "child": "YakushimaMonster001_Purple"
+  },
+  {
+   "a": "YakushimaMonster001_Red",
+   "b": "YakushimaMonster001_Pink",
+   "child": "YakushimaMonster001_Pink"
+  },
+  {
+   "a": "YakushimaMonster001_Red",
+   "b": "YakushimaMonster001_Rainbow",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001_Red",
+   "b": "YakushimaMonster002",
+   "child": "YakushimaMonster002"
+  },
+  {
+   "a": "YakushimaMonster001_Red",
+   "b": "YakushimaMonster003",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001_Red",
+   "b": "YakushimaMonster003_Purple",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001_Red",
+   "b": "YakushimaBoss001",
+   "child": "YakushimaBoss001"
+  },
+  {
+   "a": "YakushimaMonster001_Red",
+   "b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small"
+  },
+  {
+   "a": "YakushimaMonster001_Purple",
+   "b": "YakushimaMonster001_Purple",
+   "child": "YakushimaMonster001_Purple"
+  },
+  {
+   "a": "YakushimaMonster001_Purple",
+   "b": "YakushimaMonster001_Pink",
+   "child": "YakushimaMonster001_Pink"
+  },
+  {
+   "a": "YakushimaMonster001_Purple",
+   "b": "YakushimaMonster001_Rainbow",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001_Purple",
+   "b": "YakushimaMonster002",
+   "child": "YakushimaMonster002"
+  },
+  {
+   "a": "YakushimaMonster001_Purple",
+   "b": "YakushimaMonster003",
+   "child": "YakushimaMonster003_Purple"
+  },
+  {
+   "a": "YakushimaMonster001_Purple",
+   "b": "YakushimaMonster003_Purple",
+   "child": "YakushimaMonster003_Purple"
+  },
+  {
+   "a": "YakushimaMonster001_Purple",
+   "b": "YakushimaBoss001",
+   "child": "YakushimaBoss001"
+  },
+  {
+   "a": "YakushimaMonster001_Purple",
+   "b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small"
+  },
+  {
+   "a": "YakushimaMonster001_Pink",
+   "b": "YakushimaMonster001_Pink",
+   "child": "YakushimaMonster001_Pink"
+  },
+  {
+   "a": "YakushimaMonster001_Pink",
+   "b": "YakushimaMonster001_Rainbow",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001_Pink",
+   "b": "YakushimaMonster002",
+   "child": "YakushimaMonster002"
+  },
+  {
+   "a": "YakushimaMonster001_Pink",
+   "b": "YakushimaMonster003",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001_Pink",
+   "b": "YakushimaMonster003_Purple",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001_Pink",
+   "b": "YakushimaBoss001",
+   "child": "YakushimaBoss001"
+  },
+  {
+   "a": "YakushimaMonster001_Pink",
+   "b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small"
+  },
+  {
+   "a": "YakushimaMonster001_Rainbow",
+   "b": "YakushimaMonster001_Rainbow",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001_Rainbow",
+   "b": "YakushimaMonster002",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001_Rainbow",
+   "b": "YakushimaMonster003",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001_Rainbow",
+   "b": "YakushimaMonster003_Purple",
+   "child": "YakushimaMonster001_Rainbow"
+  },
+  {
+   "a": "YakushimaMonster001_Rainbow",
+   "b": "YakushimaBoss001",
+   "child": "YakushimaBoss001"
+  },
+  {
+   "a": "YakushimaMonster001_Rainbow",
+   "b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small"
+  },
+  {
+   "a": "YakushimaMonster002",
+   "b": "YakushimaMonster002",
+   "child": "YakushimaMonster002"
+  },
+  {
+   "a": "YakushimaMonster002",
+   "b": "YakushimaMonster003",
+   "child": "YakushimaMonster002"
+  },
+  {
+   "a": "YakushimaMonster002",
+   "b": "YakushimaMonster003_Purple",
+   "child": "YakushimaMonster002"
+  },
+  {
+   "a": "YakushimaMonster002",
+   "b": "YakushimaBoss001",
+   "child": "YakushimaBoss001"
+  },
+  {
+   "a": "YakushimaMonster002",
+   "b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small"
+  },
+  {
+   "a": "YakushimaMonster003",
+   "b": "YakushimaMonster003",
+   "child": "YakushimaMonster003"
+  },
+  {
+   "a": "YakushimaMonster003",
+   "b": "YakushimaMonster003_Purple",
+   "child": "YakushimaMonster003_Purple"
+  },
+  {
+   "a": "YakushimaMonster003",
+   "b": "YakushimaBoss001",
+   "child": "YakushimaBoss001"
+  },
+  {
+   "a": "YakushimaMonster003",
+   "b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small"
+  },
+  {
+   "a": "YakushimaMonster003_Purple",
+   "b": "YakushimaMonster003_Purple",
+   "child": "YakushimaMonster003_Purple"
+  },
+  {
+   "a": "YakushimaMonster003_Purple",
+   "b": "YakushimaBoss001",
+   "child": "YakushimaBoss001"
+  },
+  {
+   "a": "YakushimaMonster003_Purple",
+   "b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small"
+  },
+  {
+   "a": "YakushimaBoss001",
+   "b": "YakushimaBoss001",
+   "child": "YakushimaBoss001"
+  },
+  {
+   "a": "YakushimaBoss001",
+   "b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001"
+  },
+  {
+   "a": "YakushimaBoss001_Small",
+   "b": "YakushimaBoss001_Small",
+   "child": "YakushimaBoss001_Small"
+  },
+  {
+   "a": "NegativeOctopus_Neutral",
+   "b": "NegativeOctopus_Neutral",
+   "child": "NegativeOctopus_Neutral"
+  },
+  {
+   "a": "Penguin_Electric",
+   "b": "Penguin_Electric",
+   "child": "Penguin_Electric"
+  },
+  {
+   "a": "CaptainPenguin_Black",
+   "b": "CaptainPenguin_Black",
+   "child": "CaptainPenguin_Black"
+  },
+  {
+   "a": "FlyingManta_Thunder",
+   "b": "FlyingManta_Thunder",
+   "child": "FlyingManta_Thunder"
+  },
+  {
+   "a": "BluePlatypus_Fire",
+   "b": "BluePlatypus_Fire",
+   "child": "BluePlatypus_Fire"
+  },
+  {
+   "a": "LazyCatfish_Gold",
+   "b": "LazyCatfish_Gold",
+   "child": "LazyCatfish_Gold"
+  },
+  {
+   "a": "TentacleTurtle_Ground",
+   "b": "TentacleTurtle_Ground",
+   "child": "TentacleTurtle_Ground"
+  },
+  {
+   "a": "KendoFrog_Dark",
+   "b": "KendoFrog_Dark",
+   "child": "KendoFrog_Dark"
+  },
+  {
+   "a": "BlueDragon_Ice",
+   "b": "BlueDragon_Ice",
+   "child": "BlueDragon_Ice"
+  },
+  {
+   "a": "IceNarwhal_Fire",
+   "b": "IceNarwhal_Fire",
+   "child": "IceNarwhal_Fire"
+  },
+  {
+   "a": "GhostAnglerfish_Fire",
+   "b": "GhostAnglerfish_Fire",
+   "child": "GhostAnglerfish_Fire"
+  },
+  {
+   "a": "StuffedShark_Fire",
+   "b": "StuffedShark_Fire",
+   "child": "StuffedShark_Fire"
+  },
+  {
+   "a": "PoseidonOrca",
+   "b": "PoseidonOrca",
+   "child": "PoseidonOrca"
+  },
+  {
+   "a": "NegativeOctopus",
+   "b": "PinkRabbit",
+   "child": "NegativeOctopus_Neutral"
+  },
+  {
+   "a": "Penguin",
+   "b": "ElecCat",
+   "child": "Penguin_Electric"
+  },
+  {
+   "a": "CaptainPenguin",
+   "b": "ThunderDog",
+   "child": "CaptainPenguin_Black"
+  },
+  {
+   "a": "FlyingManta",
+   "b": "Kirin",
+   "child": "FlyingManta_Thunder"
+  },
+  {
+   "a": "Blueplatypus",
+   "b": "LavaGirl",
+   "child": "BluePlatypus_Fire"
+  },
+  {
+   "a": "LazyCatfish",
+   "b": "Deer_Ground",
+   "child": "LazyCatfish_Gold"
+  },
+  {
+   "a": "TentacleTurtle",
+   "b": "DrillGame",
+   "child": "TentacleTurtle_Ground"
+  },
+  {
+   "a": "KendoFrog",
+   "b": "Ronin_Dark",
+   "child": "KendoFrog_Dark"
+  },
+  {
+   "a": "BlueDragon",
+   "b": "SnowPeafowl",
+   "child": "BlueDragon_Ice"
+  },
+  {
+   "a": "IceNarwhal",
+   "b": "WeaselDragon_Fire",
+   "child": "IceNarwhal_Fire"
+  },
+  {
+   "a": "GhostAnglerfish",
+   "b": "CandleGhost",
+   "child": "GhostAnglerfish_Fire"
+  },
+  {
+   "a": "StuffedShark",
+   "b": "SharkKid_Fire",
+   "child": "StuffedShark_Fire"
+  },
+  {
+   "a": "LegendDeer",
+   "b": "LegendDeer",
+   "child": "LegendDeer"
+  },
+  {
+   "a": "Monkey_Fire",
+   "b": "Monkey_Fire",
+   "child": "Monkey_Fire"
+  },
+  {
+   "a": "Kirin_Ice",
+   "b": "Kirin_Ice",
+   "child": "Kirin_Ice"
+  },
+  {
+   "a": "ThunderDog_Ice",
+   "b": "ThunderDog_Ice",
+   "child": "ThunderDog_Ice"
+  },
+  {
+   "a": "ThunderBird_Ice",
+   "b": "ThunderBird_Ice",
+   "child": "ThunderBird_Ice"
+  },
+  {
+   "a": "SweetsSheep_Ground",
+   "b": "SweetsSheep_Ground",
+   "child": "SweetsSheep_Ground"
+  },
+  {
+   "a": "ScorpionMan_Electric",
+   "b": "ScorpionMan_Electric",
+   "child": "ScorpionMan_Electric"
+  },
+  {
+   "a": "BlackPuppy_Ice",
+   "b": "BlackPuppy_Ice",
+   "child": "BlackPuppy_Ice"
+  },
+  {
+   "a": "GhostRabbit_Grass",
+   "b": "GhostRabbit_Grass",
+   "child": "GhostRabbit_Grass"
+  },
+  {
+   "a": "NightBlueHorse_Neutral",
+   "b": "NightBlueHorse_Neutral",
+   "child": "NightBlueHorse_Neutral"
+  },
+  {
+   "a": "OctopusGirl_Neutral",
+   "b": "OctopusGirl_Neutral",
+   "child": "OctopusGirl_Neutral"
+  },
+  {
+   "a": "WhiteMoth_Neutral",
+   "b": "WhiteMoth_Neutral",
+   "child": "WhiteMoth_Neutral"
+  },
+  {
+   "a": "WingGolem_Fire",
+   "b": "WingGolem_Fire",
+   "child": "WingGolem_Fire"
+  },
+  {
+   "a": "FlowerDoll_Fire",
+   "b": "FlowerDoll_Fire",
+   "child": "FlowerDoll_Fire"
+  },
+  {
+   "a": "WhiteDeer_Dark",
+   "b": "WhiteDeer_Dark",
+   "child": "WhiteDeer_Dark"
+  },
+  {
+   "a": "IceSeal_Ground",
+   "b": "IceSeal_Ground",
+   "child": "IceSeal_Ground"
+  },
+  {
+   "a": "KingSunfish_Thunder",
+   "b": "KingSunfish_Thunder",
+   "child": "KingSunfish_Thunder"
+  },
+  {
+   "a": "GrassGolem_Dark",
+   "b": "GrassGolem_Dark",
+   "child": "GrassGolem_Dark"
+  },
+  {
+   "a": "CubeTurtle_Neutral",
+   "b": "CubeTurtle_Neutral",
+   "child": "CubeTurtle_Neutral"
+  },
+  {
+   "a": "GhostDragon_Fire",
+   "b": "GhostDragon_Fire",
+   "child": "GhostDragon_Fire"
+  },
+  {
+   "a": "VolcanoDragon_Ice",
+   "b": "VolcanoDragon_Ice",
+   "child": "VolcanoDragon_Ice"
+  },
+  {
+   "a": "RockBeast_Ice",
+   "b": "RockBeast_Ice",
+   "child": "RockBeast_Ice"
+  },
+  {
+   "a": "SwordCutlassfish_Fire",
+   "b": "SwordCutlassfish_Fire",
+   "child": "SwordCutlassfish_Fire"
+  },
+  {
+   "a": "ElecSnail_Ground",
+   "b": "ElecSnail_Ground",
+   "child": "ElecSnail_Ground"
+  },
+  {
+   "a": "CactusDoll_Dark",
+   "b": "CactusDoll_Dark",
+   "child": "CactusDoll_Dark"
+  },
+  {
+   "a": "GrassMinotaur_Ice",
+   "b": "GrassMinotaur_Ice",
+   "child": "GrassMinotaur_Ice"
+  },
+  {
+   "a": "Monkey",
+   "b": "LavaGirl",
+   "child": "Monkey_Fire"
+  },
+  {
+   "a": "Kirin",
+   "b": "SnowPeafowl",
+   "child": "Kirin_Ice"
+  },
+  {
+   "a": "ThunderDog",
+   "b": "IceFox",
+   "child": "ThunderDog_Ice"
+  },
+  {
+   "a": "ThunderBird",
+   "b": "SnowPeafowl",
+   "child": "ThunderBird_Ice"
+  },
+  {
+   "a": "SweetsSheep",
+   "b": "SmallArmadillo",
+   "child": "SweetsSheep_Ground"
+  },
+  {
+   "a": "ScorpionMan",
+   "b": "HadesBird_Electric",
+   "child": "ScorpionMan_Electric"
+  },
+  {
+   "a": "BlackPuppy",
+   "b": "IceCrocodile",
+   "child": "BlackPuppy_Ice"
+  },
+  {
+   "a": "GhostRabbit",
+   "b": "FlowerDoll",
+   "child": "GhostRabbit_Grass"
+  },
+  {
+   "a": "NightBlueHorse",
+   "b": "WhiteDeer",
+   "child": "NightBlueHorse_Neutral"
+  },
+  {
+   "a": "OctopusGirl",
+   "b": "LongCat",
+   "child": "OctopusGirl_Neutral"
+  },
+  {
+   "a": "WhiteMoth",
+   "b": "SleeveRabbit",
+   "child": "WhiteMoth_Neutral"
+  },
+  {
+   "a": "WingGolem",
+   "b": "RedArmorBird",
+   "child": "WingGolem_Fire"
+  },
+  {
+   "a": "FlowerDoll",
+   "b": "Ronin",
+   "child": "FlowerDoll_Fire"
+  },
+  {
+   "a": "WhiteDeer",
+   "b": "AmaterasuWolf_Dark",
+   "child": "WhiteDeer_Dark"
+  },
+  {
+   "a": "IceSeal",
+   "b": "Serpent_Ground",
+   "child": "IceSeal_Ground"
+  },
+  {
+   "a": "KingSunfish",
+   "b": "ElecLizard",
+   "child": "KingSunfish_Thunder"
+  },
+  {
+   "a": "GrassGolem",
+   "b": "CandleGhost",
+   "child": "GrassGolem_Dark"
+  },
+  {
+   "a": "CubeTurtle",
+   "b": "WhiteDeer",
+   "child": "CubeTurtle_Neutral"
+  },
+  {
+   "a": "GhostDragon",
+   "b": "Suzaku",
+   "child": "GhostDragon_Fire"
+  },
+  {
+   "a": "VolcanoDragon",
+   "b": "VolcanicMonster_Ice",
+   "child": "VolcanoDragon_Ice"
+  },
+  {
+   "a": "RockBeast",
+   "b": "Yeti",
+   "child": "RockBeast_Ice"
+  },
+  {
+   "a": "SwordCutlassfish",
+   "b": "SharkKid_Fire",
+   "child": "SwordCutlassfish_Fire"
+  },
+  {
+   "a": "ElecSnail",
+   "b": "TentacleTurtle_Ground",
+   "child": "ElecSnail_Ground"
+  },
+  {
+   "a": "CactusDoll",
+   "b": "BlueberryFairy",
+   "child": "CactusDoll_Dark"
+  },
+  {
+   "a": "GrassMinotaur",
+   "b": "RockBeast_Ice",
+   "child": "GrassMinotaur_Ice"
+  },
+  {
+   "a": "BlueSkyDragon",
+   "b": "BlueSkyDragon",
+   "child": "BlueSkyDragon"
+  },
+  {
+   "a": "FlowerPrince",
+   "b": "FlowerPrince",
+   "child": "FlowerPrince"
+  },
+  {
+   "a": "Mothman",
+   "b": "Mothman",
+   "child": "Mothman"
+  }
+ ],
  "buildings": [
   {
    "cat": "Defense",
@@ -38646,6 +39942,8 @@ window.PAL_DATA = {
  ],
  "pals": [
   {
+   "breedIgnore": false,
+   "breedPriority": 305000,
    "breedRank": 3050,
    "desc": "A walk up a hill tends to end with this Pal tumbling back down.\nThis causes it to become dizzy and unable to move,\nmaking it easy to capture and kill.\nAs a result, this Pal has tumbled down to the very bottom\nof the food chain itself.",
    "drops": [
@@ -38670,6 +39968,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SheepBall",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Lamball",
    "no": "001",
    "nocturnal": false,
@@ -38732,6 +40031,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 40
    },
+   "tribe": "SheepBall",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -38740,6 +40040,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 276000,
    "breedRank": 2760,
    "desc": "At a glance it appears full of confidence, but it is in fact weak and cowardly.\nBeing toyed with by a Cattiva\nis in many ways the greatest of disgraces.",
    "drops": [
@@ -38758,6 +40060,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "PinkCat",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Cattiva",
    "no": "002",
    "nocturnal": false,
@@ -38821,6 +40124,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "PinkCat",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -38830,6 +40134,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 308000,
    "breedRank": 3080,
    "desc": "Extremely weak and far too delicious.\nIt is one of the weakest Pals alongside Lamball.\nNo matter how many are hunted, they just keep appearing.",
    "drops": [
@@ -38854,6 +40160,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ChickenPal",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Chikipi",
    "no": "003",
    "nocturnal": false,
@@ -38915,6 +40222,7 @@ window.PAL_DATA = {
     "support": 70,
     "walk": 50
    },
+   "tribe": "ChickenPal",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -38922,6 +40230,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 302000,
    "breedRank": 3020,
    "desc": "Intelligent as a five to seven-year-old human child.\nIt makes a wonderful partner, but there have been more than a few cases\nwhere they've killed their master after learning to use weapons.",
    "drops": [
@@ -38946,6 +40256,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Carbunclo",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Lifmunk",
    "no": "004",
    "nocturnal": false,
@@ -39010,6 +40321,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 40
    },
+   "tribe": "Carbunclo",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -39020,6 +40332,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 298000,
    "breedRank": 2980,
    "desc": "Using its own body water, this Pal can create waves anywhere.\nIt body surfs when in a hurry, but the resulting speed often ends\nin a fatal collision.",
    "drops": [
@@ -39044,6 +40358,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BluePlatypus",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Fuack",
    "no": "005",
    "nocturnal": false,
@@ -39105,6 +40420,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 105
    },
+   "tribe": "Blueplatypus",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -39113,6 +40429,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 575,
    "breedRank": 2300,
    "desc": "With a belly built for friction, this Pal sparks flames as it body surfs.\nBut when it gets carried away, it often ends up a rolling fireball.",
    "drops": [
@@ -39144,6 +40462,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BluePlatypus_Fire",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Fuack Ignis",
    "no": "005B",
    "nocturnal": false,
@@ -39205,6 +40524,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 105
    },
+   "tribe": "BluePlatypus_Fire",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -39214,6 +40534,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 306000,
    "breedRank": 3060,
    "desc": "The idol of Palpagos Island.\nIf you bully a Vixy,\nyou best be prepared to become enemies with the whole world.",
    "drops": [
@@ -39238,6 +40560,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CuteFox",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Vixy",
    "no": "006",
    "nocturnal": false,
@@ -39299,6 +40622,7 @@ window.PAL_DATA = {
     "support": 140,
     "walk": 60
    },
+   "tribe": "CuteFox",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -39306,6 +40630,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 274000,
    "breedRank": 2740,
    "desc": "Riding the wind, this Pal travels where it pleases.\nShould it find a partner along the way,\nthe encounter will mark its journey's end.",
    "drops": [
@@ -39324,6 +40650,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FlyingManta",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Celaray",
    "no": "007",
    "nocturnal": false,
@@ -39385,6 +40712,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "FlyingManta",
    "unreleased": false,
    "work": {
     "transporting": 1,
@@ -39392,6 +40720,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 574,
    "breedRank": 2380,
    "desc": "Its flashy patterns help it attract a partner.\nBut after a long history of electrocution incidents involving Celaray Lux,\nyellow-and-black stripes are now seen across the island as a sign of danger.",
    "drops": [
@@ -39411,6 +40741,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FlyingManta_Thunder",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Celaray Lux",
    "no": "007B",
    "nocturnal": false,
@@ -39472,6 +40803,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "FlyingManta_Thunder",
    "unreleased": false,
    "work": {
     "electricity": 2,
@@ -39480,6 +40812,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 289000,
    "breedRank": 2890,
    "desc": "Compared to Lamball, it has finer wool\nand a temperament more suited for domestication.\nHowever, it has historically always been kept as a pet.\nCuteness is considered a virtue.",
    "drops": [
@@ -39498,6 +40832,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WoolFox",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Cremis",
    "no": "008",
    "nocturnal": false,
@@ -39560,6 +40895,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 40
    },
+   "tribe": "WoolFox",
    "unreleased": false,
    "work": {
     "farming": 2,
@@ -39567,6 +40903,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 260000,
    "breedRank": 2600,
    "desc": "Those who disgrace the honor of the herd are forced to take their own life.\nBy piercing their inflated vocal sac with a tree branch,\nthey are blown away into the atmosphere and return to the afterlife.",
    "drops": [
@@ -39591,6 +40929,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "KendoFrog",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Croajiro",
    "no": "009",
    "nocturnal": false,
@@ -39652,6 +40991,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 66
    },
+   "tribe": "KendoFrog",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -39661,6 +41001,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 186000,
    "breedRank": 1860,
    "desc": "The Croajiro who have forsaken their honor gather and form splinter groups.\nThey will use any underhanded means to take down their chosen prey.\nIf you encounter a pack of Croajiro Noct in the dead of the night,\nit's your life that's on the line.",
    "drops": [
@@ -39692,6 +41034,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "KendoFrog_Dark",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Croajiro Noct",
    "no": "009B",
    "nocturnal": true,
@@ -39755,6 +41098,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 66
    },
+   "tribe": "KendoFrog_Dark",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -39764,6 +41108,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 263000,
    "breedRank": 2630,
    "desc": "When in doubt, punch it till it works—that’s Herbil's approach to fixing things.\nWith strength perfectly tuned for humans, sometimes just one punch is enough to restart a stopped heart.",
    "drops": [
@@ -39789,6 +41135,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "LeafMomonga",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Herbil",
    "no": "010",
    "nocturnal": false,
@@ -39851,6 +41198,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 30
    },
+   "tribe": "LeafMomonga",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -39859,6 +41207,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 307000,
    "breedRank": 3070,
    "desc": "Large amounts of water pour from what is thought to be its nose,\nthough some say that it is, in fact, just snot.\nThis has sparked a fierce debate among Pal scholars.",
    "drops": [
@@ -39877,6 +41227,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Ganesha",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Teafant",
    "no": "011",
    "nocturnal": false,
@@ -39939,12 +41290,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "Ganesha",
    "unreleased": false,
    "work": {
     "watering": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 295000,
    "breedRank": 2950,
    "desc": "A strange Pal with a body resembling tree sap.\nIt gradually loses strength if it has nothing to cover\nits body with, eventually rotting away.",
    "drops": [
@@ -39970,6 +41324,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "PlantSlime",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Gumoss",
    "no": "012",
    "nocturnal": false,
@@ -40031,12 +41386,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "PlantSlime",
    "unreleased": false,
    "work": {
     "planting": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 293000,
    "breedRank": 2930,
    "desc": "Pupperai territorial disputes begin with a staredown\nand end in a single, quick strike.\nTraining them to |stay| is risky business,\nas the |go| command triggers that same attack instinct.",
    "drops": [
@@ -40055,6 +41413,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SamuraiDog",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Pupperai",
    "no": "013",
    "nocturnal": false,
@@ -40120,6 +41479,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 45
    },
+   "tribe": "SamuraiDog",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -40128,6 +41488,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 297000,
    "breedRank": 2970,
    "desc": "Some individuals once had three or more leaves on their foreheads.\nRegarded as symbols of good fortune,\nthose with more leaves were heavily hunted,\nleading the species to evolve fewer leaves over time.",
    "drops": [
@@ -40147,6 +41509,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CloverFairy",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Clovee",
    "no": "014",
    "nocturnal": false,
@@ -40208,6 +41571,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "CloverFairy",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -40215,6 +41579,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 303000,
    "breedRank": 3030,
    "desc": "It releases the electricity stored in its body when under attack.\nThe voltage it generates exceeds 10 million volts,\nmaking it more lethal than any conventional heavy firearms when thrown.",
    "drops": [
@@ -40233,6 +41599,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Hedgehog",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Jolthog",
    "no": "015",
    "nocturnal": false,
@@ -40295,12 +41662,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "Hedgehog",
    "unreleased": false,
    "work": {
     "electricity": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 285000,
    "breedRank": 2850,
    "desc": "It releases the cold air stored in its body when under attack.\nThe frigid blast it radiates is cold enough to freeze the surrounding air\nand easily pierces through any attacker's body.",
    "drops": [
@@ -40319,6 +41689,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Hedgehog_Ice",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Jolthog Cryst",
    "no": "015B",
    "nocturnal": false,
@@ -40381,12 +41752,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "Hedgehog_Ice",
    "unreleased": false,
    "work": {
     "cooling": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 300000,
    "breedRank": 3000,
    "desc": "It has few friends because of the perpetually grouchy look on its face,\nbut it is in fact kindhearted.\nSome have seen it feeding Vixy who have strayed from their pack.",
    "drops": [
@@ -40405,6 +41779,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "NegativeKoala",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Depresso",
    "no": "016",
    "nocturnal": true,
@@ -40467,6 +41842,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 20
    },
+   "tribe": "NegativeKoala",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -40476,6 +41852,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 296000,
    "breedRank": 2960,
    "desc": "The feathers of this Pal have all but disappeared,\nbut sadly, its desire to fly has remained as strong as ever.\nEven now, it tries to fly again in any way it can.",
    "drops": [
@@ -40501,6 +41879,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Penguin",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Pengullet",
    "no": "017",
    "nocturnal": false,
@@ -40564,6 +41943,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "Penguin",
    "unreleased": false,
    "work": {
     "cooling": 1,
@@ -40573,6 +41953,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 572,
    "breedRank": 2490,
    "desc": "The feathers of this Pal have all but disappeared, and it can no longer fly.\nYet its longing for the sky has turned to jealousy—\nso it harnessed electricity to strike down those who still soar.",
    "drops": [
@@ -40598,6 +41980,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Penguin_Electric",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Pengullet Lux",
    "no": "017B",
    "nocturnal": false,
@@ -40661,6 +42044,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "Penguin_Electric",
    "unreleased": false,
    "work": {
     "electricity": 2,
@@ -40670,6 +42054,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 207000,
    "breedRank": 2070,
    "desc": "Surprisingly, it is unrelated to Pengullet.\nHowever, since this Pal gets pampered as it pleases,\nfor now, it's doing its best to strut arrogantly.",
    "drops": [
@@ -40695,6 +42081,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CaptainPenguin",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Penking",
    "no": "018",
    "nocturnal": false,
@@ -40757,6 +42144,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 110
    },
+   "tribe": "CaptainPenguin",
    "unreleased": false,
    "work": {
     "cooling": 2,
@@ -40767,6 +42155,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 573,
    "breedRank": 1850,
    "desc": "Its body changed color after gaining electricity to improve underwater hunting.\nAs a result, it lost the affection of Pengullet—\nbut strangely enough, it now has a loyal follower: Pengullet Lux.",
    "drops": [
@@ -40792,6 +42182,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CaptainPenguin_Black",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Penking Lux",
    "no": "018B",
    "nocturnal": false,
@@ -40854,6 +42245,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 110
    },
+   "tribe": "CaptainPenguin_Black",
    "unreleased": false,
    "work": {
     "electricity": 3,
@@ -40864,6 +42256,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 294000,
    "breedRank": 2940,
    "desc": "Often lost in thought, it sometimes\nfinds it difficult to sleep.\n|I think, therefore I am.|",
    "drops": [
@@ -40888,6 +42282,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WizardOwl",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Hoocrates",
    "no": "019",
    "nocturnal": true,
@@ -40949,12 +42344,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 70
    },
+   "tribe": "WizardOwl",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 272000,
    "breedRank": 2720,
    "desc": "Don't be fooled by this Pal's fluffy appearance.\nA hypersonic kick from one of its long legs may\nsend you flying to the other side of the world.",
    "drops": [
@@ -40979,6 +42377,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Alpaca",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Melpaca",
    "no": "020",
    "nocturnal": false,
@@ -41044,12 +42443,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 62
    },
+   "tribe": "Alpaca",
    "unreleased": false,
    "work": {
     "farming": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 222000,
    "breedRank": 2220,
    "desc": "Melpaca serve this Pal.\nContests between Kingpaca offer up their vassals as a wager.\nThose seen alone are losers of such contests.",
    "drops": [
@@ -41068,6 +42470,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "KingAlpaca",
    "kind": "dex",
+   "maleChance": 90,
    "name": "Kingpaca",
    "no": "021",
    "nocturnal": false,
@@ -41133,12 +42536,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "KingAlpaca",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 153000,
    "breedRank": 1530,
    "desc": "With a heart of ice, this Pal is terrible at expressing its emotions.\nA solitary individual is pitiable,\nseen as too clumsy in the eyes of a Melpaca.",
    "drops": [
@@ -41163,6 +42569,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "KingAlpaca_Ice",
    "kind": "dex",
+   "maleChance": 90,
    "name": "Kingpaca Cryst",
    "no": "021B",
    "nocturnal": false,
@@ -41232,6 +42639,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "KingAlpaca_Ice",
    "unreleased": false,
    "work": {
     "cooling": 4,
@@ -41239,6 +42647,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 291000,
    "breedRank": 2910,
    "desc": "It puts those it is interested in to sleep and shows them\nan endless stream of happy dreams.\nThose who fall under its spell are never to wake until death takes them.",
    "drops": [
@@ -41263,6 +42673,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "DreamDemon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Daedream",
    "no": "022",
    "nocturnal": true,
@@ -41325,6 +42736,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "DreamDemon",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -41333,6 +42745,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 290000,
    "breedRank": 2900,
    "desc": "Long ago, this Pal used long objects like tree branches as weapons.\nAfter coming into contact with humans, however,\nit found something slightly more effective: guns.",
    "drops": [
@@ -41351,6 +42765,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Monkey",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Tanzee",
    "no": "023",
    "nocturnal": false,
@@ -41415,6 +42830,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 48
    },
+   "tribe": "Monkey",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -41425,6 +42841,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 283000,
    "breedRank": 2830,
    "desc": "Its palms have evolved to handle burning objects without getting scorched.\nWhen its gun runs out of ammo,\nit may grab the heated barrel with its bare hands and use it to club its foes.",
    "drops": [
@@ -41449,6 +42867,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Monkey_Fire",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Tanzee Ignis",
    "no": "023B",
    "nocturnal": false,
@@ -41513,6 +42932,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 48
    },
+   "tribe": "Monkey_Fire",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -41522,6 +42942,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 292000,
    "breedRank": 2920,
    "desc": "If you find Nox hair in your bedding, you should\nleave it where it lays and leave immediately.\nPicking it up is a one-way-ticket to a never ending night.",
    "drops": [
@@ -41546,6 +42968,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "NightFox",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Nox",
    "no": "024",
    "nocturnal": true,
@@ -41607,12 +43030,15 @@ window.PAL_DATA = {
     "support": 140,
     "walk": 60
    },
+   "tribe": "NightFox",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 270000,
    "breedRank": 2700,
    "desc": "When it starts crying, this Pal produces magma in place of tears.\nThe magma that pours out is absorbed back into its body,\ncausing it to get hotter and hotter.\nThe more it cries, the stronger it becomes.",
    "drops": [
@@ -41637,6 +43063,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "LavaGirl",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Flambelle",
    "no": "025",
    "nocturnal": false,
@@ -41699,6 +43126,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 98
    },
+   "tribe": "LavaGirl",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -41708,6 +43136,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 287000,
    "breedRank": 2870,
    "desc": "Wild Rooby surprisingly never gets sick.\nEating one piece of charcoal a day, made by burning a branch,\nis the secret to its eternal health.",
    "drops": [
@@ -41732,6 +43162,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FlameBambi",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Rooby",
    "no": "026",
    "nocturnal": false,
@@ -41794,6 +43225,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "FlameBambi",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -41801,6 +43233,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 304000,
    "breedRank": 3040,
    "desc": "Its hard tail does not deteriorate even when cut off.\nSome believed these severed tails bring good luck,\nbut for the innumerable Mau who were\npoached as a result, they were anything but.",
    "drops": [
@@ -41825,6 +43259,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Bastet",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Mau",
    "no": "027",
    "nocturnal": true,
@@ -41886,6 +43321,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 105
    },
+   "tribe": "Bastet",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -41893,6 +43329,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 275000,
    "breedRank": 2750,
    "desc": "Its crystalline tail is beautiful, but shatters when this Pal dies.\nSome believe it is good luck to raise them,\nso Mau Cryst in captivity are treated with great care.",
    "drops": [
@@ -41917,6 +43355,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Bastet_Ice",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Mau Cryst",
    "no": "027B",
    "nocturnal": false,
@@ -41978,6 +43417,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 105
    },
+   "tribe": "Bastet_Ice",
    "unreleased": false,
    "work": {
     "cooling": 1,
@@ -41985,6 +43425,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 288000,
    "breedRank": 2880,
    "desc": "Being an extremely aggressive Pal, it often picks fights before gauging its opponents' strength.\nThough small, its powerful charge can even send boulders flying.",
    "drops": [
@@ -42015,6 +43457,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Boar",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Rushoar",
    "no": "028",
    "nocturnal": false,
@@ -42079,12 +43522,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "Boar",
    "unreleased": false,
    "work": {
     "mining": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 299000,
    "breedRank": 2990,
    "desc": "It is unskilled at controlling fire from the moment it is born\nand tends to choke on the flames it breathes unintentionally.\nFoxparks sneezes are one of the leading causes of forest fires.",
    "drops": [
@@ -42109,6 +43555,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Kitsunebi",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Foxparks",
    "no": "029",
    "nocturnal": false,
@@ -42172,12 +43619,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "Kitsunebi",
    "unreleased": false,
    "work": {
     "kindling": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 250000,
    "breedRank": 2500,
    "desc": "It is unskilled at controlling cold air from the moment it is born\nand tends to choke on the frost it breathes unintentionally.\nWhen Foxparks Cryst catches a cold, its nasal discharge freezes,\nmaking it difficult to breathe and causing it to panic.",
    "drops": [
@@ -42202,6 +43652,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Kitsunebi_Ice",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Foxparks Cryst",
    "no": "029B",
    "nocturnal": false,
@@ -42265,12 +43716,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "Kitsunebi_Ice",
    "unreleased": false,
    "work": {
     "cooling": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 277000,
    "breedRank": 2770,
    "desc": "It wraps itself around an enemy's head, sucking out their insides.\nPal mummies are occasionally found, but these are in fact\nKillamari victims.",
    "drops": [
@@ -42302,6 +43756,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "NegativeOctopus",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Killamari",
    "no": "030",
    "nocturnal": true,
@@ -42363,6 +43818,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "NegativeOctopus",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -42371,6 +43827,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 571,
    "breedRank": 2540,
    "desc": "It sinks its fangs into the enemy’s neck, draining every last drop of blood.\nWhen two Killamari Primos latch onto each other,\nthey become locked in a relentless struggle—each trying to suck the other dry until one withers away.",
    "drops": [
@@ -42396,6 +43854,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "NegativeOctopus_Neutral",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Killamari Primo",
    "no": "030B",
    "nocturnal": false,
@@ -42457,6 +43916,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "NegativeOctopus_Neutral",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -42465,6 +43925,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 279000,
    "breedRank": 2790,
    "desc": "Its large claws boast of diamond-like hardness.\nHowever, sharpening these claws consumes most of its energy,\nleading it to sometimes spending entire days doing nothing else.",
    "drops": [
@@ -42483,6 +43945,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CuteMole",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Fuddler",
    "no": "031",
    "nocturnal": false,
@@ -42548,6 +44011,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "CuteMole",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -42556,6 +44020,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 271000,
    "breedRank": 2710,
    "desc": "The one who possesses the most impressive antlers\nbecomes the leader of the herd.\nIf their antlers are broken, they become depressed\nand leave the herd never to be seen again.",
    "drops": [
@@ -42586,6 +44052,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Deer",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Eikthyrdeer",
    "no": "032",
    "nocturnal": false,
@@ -42651,12 +44118,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "Deer",
    "unreleased": false,
    "work": {
     "lumbering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 258000,
    "breedRank": 2580,
    "desc": "The individual with the hardest horns becomes the leader.\nOnce the horns are lost, so too is its leadership status.\nIt leaves the herd amidst farewell glances and quietly returns to the earth.",
    "drops": [
@@ -42687,6 +44157,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Deer_Ground",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Eikthyrdeer Terra",
    "no": "032B",
    "nocturnal": false,
@@ -42757,12 +44228,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "Deer_Ground",
    "unreleased": false,
    "work": {
     "lumbering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 268000,
    "breedRank": 2680,
    "desc": "Long ago Direhowl would hunt alongside humans\nbut over the years this bond faded.",
    "drops": [
@@ -42793,6 +44267,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Garm",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Direhowl",
    "no": "033",
    "nocturnal": false,
@@ -42860,12 +44335,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "Garm",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 261000,
    "breedRank": 2610,
    "desc": "The shrub on this Pal's back produces berries as long as it is properly fed.\nIt offers these berries to potential mates, and if the flavor is to their liking, romance blossoms.",
    "drops": [
@@ -42896,6 +44374,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BerryGoat",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Caprity",
    "no": "034",
    "nocturnal": false,
@@ -42958,6 +44437,7 @@ window.PAL_DATA = {
     "support": 120,
     "walk": 70
    },
+   "tribe": "BerryGoat",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -42965,6 +44445,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 194000,
    "breedRank": 1940,
    "desc": "The berries that grow on its back change flavor according to its emotions.\nThe harsher the environment it grows in, the sweeter the berries become.\nThis is why most Caprity Noct raised in captivity have never known love.",
    "drops": [
@@ -43001,6 +44483,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BerryGoat_Dark",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Caprity Noct",
    "no": "034B",
    "nocturnal": true,
@@ -43063,6 +44546,7 @@ window.PAL_DATA = {
     "support": 120,
     "walk": 70
    },
+   "tribe": "BerryGoat_Dark",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -43070,6 +44554,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 284000,
    "breedRank": 2840,
    "desc": "Crawling along the ground, it eats microscopic organic matter.\nAfter a while, it discharges any substances that provide no nutrition.\nBy using it as a mop for cleaning, everyone wins!",
    "drops": [
@@ -43094,6 +44580,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "MopBaby",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Swee",
    "no": "035",
    "nocturnal": false,
@@ -43155,6 +44642,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "MopBaby",
    "unreleased": false,
    "work": {
     "cooling": 1,
@@ -43162,6 +44650,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 215000,
    "breedRank": 2150,
    "desc": "While hibernating, a large number of Swee\nhide within its voluminous body hair.\nThe most ever recorded is 101.",
    "drops": [
@@ -43180,6 +44670,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "MopKing",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Sweepa",
    "no": "036",
    "nocturnal": false,
@@ -43244,6 +44735,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "MopKing",
    "unreleased": false,
    "work": {
     "cooling": 3,
@@ -43251,6 +44743,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 241000,
    "breedRank": 2410,
    "desc": "To protect its fragile body, it developed an incredibly tough shell.\nUnfortunately, it's utterly defenseless underneath.\nEven a little tickle could knock it out cold.",
    "drops": [
@@ -43275,6 +44769,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "TentacleTurtle",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Turtacle",
    "no": "037",
    "nocturnal": false,
@@ -43336,6 +44831,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "TentacleTurtle",
    "unreleased": false,
    "work": {
     "mining": 1,
@@ -43344,6 +44840,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 577,
    "breedRank": 1330,
    "desc": "To protect its fragile body, it developed an incredibly tough shell.\nWith most of its senses concentrated in its limbs and shell,\nit can’t even tell if someone quietly touches its core.",
    "drops": [
@@ -43369,6 +44867,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "TentacleTurtle_Ground",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Turtacle Terra",
    "no": "037B",
    "nocturnal": false,
@@ -43432,6 +44931,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "TentacleTurtle_Ground",
    "unreleased": false,
    "work": {
     "mining": 3,
@@ -43440,6 +44940,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 278000,
    "breedRank": 2780,
    "desc": "Its gigantic arms can rip apart even iron.\nAs a particularly cruel form of execution, serious criminals\nwould be strung up in a public square, and a Hangyu\nwould tear the skin right from their bones.",
    "drops": [
@@ -43464,6 +44966,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WindChimes",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Hangyu",
    "no": "038",
    "nocturnal": false,
@@ -43525,6 +45028,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "WindChimes",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -43533,6 +45037,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 251000,
    "breedRank": 2510,
    "desc": "Its gigantic arms can tear through blocks of ice.\nThere were times when great sinners were tied in the town square\nand had their hair torn out by Hangyu Cryst\nas a brutal form of public humiliation.",
    "drops": [
@@ -43557,6 +45063,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WindChimes_Ice",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Hangyu Cryst",
    "no": "038B",
    "nocturnal": false,
@@ -43618,6 +45125,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "WindChimes_Ice",
    "unreleased": false,
    "work": {
     "cooling": 2,
@@ -43627,6 +45135,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 282000,
    "breedRank": 2820,
    "desc": "Its entire body is 18,000 times sweeter than sugar.\nCarnivorous Pals lured by its scent will find themselves\noverwhelmed by sweetness\nand even pass out should they take a bite of this Pal.",
    "drops": [
@@ -43651,6 +45161,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SweetsSheep",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Woolipop",
    "no": "039",
    "nocturnal": false,
@@ -43713,12 +45224,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "SweetsSheep",
    "unreleased": false,
    "work": {
     "farming": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 203000,
    "breedRank": 2030,
    "desc": "Its fur emits a sweet smell, but its meat is disgustingly bitter.\nCarnivorous Pals lured by its scent into taking a bite will find themselves overwhelmed by the foul taste and pass out.",
    "drops": [
@@ -43743,6 +45257,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SweetsSheep_Ground",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Woolipop Terra",
    "no": "039B",
    "nocturnal": false,
@@ -43805,12 +45320,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "SweetsSheep_Ground",
    "unreleased": false,
    "work": {
     "farming": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 280000,
    "breedRank": 2800,
    "desc": "Milk pours from this Pal like water from an open faucet,\nregardless of its gender.\nIt's truly a mystery of life, although this mystery may be better left unsolved.",
    "drops": [
@@ -43835,6 +45353,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CowPal",
    "kind": "dex",
+   "maleChance": 20,
    "name": "Mozzarina",
    "no": "040",
    "nocturnal": false,
@@ -43896,12 +45415,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 55
    },
+   "tribe": "CowPal",
    "unreleased": false,
    "work": {
     "farming": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 183000,
    "breedRank": 1830,
    "desc": "This Pal's white ribbon turns black if doused with impure water.\nGiven its usefulness in detecting poison, this Pal was once overhunted.\nThis past has left them bitter towards humanity.",
    "drops": [
@@ -43927,6 +45449,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BlueDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Azurobe",
    "no": "041",
    "nocturnal": false,
@@ -43991,12 +45514,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "BlueDragon",
    "unreleased": false,
    "work": {
     "watering": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 578,
    "breedRank": 1220,
    "desc": "This Pal’s white ribbon continuously absorbs heat from its surroundings,\nyet its temperature remains curiously unchanged.\nThis strange ability once made it a target of relentless hunting,\nleaving it with a deep mistrust of humans to this day.",
    "drops": [
@@ -44028,6 +45554,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BlueDragon_Ice",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Azurobe Cryst",
    "no": "041B",
    "nocturnal": false,
@@ -44092,12 +45619,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "BlueDragon_Ice",
    "unreleased": false,
    "work": {
     "cooling": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 301000,
    "breedRank": 3010,
    "desc": "During the dry season,\nthis Pal is always on the verge of blowing a fuse.\nSparks can fly with even the slightest provocation,\neven amongst allies.",
    "drops": [
@@ -44116,6 +45646,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ElecCat",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Sparkit",
    "no": "042",
    "nocturnal": false,
@@ -44178,6 +45709,7 @@ window.PAL_DATA = {
     "support": 80,
     "walk": 80
    },
+   "tribe": "ElecCat",
    "unreleased": false,
    "work": {
     "electricity": 1,
@@ -44187,6 +45719,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 281000,
    "breedRank": 2810,
    "desc": "Its personality changes depending\non the quality of the water it was born into.\nKelpsea born into polluted waters are generally\nill-tempered and quickly become delinquents.",
    "drops": [
@@ -44211,6 +45745,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Kelpie",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Kelpsea",
    "no": "043",
    "nocturnal": false,
@@ -44273,6 +45808,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "Kelpie",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -44280,6 +45816,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 247000,
    "breedRank": 2470,
    "desc": "Its personality changes depending\non the temperature of the water it was born into.\nKelpsea born in warm waters generally have\na passionate, motivated personality.",
    "drops": [
@@ -44304,6 +45842,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Kelpie_Fire",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Kelpsea Ignis",
    "no": "043B",
    "nocturnal": false,
@@ -44366,6 +45905,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "Kelpie_Fire",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -44373,6 +45913,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 286000,
    "breedRank": 2860,
    "desc": "A Pal that's never without a bright smile.\nOccasionally, its tentacles get tied up in knots by Cattiva's pranks.\nDuring those moments, its expression turns demonic.",
    "drops": [
@@ -44409,6 +45951,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "PinkRabbit",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Ribbuny",
    "no": "044",
    "nocturnal": false,
@@ -44471,6 +46014,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "PinkRabbit",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -44479,6 +46023,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 246000,
    "breedRank": 2460,
    "desc": "Always wears a cheerful smile.\nSometimes, thanks to Cattiva's pranks,\nthey end up tangled in tentacles and have to fight their way out!\nEven in tough situations, they keep smiling cheerfully.",
    "drops": [
@@ -44515,6 +46061,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "PinkRabbit_Grass",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Ribbuny Botan",
    "no": "044B",
    "nocturnal": false,
@@ -44577,6 +46124,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "PinkRabbit_Grass",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -44586,6 +46134,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 265000,
    "breedRank": 2650,
    "desc": "A Pal that closely resembles Jellroy.\nIt’s very social, so when plans overlap,\nit asks its good friend Jellroy to go in its place.\nAs thanks, one date.",
    "drops": [
@@ -44610,6 +46160,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "JellyfishFairy",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Jelliette",
    "no": "045",
    "nocturnal": false,
@@ -44672,6 +46223,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "JellyfishFairy",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -44680,6 +46232,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 259000,
    "breedRank": 2590,
    "desc": "A Pal that closely resembles Jelliette.\nIt sometimes appears as a substitute when Jelliette is unavailable.\nIts acting is so flawless that no one ever notices the switch.",
    "drops": [
@@ -44705,6 +46259,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "JellyfishGhost",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Jellroy",
    "no": "046",
    "nocturnal": true,
@@ -44766,6 +46321,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "JellyfishGhost",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -44775,6 +46331,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 252000,
    "breedRank": 2520,
    "desc": "If one disappears, another simply shows up to take its place, and life goes on like nothing happened. For Amione, companionship is everything.",
    "drops": [
@@ -44793,6 +46351,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ClioneTwins",
    "kind": "dex",
+   "maleChance": 40,
    "name": "Amione",
    "no": "047",
    "nocturnal": false,
@@ -44854,6 +46413,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "ClioneTwins",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -44862,6 +46422,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 253000,
    "breedRank": 2530,
    "desc": "Be sure to check your plans for the next day before falling asleep with this Pal.\nIts suction cups leave marks that look suspiciously like hickeys.\nOne sleepy cuddle session could lead to some\ntruly awkward misunderstandings.",
    "drops": [
@@ -44887,6 +46449,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "OctopusGirl",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Gloopie",
    "no": "048",
    "nocturnal": true,
@@ -44950,6 +46513,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "OctopusGirl",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -44958,6 +46522,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 163000,
    "breedRank": 1630,
    "desc": "Be sure to check your plans for the next day before falling asleep with this Pal.\nIts suction cups leave marks that look suspiciously like bite marks.\nOne sleepy cuddle session could lead to some\ntruly unnecessary concern.",
    "drops": [
@@ -44983,6 +46549,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "OctopusGirl_Neutral",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Gloopie Primo",
    "no": "048B",
    "nocturnal": false,
@@ -45044,6 +46611,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "OctopusGirl_Neutral",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -45052,6 +46620,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 257000,
    "breedRank": 2570,
    "desc": "A Pal that can easily take flight even while grasping a human.\nIt is, however, prone to letting go when tired,\nwhich has led to the sudden demise of more than a few souls.",
    "drops": [
@@ -45076,6 +46646,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Eagle",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Galeclaw",
    "no": "049",
    "nocturnal": false,
@@ -45137,12 +46708,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "Eagle",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 225000,
    "breedRank": 2250,
    "desc": "The ghostly hands behind it embody the souls of all humans\nwho have raised its kind.\nLately, they seem to have reached a unanimous consensus to dote on Wispaw.",
    "drops": [
@@ -45167,6 +46741,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GhostBlackCat",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Wispaw",
    "no": "050",
    "nocturnal": true,
@@ -45228,6 +46803,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "GhostBlackCat",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -45237,6 +46813,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 256000,
    "breedRank": 2560,
    "desc": "It carries newborn Pals to its nest and raises them\nas a surrogate parent.\nOnce the baby Pal has fattened up, it hunts them.",
    "drops": [
@@ -45255,6 +46833,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "HawkBird",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Nitewing",
    "no": "051",
    "nocturnal": false,
@@ -45318,12 +46897,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "HawkBird",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 234000,
    "breedRank": 2340,
    "desc": "Often appears out of the blue to flaunt its prized wings in front of other Pals.\nAlthough this appears to be an intimidation tactic,\nthe Pal seems to derive some kind of pleasure from the display.",
    "drops": [
@@ -45348,6 +46930,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CatBat",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Tombat",
    "no": "052",
    "nocturnal": true,
@@ -45409,6 +46992,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "CatBat",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -45417,6 +47001,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 273000,
    "breedRank": 2730,
    "desc": "A frightening Pal that produces exploding eggs.\nIt often fires these eggs from its rear end as a form of defense,\nbut when spent, the Pal itself explodes.",
    "drops": [
@@ -45441,6 +47027,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ColorfulBird",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Tocotoco",
    "no": "053",
    "nocturnal": false,
@@ -45504,12 +47091,15 @@ window.PAL_DATA = {
     "support": 70,
     "walk": 60
    },
+   "tribe": "ColorfulBird",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 227000,
    "breedRank": 2270,
    "desc": "It used to be considered an emissary of the Thunder God,\nand thus was not hunted by people.\nHowever, after witnesses observed one die from a lightning strike,\nits reverence faded, and it quite literally fell into the role of a workhorse.",
    "drops": [
@@ -45540,6 +47130,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Kirin",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Univolt",
    "no": "054",
    "nocturnal": false,
@@ -45609,6 +47200,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "Kirin",
    "unreleased": false,
    "work": {
     "electricity": 3,
@@ -45616,6 +47208,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 54000,
    "breedRank": 540,
    "desc": "It used to be considered an emissary of the Winter God,\nand thus was not hunted by people.\nHowever, after witnesses observed one lose its footing on the ice,\nits reverence faded, and it quite literally slid into the role of a workhorse.",
    "drops": [
@@ -45646,6 +47240,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Kirin_Ice",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Univolt Cryst",
    "no": "054B",
    "nocturnal": false,
@@ -45710,6 +47305,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "Kirin_Ice",
    "unreleased": false,
    "work": {
     "cooling": 6,
@@ -45717,6 +47313,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 255000,
    "breedRank": 2550,
    "desc": "Long ago, it was a giant and powerful aquatic Pal.\nHowever, as food became scarce, it evolved to live on land.\nSince walking requires much energy, it gradually became smaller\nand is now a small and puny Pal.",
    "drops": [
@@ -45735,6 +47333,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SharkKid",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Gobfin",
    "no": "055",
    "nocturnal": false,
@@ -45797,6 +47396,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "SharkKid",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -45805,6 +47405,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 243000,
    "breedRank": 2430,
    "desc": "Long ago, it was a giant and powerful aquatic Pal.\nHowever, as food became scarce, it evolved to live on land.\nSince walking burns many calories, it astonishingly awakened its power\nto control fire!",
    "drops": [
@@ -45823,6 +47425,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SharkKid_Fire",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Gobfin Ignis",
    "no": "055B",
    "nocturnal": false,
@@ -45885,6 +47488,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "SharkKid_Fire",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -45893,6 +47497,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 211000,
    "breedRank": 2110,
    "desc": "The horns on its head grow under the moonlight.\nIt doesn't hate the sun, but its horns\nitch when sunlight hits them.",
    "drops": [
@@ -45911,6 +47517,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Werewolf",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Loupmoon",
    "no": "056",
    "nocturnal": true,
@@ -45973,12 +47580,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 175
    },
+   "tribe": "Werewolf",
    "unreleased": false,
    "work": {
     "handiwork": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 129000,
    "breedRank": 1290,
    "desc": "The horns on its head are made of a mysterious ice that never melts.\nShaved ice made by breaking off a horn is truly exquisite,\nbut both the one who tries it and Loupmoon Cryst end up with a headache.",
    "drops": [
@@ -45997,6 +47607,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Werewolf_Ice",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Loupmoon Cryst",
    "no": "056B",
    "nocturnal": false,
@@ -46059,6 +47670,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 175
    },
+   "tribe": "Werewolf_Ice",
    "unreleased": false,
    "work": {
     "cooling": 4,
@@ -46066,6 +47678,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 237000,
    "breedRank": 2370,
    "desc": "Long ago it freely soared the skies.\nAfter losing a contest with Galeclaw, it abandoned the skies,\nand now lives a secretive life in the dark of night.",
    "drops": [
@@ -46096,6 +47710,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "DarkCrow",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Cawgnito",
    "no": "057",
    "nocturnal": true,
@@ -46158,6 +47773,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 170
    },
+   "tribe": "DarkCrow",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -46165,6 +47781,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 232000,
    "breedRank": 2320,
    "desc": "In ancient times, carnivorous Pals pursued them relentlessly.\nThe absurd fury in the cries of Arsox transformed into a raging inferno,\nwhich has been passed on to this day.",
    "drops": [
@@ -46189,6 +47807,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FlameBuffalo",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Arsox",
    "no": "058",
    "nocturnal": false,
@@ -46252,6 +47871,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 87
    },
+   "tribe": "FlameBuffalo",
    "unreleased": false,
    "work": {
     "kindling": 3,
@@ -46259,6 +47879,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 248000,
    "breedRank": 2480,
    "desc": "Its soft facial fluff softens any hit,\nbut it cannot groom itself well nor scratch its itches,\nleaving it in a constant state of mild frustration.",
    "drops": [
@@ -46277,6 +47899,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FluffyBird",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Muffly",
    "no": "059",
    "nocturnal": false,
@@ -46338,6 +47961,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 110
    },
+   "tribe": "FluffyBird",
    "unreleased": false,
    "work": {
     "cooling": 2,
@@ -46345,6 +47969,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 269000,
    "breedRank": 2690,
    "desc": "This prickly Pal's thorns are highly poisonous.\nIt is friendly with Cinnamoth and only smiles\nwhile a Cinnamoth is drinking its nectar.",
    "drops": [
@@ -46369,6 +47995,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "LittleBriarRose",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Bristla",
    "no": "060",
    "nocturnal": false,
@@ -46430,6 +48057,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "LittleBriarRose",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -46440,6 +48068,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 262000,
    "breedRank": 2620,
    "desc": "Sniffing its scales produces a feeling of unparalleled euphoria.\nThere was some effort to further regulate this byproduct,\nbut the Free Pal Alliance have vehemently opposed these measures,\nputting a stop to them.",
    "drops": [
@@ -46470,6 +48100,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CuteButterfly",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Cinnamoth",
    "no": "061",
    "nocturnal": false,
@@ -46532,6 +48163,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "CuteButterfly",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -46540,6 +48172,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 236000,
    "breedRank": 2360,
    "desc": "Its fluffy fur absorbs tremendous amounts of water when soaked.\nShaking it dry releases a powerful electrical discharge,\nmaking bath time together a serious gamble.",
    "drops": [
@@ -46558,6 +48192,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ElecPomeranian",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Puffolt",
    "no": "062",
    "nocturnal": false,
@@ -46623,6 +48258,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 70
    },
+   "tribe": "ElecPomeranian",
    "unreleased": false,
    "work": {
     "electricity": 2,
@@ -46630,6 +48266,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 228000,
    "breedRank": 2280,
    "desc": "It possesses a demeanor as pure as its appearance suggests.\nPerhaps because of this, it is sometimes unable to discern good from evil,\noften allowing wrongdoers to take advantage of it.",
    "drops": [
@@ -46648,6 +48286,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FairyDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Elphidran",
    "no": "063",
    "nocturnal": false,
@@ -46713,12 +48352,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 83
    },
+   "tribe": "FairyDragon",
    "unreleased": false,
    "work": {
     "lumbering": 3
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 164000,
    "breedRank": 1640,
    "desc": "It possesses a demeanor as pure as its appearance suggests.\nPerhaps because of this, it harbors no ill will in any of its actions\nand is indifferent even after killing someone.",
    "drops": [
@@ -46738,6 +48380,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FairyDragon_Water",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Elphidran Aqua",
    "no": "063B",
    "nocturnal": false,
@@ -46802,6 +48445,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 83
    },
+   "tribe": "FairyDragon_Water",
    "unreleased": false,
    "work": {
     "lumbering": 3,
@@ -46809,6 +48453,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 165000,
    "breedRank": 1650,
    "desc": "The melodies of a flute made from the exoskeleton of a Vanwyrm\nare said to cross whole mountain ranges.\nIn ages past, such flutes were used to signal an attack.",
    "drops": [
@@ -46840,6 +48486,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BirdDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Vanwyrm",
    "no": "064",
    "nocturnal": true,
@@ -46909,6 +48556,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 350
    },
+   "tribe": "BirdDragon",
    "unreleased": false,
    "work": {
     "kindling": 2,
@@ -46916,6 +48564,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 143000,
    "breedRank": 1430,
    "desc": "The melodies of a flute made from the exoskeleton of a Vanwyrm Cryst\nare said to cross whole mountain ranges.\nIn ages past, such flutes were used to signal victory in battle.",
    "drops": [
@@ -46947,6 +48597,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BirdDragon_Ice",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Vanwyrm Cryst",
    "no": "064B",
    "nocturnal": true,
@@ -47016,6 +48667,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 350
    },
+   "tribe": "BirdDragon_Ice",
    "unreleased": false,
    "work": {
     "cooling": 2,
@@ -47023,6 +48675,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 157000,
    "breedRank": 1570,
    "desc": "Attacking from the shadows,\nthis Pal traps its prey within its cloak-like wings.\nIt's probably best not to know what happens within them,\nor why the inside of its wings are stained red.",
    "drops": [
@@ -47047,6 +48701,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CatVampire",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Felbat",
    "no": "065",
    "nocturnal": true,
@@ -47109,12 +48764,15 @@ window.PAL_DATA = {
     "support": 110,
     "walk": 100
    },
+   "tribe": "CatVampire",
    "unreleased": false,
    "work": {
     "medicine": 3
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 148000,
    "breedRank": 1480,
    "desc": "The castle was filled with the king's favorite flowers.\nA great battle ensued, and flames approached the castle.\nAmidst the chaos, the spirit of a flower appeared.\n- From the fairy tale, |The King's Flower.|",
    "drops": [
@@ -47145,6 +48803,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "VioletFairy",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Vaelet",
    "no": "066",
    "nocturnal": false,
@@ -47208,6 +48867,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "VioletFairy",
    "unreleased": false,
    "work": {
     "farming": 2,
@@ -47219,6 +48879,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 235000,
    "breedRank": 2350,
    "desc": "A servant that pledges loyalty to Elizabee.\nAny that cause harm to the queen are immediately expelled from the hive.\nIt will gladly give its life to protect its queen.",
    "drops": [
@@ -47237,6 +48899,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SoldierBee",
    "kind": "dex",
+   "maleChance": 10,
    "name": "Beegarde",
    "no": "067",
    "nocturnal": false,
@@ -47303,6 +48966,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 250
    },
+   "tribe": "SoldierBee",
    "unreleased": false,
    "work": {
     "farming": 3,
@@ -47315,6 +48979,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 179000,
    "breedRank": 1790,
    "desc": "A chosen queen to rule over Beegardes.\nThere is a never ending stream of servants willing to work themselves to death\nfor the pleasure of serving their queen.",
    "drops": [
@@ -47339,6 +49005,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "QueenBee",
    "kind": "dex",
+   "maleChance": 10,
    "name": "Elizabee",
    "no": "068",
    "nocturnal": false,
@@ -47400,6 +49067,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 250
    },
+   "tribe": "QueenBee",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -47410,6 +49078,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 209000,
    "breedRank": 2090,
    "desc": "Seeking a night of love, it is always chasing someone around.\nAt first it only showed interest in other Pals, but in recent years\neven humans have become the target of its debauchery.",
    "drops": [
@@ -47452,6 +49122,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "PinkLizard",
    "kind": "dex",
+   "maleChance": 30,
    "name": "Lovander",
    "no": "069",
    "nocturnal": true,
@@ -47524,6 +49195,7 @@ window.PAL_DATA = {
     "support": 140,
     "walk": 170
    },
+   "tribe": "PinkLizard",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -47533,6 +49205,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 212000,
    "breedRank": 2120,
    "desc": "Grintale's eyes light up the moment\nanyone enters its territory.\nThis is no figure of speech—its eyes literally light up.",
    "drops": [
@@ -47551,6 +49225,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "NaughtyCat",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Grintale",
    "no": "070",
    "nocturnal": false,
@@ -47614,12 +49289,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 64
    },
+   "tribe": "NaughtyCat",
    "unreleased": false,
    "work": {
     "gathering": 3
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 173000,
    "breedRank": 1730,
    "desc": "Extremely sticky and clingy.\nThe more it's resisted, the more tenacious it becomes.\nSuch is its |personality.|",
    "drops": [
@@ -47644,6 +49322,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "PurpleSpider",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Tarantriss",
    "no": "071",
    "nocturnal": true,
@@ -47708,6 +49387,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "PurpleSpider",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -47717,6 +49397,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 166000,
    "breedRank": 1660,
    "desc": "Among Polapups, the fastest slider on the snow earns the highest respect.\nSometimes, a too-forceful leap sends one tumbling from the sky—\na common sight during territorial season.\nForecast: clear skies with a chance of flying Polapups.",
    "drops": [
@@ -47736,6 +49418,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "IceSeal",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Polapup",
    "no": "072",
    "nocturnal": false,
@@ -47799,6 +49482,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 45
    },
+   "tribe": "IceSeal",
    "unreleased": false,
    "work": {
     "cooling": 4,
@@ -47806,6 +49490,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 110000,
    "breedRank": 1100,
    "desc": "Among Polapup Terras, the fastest slider on the snow earns the highest respect.\nSometimes, a too-forceful leap leaves one buried in the snow—\na common sight during particularly competitive seasons.\nTraffic forecast: heavy Polapup Terra congestion.",
    "drops": [
@@ -47831,6 +49517,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "IceSeal_Ground",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Polapup Terra",
    "no": "072B",
    "nocturnal": false,
@@ -47894,6 +49581,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 45
    },
+   "tribe": "IceSeal_Ground",
    "unreleased": false,
    "work": {
     "cooling": 4,
@@ -47901,6 +49589,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 267000,
    "breedRank": 2670,
    "desc": "A Pal that always takes great care to maintain a stylish stance.\nAlways on the hunt for the coolest poses, if given a mirror\nit will spend all day posing in front of it.",
    "drops": [
@@ -47931,6 +49621,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "LizardMan",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Leezpunk",
    "no": "073",
    "nocturnal": true,
@@ -47992,6 +49683,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "LizardMan",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -48000,6 +49692,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 264000,
    "breedRank": 2640,
    "desc": "A Pal that has an unusual obsession with their standing posture.\nAlways in search of the hottest pose,\nthis Pal's owner is constantly presented with fervent stances.",
    "drops": [
@@ -48030,6 +49724,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "LizardMan_Fire",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Leezpunk Ignis",
    "no": "073B",
    "nocturnal": false,
@@ -48091,6 +49786,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "LizardMan_Fire",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -48100,6 +49796,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 214000,
    "breedRank": 2140,
    "desc": "It beats the ground rhythmically to communicate with its comrades.\nThe meaning of each rhythm differs by troop, but the distinction\nbetween them is still largely unknown.",
    "drops": [
@@ -48124,6 +49822,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Gorilla",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Gorirat",
    "no": "074",
    "nocturnal": false,
@@ -48187,6 +49886,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "Gorilla",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -48195,6 +49895,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 188000,
    "breedRank": 1880,
    "desc": "It beats the ground rhythmically to communicate with its comrades.\nStronger than Gorirat, if every Gorirat Terra\nhit the ground at the same time, the island would sink in 1 second.",
    "drops": [
@@ -48219,6 +49921,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Gorilla_Ground",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Gorirat Terra",
    "no": "074B",
    "nocturnal": false,
@@ -48286,6 +49989,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "Gorilla_Ground",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -48294,6 +49998,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 244000,
    "breedRank": 2440,
    "desc": "Its hydrodynamic form is well suited for activities on water.\nPoachers often catch them and use them in place of surfboards.",
    "drops": [
@@ -48312,6 +50018,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Serpent",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Surfent",
    "no": "075",
    "nocturnal": false,
@@ -48376,6 +50083,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "Serpent",
    "unreleased": false,
    "work": {
     "farming": 2,
@@ -48383,6 +50091,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 184000,
    "breedRank": 1840,
    "desc": "Its aerodynamic form is well suited for activities on sand.\nPoachers often catch them and use them in place of surfboards.",
    "drops": [
@@ -48407,6 +50117,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Serpent_Ground",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Surfent Terra",
    "no": "075B",
    "nocturnal": false,
@@ -48471,12 +50182,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "Serpent_Ground",
    "unreleased": false,
    "work": {
     "gathering": 3
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 226000,
    "breedRank": 2260,
    "desc": "A Pal that is very similar to humans who hunt and live in the forests.\nIt may prove to be a key for understanding what Pals are\nand how they diverged from humans in the distant past.",
    "drops": [
@@ -48501,6 +50215,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "RobinHood",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Robinquill",
    "no": "076",
    "nocturnal": false,
@@ -48562,6 +50277,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "RobinHood",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -48573,6 +50289,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 205000,
    "breedRank": 2050,
    "desc": "A Pal that is very similar to humans who hunt and live in the rocky areas.\nWhen Robinquill Terra bones are found in ruins,\nthere are always human bones found nearby as well.",
    "drops": [
@@ -48598,6 +50316,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "RobinHood_Ground",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Robinquill Terra",
    "no": "076B",
    "nocturnal": false,
@@ -48659,6 +50378,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "RobinHood_Ground",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -48669,6 +50389,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 266000,
    "breedRank": 2660,
    "desc": "It prefers places that have an abundance of vegetation,\nbut hay fever has apparently become a problem for\nFlopie as of late.",
    "drops": [
@@ -48693,6 +50415,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FlowerRabbit",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Flopie",
    "no": "077",
    "nocturnal": false,
@@ -48754,6 +50477,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "FlowerRabbit",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -48764,6 +50488,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 208000,
    "breedRank": 2080,
    "desc": "With the power of light, it produces arcane phenomena.\nIt prefers to eat food well-done and is particularly hostile towards Katress.",
    "drops": [
@@ -48788,6 +50514,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FoxMage",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Wixen",
    "no": "078",
    "nocturnal": false,
@@ -48849,6 +50576,7 @@ window.PAL_DATA = {
     "support": 120,
     "walk": 145
    },
+   "tribe": "FoxMage",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -48857,6 +50585,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 149000,
    "breedRank": 1490,
    "desc": "Due to its upbringing,\nit no longer cares about whether its food is cooked enough.\nThis Pal stopped worrying about those details,\nand just prefers its food to be as sweet as possible.\nNot on good terms with Katress Ignis.",
    "drops": [
@@ -48882,6 +50612,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FoxMage_Dark",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Wixen Noct",
    "no": "078B",
    "nocturnal": true,
@@ -48943,6 +50674,7 @@ window.PAL_DATA = {
     "support": 120,
     "walk": 145
    },
+   "tribe": "FoxMage_Dark",
    "unreleased": false,
    "work": {
     "handiwork": 4,
@@ -48951,6 +50683,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 204000,
    "breedRank": 2040,
    "desc": "With the power of shadows, it produces arcane phenomena.\nIt prefers to eat food raw and is particularly hostile towards Wixen.",
    "drops": [
@@ -48981,6 +50715,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CatMage",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Katress",
    "no": "079",
    "nocturnal": true,
@@ -49043,6 +50778,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 145
    },
+   "tribe": "CatMage",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -49051,6 +50787,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 180000,
    "breedRank": 1800,
    "desc": "Due to its upbringing,\nit no longer cares about whether its food is raw enough.\nThis Pal stopped worrying about those details,\nand just prefers its food to be as spicy as possible.\nNot on good terms with Wixen Noct.",
    "drops": [
@@ -49082,6 +50820,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CatMage_Fire",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Katress Ignis",
    "no": "079B",
    "nocturnal": true,
@@ -49143,6 +50882,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 145
    },
+   "tribe": "CatMage_Fire",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -49152,6 +50892,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 113000,
    "breedRank": 1130,
    "desc": "It calls forth lightning from the depths of hell.\nThose who dies from Helzephyr's lightning\nare sure to have their soul sent to the underworld.",
    "drops": [
@@ -49176,6 +50918,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "HadesBird",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Helzephyr",
    "no": "080",
    "nocturnal": true,
@@ -49240,12 +50983,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "HadesBird",
    "unreleased": false,
    "work": {
     "transporting": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 96000,
    "breedRank": 960,
    "desc": "It calls forth lightning from the depths of hell.\nWhile considered a subspecies of Helzephyr,\nthere's a theory that suggests Helzephyr Lux, struck by lightning from hell,\nwill transform into Helzephyr.",
    "drops": [
@@ -49271,6 +51017,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "HadesBird_Electric",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Helzephyr Lux",
    "no": "080B",
    "nocturnal": true,
@@ -49335,6 +51082,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "HadesBird_Electric",
    "unreleased": false,
    "work": {
     "electricity": 4,
@@ -49342,6 +51090,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 202000,
    "breedRank": 2020,
    "desc": "The leaf on its horn cannot be removed, no matter how hard it is pulled.\nWhen the leaf falls on its own, Elgrove accepts its time has come.",
    "drops": [
@@ -49366,6 +51116,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GrassMinotaur",
    "kind": "dex",
+   "maleChance": 60,
    "name": "Elgrove",
    "no": "081",
    "nocturnal": false,
@@ -49427,6 +51178,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "GrassMinotaur",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -49437,6 +51189,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 44000,
    "breedRank": 440,
    "desc": "Its frozen horn stays solid through its life.\nWhen water begins to drip from this ice,\nElgrove Cryst feels the chill of its own life slipping away.",
    "drops": [
@@ -49467,6 +51221,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GrassMinotaur_Ice",
    "kind": "dex",
+   "maleChance": 60,
    "name": "Elgrove Cryst",
    "no": "081B",
    "nocturnal": false,
@@ -49528,6 +51283,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "GrassMinotaur_Ice",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -49537,6 +51293,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 201000,
    "breedRank": 2010,
    "desc": "It can control those who carelessly stare into its eyes.\nThose seen with a Lunaris are in its mind,\nsimply under its control.",
    "drops": [
@@ -49555,6 +51313,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Mutant",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Lunaris",
    "no": "082",
    "nocturnal": false,
@@ -49616,6 +51375,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "Mutant",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -49624,6 +51384,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 196000,
    "breedRank": 1960,
    "desc": "In ages past, its beautiful visage was a common sight in paintings.\nAs time passed, its beautiful pelt and antlers were\noften seen in works of art.",
    "drops": [
@@ -49648,6 +51410,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FengyunDeeper",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Fenglope",
    "no": "083",
    "nocturnal": false,
@@ -49712,12 +51475,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "FengyunDeeper",
    "unreleased": false,
    "work": {
     "lumbering": 3
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 90000,
    "breedRank": 900,
    "desc": "In ages past, it was believed that drawing a picture of Fenglope Lux\nwould result in being struck down by lightning.\nAs time passes, artworks depicting Fenglope Lux became revered as\ncharms to ward off lightning, making them a common presence.",
    "drops": [
@@ -49748,6 +51514,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FengyunDeeper_Electric",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Fenglope Lux",
    "no": "083B",
    "nocturnal": false,
@@ -49814,6 +51581,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "FengyunDeeper_Electric",
    "unreleased": false,
    "work": {
     "electricity": 5,
@@ -49821,6 +51589,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 210000,
    "breedRank": 2100,
    "desc": "A Pal who once angered cannot be pacified.\nIt rages on and on like an inferno.\nThe phrase |step on a Dinossom's tail| has come to mean enraging someone.",
    "drops": [
@@ -49846,6 +51616,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FlowerDinosaur",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Dinossom",
    "no": "084",
    "nocturnal": false,
@@ -49910,6 +51681,7 @@ window.PAL_DATA = {
     "support": 150,
     "walk": 120
    },
+   "tribe": "FlowerDinosaur",
    "unreleased": false,
    "work": {
     "lumbering": 3,
@@ -49917,6 +51689,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 189000,
    "breedRank": 1890,
    "desc": "Though struck by lightning, it lives on.\nThe phrase |struck by a Dinossom Lux's bolt| has come to mean\nnarrowly escaping death.",
    "drops": [
@@ -49942,6 +51716,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FlowerDinosaur_Electric",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Dinossom Lux",
    "no": "084B",
    "nocturnal": false,
@@ -50010,6 +51785,7 @@ window.PAL_DATA = {
     "support": 150,
     "walk": 120
    },
+   "tribe": "FlowerDinosaur_Electric",
    "unreleased": false,
    "work": {
     "electricity": 3,
@@ -50017,6 +51793,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 156000,
    "breedRank": 1560,
    "desc": "Its body becomes a blade upon death, to be taken up by the next generation.\nIf someone other than a Bushi wields this blade, the soul within\ntorments them until they are driven mad.",
    "drops": [
@@ -50041,6 +51819,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Ronin",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Bushi",
    "no": "085",
    "nocturnal": false,
@@ -50102,6 +51881,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "Ronin",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -50112,6 +51892,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 84000,
    "breedRank": 840,
    "desc": "Its body becomes a blade upon death, to be taken up by the next generation.\nIf the Bushi who inherits it has a weak heart,\nthe voices of the dead will drive it mad.\nThe madness turns it into Bushi Noct that endlessly wanders.",
    "drops": [
@@ -50143,6 +51925,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Ronin_Dark",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Bushi Noct",
    "no": "085B",
    "nocturnal": true,
@@ -50209,6 +51992,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "Ronin_Dark",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -50219,6 +52003,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 213000,
    "breedRank": 2130,
    "desc": "The inside of its mouth stays pleasantly cold,\nmaking it a natural fridge when closed.\nIts saliva contains enzymes that prevent food from rotting.\nThus, it can serve as a food locker for humans—\nwhether it is sanitary or not is another matter entirely.",
    "drops": [
@@ -50250,6 +52036,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "IceCrocodile",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Munchill",
    "no": "086",
    "nocturnal": false,
@@ -50311,6 +52098,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 40
    },
+   "tribe": "IceCrocodile",
    "unreleased": false,
    "work": {
     "cooling": 3,
@@ -50319,6 +52107,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 134000,
    "breedRank": 1340,
    "desc": "The vegetation on its back varies between individuals.\nThere is a long history of appreciating this veritable garden of a Pal,\nand there are even Mammorest pruning specialists.",
    "drops": [
@@ -50350,6 +52140,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GrassMammoth",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Mammorest",
    "no": "087",
    "nocturnal": false,
@@ -50416,6 +52207,7 @@ window.PAL_DATA = {
     "support": 30,
     "walk": 135
    },
+   "tribe": "GrassMammoth",
    "unreleased": false,
    "work": {
     "lumbering": 4,
@@ -50424,6 +52216,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 107000,
    "breedRank": 1070,
    "desc": "The vegetation on its back varies between individuals.\nThere was a time when seeds of presumed extinct plants were found\nstill frozen on the back of a Mammorest Cryst.",
    "drops": [
@@ -50455,6 +52249,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GrassMammoth_Ice",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Mammorest Cryst",
    "no": "087B",
    "nocturnal": false,
@@ -50521,6 +52316,7 @@ window.PAL_DATA = {
     "support": 30,
     "walk": 135
    },
+   "tribe": "GrassMammoth_Ice",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -50529,6 +52325,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 245000,
    "breedRank": 2450,
    "desc": "It looks like something is peeking out from inside a costume,\nbut even if you reach inside, there’s nothing there.\nIn fact, you can keep reaching deeper and deeper.\nPerhaps the universe itself lies within.",
    "drops": [
@@ -50559,6 +52357,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "StuffedShark",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Finsider",
    "no": "088",
    "nocturnal": false,
@@ -50620,6 +52419,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "StuffedShark",
    "unreleased": false,
    "work": {
     "transporting": 1,
@@ -50627,6 +52427,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 581,
    "breedRank": 2240,
    "desc": "Even if you reach into its mouth, there’s nothing inside—it just keeps going.\nThinking it might be an interdimensional space, one researcher\ntried climbing in like a sleeping bag.\nBut when the gag reflex kicked in, they realized...\nit’s definitely part of the creature’s body.",
    "drops": [
@@ -50658,6 +52460,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "StuffedShark_Fire",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Finsider Ignis",
    "no": "088B",
    "nocturnal": false,
@@ -50721,6 +52524,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "StuffedShark_Fire",
    "unreleased": false,
    "work": {
     "kindling": 2,
@@ -50729,6 +52533,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 172000,
    "breedRank": 1720,
    "desc": "A Pal that transforms into a massive plant when at the end of its life.\nOnce every ten years, a beautiful flower blooms\nand a new Petallia is born.",
    "drops": [
@@ -50753,6 +52559,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FlowerDoll",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Petallia",
    "no": "089",
    "nocturnal": false,
@@ -50817,6 +52624,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "FlowerDoll",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -50827,6 +52635,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 82000,
    "breedRank": 820,
    "desc": "A Pal that burns away into a pile of ash upon the end of its life.\nThe surrounding soil becomes incredibly fertile,\nallowing an abundance of vegetation to thrive for the following decade.",
    "drops": [
@@ -50852,6 +52662,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FlowerDoll_Fire",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Petallia Ignis",
    "no": "089B",
    "nocturnal": false,
@@ -50915,6 +52726,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "FlowerDoll_Fire",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -50925,6 +52737,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 141000,
    "breedRank": 1410,
    "desc": "To hone the martial art passed down through a single bloodline:\nDaily training is the only way!\n\nBeing distracted by romance? Unthinkable!\nDaily discipline is the only way!\n\nThe time has come! Shoot my shot!\nInstant rejection, that’s all there is!\n\nThe techniques of love were never passed down...\nLingering regret, that’s all there is!",
    "drops": [
@@ -50943,6 +52757,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "PandaGirl",
    "kind": "dex",
+   "maleChance": 40,
    "name": "Leafan",
    "no": "090",
    "nocturnal": false,
@@ -51004,6 +52819,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "PandaGirl",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -51013,6 +52829,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 147000,
    "breedRank": 1470,
    "desc": "In the dark of night, this Pal snatches prey to bring back to its territory.\nWhat happens to those poor souls afterwards isn't too hard to imagine.",
    "drops": [
@@ -51038,6 +52856,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Baphomet",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Incineram",
    "no": "091",
    "nocturnal": true,
@@ -51099,6 +52918,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "Baphomet",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -51108,6 +52928,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 131000,
    "breedRank": 1310,
    "desc": "It specifically targets baby Pals, taking them back to its domain.\nOne can only imagine the profound despair\nof a parent whose child has been taken away.",
    "drops": [
@@ -51132,6 +52954,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Baphomet_Dark",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Incineram Noct",
    "no": "091B",
    "nocturnal": true,
@@ -51197,6 +53020,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "Baphomet_Dark",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -51205,6 +53029,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 240000,
    "breedRank": 2400,
    "desc": "Often kind to lonely Pals.\nHowever, the moment a Pal mistakes this for actual friendship,\nit seizes the opportunity to blast them with a thunderbolt.",
    "drops": [
@@ -51229,6 +53055,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "RaijinDaughter",
    "kind": "dex",
+   "maleChance": 20,
    "name": "Dazzi",
    "no": "092",
    "nocturnal": false,
@@ -51291,6 +53118,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "RaijinDaughter",
    "unreleased": false,
    "work": {
     "electricity": 3,
@@ -51299,6 +53127,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 191000,
    "breedRank": 1910,
    "desc": "Often kind to lonely Pals,\nit plots to lure them into dropping their guard before striking them down.\nYet, unable to find the right moment, it ends up making friends with them instead.",
    "drops": [
@@ -51330,6 +53160,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "RaijinDaughter_Water",
    "kind": "dex",
+   "maleChance": 20,
    "name": "Dazzi Noct",
    "no": "092B",
    "nocturnal": true,
@@ -51392,6 +53223,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "RaijinDaughter_Water",
    "unreleased": false,
    "work": {
     "electricity": 1,
@@ -51401,6 +53233,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 198000,
    "breedRank": 1980,
    "desc": "Its entire body has evolved into a highly efficient radiator,\ngifting it with astounding stamina.\nIf someone rides it, this Pal takes caution not to burn them.",
    "drops": [
@@ -51425,6 +53259,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FireKirin",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Pyrin",
    "no": "093",
    "nocturnal": false,
@@ -51489,6 +53324,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "FireKirin",
    "unreleased": false,
    "work": {
     "kindling": 4,
@@ -51496,6 +53332,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 187000,
    "breedRank": 1870,
    "desc": "It burns mysterious dark matter as energy\nand expels the remaining particles from its body.\nIf someone rides it, they should take care so as not to gallop down the path of darkness.",
    "drops": [
@@ -51521,6 +53359,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FireKirin_Dark",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Pyrin Noct",
    "no": "093B",
    "nocturnal": true,
@@ -51585,6 +53424,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "FireKirin_Dark",
    "unreleased": false,
    "work": {
     "kindling": 4,
@@ -51592,6 +53432,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 109000,
    "breedRank": 1090,
    "desc": "Contrary to its blasé appearance, it's quite ferocious.\nIt perceives everything in its sight as prey\nand will stop at nothing to devour it.",
    "drops": [
@@ -51617,6 +53459,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "LazyDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Relaxaurus",
    "no": "094",
    "nocturnal": false,
@@ -51683,6 +53526,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "LazyDragon",
    "unreleased": false,
    "work": {
     "transporting": 3,
@@ -51690,6 +53534,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 77000,
    "breedRank": 770,
    "desc": "One day, Relaxaurus had an idea.\nMaybe it was about time for a change.\nJust then, an electric shock raced through its body!",
    "drops": [
@@ -51721,6 +53567,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "LazyDragon_Electric",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Relaxaurus Lux",
    "no": "094B",
    "nocturnal": false,
@@ -51785,6 +53632,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "LazyDragon_Electric",
    "unreleased": false,
    "work": {
     "electricity": 4,
@@ -51792,6 +53640,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 197000,
    "breedRank": 1970,
    "desc": "On nights when the aurora is visible,\nit looks up towards the sky and begins to howl a beautiful song.\nThis does, however, leave it vulnerable to attacks from enemies.",
    "drops": [
@@ -51816,6 +53666,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "IceFox",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Foxcicle",
    "no": "095",
    "nocturnal": false,
@@ -51878,6 +53729,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "IceFox",
    "unreleased": false,
    "work": {
     "cooling": 4,
@@ -51885,6 +53737,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 169000,
    "breedRank": 1690,
    "desc": "Some think it is a related species to Ragnahawk,\nbut there is in fact no connection.\nUsing its sharp beak, it descends on its prey in a quick motion\nthat resembles a bolt of lightning.",
    "drops": [
@@ -51903,6 +53757,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ThunderBird",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Beakon",
    "no": "096",
    "nocturnal": false,
@@ -51971,6 +53826,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "ThunderBird",
    "unreleased": false,
    "work": {
     "electricity": 4,
@@ -51979,6 +53835,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 58000,
    "breedRank": 580,
    "desc": "Perfectly adapted to colder environments,\nit hardly feels the cold despite its slender form.\nIts diving plunge carries tremendous force,\nas if a giant icicle were dropping straight from the sky.",
    "drops": [
@@ -51997,6 +53855,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ThunderBird_Ice",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Beakon Cryst",
    "no": "096B",
    "nocturnal": false,
@@ -52061,6 +53920,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "ThunderBird_Ice",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -52069,6 +53929,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 88000,
    "breedRank": 880,
    "desc": "With its shining lure, it illuminates the darkness.\nThe wandering Pals drawn in by the light stand no chance of escape\nonce spotted by Ghangler.\nNo matter how far, it will keep guiding them until they get home\nsafe and sound.",
    "drops": [
@@ -52094,6 +53956,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GhostAnglerfish",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Ghangler",
    "no": "097",
    "nocturnal": true,
@@ -52124,6 +53987,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "GhostAnglerfish",
    "unreleased": false,
    "work": {
     "transporting": 2,
@@ -52131,6 +53995,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 72000,
    "breedRank": 720,
    "desc": "Its blazing lure doubles as a grill for roasting prey.\nDrawn in by the delicious aroma, Pals have no hope of escape once\nGhangler Ignis sets its sights on them.\nIn the end, they’re treated to a hearty meal—until everyone’s full.",
    "drops": [
@@ -52156,6 +54022,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GhostAnglerfish_Fire",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Ghangler Ignis",
    "no": "097B",
    "nocturnal": false,
@@ -52186,6 +54053,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "GhostAnglerfish_Fire",
    "unreleased": false,
    "work": {
     "kindling": 5,
@@ -52194,6 +54062,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 192000,
    "breedRank": 1920,
    "desc": "At full speed, it could be mistaken for a bolt of lightning.\nWhen two Rayhounds collide, a thunderous roar echoes through the air.",
    "drops": [
@@ -52212,6 +54082,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ThunderDog",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Rayhound",
    "no": "098",
    "nocturnal": false,
@@ -52288,12 +54159,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 210
    },
+   "tribe": "ThunderDog",
    "unreleased": false,
    "work": {
     "electricity": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 160000,
    "breedRank": 1600,
    "desc": "Sprinting across the tundra at full speed kicks up a blinding blizzard,\nleading to constant Rayhound Cryst collisions due to zero visibility.",
    "drops": [
@@ -52312,6 +54186,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ThunderDog_Ice",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Rayhound Cryst",
    "no": "098B",
    "nocturnal": false,
@@ -52385,12 +54260,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 210
    },
+   "tribe": "ThunderDog_Ice",
    "unreleased": false,
    "work": {
     "cooling": 3
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 112000,
    "breedRank": 1120,
    "desc": "Being made of pure energy, its insides are completely hollow.\nThis Pal crams still-living prey into its hollow body, where it absorbs them.\nHellish screams of pain can often be heard coming from inside this Pal.",
    "drops": [
@@ -52416,6 +54294,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "DarkScorpion",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Menasting",
    "no": "099",
    "nocturnal": true,
@@ -52482,6 +54361,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "DarkScorpion",
    "unreleased": false,
    "work": {
     "lumbering": 3,
@@ -52489,6 +54369,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 64000,
    "breedRank": 640,
    "desc": "Being made of pure energy, its insides are completely hollow.\nIt stuffs earth and minerals into its outer shell, achieving overwhelming mass.\nThose who are struck by it can only let out hellish groans.",
    "drops": [
@@ -52513,6 +54395,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "DarkScorpion_Ground",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Menasting Terra",
    "no": "099B",
    "nocturnal": false,
@@ -52575,6 +54458,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "DarkScorpion_Ground",
    "unreleased": false,
    "work": {
     "lumbering": 3,
@@ -52582,6 +54466,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 242000,
    "breedRank": 2420,
    "desc": "Its spikes react to its emotions.\nA dearly cherished Needoll is something one may instinctively want to embrace.\nBut more often than not, it ends in a tragic accident.",
    "drops": [
@@ -52600,6 +54486,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CactusDoll",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Needoll",
    "no": "100",
    "nocturnal": false,
@@ -52662,6 +54549,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "CactusDoll",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -52670,6 +54558,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 158000,
    "breedRank": 1580,
    "desc": "Its spikes react to its emotions.\nA well-loved Needoll Noct clings to its owner,\nbut accepting that love means accepting the pain too.",
    "drops": [
@@ -52695,6 +54585,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CactusDoll_Dark",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Needoll Noct",
    "no": "100B",
    "nocturnal": true,
@@ -52756,6 +54647,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "CactusDoll_Dark",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -52764,6 +54656,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 193000,
    "breedRank": 1930,
    "desc": "Its transparent cerulean antlers glow with the cold of absolute zero.\nAny who touch them with their bare hands are instantly frozen\nand smashed to pieces.",
    "drops": [
@@ -52800,6 +54694,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "IceDeer",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Reindrix",
    "no": "101",
    "nocturnal": false,
@@ -52863,6 +54758,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 70
    },
+   "tribe": "IceDeer",
    "unreleased": false,
    "work": {
     "cooling": 3,
@@ -52870,6 +54766,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 206000,
    "breedRank": 2060,
    "desc": "A Pal so powerful it's hard to believe.\nIn one experiment, this Pal tore through 3,000 sheets of paper at once!\nIt's only by some miracle that this Pal isn't a meat-eater.",
    "drops": [
@@ -52900,6 +54798,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GrassPanda",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Mossanda",
    "no": "102",
    "nocturnal": false,
@@ -52964,6 +54863,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "GrassPanda",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -52973,6 +54873,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 144000,
    "breedRank": 1440,
    "desc": "A Pal whose power is truly shocking.\nBy altering the electrical currents in its body,\nthis Pal's been able to overload its own strength.\nWhen it comes to sheer power, this Pal may be top of the list.",
    "drops": [
@@ -53003,6 +54905,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GrassPanda_Electric",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Mossanda Lux",
    "no": "102B",
    "nocturnal": false,
@@ -53067,6 +54970,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "GrassPanda_Electric",
    "unreleased": false,
    "work": {
     "electricity": 4,
@@ -53076,6 +54980,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 233000,
    "breedRank": 2330,
    "desc": "It can curl up its body and roll around at extremely high speeds.\nLong ago, people would tie bags of milk to domesticated\nChillet as they grazed to produce butter\nusing this spinning force.",
    "drops": [
@@ -53101,6 +55007,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WeaselDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Chillet",
    "no": "103",
    "nocturnal": false,
@@ -53169,6 +55076,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "WeaselDragon",
    "unreleased": false,
    "work": {
     "cooling": 2,
@@ -53176,6 +55084,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 195000,
    "breedRank": 1950,
    "desc": "It can curl up its body and roll around so fast that sparks fly.\nSparks also fly when it feels excited.\nIf you stroke it too much, this pal will get fired up, literally!",
    "drops": [
@@ -53201,6 +55111,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WeaselDragon_Fire",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Chillet Ignis",
    "no": "103B",
    "nocturnal": false,
@@ -53265,6 +55176,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "WeaselDragon_Fire",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -53272,6 +55184,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 105000,
    "breedRank": 1050,
    "desc": "Some think it is a related species to Beakon, but there is in fact no connection.\nIt mainly eats rocks, and after many long years its\nbeak and head have hardened to accommodate this diet.",
    "drops": [
@@ -53290,6 +55204,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "RedArmorBird",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Ragnahawk",
    "no": "104",
    "nocturnal": false,
@@ -53358,6 +55273,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "RedArmorBird",
    "unreleased": false,
    "work": {
     "kindling": 4,
@@ -53365,6 +55281,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 75000,
    "breedRank": 750,
    "desc": "In a healthy individual, the lava on its back flows smoothly.\nHowever, a poor lifestyle will gradually worsen its circulation,\neventually causing a lava clog that results in a sudden, massive explosion.",
    "drops": [
@@ -53390,6 +55308,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "VolcanoDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Moldron",
    "no": "105",
    "nocturnal": false,
@@ -53454,6 +55373,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 220
    },
+   "tribe": "VolcanoDragon",
    "unreleased": false,
    "work": {
     "kindling": 5,
@@ -53461,6 +55381,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 38000,
    "breedRank": 380,
    "desc": "In a healthy individual, the substance flowing along its back maintains a stable temperature.\nHowever, if its heartbeat quickens, the temperature destabilizes,\neventually triggering vaporization or crystallization that results in a sudden,\nabrupt death from shock.",
    "drops": [
@@ -53486,6 +55408,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "VolcanoDragon_Ice",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Moldron Cryst",
    "no": "105B",
    "nocturnal": false,
@@ -53551,6 +55474,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 220
    },
+   "tribe": "VolcanoDragon_Ice",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -53558,6 +55482,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 124000,
    "breedRank": 1240,
    "desc": "Disrupts enemies’ rhythm with a signature dance.\nIn turf battles, the first to fall in sync with the other’s rhythm loses.\nCourtship, boredom, battle—it all comes down to dance!\nNow then, what could a dance aimed at a human possibly mean?",
    "drops": [
@@ -53588,6 +55514,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "TropicalOstrich",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Palumba",
    "no": "106",
    "nocturnal": false,
@@ -53651,6 +55578,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "TropicalOstrich",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -53659,6 +55587,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 155000,
    "breedRank": 1550,
    "desc": "A Digtoise possessing the strongest shell and the only drill capable of piercing it,\nponders the contradictions of the world in the popular children's tale, |Digtoise's Fable|.",
    "drops": [],
@@ -53670,6 +55600,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "DrillGame",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Digtoise",
    "no": "107",
    "nocturnal": false,
@@ -53733,12 +55664,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "DrillGame",
    "unreleased": false,
    "work": {
     "mining": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 138000,
    "breedRank": 1380,
    "desc": "Its scent drastically changes before and after pairing.\nIt exudes a pleasing aroma after finding a partner,\nwhich is called the |Fragrance of First Love.|",
    "drops": [
@@ -53763,6 +55697,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SakuraSaurus",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Broncherry",
    "no": "108",
    "nocturnal": false,
@@ -53828,12 +55763,15 @@ window.PAL_DATA = {
     "support": 120,
     "walk": 75
    },
+   "tribe": "SakuraSaurus",
    "unreleased": false,
    "work": {
     "planting": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 108000,
    "breedRank": 1080,
    "desc": "Its scent drastically changes before and after pairing.\nIt exudes a pleasing aroma before finding a partner,\nwhich is called the |Perfume of Purity.|",
    "drops": [
@@ -53859,6 +55797,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SakuraSaurus_Water",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Broncherry Aqua",
    "no": "108B",
    "nocturnal": false,
@@ -53928,12 +55867,15 @@ window.PAL_DATA = {
     "support": 120,
     "walk": 75
    },
+   "tribe": "SakuraSaurus_Water",
    "unreleased": false,
    "work": {
     "watering": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 229000,
    "breedRank": 2290,
    "desc": "When too relaxed, its reaction time drastically declines.\nEven if it were sliced from head to tail,\nit probably wouldn't even realize that it should be dead until the next morning.",
    "drops": [
@@ -53959,6 +55901,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "LazyCatfish",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Dumud",
    "no": "109",
    "nocturnal": false,
@@ -53988,6 +55931,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "LazyCatfish",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -53997,6 +55941,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 576,
    "breedRank": 1620,
    "desc": "Its body reflects light with astounding clarity.\nEven more shocking, its reflexes are somehow even slower than Dumud.",
    "drops": [
@@ -54028,6 +55974,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "LazyCatfish_Gold",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Dumud Gild",
    "no": "109B",
    "nocturnal": false,
@@ -54057,6 +56004,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "LazyCatfish_Gold",
    "unreleased": false,
    "work": {
     "farming": 4,
@@ -54066,6 +56014,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 103000,
    "breedRank": 1030,
    "desc": "Its breath carries a miraculous, pollen-like substance\nthat pollinates any plant it touches.\nFor plant-based Pals, being near it can be a bit… complicated.",
    "drops": [
@@ -54103,6 +56053,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Plesiosaur",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Braloha",
    "no": "110",
    "nocturnal": false,
@@ -54168,6 +56119,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 95
    },
+   "tribe": "Plesiosaur",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -54176,6 +56128,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 167000,
    "breedRank": 1670,
    "desc": "Despite its appearance, Kitsun is extremely sensitive and will flee\ninto a cave when spooked.\nLong ago, it was considered an ill omen if one ran away from you.",
    "drops": [
@@ -54200,6 +56154,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "AmaterasuWolf",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Kitsun",
    "no": "111",
    "nocturnal": false,
@@ -54272,12 +56227,15 @@ window.PAL_DATA = {
     "support": 110,
     "walk": 130
    },
+   "tribe": "AmaterasuWolf",
    "unreleased": false,
    "work": {
     "kindling": 3
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 80000,
    "breedRank": 800,
    "desc": "Despite its appearance, Kitsun Noct is\nextremely sensitive and will flee into a cave when spooked.\nIt has become quite gloomy from being a shut-in for too long.",
    "drops": [
@@ -54308,6 +56266,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "AmaterasuWolf_Dark",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Kitsun Noct",
    "no": "111B",
    "nocturnal": true,
@@ -54380,12 +56339,15 @@ window.PAL_DATA = {
     "support": 110,
     "walk": 130
    },
+   "tribe": "AmaterasuWolf_Dark",
    "unreleased": false,
    "work": {
     "kindling": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 136000,
    "breedRank": 1360,
    "desc": "While it prefers raw meat, it always ends up eating well-done meat.\nThis is due to its blistering claws,\nwhich it uses as its weapon—it simply doesn't realize its prey gets burned to a crisp.",
    "drops": [
@@ -54404,6 +56366,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Manticore",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Blazehowl",
    "no": "112",
    "nocturnal": false,
@@ -54473,6 +56436,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "Manticore",
    "unreleased": false,
    "work": {
     "kindling": 5,
@@ -54480,6 +56444,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 127000,
    "breedRank": 1270,
    "desc": "While it prefers raw meat, it always ends up eating tainted meat.\nThis is due to its dark claws,\nwhich it uses as its weapon—it simply doesn't realize its prey gets cursed.",
    "drops": [
@@ -54499,6 +56465,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Manticore_Dark",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Blazehowl Noct",
    "no": "112B",
    "nocturnal": true,
@@ -54568,6 +56535,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 90
    },
+   "tribe": "Manticore_Dark",
    "unreleased": false,
    "work": {
     "kindling": 5,
@@ -54575,6 +56543,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 128000,
    "breedRank": 1280,
    "desc": "The ultra-hard armor surrounding its body is\nextremely strong and heat resistant.\nEven a napalm blast would hardly leave a scratch.",
    "drops": [
@@ -54594,6 +56564,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "HerculesBeetle",
    "kind": "dex",
+   "maleChance": 85,
    "name": "Warsect",
    "no": "113",
    "nocturnal": false,
@@ -54657,6 +56628,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 110
    },
+   "tribe": "HerculesBeetle",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -54666,6 +56638,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 63000,
    "breedRank": 630,
    "desc": "The ultra-hard armor surrounding its body is\nextremely strong and heat resistant.\nIt doesn't flinch even if a Mammorest steps on it.",
    "drops": [
@@ -54684,6 +56658,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "HerculesBeetle_Ground",
    "kind": "dex",
+   "maleChance": 85,
    "name": "Warsect Terra",
    "no": "113B",
    "nocturnal": false,
@@ -54747,6 +56722,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 110
    },
+   "tribe": "HerculesBeetle_Ground",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -54755,6 +56731,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 86000,
    "breedRank": 860,
    "desc": "So precise is its sense of time that\nit awakens at the exact same hour every morning.\nAccording to Palpagos lore, a day was divided into 24 parts because\nwhen Frostplume spreads its tail feathers wide,\nit reveals a pattern with 24 distinct spaces.",
    "drops": [
@@ -54773,6 +56751,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SnowPeafowl",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Frostplume",
    "no": "114",
    "nocturnal": false,
@@ -54832,6 +56811,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "SnowPeafowl",
    "unreleased": false,
    "work": {
     "cooling": 4,
@@ -54839,6 +56819,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 101000,
    "breedRank": 1010,
    "desc": "It appears to be striking a heroic pose, but the reality is that it's simply\nbracing itself against the weight of its tail and hair to avoid toppling over.",
    "drops": [
@@ -54864,6 +56846,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "DarkFlameFox",
    "kind": "dex",
+   "maleChance": 40,
    "name": "Majex",
    "no": "115",
    "nocturnal": true,
@@ -54925,6 +56908,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "DarkFlameFox",
    "unreleased": false,
    "work": {
     "handiwork": 5,
@@ -54934,6 +56918,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 181000,
    "breedRank": 1810,
    "desc": "A Pal that likes the rain, and will often bask in rain showers\nuntil the weather clears up.\nOn rainy days, Foxparks can often be found taking shelter beneath it.",
    "drops": [
@@ -54958,6 +56944,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WhiteMoth",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Sibelyx",
    "no": "116",
    "nocturnal": false,
@@ -55020,6 +57007,7 @@ window.PAL_DATA = {
     "support": 90,
     "walk": 100
    },
+   "tribe": "WhiteMoth",
    "unreleased": false,
    "work": {
     "cooling": 3,
@@ -55028,6 +57016,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 65000,
    "breedRank": 650,
    "desc": "A Pal that loves gazing into the void,\nand will often remain completely still.\nIt frequently becomes a gathering spot for smaller Pals.",
    "drops": [
@@ -55052,6 +57042,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WhiteMoth_Neutral",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Sibelyx Primo",
    "no": "116B",
    "nocturnal": false,
@@ -55114,6 +57105,7 @@ window.PAL_DATA = {
     "support": 90,
     "walk": 100
    },
+   "tribe": "WhiteMoth_Neutral",
    "unreleased": false,
    "work": {
     "farming": 4,
@@ -55121,6 +57113,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 171000,
    "breedRank": 1710,
    "desc": "It relishes the peculiar scent living things give off when they are near death.\nIf a Maraith has taken a liking to you,\nit is safe to assume that is why.",
    "drops": [
@@ -55151,6 +57145,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GhostBeast",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Maraith",
    "no": "117",
    "nocturnal": true,
@@ -55220,6 +57215,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "GhostBeast",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -55227,6 +57223,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 152000,
    "breedRank": 1520,
    "desc": "Inhaling large amounts of its spores will put you into a trance.\nSometimes, if Shroomer appears motionless,\nit's not because it's mimicking a mushroom,\nbut rather because it's high off its own spores.",
    "drops": [
@@ -55251,6 +57249,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "MushroomDragon",
    "kind": "dex",
+   "maleChance": 55,
    "name": "Shroomer",
    "no": "118",
    "nocturnal": false,
@@ -55315,6 +57314,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "MushroomDragon",
    "unreleased": false,
    "work": {
     "farming": 3,
@@ -55325,6 +57325,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 145000,
    "breedRank": 1450,
    "desc": "The abundance of spores released by this Pal blocks out sunlight.\nSometimes, if Shroomer Noct appears motionless,\nit's not because it's mimicking a mushroom,\nbut rather because its own spores don't let it see anything.",
    "drops": [
@@ -55350,6 +57352,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "MushroomDragon_Dark",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Shroomer Noct",
    "no": "118B",
    "nocturnal": true,
@@ -55414,6 +57417,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "MushroomDragon_Dark",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -55423,6 +57427,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 126000,
    "breedRank": 1260,
    "desc": "Though its body melts in the heat, it just can’t resist sunbathing.\nThough its body melts in the warmth, it likes hot springs too much.\nIf it's going to melt anyway, it hopes it’ll be in a steaming outdoor bath\nunder a clear blue sky.",
    "drops": [
@@ -55441,6 +57447,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "IceWitch",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Icelyn",
    "no": "119",
    "nocturnal": false,
@@ -55502,6 +57509,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "IceWitch",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -55511,6 +57519,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 117000,
    "breedRank": 1170,
    "desc": "The golden, bandage-like organs covering its body are highly elastic.\nHowever, they are prone to tearing under extremely dry conditions,\nso daily moisture checks are absolutely essential.",
    "drops": [
@@ -55536,6 +57546,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "MummyPal",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Gildra",
    "no": "120",
    "nocturnal": true,
@@ -55597,6 +57608,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "MummyPal",
    "unreleased": false,
    "work": {
     "handiwork": 5,
@@ -55605,6 +57617,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 59000,
    "breedRank": 590,
    "desc": "Legend says the Jormuntide was once a wise man who,\nafter being wrongly convicted and cast into a whirlpool,\nreturned as this Pal to annihilate the kingdom.",
    "drops": [
@@ -55624,6 +57638,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Umihebi",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Jormuntide",
    "no": "121",
    "nocturnal": false,
@@ -55695,12 +57710,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 175
    },
+   "tribe": "Umihebi",
    "unreleased": false,
    "work": {
     "watering": 7
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 17000,
    "breedRank": 170,
    "desc": "Legend says the Jormuntide Ignis was once a warrior who,\nafter being wrongly convicted and cast into a volcano,\nreturned as this Pal to annihilate the kingdom.",
    "drops": [
@@ -55726,6 +57744,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Umihebi_Fire",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Jormuntide Ignis",
    "no": "121B",
    "nocturnal": false,
@@ -55795,12 +57814,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 175
    },
+   "tribe": "Umihebi_Fire",
    "unreleased": false,
    "work": {
     "kindling": 7
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 120000,
    "breedRank": 1200,
    "desc": "It was once believed to usher in the dry season.\nWhenever there was a drought the previous year,\npeople would relentlessly seek to cull its numbers,\nhoping to bring about a plentiful harvest in the next year.",
    "drops": [
@@ -55819,6 +57841,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Suzaku",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Suzaku",
    "no": "122",
    "nocturnal": false,
@@ -55882,12 +57905,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "Suzaku",
    "unreleased": false,
    "work": {
     "kindling": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 74000,
    "breedRank": 740,
    "desc": "It was once believed to usher in the rainy season.\nWhenever there was a flood the previous year,\npeople would relentlessly seek to cull its numbers,\nhoping to avert disaster in the coming year.",
    "drops": [
@@ -55906,6 +57932,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Suzaku_Water",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Suzaku Aqua",
    "no": "122B",
    "nocturnal": false,
@@ -55969,12 +57996,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "Suzaku_Water",
    "unreleased": false,
    "work": {
     "watering": 6
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 221000,
    "breedRank": 2210,
    "desc": "Take one step forward and forget your doubts.\nTake two steps forward and forget your worries.\nTake three steps forward and forget your fears.\nFace any enemy.",
    "drops": [
@@ -55993,6 +58023,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FeatherOstrich",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Dazemu",
    "no": "123",
    "nocturnal": false,
@@ -56056,12 +58087,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "FeatherOstrich",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 121000,
    "breedRank": 1210,
    "desc": "Sleeping while cuddling a Quivern is said to be a heavenly experience,\nbut there are some who have been crushed and sent to heaven by ones\nthat toss and turn in their sleep.",
    "drops": [
@@ -56080,6 +58114,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SkyDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Quivern",
    "no": "124",
    "nocturnal": false,
@@ -56144,6 +58179,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 240
    },
+   "tribe": "SkyDragon",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -56153,6 +58189,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 130000,
    "breedRank": 1300,
    "desc": "When you hug Quivern Botan,\nif it smells like sunshine and meadows, tomorrow will be sunny.\nIf it smells damp, tomorrow will be wet and miserable.",
    "drops": [
@@ -56184,6 +58222,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SkyDragon_Grass",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Quivern Botan",
    "no": "124B",
    "nocturnal": false,
@@ -56248,6 +58287,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 240
    },
+   "tribe": "SkyDragon_Grass",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -56258,6 +58298,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 199000,
    "breedRank": 1990,
    "desc": "In early spring, pollen floats on the wind throughout the island.\nFlopie's hay fever is Lullu's fault.",
    "drops": [
@@ -56282,6 +58324,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "LeafPrincess",
    "kind": "dex",
+   "maleChance": 30,
    "name": "Lullu",
    "no": "125",
    "nocturnal": false,
@@ -56344,6 +58387,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "LeafPrincess",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -56353,6 +58397,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 231000,
    "breedRank": 2310,
    "desc": "A decade ago, Kikit soccer was popular.\nHowever, it quickly fell out of favor due to fierce opposition from\nthe Free Pal Alliance.\nNevertheless, the Kikit's themselves didn't mind\nbecause it helped shed their old carapace.",
    "drops": [
@@ -56383,6 +58429,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SmallArmadillo",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Kikit",
    "no": "126",
    "nocturnal": false,
@@ -56444,12 +58491,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "SmallArmadillo",
    "unreleased": false,
    "work": {
     "mining": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 223000,
    "breedRank": 2230,
    "desc": "It has a strong sense of justice and despises evil.\nIn the past they were faithful and loving companions to the islanders.\nNowadays, Yakumos are hostile to humans wherever they spot them.",
    "drops": [
@@ -56468,6 +58518,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GuardianDog",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Yakumo",
    "no": "127",
    "nocturnal": false,
@@ -56539,12 +58590,15 @@ window.PAL_DATA = {
     "support": 110,
     "walk": 110
    },
+   "tribe": "GuardianDog",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 142000,
    "breedRank": 1420,
    "desc": "A bizarre species which temporarily separates its body\nand uses its bones to slice through enemies,\nat the risk of perishing itself upon taking too long.\n\nWhile unconfirmed, older individuals are said to deliberately stay separated\nin order to trigger their survival instincts and prolong their lifespans.",
    "drops": [
@@ -56569,6 +58623,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SwordCutlassfish",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Skutlass",
    "no": "128",
    "nocturnal": false,
@@ -56630,6 +58685,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "SwordCutlassfish",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -56638,6 +58694,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 159000,
    "breedRank": 1590,
    "desc": "A bizarre species which temporarily separates its body and uses its bones to slice through enemies, at the risk of perishing itself upon taking too long.\n\nWhile unconfirmed, older individuals are said to deliberately stay separated in order to trigger their survival instincts and prolong their lifespans.",
    "drops": [
@@ -56663,6 +58721,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SwordCutlassfish_Fire",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Skutlass Ignis",
    "no": "128B",
    "nocturnal": false,
@@ -56724,6 +58783,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "SwordCutlassfish_Fire",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -56733,6 +58793,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 106000,
    "breedRank": 1060,
    "desc": "Magma-like blood runs throughout its body.\nIf a large amount of water is thrown on it, the water rapidly heats,\ncausing an immense vapor explosion.",
    "drops": [
@@ -56752,6 +58814,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "VolcanicMonster",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Reptyro",
    "no": "129",
    "nocturnal": false,
@@ -56818,6 +58881,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "VolcanicMonster",
    "unreleased": false,
    "work": {
     "kindling": 5,
@@ -56825,6 +58889,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 60000,
    "breedRank": 600,
    "desc": "Ice cold blood runs throughout its body.\nIf heated rapidly, its blood evaporates,\ncausing an immense vapor explosion.",
    "drops": [
@@ -56844,6 +58910,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "VolcanicMonster_Ice",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Reptyro Cryst",
    "no": "129B",
    "nocturnal": false,
@@ -56910,6 +58977,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "VolcanicMonster_Ice",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -56917,6 +58985,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 115000,
    "breedRank": 1150,
    "desc": "It takes great pride in its flowing, gorgeous mane.\nIf it finds a split end, it becomes so mortified it can't focus on running properly.\nBecause static electricity makes its hair frizzy, it avoids Azurmane at all costs.",
    "drops": [
@@ -56941,6 +59011,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "NightBlueHorse",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Starryon",
    "no": "130",
    "nocturnal": true,
@@ -57008,12 +59079,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "NightBlueHorse",
    "unreleased": false,
    "work": {
     "gathering": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 43000,
    "breedRank": 430,
    "desc": "It takes great pride in its glowing, gorgeous mane.\nIf it gets even slightly dirty, it becomes so mortified\nit can't focus on running properly.\nBecause skin oils ruin its coat, it wants to avoid being touched too much,\neven by its favorite Pal Tamer.",
    "drops": [
@@ -57038,6 +59112,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "NightBlueHorse_Neutral",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Starryon Primo",
    "no": "130B",
    "nocturnal": false,
@@ -57101,12 +59176,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "NightBlueHorse_Neutral",
    "unreleased": false,
    "work": {
     "gathering": 7
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 111000,
    "breedRank": 1110,
    "desc": "It smashes its body against harder rocks to maintain its preferred shape.\nThose with noticeable dents are best left alone, much like people with a botched haircut.",
    "drops": [
@@ -57137,6 +59215,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "RockBeast",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Pierdon",
    "no": "131",
    "nocturnal": false,
@@ -57201,12 +59280,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "RockBeast",
    "unreleased": false,
    "work": {
     "mining": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 46000,
    "breedRank": 460,
    "desc": "It basks in the sun, rotating just enough to melt its ice into its preferred shape.\nLopsided ones should be left alone, much like a person who was a little too bold with their sideburns.",
    "drops": [
@@ -57237,6 +59319,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "RockBeast_Ice",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Pierdon Cryst",
    "no": "131B",
    "nocturnal": false,
@@ -57300,6 +59383,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "RockBeast_Ice",
    "unreleased": false,
    "work": {
     "cooling": 6,
@@ -57307,6 +59391,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 104000,
    "breedRank": 1040,
    "desc": "It can easily climb steep mountains with its hard claws.\nHowever, its short legs make it difficult to descend,\noften leaving it stranded in high places.",
    "drops": [
@@ -57325,6 +59411,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WhiteTiger",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Cryolinx",
    "no": "132",
    "nocturnal": false,
@@ -57391,6 +59478,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 280
    },
+   "tribe": "WhiteTiger",
    "unreleased": false,
    "work": {
     "cooling": 4,
@@ -57400,6 +59488,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 47000,
    "breedRank": 470,
    "desc": "It can easily carry many items with its large hands.\nHowever, its short legs slow its pace,\noften leaving it overtaken by nightfall.",
    "drops": [
@@ -57418,6 +59508,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WhiteTiger_Ground",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Cryolinx Terra",
    "no": "132B",
    "nocturnal": false,
@@ -57484,6 +59575,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 280
    },
+   "tribe": "WhiteTiger_Ground",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -57493,6 +59585,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 239000,
    "breedRank": 2390,
    "desc": "“To look at a Snugloo's eyes”\nis an expression which means to seek the unseen essence of things.\nIronically, no researcher has ever confirmed\nwhether Snugloos have eyes in the first place.",
    "drops": [
@@ -57517,6 +59611,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SmallYeti",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Snugloo",
    "no": "133",
    "nocturnal": false,
@@ -57578,6 +59673,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 85
    },
+   "tribe": "SmallYeti",
    "unreleased": false,
    "work": {
     "cooling": 3,
@@ -57587,6 +59683,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 83000,
    "breedRank": 830,
    "desc": "Researchers once tried to shave off its hair to reveal its true form.\nIn the end, only hair was left, as if that was all there was to begin with.",
    "drops": [
@@ -57611,6 +59709,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Yeti",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Wumpo",
    "no": "134",
    "nocturnal": false,
@@ -57681,6 +59780,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "Yeti",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -57690,6 +59790,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 61000,
    "breedRank": 610,
    "desc": "Researchers once tried to cut the grass off its body to reveal its true form.\nIn the end, only grass was left, as if that was all there was to begin with.",
    "drops": [
@@ -57720,6 +59822,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Yeti_Grass",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Wumpo Botan",
    "no": "134B",
    "nocturnal": false,
@@ -57790,6 +59893,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "Yeti_Grass",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -57799,6 +59903,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 98000,
    "breedRank": 980,
    "desc": "It was once believed that as the world approached its end,\nthe flame would weaken.\nDoomsayers would repeatedly rejoice when the flame began to weaken,\nbut in the end, it turned out to be a prank by Sootseer.\nAt least, for now.",
    "drops": [
@@ -57830,6 +59936,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CandleGhost",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Sootseer",
    "no": "135",
    "nocturnal": true,
@@ -57892,6 +59999,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 250
    },
+   "tribe": "CandleGhost",
    "unreleased": false,
    "work": {
     "farming": 2,
@@ -57902,6 +60010,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 170000,
    "breedRank": 1700,
    "desc": "Prone to eating indiscriminately, the mouth atop its head frequently breaks out in agonizing ulcers, causing it to use the mouth on its face instead.\nHowever, its behavior doesn't change, which leads to both mouths suffering the same ulcers.",
    "drops": [
@@ -57926,6 +60036,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "VenusFlytrap",
    "kind": "dex",
+   "maleChance": 40,
    "name": "Carnibora",
    "no": "136",
    "nocturnal": false,
@@ -57987,6 +60098,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "VenusFlytrap",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -57996,6 +60108,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 41000,
    "breedRank": 410,
    "desc": "Legends say it was born during a volcanic eruption.\nA strange group even claims that this continent is laid upon\nthe back of a giant Blazamut.",
    "drops": [
@@ -58020,6 +60134,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "KingBahamut",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Blazamut",
    "no": "137",
    "nocturnal": false,
@@ -58091,6 +60206,7 @@ window.PAL_DATA = {
     "support": 50,
     "walk": 400
    },
+   "tribe": "KingBahamut",
    "unreleased": false,
    "work": {
     "kindling": 6,
@@ -58098,6 +60214,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 10000,
    "breedRank": 100,
    "desc": "Long ago, it emerged from the depths of the earth.\nWith relentless, raging flames showing no mercy,\nit burned the entire island until nothing remained.\nIt was known as the Eternal Flame.",
    "drops": [
@@ -58123,6 +60241,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "KingBahamut_Dragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Blazamut Ryu",
    "no": "137B",
    "nocturnal": false,
@@ -58190,6 +60309,7 @@ window.PAL_DATA = {
     "support": 50,
     "walk": 400
    },
+   "tribe": "KingBahamut_Dragon",
    "unreleased": false,
    "work": {
     "kindling": 6,
@@ -58197,6 +60317,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 51000,
    "breedRank": 510,
    "desc": "One entity, two minds.\nWhen their wills clash, it's impossible to tell where the armor will wander until they reconcile.",
    "drops": [
@@ -58222,6 +60344,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GrassGolem",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Dualith",
    "no": "138",
    "nocturnal": false,
@@ -58287,6 +60410,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "GrassGolem",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -58297,6 +60421,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 25000,
    "breedRank": 250,
    "desc": "One entity, two minds.\nThey rarely agree and bicker constantly, but once battle begins, mind and body instantly unite as one!",
    "drops": [
@@ -58322,6 +60448,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GrassGolem_Dark",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Dualith Noct",
    "no": "138B",
    "nocturnal": true,
@@ -58387,6 +60514,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "GrassGolem_Dark",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -58397,6 +60525,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 48000,
    "breedRank": 480,
    "desc": "Once seen as a symbol of nobility,\nand an idol for those who shunned wealth and power.\nYet over time, this Pal became a token of death.",
    "drops": [
@@ -58427,6 +60557,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Anubis",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Anubis",
    "no": "139",
    "nocturnal": false,
@@ -58494,6 +60625,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "Anubis",
    "unreleased": false,
    "work": {
     "handiwork": 6,
@@ -58502,6 +60634,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 87000,
    "breedRank": 870,
    "desc": "Once a fierce creature feared as a symbol of death.\nWhen Anubis claimed that mantle, wealthy elites looking for a replacement beguiled the species with wine.\nBefore long, Sekhmet became a symbol of high nobility.",
    "drops": [
@@ -58526,6 +60660,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Sekhmet",
    "kind": "dex",
+   "maleChance": 30,
    "name": "Sekhmet",
    "no": "140",
    "nocturnal": false,
@@ -58587,6 +60722,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "Sekhmet",
    "unreleased": false,
    "work": {
     "handiwork": 6,
@@ -58595,6 +60731,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 151000,
    "breedRank": 1510,
    "desc": "It has about 5,000 types of venom.\nSome of them are deadly enough to cause instant death,\nbut none are present in a high enough concentration to have any effect.",
    "drops": [
@@ -58614,6 +60752,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ScorpionMan",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Prixter",
    "no": "141",
    "nocturnal": true,
@@ -58676,6 +60815,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "ScorpionMan",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -58684,6 +60824,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 85000,
    "breedRank": 850,
    "desc": "It pierces foes with its tail to deliver an electric jolt directly into their bodies.\nHowever, the current it generates is extremely weak,\nso a simple punch would do far more damage.",
    "drops": [
@@ -58703,6 +60845,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ScorpionMan_Electric",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Prixter Lux",
    "no": "141B",
    "nocturnal": false,
@@ -58764,6 +60907,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "ScorpionMan_Electric",
    "unreleased": false,
    "work": {
     "electricity": 3,
@@ -58773,6 +60917,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 79000,
    "breedRank": 790,
    "desc": "Those stones on its back are not just cargo.\nSet them down somewhere distant and they will slowly make their way back home.",
    "drops": [
@@ -58797,6 +60943,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CubeTurtle",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Tetroise",
    "no": "142",
    "nocturnal": false,
@@ -58862,12 +61009,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "CubeTurtle",
    "unreleased": false,
    "work": {
     "mining": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 20000,
    "breedRank": 200,
    "desc": "Even if the stones on its back were to be removed,\nTetroise Primo will know where they are.\nNo matter how far apart, it will always track them down.",
    "drops": [
@@ -58892,6 +61042,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CubeTurtle_Neutral",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Tetroise Primo",
    "no": "142B",
    "nocturnal": false,
@@ -58955,12 +61106,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "CubeTurtle_Neutral",
    "unreleased": false,
    "work": {
     "mining": 6
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 125000,
    "breedRank": 1250,
    "desc": "Strongly dislikes anyone catching a glimpse of its concealed eye.\nIf you insist on trying, it'll burst into tears\nand ignore you for two weeks.",
    "drops": [
@@ -58979,6 +61133,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BadCatgirl",
    "kind": "dex",
+   "maleChance": 40,
    "name": "Nyafia",
    "no": "143",
    "nocturnal": true,
@@ -59044,6 +61199,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "BadCatgirl",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -59053,6 +61209,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 174000,
    "breedRank": 1740,
    "desc": "There was once a tradition of handing out an award\nto the person who met their end in the most foolish way.\nThe first award was given for\n|being unaware of Mimog, opening the chest, and being bitten to death.|",
    "drops": [
@@ -59083,6 +61241,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "MimicDog",
    "kind": "dex",
+   "maleChance": 80,
    "name": "Mimog",
    "no": "144",
    "nocturnal": false,
@@ -59145,6 +61304,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "MimicDog",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -59152,6 +61312,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 182000,
    "breedRank": 1820,
    "desc": "Can send information and convert it into energy by forgetting it.\nRegularly seems to be sending information to someone.\n- Respond. Target located. Proceed to immediate destruction.",
    "drops": [
@@ -59170,6 +61332,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "DarkAlien",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Xenovader",
    "no": "145",
    "nocturnal": true,
@@ -59233,6 +61396,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 245
    },
+   "tribe": "DarkAlien",
    "unreleased": false,
    "work": {
     "lumbering": 3,
@@ -59240,6 +61404,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 99000,
    "breedRank": 990,
    "desc": "Consumes information and turns it into energy.\nRegularly seems to be sending information to someone.\n- Hello? What was the message you just sent? I devoured it before checking.",
    "drops": [
@@ -59264,6 +61430,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WhiteAlienDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Xenogard",
    "no": "146",
    "nocturnal": false,
@@ -59330,12 +61497,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 230
    },
+   "tribe": "WhiteAlienDragon",
    "unreleased": false,
    "work": {
     "mining": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 139000,
    "breedRank": 1390,
    "desc": "Intelligent and graceful in its demeanor,\nit was frequently employed as an attendant by the island's nobles.\nHowever, when encountered at night,\nits face looked so eerie that it quickly fell out of favor.",
    "drops": [
@@ -59367,6 +61537,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BlueberryFairy",
    "kind": "dex",
+   "maleChance": 40,
    "name": "Prunelia",
    "no": "147",
    "nocturnal": true,
@@ -59429,6 +61600,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "BlueberryFairy",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -59439,6 +61611,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 123000,
    "breedRank": 1230,
    "desc": "What it carries is its own soul.\nWhen it falls for someone,\nit forcibly extracts their soul and merges it with its own,\nyearning to become one.",
    "drops": [
@@ -59457,6 +61631,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GhostRabbit",
    "kind": "dex",
+   "maleChance": 40,
    "name": "Nitemary",
    "no": "148",
    "nocturnal": true,
@@ -59518,6 +61693,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "GhostRabbit",
    "unreleased": false,
    "work": {
     "handiwork": 4,
@@ -59525,6 +61701,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 132000,
    "breedRank": 1320,
    "desc": "What it carries is its own soul.\nWhen it falls for someone,\nit flings its soul at them to merge it with theirs,\nyearning to become one.",
    "drops": [
@@ -59543,6 +61721,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GhostRabbit_Grass",
    "kind": "dex",
+   "maleChance": 40,
    "name": "Nitemary Botan",
    "no": "148B",
    "nocturnal": false,
@@ -59604,6 +61783,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "GhostRabbit_Grass",
    "unreleased": false,
    "work": {
     "handiwork": 4,
@@ -59612,6 +61792,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 176000,
    "breedRank": 1760,
    "desc": "The black flames are merely warm to the touch,\nbut anything left in contact with them slowly melts from the inside.\nHold some cheese over them, and it becomes a true delicacy.",
    "drops": [
@@ -59630,6 +61812,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BlackPuppy",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Smokie",
    "no": "149",
    "nocturnal": true,
@@ -59701,12 +61884,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "BlackPuppy",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 161000,
    "breedRank": 1610,
    "desc": "The blue flames are merely cool to the touch,\nbut anything left in contact with them slowly freezes.\nHold a milk bottle over them, and you get a frozen milkshake!",
    "drops": [
@@ -59732,6 +61918,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BlackPuppy_Ice",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Smokie Cryst",
    "no": "149B",
    "nocturnal": true,
@@ -59797,6 +61984,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "BlackPuppy_Ice",
    "unreleased": false,
    "work": {
     "cooling": 2,
@@ -59804,6 +61992,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 114000,
    "breedRank": 1140,
    "desc": "The mask it wears is not its face, they say.\nIt seems in front, but it's not there, no way.\nFrom shadows deep, it watches night and day.\nGlance away, and closer it will stray.",
    "drops": [
@@ -59822,6 +62012,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "MysteryMask",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Omascul",
    "no": "150",
    "nocturnal": true,
@@ -59883,12 +62074,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 70
    },
+   "tribe": "MysteryMask",
    "unreleased": false,
    "work": {
     "gathering": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 71000,
    "breedRank": 710,
    "desc": "When it sleeps, Pals often mistake it for a drifting piece of ice and rest on it.\nAlthough gentle and unwilling to push them away when awake,\nit feels quietly stressed by the intrusion on its personal space.",
    "drops": [
@@ -59926,6 +62120,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "IceNarwhal",
    "kind": "dex",
+   "maleChance": 58,
    "name": "Whalaska",
    "no": "151",
    "nocturnal": false,
@@ -59991,6 +62186,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 250
    },
+   "tribe": "IceNarwhal",
    "unreleased": false,
    "work": {
     "cooling": 6,
@@ -59998,6 +62194,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 37000,
    "breedRank": 370,
    "desc": "Determined never to be mistaken for drift ice again,\nit turned bright red through sheer will.\nUnfortunately, some Pals can’t see red.\nSo despite its efforts, its personal space continues to be invaded.",
    "drops": [
@@ -60035,6 +62233,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "IceNarwhal_Fire",
    "kind": "dex",
+   "maleChance": 42,
    "name": "Whalaska Ignis",
    "no": "151B",
    "nocturnal": false,
@@ -60100,6 +62299,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 250
    },
+   "tribe": "IceNarwhal_Fire",
    "unreleased": false,
    "work": {
     "cooling": 6,
@@ -60107,6 +62307,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 116000,
    "breedRank": 1160,
    "desc": "Land that Verdash has run across becomes extremely fertile,\nwith thick vegetation growing soon after.\nIt will not run anywhere that herbicide has been used.",
    "drops": [
@@ -60131,6 +62333,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GrassRabbitMan",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Verdash",
    "no": "152",
    "nocturnal": false,
@@ -60196,6 +62399,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 195
    },
+   "tribe": "GrassRabbitMan",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -60206,6 +62410,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 78000,
    "breedRank": 780,
    "desc": "It has an uncontrollable urge to tear its prey apart.\nEach individual has their own meticulous order for dismemberment.\nIf caught by Splatterina, pray that your head is taken first.",
    "drops": [
@@ -60224,6 +62430,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GrimGirl",
    "kind": "dex",
+   "maleChance": 38,
    "name": "Splatterina",
    "no": "153",
    "nocturnal": true,
@@ -60287,6 +62494,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "GrimGirl",
    "unreleased": false,
    "work": {
     "handiwork": 6,
@@ -60296,6 +62504,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 73000,
    "breedRank": 730,
    "desc": "During the golden age of alchemy on the island,\nits ever-glowing golden fur was highly prized as a catalyst for transmuting gold.\nIn time, a remarkable revelation was made:\nthe same golden hue could be achieved simply by processing its mane.",
    "drops": [
@@ -60314,6 +62524,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GoldenHorse",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Gildane",
    "no": "154",
    "nocturnal": false,
@@ -60386,12 +62597,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 270
    },
+   "tribe": "GoldenHorse",
    "unreleased": false,
    "work": {
     "gathering": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 146000,
    "breedRank": 1460,
    "desc": "Striving for a state of selflessness, it meditates endlessly.\nAfter confronting its worldly desires, it eats a meal and reflects.\nIt ate too much today.",
    "drops": [
@@ -60410,6 +62624,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SifuDog",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Dogen",
    "no": "155",
    "nocturnal": false,
@@ -60471,6 +62686,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 75
    },
+   "tribe": "SifuDog",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -60481,6 +62697,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 119000,
    "breedRank": 1190,
    "desc": "In the old islands, Bulldosu sumo was widely enjoyed.\nAt the highest levels, even a charging Rushoar would be sent flying instead.",
    "drops": [
@@ -60505,6 +62723,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SumoDog",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Bulldosu",
    "no": "156",
    "nocturnal": false,
@@ -60569,6 +62788,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "SumoDog",
    "unreleased": false,
    "work": {
     "mining": 4,
@@ -60576,6 +62796,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 57000,
    "breedRank": 570,
    "desc": "Ancient texts refer to it as the |Beast of Salvation.|\nThe light emitted by Celesdir purifies everything,\nliterally causing things to vanish from existence without leaving a trace.",
    "drops": [
@@ -60606,6 +62828,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WhiteDeer",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Celesdir",
    "no": "157",
    "nocturnal": false,
@@ -60670,6 +62893,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "WhiteDeer",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -60677,6 +62901,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 27000,
    "breedRank": 270,
    "desc": "Where blinding radiance shines, dark shadows are born.\nIt scatters an all-enveloping darkness to reclaim the chaos that ought to be.\nBalance is what the world requires.",
    "drops": [
@@ -60707,6 +62933,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WhiteDeer_Dark",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Celesdir Noct",
    "no": "157B",
    "nocturnal": true,
@@ -60772,6 +62999,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "WhiteDeer_Dark",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -60779,6 +63007,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 49000,
    "breedRank": 490,
    "desc": "A savage beast born of the abyss.\nThou shall not stand before the beast.\nThou shall not heed the beast.",
    "drops": [
@@ -60804,6 +63034,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BlackMetalDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Astegon",
    "no": "158",
    "nocturnal": true,
@@ -60875,6 +63106,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "BlackMetalDragon",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -60882,6 +63114,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 26000,
    "breedRank": 260,
    "desc": "Can be disassembled into 215 parts.\nIt is capable of being reassembled and functioning again\neven if the parts are scattered.\nMixing parts from different individuals will trigger\na malfunction due to mistaken identity.",
    "drops": [
@@ -60900,6 +63134,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WingGolem",
    "kind": "dex",
+   "maleChance": 70,
    "name": "Knocklem",
    "no": "159",
    "nocturnal": false,
@@ -60963,6 +63198,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 190
    },
+   "tribe": "WingGolem",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -60971,6 +63207,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 21000,
    "breedRank": 210,
    "desc": "Upon disassembly, it is capable of being reassembled and functioning again.\nMixing parts from different individuals will trigger\na fatal cognitive error that causes its systems to overheat.",
    "drops": [
@@ -60995,6 +63233,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WingGolem_Fire",
    "kind": "dex",
+   "maleChance": 70,
    "name": "Knocklem Ignis",
    "no": "159B",
    "nocturnal": false,
@@ -61058,6 +63297,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 190
    },
+   "tribe": "WingGolem_Fire",
    "unreleased": false,
    "work": {
     "kindling": 5,
@@ -61066,6 +63306,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 56000,
    "breedRank": 560,
    "desc": "The metallic components around its neck possess magnetic properties.\nIf the leg pieces get too close, they cling to it.\nWhen metal debris builds up on its neck, it grudgingly begins cleaning,\nand grows frustrated when they won't come off easily.",
    "drops": [
@@ -61084,6 +63326,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WhiteShieldDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Silvegis",
    "no": "160",
    "nocturnal": false,
@@ -61149,12 +63392,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "WhiteShieldDragon",
    "unreleased": false,
    "work": {
     "lumbering": 6
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 42000,
    "breedRank": 420,
    "desc": "Like Univolt, it was once believed to be connected to the Thunder God.\nAs faith in Univolt waned, Azurmane was deemed the God's true envoy.\nEven so, time reduced both to the same lowly status of ordinary workhorses.",
    "drops": [
@@ -61173,6 +63419,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BlueThunderHorse",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Azurmane",
    "no": "161",
    "nocturnal": false,
@@ -61240,12 +63487,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "BlueThunderHorse",
    "unreleased": false,
    "work": {
     "electricity": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 190000,
    "breedRank": 1900,
    "desc": "In older paintings, it is depicted as much smaller than it is today.\nFor reasons unknown, various parts of its body have begun to\nelongate rapidly in recent years, and it is predicted to reach nearly\nten times its current size within the next century.",
    "drops": [
@@ -61264,6 +63514,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "LongCat",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Valentail",
    "no": "162",
    "nocturnal": false,
@@ -61325,12 +63576,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 70
    },
+   "tribe": "LongCat",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 178000,
    "breedRank": 1780,
    "desc": "Tossing an Snock into the bath for a shock spa\nis considered a traditional health practice.\nThat is to say, the results may be rather shocking.",
    "drops": [
@@ -61355,6 +63609,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ElecSnail",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Snock",
    "no": "163",
    "nocturnal": false,
@@ -61416,12 +63671,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "ElecSnail",
    "unreleased": false,
    "work": {
     "electricity": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 150000,
    "breedRank": 1500,
    "desc": "Tossing a heated Snock Terra into the bath for a scorching spa\nwas once a fad of the distant past.\nOwing to a recent revival, it is now quite literally a hot trend.",
    "drops": [
@@ -61447,6 +63705,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ElecSnail_Ground",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Snock Terra",
    "no": "163B",
    "nocturnal": false,
@@ -61508,12 +63767,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "ElecSnail_Ground",
    "unreleased": false,
    "work": {
     "electricity": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 200000,
    "breedRank": 2000,
    "desc": "Its fluff can be used to hide away unpleasant memories.\nOnce carried off by the wind, you can bid farewell to the darkness they carried.",
    "drops": [
@@ -61532,6 +63794,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "DandelionGirl",
    "kind": "dex",
+   "maleChance": 40,
    "name": "Souffline",
    "no": "164",
    "nocturnal": false,
@@ -61593,6 +63856,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "DandelionGirl",
    "unreleased": false,
    "work": {
     "planting": 2,
@@ -61600,6 +63864,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 168000,
    "breedRank": 1680,
    "desc": "Listens to the earth as it runs, avoiding unstable footing with ease.\nHowever, uncooperative terrain will trick it into falling over constantly.",
    "drops": [
@@ -61618,6 +63884,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BrownRabbit",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Lapiron",
    "no": "165",
    "nocturnal": false,
@@ -61679,6 +63946,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "BrownRabbit",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -61688,6 +63956,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 177000,
    "breedRank": 1770,
    "desc": "When it sleeps, it deflates.\nWhen it sleeps, it's no longer there.\nA sleeping Hoodle cannot exist;\nTherefore, Hoodle never sleeps.",
    "drops": [
@@ -61712,6 +63982,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "HoodGhost",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Hoodle",
    "no": "166",
    "nocturnal": true,
@@ -61774,6 +64045,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "HoodGhost",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -61781,6 +64053,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 175000,
    "breedRank": 1750,
    "desc": "Doing as they please, sleeping when they wish, and eating whatever they like.\nSurely, Slowatt must be toiling in secret to maintain such a luxury.\n...Or so the old islanders told themselves, just to get by.",
    "drops": [
@@ -61805,6 +64079,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ElecLizard",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Slowatt",
    "no": "167",
    "nocturnal": false,
@@ -61866,12 +64141,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 110
    },
+   "tribe": "ElecLizard",
    "unreleased": false,
    "work": {
     "electricity": 3
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 154000,
    "breedRank": 1540,
    "desc": "It lives entirely for the thrill of the scare, but is utterly un-frightening.\nAs most cannot help but indulge it with feigned surprise for its cuteness,\nBakemi now leaves a trail of smiles in its wake.",
    "drops": [
@@ -61902,6 +64180,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "OniGhostGirl",
    "kind": "dex",
+   "maleChance": 40,
    "name": "Bakemi",
    "no": "168",
    "nocturnal": true,
@@ -61963,6 +64242,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "OniGhostGirl",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -61971,6 +64251,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 137000,
    "breedRank": 1370,
    "desc": "Its corkscrew tail acts as a propeller.\nResearch claims that if its body could withstand the strain,\nit could reach speeds beyond 88 mph.",
    "drops": [
@@ -61995,6 +64277,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "KingSunfish",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Solmora",
    "no": "169",
    "nocturnal": false,
@@ -62059,12 +64342,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "KingSunfish",
    "unreleased": false,
    "work": {
     "watering": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 100000,
    "breedRank": 1000,
    "desc": "Its corkscrew tail acts as a propeller.\nResearch claims that if its body could withstand the strain,\nit could generate over 1.21 gigawatts of power.",
    "drops": [
@@ -62090,6 +64376,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "KingSunfish_Thunder",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Solmora Lux",
    "no": "169B",
    "nocturnal": false,
@@ -62155,6 +64442,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "KingSunfish_Thunder",
    "unreleased": false,
    "work": {
     "electricity": 6,
@@ -62162,6 +64450,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 81000,
    "breedRank": 810,
    "desc": "It uses the long, flowing fur on its hands to attract attention,\nalways taking the utmost care to keep them maintained.\nHighly sensitive to dirt and meticulously clean,\nkicking up dust nearby will invite a very disgusted glare.",
    "drops": [
@@ -62180,6 +64470,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SleeveRabbit",
    "kind": "dex",
+   "maleChance": 40,
    "name": "Lapure",
    "no": "170",
    "nocturnal": false,
@@ -62241,6 +64532,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 40
    },
+   "tribe": "SleeveRabbit",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -62248,6 +64540,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 30000,
    "breedRank": 300,
    "desc": "A new Pal that was only recently discovered.\nCalm and entirely docile, it spends its time as it pleases.\nIt is no longer bound by anything.",
    "drops": [
@@ -62273,6 +64567,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GhostDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Eidrolon",
    "no": "171",
    "nocturnal": true,
@@ -62336,12 +64631,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "GhostDragon",
    "unreleased": false,
    "work": {
     "transporting": 6
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 14000,
    "breedRank": 140,
    "desc": "A new Pal that was only recently discovered.\nIt trusts nothing and no one, and its tempermental nature\nleads to it constantly venting its rage at the nearest target.",
    "drops": [
@@ -62373,6 +64671,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GhostDragon_Fire",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Eidrolon Ignis",
    "no": "171B",
    "nocturnal": false,
@@ -62436,6 +64735,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "GhostDragon_Fire",
    "unreleased": false,
    "work": {
     "kindling": 6,
@@ -62443,6 +64743,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 140000,
    "breedRank": 1400,
    "desc": "With so little to eat at high altitudes,\nit will occasionally even feast on its enemies' brains.\nIt is thought that groups seeking a more dependable food source\ndescended to lower skies, ultimately diverging into Beakon.",
    "drops": [
@@ -62461,6 +64763,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ThunderFluffyBird",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Dynamoff",
    "no": "172",
    "nocturnal": false,
@@ -62525,6 +64828,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "ThunderFluffyBird",
    "unreleased": false,
    "work": {
     "electricity": 6,
@@ -62533,6 +64837,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 135000,
    "breedRank": 1350,
    "desc": "While some say that it flails around to mimic flowers\nswaying in the wind and avoid predators,\nothers argue that a crimson flower thrashing violently at high speeds is simply so unsettling that nothing dares approach it.",
    "drops": [
@@ -62557,6 +64863,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "RedFlowerBird",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Tropicaw",
    "no": "173",
    "nocturnal": false,
@@ -62618,6 +64925,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "RedFlowerBird",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -62625,6 +64933,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 39000,
    "breedRank": 390,
    "desc": "It focuses its mind and reads the future through flames.\nShould it glimpse an inconvenient destiny, it relentlessly rerolls the prophecy until it gets a favorable result.\nThat is why the future of Flaracle is always exceptionally bright!",
    "drops": [
@@ -62649,6 +64959,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FoxExorcist",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Flaracle",
    "no": "174",
    "nocturnal": false,
@@ -62710,6 +65021,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "FoxExorcist",
    "unreleased": false,
    "work": {
     "handiwork": 6,
@@ -62718,6 +65030,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 23000,
    "breedRank": 230,
    "desc": "Waters where Ophydias dwell are often filled with flowers that mimic its form.\nMany attempts have been made to directly propagate these blooms,\nbut they inevitably wither the moment human hands interfere.",
    "drops": [
@@ -62743,6 +65057,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "LotusDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Ophydia",
    "no": "175",
    "nocturnal": false,
@@ -62807,6 +65122,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 175
    },
+   "tribe": "LotusDragon",
    "unreleased": false,
    "work": {
     "planting": 7,
@@ -62814,6 +65130,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 52000,
    "breedRank": 520,
    "desc": "A copy it created might quietly replace it,\nleaving even the Dupin itself unsure whether it is still the original.",
    "drops": [
@@ -62838,6 +65156,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ClownRabbit",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Dupin",
    "no": "176",
    "nocturnal": false,
@@ -62900,6 +65219,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "ClownRabbit",
    "unreleased": false,
    "work": {
     "handiwork": 5,
@@ -62909,6 +65229,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 53000,
    "breedRank": 530,
    "desc": "A thief by nature, it snatches items when no one is looking.\nNo reason to be concerned when caught in the act.\nOnce it swiftly steals your eyes, you won’t be seeing anything anyway.",
    "drops": [
@@ -62933,6 +65255,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ThiefBird",
    "kind": "dex",
+   "maleChance": 60,
    "name": "Roujay",
    "no": "177",
    "nocturnal": true,
@@ -62998,6 +65321,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 170
    },
+   "tribe": "ThiefBird",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -63005,6 +65329,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 97000,
    "breedRank": 970,
    "desc": "Whenever it's confused, it resorts to consulting with the snakes on its head.\nHowever, since they're all ultimately the same being, it comes to understand that nothing is understood.",
    "drops": [
@@ -63029,6 +65355,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SnakeGirl",
    "kind": "dex",
+   "maleChance": 40,
    "name": "Venusa",
    "no": "178",
    "nocturnal": true,
@@ -63090,6 +65417,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "SnakeGirl",
    "unreleased": false,
    "work": {
     "gathering": 6,
@@ -63099,6 +65427,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 76000,
    "breedRank": 760,
    "desc": "It views humans as nothing more than convenient parasitic hosts.\nThe reason Mycora has taken this form is to deceive humans\ninto lowering their guard, allowing its spores to spread more efficiently.",
    "drops": [
@@ -63123,6 +65453,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "MushroomLady",
    "kind": "dex",
+   "maleChance": 30,
    "name": "Mycora",
    "no": "179",
    "nocturnal": false,
@@ -63184,6 +65515,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "MushroomLady",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -63193,6 +65525,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 89000,
    "breedRank": 890,
    "desc": "Its lantern glows with an eerie light that lays bare the truth of the world.\nIf that light strikes you as blinding, then you most likely have something to hide.",
    "drops": [
@@ -63224,6 +65558,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "LanternButler",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Loomen",
    "no": "180",
    "nocturnal": true,
@@ -63285,6 +65620,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "LanternButler",
    "unreleased": false,
    "work": {
     "handiwork": 4,
@@ -63293,6 +65629,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 118000,
    "breedRank": 1180,
    "desc": "At the end of its life, a new star appears somewhere in the skies,\nglowing with the weight of its memories.",
    "drops": [
@@ -63317,6 +65655,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "MoonChild",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Wistella",
    "no": "181",
    "nocturnal": true,
@@ -63378,6 +65717,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "MoonChild",
    "unreleased": false,
    "work": {
     "handiwork": 6,
@@ -63386,6 +65726,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 28000,
    "breedRank": 280,
    "desc": "Joy and misery come in equal measure for Solenne.\nThose who choose to take care of one must be prepared for what that entails.",
    "drops": [
@@ -63411,6 +65753,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "MonochromeQueen",
    "kind": "dex",
+   "maleChance": 30,
    "name": "Solenne",
    "no": "182",
    "nocturnal": true,
@@ -63472,6 +65815,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "MonochromeQueen",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -63480,6 +65824,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 29000,
    "breedRank": 290,
    "desc": "At a glance, its movements appear exaggerated and full of openings.\nStrangely, however, any opponents become overwhelmed,\nand become unable to look away, as if transfixed.",
    "drops": [
@@ -63504,6 +65850,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "KabukiMan",
    "kind": "dex",
+   "maleChance": 60,
    "name": "Renjishi",
    "no": "183",
    "nocturnal": false,
@@ -63565,6 +65912,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "KabukiMan",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -63574,6 +65922,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 3000,
    "breedRank": 30,
    "desc": "In ancient times, when means of communication were limited,\nthe light within Aegidron's wings was used to send simple flash signals.",
    "drops": [
@@ -63599,6 +65949,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "DomeArmorDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Aegidron",
    "no": "184",
    "nocturnal": false,
@@ -63664,12 +66015,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 230
    },
+   "tribe": "DomeArmorDragon",
    "unreleased": false,
    "work": {
     "mining": 8
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 102000,
    "breedRank": 1020,
    "desc": "With a friendly smile and a hardy physique,\nit is docile towards one it recognizes as a partner.\nFor reasons unexplained, its personality undergoes a drastic change\nwhen wielding a minigun.",
    "drops": [
@@ -63694,6 +66048,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ElecPanda",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Grizzbolt",
    "no": "185",
    "nocturnal": false,
@@ -63762,6 +66117,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "ElecPanda",
    "unreleased": false,
    "work": {
     "electricity": 5,
@@ -63771,6 +66127,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 24000,
    "breedRank": 240,
    "desc": "A docile Pal full of love.\nIt watches over small Pals who have lost their parents.\nIt uses a full-power Solar Blast to discipline naughty Pals.",
    "drops": [
@@ -63801,6 +66159,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "LilyQueen",
    "kind": "dex",
+   "maleChance": 30,
    "name": "Lyleen",
    "no": "186",
    "nocturnal": false,
@@ -63869,6 +66228,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "LilyQueen",
    "unreleased": false,
    "work": {
     "gathering": 6,
@@ -63878,6 +66238,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 22000,
    "breedRank": 220,
    "desc": "An elegant Pal full of grace.\nIt admonishes any who are disrespectful with a painful slap.\nSome Pals actively seek out this punishment.",
    "drops": [
@@ -63908,6 +66270,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "LilyQueen_Dark",
    "kind": "dex",
+   "maleChance": 30,
    "name": "Lyleen Noct",
    "no": "186B",
    "nocturnal": true,
@@ -63974,6 +66337,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "LilyQueen_Dark",
    "unreleased": false,
    "work": {
     "gathering": 6,
@@ -63982,6 +66346,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 12000,
    "breedRank": 120,
    "desc": "It sends electricity into its foes' wounds, roasting them from the inside out.\nFights between Orserk end in the blink of an eye.",
    "drops": [
@@ -64001,6 +66367,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ThunderDragonMan",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Orserk",
    "no": "187",
    "nocturnal": false,
@@ -64069,6 +66436,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 185
    },
+   "tribe": "ThunderDragonMan",
    "unreleased": false,
    "work": {
     "electricity": 8,
@@ -64077,6 +66445,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 50000,
    "breedRank": 500,
    "desc": "When it finds its prey it unleashes a whirlwind of flames,\nburning the entire area to ash.\nFaleris breath is known for its pleasing scent.",
    "drops": [
@@ -64095,6 +66465,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Horus",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Faleris",
    "no": "188",
    "nocturnal": false,
@@ -64164,6 +66535,7 @@ window.PAL_DATA = {
     "support": 90,
     "walk": 200
    },
+   "tribe": "Horus",
    "unreleased": false,
    "work": {
     "kindling": 6,
@@ -64171,6 +66543,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 45000,
    "breedRank": 450,
    "desc": "When it finds its prey, it unleashes a mighty torrent, sweeping the entire area.\nMore often than not, the prey gets swept away in the chaos,\nleaving one to wonder whether this truly counts as hunting.",
    "drops": [
@@ -64189,6 +66563,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Horus_Water",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Faleris Aqua",
    "no": "188B",
    "nocturnal": false,
@@ -64254,6 +66629,7 @@ window.PAL_DATA = {
     "support": 90,
     "walk": 200
    },
+   "tribe": "Horus_Water",
    "unreleased": false,
    "work": {
     "transporting": 5,
@@ -64261,6 +66637,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 55000,
    "breedRank": 550,
    "desc": "Born from the depths of insanity, its very existence defies reason.\nHaving lost all genetic ties to other Pals,\none wonders if it could still even be considered a Pal.",
    "drops": [
@@ -64297,6 +66675,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BlackGriffon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Shadowbeak",
    "no": "189",
    "nocturnal": true,
@@ -64364,12 +66743,15 @@ window.PAL_DATA = {
     "support": 90,
     "walk": 80
    },
+   "tribe": "BlackGriffon",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 36000,
    "breedRank": 360,
    "desc": "The object floating behind, resembling the moon,\nis said to gradually become more circular with each passing generation.\nNo one knows what will happen when the moon is full.",
    "drops": [
@@ -64395,6 +66777,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "MoonQueen",
    "kind": "dex",
+   "maleChance": 20,
    "name": "Selyne",
    "no": "190",
    "nocturnal": true,
@@ -64462,6 +66845,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "MoonQueen",
    "unreleased": false,
    "work": {
     "handiwork": 7,
@@ -64470,6 +66854,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 5000,
    "breedRank": 50,
    "desc": "The sight of anything round gives it an uncontrollable urge to punch it.\nFor Bastigor the toughest challenge, after simply living,\nis making a snowman.",
    "drops": [
@@ -64494,6 +66880,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SnowTigerBeastman",
    "kind": "dex",
+   "maleChance": 60,
    "name": "Bastigor",
    "no": "191",
    "nocturnal": false,
@@ -64561,6 +66948,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 225
    },
+   "tribe": "SnowTigerBeastman",
    "unreleased": false,
    "work": {
     "cooling": 8,
@@ -64569,6 +66957,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 4000,
    "breedRank": 40,
    "desc": "Its ring is reserved for a special occasion: upon meeting its destined companion,\nthe rings are traded, a symbol of their eternal partnership.",
    "drops": [
@@ -64600,6 +66990,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BlueSkyDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Shaolong",
    "no": "192",
    "nocturnal": false,
@@ -64664,6 +67055,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 300
    },
+   "tribe": "BlueSkyDragon",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -64671,6 +67063,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 8000,
    "breedRank": 80,
    "desc": "Since ancient times, it has remained within the World Tree, continuing its vigil.\nWhat it protects, and for what purpose, Silvance does not know.\nAfter all, the World Tree will tell it everything.\nThe spores it commands surely know who the enemy is.",
    "drops": [
@@ -64695,6 +67089,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Mothman",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Silvance",
    "no": "193",
    "nocturnal": false,
@@ -64756,6 +67151,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "Mothman",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -64766,6 +67162,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 6000,
    "breedRank": 60,
    "desc": "Since ancient times, it has remained within the World Tree, continuing its vigil.\nWhat it protects, and for what purpose, Dandilord does not care.\nAfter all, the World Tree knows everything.\nOnly the mist it wields can reveal the truth.",
    "drops": [
@@ -64797,6 +67195,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "FlowerPrince",
    "kind": "dex",
+   "maleChance": 60,
    "name": "Dandilord",
    "no": "194",
    "nocturnal": true,
@@ -64858,6 +67257,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "FlowerPrince",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -64868,6 +67268,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 62000,
    "breedRank": 620,
    "desc": "Without existing, she quietly gazed upon the world.\nOne day, she was seized with a longing to be seen.\nWith unbridled lust for vengeance against reality,\nthus was born the Eclipsed Siren.",
    "drops": [
@@ -64886,6 +67288,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "NightLady",
    "kind": "dex",
+   "maleChance": 10,
    "name": "Bellanoir",
    "no": "195",
    "nocturnal": true,
@@ -64947,6 +67350,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "NightLady",
    "unreleased": false,
    "work": {
     "handiwork": 5,
@@ -64955,6 +67359,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 13000,
    "breedRank": 130,
    "desc": "With her desires set loose, she was soon overwhelmed.\nShe longed for a self to gaze upon herself.\nAnd the sisters who gazed, resenting reality,\nwere driven into the abyss and, at last, closed their eyes.",
    "drops": [
@@ -64979,6 +67385,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "NightLady_Dark",
    "kind": "dex",
+   "maleChance": 10,
    "name": "Bellanoir Libero",
    "no": "195B",
    "nocturnal": true,
@@ -65042,6 +67449,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "NightLady_Dark",
    "unreleased": false,
    "work": {
     "handiwork": 6,
@@ -65050,6 +67458,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 40000,
    "breedRank": 400,
    "desc": "-Destination reached. Priority: Locate entity |Supersonic Dragon|\n-Note: Conquest deadline exceeded by years.\n-Update: No conquest traces found. Naturalization confirmed. Commence elimination protocol.\n-Staff Memo: Refrain from forgetting or consuming critical data!",
    "drops": [
@@ -65069,6 +67479,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "DarkMechaDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Xenolord",
    "no": "196",
    "nocturnal": true,
@@ -65135,12 +67546,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "DarkMechaDragon",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 9000,
    "breedRank": 90,
    "desc": "The silence is unsettling, yet strangely soothing.\nNo one else remains. All have been delivered.\nO King of Salvation, carry me too into eternal stillness.\n-The ancient text cuts off here.",
    "drops": [
@@ -65171,6 +67585,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "LegendDeer",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Hartalis",
    "no": "197",
    "nocturnal": false,
@@ -65237,6 +67652,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "LegendDeer",
    "unreleased": false,
    "work": {
     "gathering": 7,
@@ -65244,6 +67660,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 18000,
    "breedRank": 180,
    "desc": "Once one with Necromus.\nIts gleaming form is free of all negative emotions.\nHowever, a glimmer of hatred can still be seen deep within its eyes.",
    "drops": [
@@ -65274,6 +67692,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "SaintCentaur",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Paladius",
    "no": "198",
    "nocturnal": false,
@@ -65349,6 +67768,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "SaintCentaur",
    "unreleased": false,
    "work": {
     "lumbering": 6,
@@ -65356,6 +67776,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 19000,
    "breedRank": 190,
    "desc": "Once one with Paladius.\nIts darkened form is the embodiment of negative emotions.\nHowever, a glimmer of compassion can still be seen deep within its eyes.",
    "drops": [
@@ -65386,6 +67808,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BlackCentaur",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Necromus",
    "no": "199",
    "nocturnal": true,
@@ -65461,6 +67884,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 350
    },
+   "tribe": "BlackCentaur",
    "unreleased": false,
    "work": {
     "lumbering": 6,
@@ -65468,6 +67892,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 15000,
    "breedRank": 150,
    "desc": "Guardian deity of Palpagos Island, known as the Winter Caller.\nIn the past, when a calamity struck the land, it soared into the sky\nand sealed away the threat by casting the island into eternal winter.",
    "drops": [
@@ -65492,6 +67918,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "IceHorse",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Frostallion",
    "no": "200",
    "nocturnal": false,
@@ -65567,12 +67994,15 @@ window.PAL_DATA = {
     "support": 70,
     "walk": 120
    },
+   "tribe": "IceHorse",
    "unreleased": false,
    "work": {
     "cooling": 7
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 11000,
    "breedRank": 110,
    "desc": "Guardian deity of Palpagos Island, known as the Night Caller.\nIn the past, when a calamity struck the land, it soared into the sky\nand sealed away the threat by casting the island into eternal darkness.",
    "drops": [
@@ -65597,6 +68027,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "IceHorse_Dark",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Frostallion Noct",
    "no": "200B",
    "nocturnal": true,
@@ -65676,12 +68107,15 @@ window.PAL_DATA = {
     "support": 70,
     "walk": 120
    },
+   "tribe": "IceHorse_Dark",
    "unreleased": false,
    "work": {
     "gathering": 7
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 16000,
    "breedRank": 160,
    "desc": "After the sealing of the calamity, a champion from Feybreak emerged.\nIt stares out to sea, awaiting one it deems worthy.\nFor such encounters are no coincidence—they are fate.",
    "drops": [
@@ -65718,6 +68152,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "PoseidonOrca",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Neptilius",
    "no": "201",
    "nocturnal": false,
@@ -65788,12 +68223,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 300
    },
+   "tribe": "PoseidonOrca",
    "unreleased": false,
    "work": {
     "watering": 7
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 7000,
    "breedRank": 70,
    "desc": "Watches over Palpagos Island from high above.\nWhen calamity returns to the land, the earth will split open,\nand the skies will burn.\nIt is destined to strike down the calamity in a flash of total destruction.",
    "drops": [
@@ -65830,6 +68268,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "JetDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Jetragon",
    "no": "202",
    "nocturnal": false,
@@ -65905,12 +68344,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 800
    },
+   "tribe": "JetDragon",
    "unreleased": false,
    "work": {
     "gathering": 8
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 2000,
    "breedRank": 20,
    "desc": "The last of its species, keeping its sacred duty close to heart.\nEven should its long obligation ever be fulfilled,\nits cries for its mother would only be answered by a solitary echo.",
    "drops": [
@@ -65935,6 +68377,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "KingWhale",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Panthalus",
    "no": "203",
    "nocturnal": false,
@@ -65997,10 +68440,13 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 3000
    },
+   "tribe": "KingWhale",
    "unreleased": false,
    "work": {}
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 1000,
    "breedRank": 10,
    "desc": "A shadow of its former self,\nthis mysterious Pal descended upon the Palpagos long ago.\nBringing ruin and calamity, it was sealed away for millennia\nuntil it was ultimately defeated by a certain Pal Tamer",
    "drops": [
@@ -66023,6 +68469,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "WorldTreeDragon",
    "kind": "dex",
+   "maleChance": 50,
    "name": "Astralym",
    "no": "204",
    "nocturnal": false,
@@ -66049,10 +68496,13 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 400
    },
+   "tribe": "WorldTreeDragon",
    "unreleased": false,
    "work": {}
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 305000,
    "breedRank": 3050,
    "desc": "A walk up a hill tends to end with this Pal tumbling back down.\nThis causes it to become dizzy and unable to move,\nmaking it easy to capture and kill.\nAs a result, this Pal has tumbled down to the very bottom\nof the food chain itself.",
    "drops": [
@@ -66077,6 +68527,7 @@ window.PAL_DATA = {
    "iconFrom": "SheepBall",
    "id": "Quest_Farmer03_SheepBall",
    "kind": "other",
+   "maleChance": 50,
    "name": "Lamball",
    "no": "001",
    "nocturnal": false,
@@ -66139,6 +68590,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 40
    },
+   "tribe": "SheepBall",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -66147,6 +68599,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 276000,
    "breedRank": 2760,
    "desc": "At a glance it appears full of confidence, but it is in fact weak and cowardly.\nBeing toyed with by a Cattiva\nis in many ways the greatest of disgraces.",
    "drops": [
@@ -66165,6 +68619,7 @@ window.PAL_DATA = {
    "iconFrom": "PinkCat",
    "id": "Quest_Farmer03_PinkCat",
    "kind": "other",
+   "maleChance": 50,
    "name": "Cattiva",
    "no": "002",
    "nocturnal": false,
@@ -66228,6 +68683,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "PinkCat",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -66237,6 +68693,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 295000,
    "breedRank": 2950,
    "desc": "A strange Pal with a body resembling tree sap.\nIt gradually loses strength if it has nothing to cover\nits body with, eventually rotting away.",
    "drops": [
@@ -66268,6 +68726,7 @@ window.PAL_DATA = {
    "iconFrom": "PlantSlime",
    "id": "PlantSlime_Flower",
    "kind": "other",
+   "maleChance": 50,
    "name": "Gumoss",
    "no": "012",
    "nocturnal": false,
@@ -66329,12 +68788,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "PlantSlime",
    "unreleased": false,
    "work": {
     "planting": 1
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "A Pal that always takes great care to maintain a stylish stance.\nAlways on the hunt for the coolest poses, if given a mirror\nit will spend all day posing in front of it.",
    "drops": [
@@ -66365,6 +68827,7 @@ window.PAL_DATA = {
    "iconFrom": "LizardMan",
    "id": "LizardMan_Oilrig",
    "kind": "other",
+   "maleChance": 50,
    "name": "Leezpunk",
    "no": "073",
    "nocturnal": true,
@@ -66426,6 +68889,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "LizardMan",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -66434,6 +68898,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It calls forth lightning from the depths of hell.\nThose who dies from Helzephyr's lightning\nare sure to have their soul sent to the underworld.",
    "drops": [
@@ -66458,6 +68924,7 @@ window.PAL_DATA = {
    "iconFrom": "HadesBird",
    "id": "HadesBird_Oilrig",
    "kind": "other",
+   "maleChance": 50,
    "name": "Helzephyr",
    "no": "080",
    "nocturnal": true,
@@ -66522,12 +68989,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "HadesBird",
    "unreleased": false,
    "work": {
     "transporting": 3
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It specifically targets baby Pals, taking them back to its domain.\nOne can only imagine the profound despair\nof a parent whose child has been taken away.",
    "drops": [
@@ -66552,6 +69022,7 @@ window.PAL_DATA = {
    "iconFrom": "Baphomet_Dark",
    "id": "Baphomet_Dark_Oilrig",
    "kind": "other",
+   "maleChance": 50,
    "name": "Incineram Noct",
    "no": "091B",
    "nocturnal": true,
@@ -66617,6 +69088,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "Baphomet_Dark",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -66625,6 +69097,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 77000,
    "breedRank": 770,
    "desc": "One day, Relaxaurus had an idea.\nMaybe it was about time for a change.\nJust then, an electric shock raced through its body!",
    "drops": [
@@ -66656,6 +69130,7 @@ window.PAL_DATA = {
    "iconFrom": "LazyDragon_Electric",
    "id": "LazyDragon_Electric_Tower",
    "kind": "other",
+   "maleChance": 50,
    "name": "Relaxaurus Lux",
    "no": "094B",
    "nocturnal": false,
@@ -66720,6 +69195,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "LazyDragon_Electric",
    "unreleased": false,
    "work": {
     "electricity": 6,
@@ -66727,6 +69203,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 144000,
    "breedRank": 1440,
    "desc": "A Pal whose power is truly shocking.\nBy altering the electrical currents in its body,\nthis Pal's been able to overload its own strength.\nWhen it comes to sheer power, this Pal may be top of the list.",
    "drops": [
@@ -66757,6 +69235,7 @@ window.PAL_DATA = {
    "iconFrom": "GrassPanda_Electric",
    "id": "GrassPanda_Electric_Tower",
    "kind": "other",
+   "maleChance": 50,
    "name": "Mossanda Lux",
    "no": "102B",
    "nocturnal": false,
@@ -66821,6 +69300,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "GrassPanda_Electric",
    "unreleased": false,
    "work": {
     "electricity": 4,
@@ -66830,6 +69310,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Can send information and convert it into energy by forgetting it.\nRegularly seems to be sending information to someone.\n- Respond. Target located. Proceed to immediate destruction.",
    "drops": [
@@ -66848,6 +69330,7 @@ window.PAL_DATA = {
    "iconFrom": "DarkAlien",
    "id": "DarkAlien_Oilrig",
    "kind": "other",
+   "maleChance": 50,
    "name": "Xenovader",
    "no": "145",
    "nocturnal": true,
@@ -66911,6 +69394,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 245
    },
+   "tribe": "DarkAlien",
    "unreleased": false,
    "work": {
     "lumbering": 2,
@@ -66918,6 +69402,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Can send information and convert it into energy by forgetting it.\nRegularly seems to be sending information to someone.\n- Respond. Target located. Proceed to immediate destruction.",
    "drops": [
@@ -66936,6 +69422,7 @@ window.PAL_DATA = {
    "iconFrom": "DarkAlien",
    "id": "SUMMON_DarkAlien",
    "kind": "other",
+   "maleChance": 50,
    "name": "Xenovader",
    "no": "145",
    "nocturnal": true,
@@ -66979,6 +69466,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 245
    },
+   "tribe": "DarkAlien",
    "unreleased": false,
    "work": {
     "lumbering": 2,
@@ -66986,6 +69474,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Can send information and convert it into energy by forgetting it.\nRegularly seems to be sending information to someone.\n- Respond. Target located. Proceed to immediate destruction.",
    "drops": [
@@ -67004,6 +69494,7 @@ window.PAL_DATA = {
    "iconFrom": "DarkAlien",
    "id": "SUMMON_DarkAlien_MAX",
    "kind": "other",
+   "maleChance": 50,
    "name": "Xenovader",
    "no": "145",
    "nocturnal": true,
@@ -67047,6 +69538,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 245
    },
+   "tribe": "DarkAlien",
    "unreleased": false,
    "work": {
     "lumbering": 2,
@@ -67054,6 +69546,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Consumes information and turns it into energy.\nRegularly seems to be sending information to someone.\n- Hello? What was the message you just sent? I devoured it before checking.",
    "drops": [
@@ -67078,6 +69572,7 @@ window.PAL_DATA = {
    "iconFrom": "WhiteAlienDragon",
    "id": "SUMMON_WhiteAlienDragon",
    "kind": "other",
+   "maleChance": 50,
    "name": "Xenogard",
    "no": "146",
    "nocturnal": false,
@@ -67124,12 +69619,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 230
    },
+   "tribe": "WhiteAlienDragon",
    "unreleased": false,
    "work": {
     "mining": 3
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Consumes information and turns it into energy.\nRegularly seems to be sending information to someone.\n- Hello? What was the message you just sent? I devoured it before checking.",
    "drops": [
@@ -67154,6 +69652,7 @@ window.PAL_DATA = {
    "iconFrom": "WhiteAlienDragon",
    "id": "SUMMON_WhiteAlienDragon_MAX",
    "kind": "other",
+   "maleChance": 50,
    "name": "Xenogard",
    "no": "146",
    "nocturnal": false,
@@ -67200,12 +69699,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 230
    },
+   "tribe": "WhiteAlienDragon",
    "unreleased": false,
    "work": {
     "mining": 3
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Can be disassembled into 215 parts.\nIt is capable of being reassembled and functioning again\neven if the parts are scattered.\nMixing parts from different individuals will trigger\na malfunction due to mistaken identity.",
    "drops": [
@@ -67224,6 +69726,7 @@ window.PAL_DATA = {
    "iconFrom": "WingGolem",
    "id": "WingGolem_Oilrig",
    "kind": "other",
+   "maleChance": 70,
    "name": "Knocklem",
    "no": "159",
    "nocturnal": false,
@@ -67283,6 +69786,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 190
    },
+   "tribe": "WingGolem",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -67291,6 +69795,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "When it finds its prey it unleashes a whirlwind of flames,\nburning the entire area to ash.\nFaleris breath is known for its pleasing scent.",
    "drops": [
@@ -67309,6 +69815,7 @@ window.PAL_DATA = {
    "iconFrom": "Horus",
    "id": "Horus_Oilrig",
    "kind": "other",
+   "maleChance": 50,
    "name": "Faleris",
    "no": "188",
    "nocturnal": false,
@@ -67378,6 +69885,7 @@ window.PAL_DATA = {
     "support": 90,
     "walk": 200
    },
+   "tribe": "Horus",
    "unreleased": false,
    "work": {
     "kindling": 3,
@@ -67385,6 +69893,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 3000,
    "breedRank": 30,
    "desc": "In ancient times, when means of communication were limited,\nthe light within Aegidron's wings was used to send simple flash signals.",
    "drops": [
@@ -67422,6 +69932,7 @@ window.PAL_DATA = {
    "iconFrom": "DomeArmorDragon",
    "id": "BOSS_DomeArmorDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Aegidron (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -67487,12 +69998,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 230
    },
+   "tribe": "DomeArmorDragon",
    "unreleased": false,
    "work": {
     "mining": 8
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 252000,
    "breedRank": 2520,
    "desc": "If one disappears, another simply shows up to take its place, and life goes on like nothing happened. For Amione, companionship is everything.",
    "drops": [
@@ -67523,6 +70037,7 @@ window.PAL_DATA = {
    "iconFrom": "ClioneTwins",
    "id": "BOSS_ClioneTwins",
    "kind": "alpha",
+   "maleChance": 40,
    "name": "Amione (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -67584,6 +70099,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "ClioneTwins",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -67592,6 +70108,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 48000,
    "breedRank": 480,
    "desc": "Once seen as a symbol of nobility,\nand an idol for those who shunned wealth and power.\nYet over time, this Pal became a token of death.",
    "drops": [
@@ -67622,6 +70140,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "Boss_Anubis",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Anubis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -67689,6 +70208,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "Anubis",
    "unreleased": false,
    "work": {
     "handiwork": 6,
@@ -67697,6 +70217,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 232000,
    "breedRank": 2320,
    "desc": "In ancient times, carnivorous Pals pursued them relentlessly.\nThe absurd fury in the cries of Arsox transformed into a raging inferno,\nwhich has been passed on to this day.",
    "drops": [
@@ -67733,6 +70255,7 @@ window.PAL_DATA = {
    "iconFrom": "FlameBuffalo",
    "id": "BOSS_FlameBuffalo",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Arsox (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -67796,6 +70319,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 87
    },
+   "tribe": "FlameBuffalo",
    "unreleased": false,
    "work": {
     "kindling": 3,
@@ -67803,6 +70327,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 49000,
    "breedRank": 490,
    "desc": "A savage beast born of the abyss.\nThou shall not stand before the beast.\nThou shall not heed the beast.",
    "drops": [
@@ -67840,6 +70366,7 @@ window.PAL_DATA = {
    "iconFrom": "BlackMetalDragon",
    "id": "BOSS_BlackMetalDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Astegon (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -67911,6 +70438,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "BlackMetalDragon",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -67918,6 +70446,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 1000,
    "breedRank": 10,
    "desc": "A shadow of its former self,\nthis mysterious Pal descended upon the Palpagos long ago.\nBringing ruin and calamity, it was sealed away for millennia\nuntil it was ultimately defeated by a certain Pal Tamer",
    "drops": [
@@ -67940,6 +70470,7 @@ window.PAL_DATA = {
    "iconFrom": "WorldTreeDragon",
    "id": "GYM_WorldTreeDragon",
    "kind": "other",
+   "maleChance": 50,
    "name": "Astralym",
    "no": "",
    "nocturnal": false,
@@ -67983,10 +70514,13 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 400
    },
+   "tribe": "WorldTreeDragon",
    "unreleased": false,
    "work": {}
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 1000,
    "breedRank": 10,
    "desc": "A shadow of its former self,\nthis mysterious Pal descended upon the Palpagos long ago.\nBringing ruin and calamity, it was sealed away for millennia\nuntil it was ultimately defeated by a certain Pal Tamer",
    "drops": [
@@ -68009,6 +70543,7 @@ window.PAL_DATA = {
    "iconFrom": "WorldTreeDragon",
    "id": "GYM_WorldTreeDragon_2",
    "kind": "other",
+   "maleChance": 50,
    "name": "Astralym",
    "no": "",
    "nocturnal": false,
@@ -68052,10 +70587,13 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 400
    },
+   "tribe": "WorldTreeDragon",
    "unreleased": false,
    "work": {}
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 1000,
    "breedRank": 10,
    "desc": "A shadow of its former self,\nthis mysterious Pal descended upon the Palpagos long ago.\nBringing ruin and calamity, it was sealed away for millennia\nuntil it was ultimately defeated by a certain Pal Tamer",
    "drops": [
@@ -68090,6 +70628,7 @@ window.PAL_DATA = {
    "iconFrom": "WorldTreeDragon",
    "id": "BOSS_WorldTreeDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Astralym (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -68116,10 +70655,13 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 400
    },
+   "tribe": "WorldTreeDragon",
    "unreleased": false,
    "work": {}
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 42000,
    "breedRank": 420,
    "desc": "Like Univolt, it was once believed to be connected to the Thunder God.\nAs faith in Univolt waned, Azurmane was deemed the God's true envoy.\nEven so, time reduced both to the same lowly status of ordinary workhorses.",
    "drops": [
@@ -68156,6 +70698,7 @@ window.PAL_DATA = {
    "iconFrom": "BlueThunderHorse",
    "id": "BOSS_BlueThunderHorse",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Azurmane (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -68223,12 +70766,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "BlueThunderHorse",
    "unreleased": false,
    "work": {
     "electricity": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 183000,
    "breedRank": 1830,
    "desc": "This Pal's white ribbon turns black if doused with impure water.\nGiven its usefulness in detecting poison, this Pal was once overhunted.\nThis past has left them bitter towards humanity.",
    "drops": [
@@ -68272,6 +70818,7 @@ window.PAL_DATA = {
    "iconFrom": "BlueDragon",
    "id": "BOSS_BlueDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Azurobe (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -68336,12 +70883,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "BlueDragon",
    "unreleased": false,
    "work": {
     "watering": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 122000,
    "breedRank": 1220,
    "desc": "This Pal’s white ribbon continuously absorbs heat from its surroundings,\nyet its temperature remains curiously unchanged.\nThis strange ability once made it a target of relentless hunting,\nleaving it with a deep mistrust of humans to this day.",
    "drops": [
@@ -68385,6 +70935,7 @@ window.PAL_DATA = {
    "iconFrom": "BlueDragon_Ice",
    "id": "BOSS_BlueDragon_Ice",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Azurobe Cryst (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -68449,12 +71000,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "BlueDragon_Ice",
    "unreleased": false,
    "work": {
     "cooling": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 154000,
    "breedRank": 1540,
    "desc": "It lives entirely for the thrill of the scare, but is utterly un-frightening.\nAs most cannot help but indulge it with feigned surprise for its cuteness,\nBakemi now leaves a trail of smiles in its wake.",
    "drops": [
@@ -68497,6 +71051,7 @@ window.PAL_DATA = {
    "iconFrom": "OniGhostGirl",
    "id": "BOSS_OniGhostGirl",
    "kind": "alpha",
+   "maleChance": 40,
    "name": "Bakemi (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -68558,6 +71113,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "OniGhostGirl",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -68566,6 +71122,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "The sight of anything round gives it an uncontrollable urge to punch it.\nFor Bastigor the toughest challenge, after simply living,\nis making a snowman.",
    "drops": [
@@ -68590,6 +71148,7 @@ window.PAL_DATA = {
    "iconFrom": "SnowTigerBeastman",
    "id": "GYM_SnowTigerBeastman",
    "kind": "other",
+   "maleChance": 60,
    "name": "Bastigor",
    "no": "",
    "nocturnal": false,
@@ -68657,6 +71216,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 225
    },
+   "tribe": "SnowTigerBeastman",
    "unreleased": false,
    "work": {
     "cooling": 8,
@@ -68665,6 +71225,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "The sight of anything round gives it an uncontrollable urge to punch it.\nFor Bastigor the toughest challenge, after simply living,\nis making a snowman.",
    "drops": [
@@ -68689,6 +71251,7 @@ window.PAL_DATA = {
    "iconFrom": "SnowTigerBeastman",
    "id": "GYM_SnowTigerBeastman_2",
    "kind": "other",
+   "maleChance": 60,
    "name": "Bastigor",
    "no": "",
    "nocturnal": false,
@@ -68760,6 +71323,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 225
    },
+   "tribe": "SnowTigerBeastman",
    "unreleased": false,
    "work": {
     "cooling": 8,
@@ -68768,6 +71332,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 5000,
    "breedRank": 50,
    "desc": "The sight of anything round gives it an uncontrollable urge to punch it.\nFor Bastigor the toughest challenge, after simply living,\nis making a snowman.",
    "drops": [
@@ -68804,6 +71370,7 @@ window.PAL_DATA = {
    "iconFrom": "SnowTigerBeastman",
    "id": "BOSS_SnowTigerBeastman",
    "kind": "alpha",
+   "maleChance": 60,
    "name": "Bastigor (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -68871,6 +71438,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 225
    },
+   "tribe": "SnowTigerBeastman",
    "unreleased": false,
    "work": {
     "cooling": 8,
@@ -68879,6 +71447,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 5000,
    "breedRank": 50,
    "desc": "The sight of anything round gives it an uncontrollable urge to punch it.\nFor Bastigor the toughest challenge, after simply living,\nis making a snowman.",
    "drops": [
@@ -68927,6 +71497,7 @@ window.PAL_DATA = {
    "iconFrom": "SnowTigerBeastman",
    "id": "BOSS_SnowTigerBeastman_BossRush",
    "kind": "alpha",
+   "maleChance": 60,
    "name": "Bastigor (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -68994,6 +71565,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 225
    },
+   "tribe": "SnowTigerBeastman",
    "unreleased": false,
    "work": {
     "cooling": 8,
@@ -69002,6 +71574,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 169000,
    "breedRank": 1690,
    "desc": "Some think it is a related species to Ragnahawk,\nbut there is in fact no connection.\nUsing its sharp beak, it descends on its prey in a quick motion\nthat resembles a bolt of lightning.",
    "drops": [
@@ -69038,6 +71612,7 @@ window.PAL_DATA = {
    "iconFrom": "ThunderBird",
    "id": "BOSS_ThunderBird",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Beakon (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -69106,6 +71681,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "ThunderBird",
    "unreleased": false,
    "work": {
     "electricity": 4,
@@ -69114,6 +71690,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 58000,
    "breedRank": 580,
    "desc": "Perfectly adapted to colder environments,\nit hardly feels the cold despite its slender form.\nIts diving plunge carries tremendous force,\nas if a giant icicle were dropping straight from the sky.",
    "drops": [
@@ -69144,6 +71722,7 @@ window.PAL_DATA = {
    "iconFrom": "ThunderBird_Ice",
    "id": "BOSS_ThunderBird_Ice",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Beakon Cryst (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -69208,6 +71787,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "ThunderBird_Ice",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -69216,6 +71796,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 235000,
    "breedRank": 2350,
    "desc": "A servant that pledges loyalty to Elizabee.\nAny that cause harm to the queen are immediately expelled from the hive.\nIt will gladly give its life to protect its queen.",
    "drops": [
@@ -69246,6 +71828,7 @@ window.PAL_DATA = {
    "iconFrom": "SoldierBee",
    "id": "BOSS_SoldierBee",
    "kind": "alpha",
+   "maleChance": 10,
    "name": "Beegarde (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -69312,6 +71895,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 250
    },
+   "tribe": "SoldierBee",
    "unreleased": false,
    "work": {
     "farming": 3,
@@ -69324,6 +71908,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Without existing, she quietly gazed upon the world.\nOne day, she was seized with a longing to be seen.\nWith unbridled lust for vengeance against reality,\nthus was born the Eclipsed Siren.",
    "drops": [
@@ -69342,6 +71928,7 @@ window.PAL_DATA = {
    "iconFrom": "NightLady",
    "id": "RAID_NightLady",
    "kind": "other",
+   "maleChance": 0,
    "name": "Bellanoir",
    "no": "",
    "nocturnal": true,
@@ -69403,6 +71990,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 3000
    },
+   "tribe": "NightLady",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -69410,6 +71998,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 62000,
    "breedRank": 620,
    "desc": "Without existing, she quietly gazed upon the world.\nOne day, she was seized with a longing to be seen.\nWith unbridled lust for vengeance against reality,\nthus was born the Eclipsed Siren.",
    "drops": [
@@ -69440,6 +72030,7 @@ window.PAL_DATA = {
    "iconFrom": "NightLady",
    "id": "BOSS_NightLady",
    "kind": "alpha",
+   "maleChance": 10,
    "name": "Bellanoir (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -69501,6 +72092,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "NightLady",
    "unreleased": false,
    "work": {
     "handiwork": 5,
@@ -69509,6 +72101,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "With her desires set loose, she was soon overwhelmed.\nShe longed for a self to gaze upon herself.\nAnd the sisters who gazed, resenting reality,\nwere driven into the abyss and, at last, closed their eyes.",
    "drops": [
@@ -69533,6 +72127,7 @@ window.PAL_DATA = {
    "iconFrom": "NightLady_Dark",
    "id": "RAID_NightLady_Dark",
    "kind": "other",
+   "maleChance": 0,
    "name": "Bellanoir Libero",
    "no": "",
    "nocturnal": true,
@@ -69598,6 +72193,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 3000
    },
+   "tribe": "NightLady_Dark",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -69605,6 +72201,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "With her desires set loose, she was soon overwhelmed.\nShe longed for a self to gaze upon herself.\nAnd the sisters who gazed, resenting reality,\nwere driven into the abyss and, at last, closed their eyes.",
    "drops": [
@@ -69629,6 +72227,7 @@ window.PAL_DATA = {
    "iconFrom": "NightLady_Dark",
    "id": "RAID_NightLady_Dark_2",
    "kind": "other",
+   "maleChance": 0,
    "name": "Bellanoir Libero",
    "no": "",
    "nocturnal": true,
@@ -69694,6 +72293,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 3000
    },
+   "tribe": "NightLady_Dark",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -69701,6 +72301,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 13000,
    "breedRank": 130,
    "desc": "With her desires set loose, she was soon overwhelmed.\nShe longed for a self to gaze upon herself.\nAnd the sisters who gazed, resenting reality,\nwere driven into the abyss and, at last, closed their eyes.",
    "drops": [
@@ -69731,6 +72333,7 @@ window.PAL_DATA = {
    "iconFrom": "NightLady_Dark",
    "id": "BOSS_NightLady_Dark",
    "kind": "alpha",
+   "maleChance": 10,
    "name": "Bellanoir Libero (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -69794,6 +72397,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "NightLady_Dark",
    "unreleased": false,
    "work": {
     "handiwork": 6,
@@ -69802,6 +72406,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 41000,
    "breedRank": 410,
    "desc": "Legends say it was born during a volcanic eruption.\nA strange group even claims that this continent is laid upon\nthe back of a giant Blazamut.",
    "drops": [
@@ -69844,6 +72450,7 @@ window.PAL_DATA = {
    "iconFrom": "KingBahamut",
    "id": "BOSS_KingBahamut",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Blazamut (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -69915,6 +72522,7 @@ window.PAL_DATA = {
     "support": 50,
     "walk": 400
    },
+   "tribe": "KingBahamut",
    "unreleased": false,
    "work": {
     "kindling": 6,
@@ -69922,6 +72530,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Long ago, it emerged from the depths of the earth.\nWith relentless, raging flames showing no mercy,\nit burned the entire island until nothing remained.\nIt was known as the Eternal Flame.",
    "drops": [
@@ -69947,6 +72557,7 @@ window.PAL_DATA = {
    "iconFrom": "KingBahamut_Dragon",
    "id": "RAID_KingBahamut_Dragon",
    "kind": "other",
+   "maleChance": 50,
    "name": "Blazamut Ryu",
    "no": "",
    "nocturnal": false,
@@ -70020,12 +72631,15 @@ window.PAL_DATA = {
     "support": 50,
     "walk": 3000
    },
+   "tribe": "KingBahamut_Dragon",
    "unreleased": false,
    "work": {
     "mining": 4
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Long ago, it emerged from the depths of the earth.\nWith relentless, raging flames showing no mercy,\nit burned the entire island until nothing remained.\nIt was known as the Eternal Flame.",
    "drops": [
@@ -70051,6 +72665,7 @@ window.PAL_DATA = {
    "iconFrom": "KingBahamut_Dragon",
    "id": "RAID_KingBahamut_Dragon_2",
    "kind": "other",
+   "maleChance": 50,
    "name": "Blazamut Ryu",
    "no": "",
    "nocturnal": false,
@@ -70124,12 +72739,15 @@ window.PAL_DATA = {
     "support": 50,
     "walk": 3000
    },
+   "tribe": "KingBahamut_Dragon",
    "unreleased": false,
    "work": {
     "mining": 4
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 10000,
    "breedRank": 100,
    "desc": "Long ago, it emerged from the depths of the earth.\nWith relentless, raging flames showing no mercy,\nit burned the entire island until nothing remained.\nIt was known as the Eternal Flame.",
    "drops": [
@@ -70167,6 +72785,7 @@ window.PAL_DATA = {
    "iconFrom": "KingBahamut_Dragon",
    "id": "BOSS_KingBahamut_Dragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Blazamut Ryu (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -70234,6 +72853,7 @@ window.PAL_DATA = {
     "support": 50,
     "walk": 400
    },
+   "tribe": "KingBahamut_Dragon",
    "unreleased": false,
    "work": {
     "kindling": 6,
@@ -70241,6 +72861,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 136000,
    "breedRank": 1360,
    "desc": "While it prefers raw meat, it always ends up eating well-done meat.\nThis is due to its blistering claws,\nwhich it uses as its weapon—it simply doesn't realize its prey gets burned to a crisp.",
    "drops": [
@@ -70277,6 +72899,7 @@ window.PAL_DATA = {
    "iconFrom": "Manticore",
    "id": "BOSS_Manticore",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Blazehowl (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -70346,6 +72969,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "Manticore",
    "unreleased": false,
    "work": {
     "kindling": 5,
@@ -70353,6 +72977,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "While it prefers raw meat, it always ends up eating tainted meat.\nThis is due to its dark claws,\nwhich it uses as its weapon—it simply doesn't realize its prey gets cursed.",
    "drops": [
@@ -70384,6 +73010,7 @@ window.PAL_DATA = {
    "iconFrom": "Manticore_Dark",
    "id": "PREDATOR_Manticore_Dark",
    "kind": "other",
+   "maleChance": 50,
    "name": "Blazehowl Noct",
    "no": "",
    "nocturnal": true,
@@ -70461,6 +73088,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 90
    },
+   "tribe": "Manticore_Dark",
    "unreleased": false,
    "work": {
     "kindling": 5,
@@ -70468,6 +73096,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 127000,
    "breedRank": 1270,
    "desc": "While it prefers raw meat, it always ends up eating tainted meat.\nThis is due to its dark claws,\nwhich it uses as its weapon—it simply doesn't realize its prey gets cursed.",
    "drops": [
@@ -70499,6 +73129,7 @@ window.PAL_DATA = {
    "iconFrom": "Manticore_Dark",
    "id": "BOSS_Manticore_Dark",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Blazehowl Noct (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -70568,6 +73199,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 90
    },
+   "tribe": "Manticore_Dark",
    "unreleased": false,
    "work": {
     "kindling": 5,
@@ -70575,6 +73207,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 310000,
    "breedRank": 3100,
    "desc": "[Tides of Terraria]\nA monster from another world, now tameable in this realm.",
    "drops": [
@@ -70593,6 +73227,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "YakushimaMonster001_Blue",
    "kind": "other",
+   "maleChance": 50,
    "name": "Blue Slime",
    "no": "",
    "nocturnal": false,
@@ -70626,12 +73261,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "YakushimaMonster001_Blue",
    "unreleased": false,
    "work": {
     "transporting": 1
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "The more it moves, the more it heats up and the hair tips increasingly glow brighter.\nAt its peak, it becomes so dazzling that you risk blindness if you stare at it directly.",
    "drops": [
@@ -70650,6 +73288,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "ElecLion",
    "kind": "other",
+   "maleChance": 50,
    "name": "Boltmane",
    "no": "",
    "nocturnal": false,
@@ -70678,10 +73317,13 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 85
    },
+   "tribe": "ElecLion",
    "unreleased": true,
    "work": {}
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "The more it moves, the more it heats up and the hair tips increasingly glow brighter.\nAt its peak, it becomes so dazzling that you risk blindness if you stare at it directly.",
    "drops": [
@@ -70712,6 +73354,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BOSS_ElecLion",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Boltmane (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -70740,10 +73383,13 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 85
    },
+   "tribe": "ElecLion",
    "unreleased": true,
    "work": {}
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 103000,
    "breedRank": 1030,
    "desc": "Its breath carries a miraculous, pollen-like substance\nthat pollinates any plant it touches.\nFor plant-based Pals, being near it can be a bit… complicated.",
    "drops": [
@@ -70793,6 +73439,7 @@ window.PAL_DATA = {
    "iconFrom": "Plesiosaur",
    "id": "BOSS_Plesiosaur",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Braloha (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -70858,6 +73505,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 95
    },
+   "tribe": "Plesiosaur",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -70866,6 +73514,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 269000,
    "breedRank": 2690,
    "desc": "This prickly Pal's thorns are highly poisonous.\nIt is friendly with Cinnamoth and only smiles\nwhile a Cinnamoth is drinking its nectar.",
    "drops": [
@@ -70902,6 +73552,7 @@ window.PAL_DATA = {
    "iconFrom": "LittleBriarRose",
    "id": "BOSS_LittleBriarRose",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Bristla (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -70963,6 +73614,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "LittleBriarRose",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -70973,6 +73625,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 138000,
    "breedRank": 1380,
    "desc": "Its scent drastically changes before and after pairing.\nIt exudes a pleasing aroma after finding a partner,\nwhich is called the |Fragrance of First Love.|",
    "drops": [
@@ -71009,6 +73663,7 @@ window.PAL_DATA = {
    "iconFrom": "SakuraSaurus",
    "id": "BOSS_SakuraSaurus",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Broncherry (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -71074,12 +73729,15 @@ window.PAL_DATA = {
     "support": 120,
     "walk": 75
    },
+   "tribe": "SakuraSaurus",
    "unreleased": false,
    "work": {
     "planting": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 108000,
    "breedRank": 1080,
    "desc": "Its scent drastically changes before and after pairing.\nIt exudes a pleasing aroma before finding a partner,\nwhich is called the |Perfume of Purity.|",
    "drops": [
@@ -71117,6 +73775,7 @@ window.PAL_DATA = {
    "iconFrom": "SakuraSaurus_Water",
    "id": "BOSS_SakuraSaurus_Water",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Broncherry Aqua (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -71186,12 +73845,15 @@ window.PAL_DATA = {
     "support": 120,
     "walk": 75
    },
+   "tribe": "SakuraSaurus_Water",
    "unreleased": false,
    "work": {
     "watering": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 119000,
    "breedRank": 1190,
    "desc": "In the old islands, Bulldosu sumo was widely enjoyed.\nAt the highest levels, even a charging Rushoar would be sent flying instead.",
    "drops": [
@@ -71228,6 +73890,7 @@ window.PAL_DATA = {
    "iconFrom": "SumoDog",
    "id": "BOSS_SumoDog",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Bulldosu (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -71292,6 +73955,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "SumoDog",
    "unreleased": false,
    "work": {
     "mining": 4,
@@ -71299,6 +73963,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 156000,
    "breedRank": 1560,
    "desc": "Its body becomes a blade upon death, to be taken up by the next generation.\nIf someone other than a Bushi wields this blade, the soul within\ntorments them until they are driven mad.",
    "drops": [
@@ -71341,6 +74007,7 @@ window.PAL_DATA = {
    "iconFrom": "Ronin",
    "id": "BOSS_Ronin",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Bushi (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -71402,6 +74069,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "Ronin",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -71412,6 +74080,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Its body becomes a blade upon death, to be taken up by the next generation.\nIf the Bushi who inherits it has a weak heart,\nthe voices of the dead will drive it mad.\nThe madness turns it into Bushi Noct that endlessly wanders.",
    "drops": [
@@ -71455,6 +74125,7 @@ window.PAL_DATA = {
    "iconFrom": "Ronin_Dark",
    "id": "PREDATOR_Ronin_Dark",
    "kind": "other",
+   "maleChance": 50,
    "name": "Bushi Noct",
    "no": "",
    "nocturnal": true,
@@ -71533,6 +74204,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "Ronin_Dark",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -71543,6 +74215,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 84000,
    "breedRank": 840,
    "desc": "Its body becomes a blade upon death, to be taken up by the next generation.\nIf the Bushi who inherits it has a weak heart,\nthe voices of the dead will drive it mad.\nThe madness turns it into Bushi Noct that endlessly wanders.",
    "drops": [
@@ -71586,6 +74260,7 @@ window.PAL_DATA = {
    "iconFrom": "Ronin_Dark",
    "id": "BOSS_Ronin_Dark",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Bushi Noct (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -71652,6 +74327,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "Ronin_Dark",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -71662,6 +74338,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 261000,
    "breedRank": 2610,
    "desc": "The shrub on this Pal's back produces berries as long as it is properly fed.\nIt offers these berries to potential mates, and if the flavor is to their liking, romance blossoms.",
    "drops": [
@@ -71698,6 +74376,7 @@ window.PAL_DATA = {
    "iconFrom": "BerryGoat",
    "id": "BOSS_BerryGoat",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Caprity (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -71760,6 +74439,7 @@ window.PAL_DATA = {
     "support": 120,
     "walk": 70
    },
+   "tribe": "BerryGoat",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -71767,6 +74447,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 194000,
    "breedRank": 1940,
    "desc": "The berries that grow on its back change flavor according to its emotions.\nThe harsher the environment it grows in, the sweeter the berries become.\nThis is why most Caprity Noct raised in captivity have never known love.",
    "drops": [
@@ -71809,6 +74491,7 @@ window.PAL_DATA = {
    "iconFrom": "BerryGoat_Dark",
    "id": "BOSS_BerryGoat_Dark",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Caprity Noct (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -71871,6 +74554,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 70
    },
+   "tribe": "BerryGoat_Dark",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -71878,6 +74562,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 170000,
    "breedRank": 1700,
    "desc": "Prone to eating indiscriminately, the mouth atop its head frequently breaks out in agonizing ulcers, causing it to use the mouth on its face instead.\nHowever, its behavior doesn't change, which leads to both mouths suffering the same ulcers.",
    "drops": [
@@ -71914,6 +74600,7 @@ window.PAL_DATA = {
    "iconFrom": "VenusFlytrap",
    "id": "BOSS_VenusFlytrap",
    "kind": "alpha",
+   "maleChance": 40,
    "name": "Carnibora (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -71975,6 +74662,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "VenusFlytrap",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -71984,6 +74672,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 276000,
    "breedRank": 2760,
    "desc": "At a glance it appears full of confidence, but it is in fact weak and cowardly.\nBeing toyed with by a Cattiva\nis in many ways the greatest of disgraces.",
    "drops": [
@@ -72014,6 +74704,7 @@ window.PAL_DATA = {
    "iconFrom": "PinkCat",
    "id": "BOSS_PinkCat",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Cattiva (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -72077,6 +74768,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "PinkCat",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -72086,6 +74778,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 310000,
    "breedRank": 3100,
    "desc": "[Tides of Terraria]\nA monster from another world, now tameable in this realm.",
    "drops": [
@@ -72104,6 +74798,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "YakushimaMonster003",
    "kind": "other",
+   "maleChance": 50,
    "name": "Cave Bat",
    "no": "",
    "nocturnal": false,
@@ -72137,12 +74832,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "YakushimaMonster003",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 237000,
    "breedRank": 2370,
    "desc": "Long ago it freely soared the skies.\nAfter losing a contest with Galeclaw, it abandoned the skies,\nand now lives a secretive life in the dark of night.",
    "drops": [
@@ -72179,6 +74877,7 @@ window.PAL_DATA = {
    "iconFrom": "DarkCrow",
    "id": "BOSS_DarkCrow",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Cawgnito (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -72241,6 +74940,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 170
    },
+   "tribe": "DarkCrow",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -72248,6 +74948,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 274000,
    "breedRank": 2740,
    "desc": "Riding the wind, this Pal travels where it pleases.\nShould it find a partner along the way,\nthe encounter will mark its journey's end.",
    "drops": [
@@ -72278,6 +74980,7 @@ window.PAL_DATA = {
    "iconFrom": "FlyingManta",
    "id": "BOSS_FlyingManta",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Celaray (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -72339,6 +75042,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "FlyingManta",
    "unreleased": false,
    "work": {
     "transporting": 1,
@@ -72346,6 +75050,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 238000,
    "breedRank": 2380,
    "desc": "Its flashy patterns help it attract a partner.\nBut after a long history of electrocution incidents involving Celaray Lux,\nyellow-and-black stripes are now seen across the island as a sign of danger.",
    "drops": [
@@ -72377,6 +75083,7 @@ window.PAL_DATA = {
    "iconFrom": "FlyingManta_Thunder",
    "id": "BOSS_FlyingManta_Thunder",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Celaray Lux (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -72438,6 +75145,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "FlyingManta_Thunder",
    "unreleased": false,
    "work": {
     "electricity": 2,
@@ -72446,6 +75154,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 57000,
    "breedRank": 570,
    "desc": "Ancient texts refer to it as the |Beast of Salvation.|\nThe light emitted by Celesdir purifies everything,\nliterally causing things to vanish from existence without leaving a trace.",
    "drops": [
@@ -72488,6 +75198,7 @@ window.PAL_DATA = {
    "iconFrom": "WhiteDeer",
    "id": "BOSS_WhiteDeer",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Celesdir (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -72552,6 +75263,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "WhiteDeer",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -72559,6 +75271,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 27000,
    "breedRank": 270,
    "desc": "Where blinding radiance shines, dark shadows are born.\nIt scatters an all-enveloping darkness to reclaim the chaos that ought to be.\nBalance is what the world requires.",
    "drops": [
@@ -72601,6 +75315,7 @@ window.PAL_DATA = {
    "iconFrom": "WhiteDeer_Dark",
    "id": "BOSS_WhiteDeer_Dark",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Celesdir Noct (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -72666,6 +75381,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "WhiteDeer_Dark",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -72673,6 +75389,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 308000,
    "breedRank": 3080,
    "desc": "Extremely weak and far too delicious.\nIt is one of the weakest Pals alongside Lamball.\nNo matter how many are hunted, they just keep appearing.",
    "drops": [
@@ -72709,6 +75427,7 @@ window.PAL_DATA = {
    "iconFrom": "ChickenPal",
    "id": "BOSS_ChickenPal",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Chikipi (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -72770,6 +75489,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "ChickenPal",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -72777,6 +75497,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 233000,
    "breedRank": 2330,
    "desc": "It can curl up its body and roll around at extremely high speeds.\nLong ago, people would tie bags of milk to domesticated\nChillet as they grazed to produce butter\nusing this spinning force.",
    "drops": [
@@ -72820,6 +75542,7 @@ window.PAL_DATA = {
    "iconFrom": "WeaselDragon",
    "id": "BOSS_WeaselDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Chillet (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -72888,6 +75611,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "WeaselDragon",
    "unreleased": false,
    "work": {
     "cooling": 2,
@@ -72895,6 +75619,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 195000,
    "breedRank": 1950,
    "desc": "It can curl up its body and roll around so fast that sparks fly.\nSparks also fly when it feels excited.\nIf you stroke it too much, this pal will get fired up, literally!",
    "drops": [
@@ -72932,6 +75658,7 @@ window.PAL_DATA = {
    "iconFrom": "WeaselDragon_Fire",
    "id": "BOSS_WeaselDragon_Fire",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Chillet Ignis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -72996,6 +75723,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "WeaselDragon_Fire",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -73003,6 +75731,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 262000,
    "breedRank": 2620,
    "desc": "Sniffing its scales produces a feeling of unparalleled euphoria.\nThere was some effort to further regulate this byproduct,\nbut the Free Pal Alliance have vehemently opposed these measures,\nputting a stop to them.",
    "drops": [
@@ -73039,6 +75769,7 @@ window.PAL_DATA = {
    "iconFrom": "CuteButterfly",
    "id": "BOSS_CuteButterfly",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Cinnamoth (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -73101,6 +75832,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "CuteButterfly",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -73109,6 +75841,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 297000,
    "breedRank": 2970,
    "desc": "Some individuals once had three or more leaves on their foreheads.\nRegarded as symbols of good fortune,\nthose with more leaves were heavily hunted,\nleading the species to evolve fewer leaves over time.",
    "drops": [
@@ -73140,6 +75874,7 @@ window.PAL_DATA = {
    "iconFrom": "CloverFairy",
    "id": "BOSS_CloverFairy",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Clovee (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -73201,6 +75936,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "CloverFairy",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -73208,6 +75944,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 289000,
    "breedRank": 2890,
    "desc": "Compared to Lamball, it has finer wool\nand a temperament more suited for domestication.\nHowever, it has historically always been kept as a pet.\nCuteness is considered a virtue.",
    "drops": [
@@ -73238,6 +75976,7 @@ window.PAL_DATA = {
    "iconFrom": "WoolFox",
    "id": "BOSS_WoolFox",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Cremis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -73300,6 +76039,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 40
    },
+   "tribe": "WoolFox",
    "unreleased": false,
    "work": {
     "farming": 2,
@@ -73307,6 +76047,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 260000,
    "breedRank": 2600,
    "desc": "Those who disgrace the honor of the herd are forced to take their own life.\nBy piercing their inflated vocal sac with a tree branch,\nthey are blown away into the atmosphere and return to the afterlife.",
    "drops": [
@@ -73343,6 +76085,7 @@ window.PAL_DATA = {
    "iconFrom": "KendoFrog",
    "id": "BOSS_KendoFrog",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Croajiro (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -73404,6 +76147,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 66
    },
+   "tribe": "KendoFrog",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -73413,6 +76157,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 186000,
    "breedRank": 1860,
    "desc": "The Croajiro who have forsaken their honor gather and form splinter groups.\nThey will use any underhanded means to take down their chosen prey.\nIf you encounter a pack of Croajiro Noct in the dead of the night,\nit's your life that's on the line.",
    "drops": [
@@ -73456,6 +76202,7 @@ window.PAL_DATA = {
    "iconFrom": "KendoFrog_Dark",
    "id": "BOSS_KendoFrog_Dark",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Croajiro Noct (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -73519,6 +76266,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 66
    },
+   "tribe": "KendoFrog_Dark",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -73528,6 +76276,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 104000,
    "breedRank": 1040,
    "desc": "It can easily climb steep mountains with its hard claws.\nHowever, its short legs make it difficult to descend,\noften leaving it stranded in high places.",
    "drops": [
@@ -73558,6 +76308,7 @@ window.PAL_DATA = {
    "iconFrom": "WhiteTiger",
    "id": "BOSS_WhiteTiger",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Cryolinx (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -73624,6 +76375,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 280
    },
+   "tribe": "WhiteTiger",
    "unreleased": false,
    "work": {
     "cooling": 4,
@@ -73633,6 +76385,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It can easily carry many items with its large hands.\nHowever, its short legs slow its pace,\noften leaving it overtaken by nightfall.",
    "drops": [
@@ -73663,6 +76417,7 @@ window.PAL_DATA = {
    "iconFrom": "WhiteTiger_Ground",
    "id": "PREDATOR_WhiteTiger_Ground",
    "kind": "other",
+   "maleChance": 50,
    "name": "Cryolinx Terra",
    "no": "",
    "nocturnal": false,
@@ -73741,6 +76496,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 280
    },
+   "tribe": "WhiteTiger_Ground",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -73750,6 +76506,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 47000,
    "breedRank": 470,
    "desc": "It can easily carry many items with its large hands.\nHowever, its short legs slow its pace,\noften leaving it overtaken by nightfall.",
    "drops": [
@@ -73780,6 +76538,7 @@ window.PAL_DATA = {
    "iconFrom": "WhiteTiger_Ground",
    "id": "BOSS_WhiteTiger_Ground",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Cryolinx Terra (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -73846,6 +76605,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 280
    },
+   "tribe": "WhiteTiger_Ground",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -73855,6 +76615,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 291000,
    "breedRank": 2910,
    "desc": "It puts those it is interested in to sleep and shows them\nan endless stream of happy dreams.\nThose who fall under its spell are never to wake until death takes them.",
    "drops": [
@@ -73891,6 +76653,7 @@ window.PAL_DATA = {
    "iconFrom": "DreamDemon",
    "id": "BOSS_DreamDemon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Daedream (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -73953,6 +76716,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "DreamDemon",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -73961,6 +76725,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 6000,
    "breedRank": 60,
    "desc": "Since ancient times, it has remained within the World Tree, continuing its vigil.\nWhat it protects, and for what purpose, Dandilord does not care.\nAfter all, the World Tree knows everything.\nOnly the mist it wields can reveal the truth.",
    "drops": [
@@ -74004,6 +76770,7 @@ window.PAL_DATA = {
    "iconFrom": "FlowerPrince",
    "id": "BOSS_FlowerPrince",
    "kind": "alpha",
+   "maleChance": 60,
    "name": "Dandilord (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -74065,6 +76832,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "FlowerPrince",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -74075,6 +76843,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Take one step forward and forget your doubts.\nTake two steps forward and forget your worries.\nTake three steps forward and forget your fears.\nFace any enemy.",
    "drops": [
@@ -74105,6 +76875,7 @@ window.PAL_DATA = {
    "iconFrom": "FeatherOstrich",
    "id": "PREDATOR_FeatherOstrich",
    "kind": "other",
+   "maleChance": 50,
    "name": "Dazemu",
    "no": "",
    "nocturnal": false,
@@ -74180,12 +76951,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "FeatherOstrich",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 221000,
    "breedRank": 2210,
    "desc": "Take one step forward and forget your doubts.\nTake two steps forward and forget your worries.\nTake three steps forward and forget your fears.\nFace any enemy.",
    "drops": [
@@ -74216,6 +76990,7 @@ window.PAL_DATA = {
    "iconFrom": "FeatherOstrich",
    "id": "BOSS_FeatherOstrich",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Dazemu (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -74279,12 +77054,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "FeatherOstrich",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 240000,
    "breedRank": 2400,
    "desc": "Often kind to lonely Pals.\nHowever, the moment a Pal mistakes this for actual friendship,\nit seizes the opportunity to blast them with a thunderbolt.",
    "drops": [
@@ -74321,6 +77099,7 @@ window.PAL_DATA = {
    "iconFrom": "RaijinDaughter",
    "id": "BOSS_RaijinDaughter",
    "kind": "alpha",
+   "maleChance": 20,
    "name": "Dazzi (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -74383,6 +77162,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "RaijinDaughter",
    "unreleased": false,
    "work": {
     "electricity": 3,
@@ -74391,6 +77171,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 191000,
    "breedRank": 1910,
    "desc": "Often kind to lonely Pals,\nit plots to lure them into dropping their guard before striking them down.\nYet, unable to find the right moment, it ends up making friends with them instead.",
    "drops": [
@@ -74434,6 +77216,7 @@ window.PAL_DATA = {
    "iconFrom": "RaijinDaughter_Water",
    "id": "BOSS_RaijinDaughter_Water",
    "kind": "alpha",
+   "maleChance": 20,
    "name": "Dazzi Noct (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -74496,6 +77279,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "RaijinDaughter_Water",
    "unreleased": false,
    "work": {
     "electricity": 1,
@@ -74505,6 +77289,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 310000,
    "breedRank": 3100,
    "desc": "[Tides of Terraria]\nA monster from another world, now tameable in this realm.",
    "drops": [
@@ -74523,6 +77309,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "YakushimaBoss001_Small",
    "kind": "other",
+   "maleChance": 50,
    "name": "Demon Eye",
    "no": "",
    "nocturnal": true,
@@ -74556,12 +77343,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "YakushimaBoss001_Small",
    "unreleased": false,
    "work": {
     "transporting": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 300000,
    "breedRank": 3000,
    "desc": "It has few friends because of the perpetually grouchy look on its face,\nbut it is in fact kindhearted.\nSome have seen it feeding Vixy who have strayed from their pack.",
    "drops": [
@@ -74592,6 +77382,7 @@ window.PAL_DATA = {
    "iconFrom": "NegativeKoala",
    "id": "BOSS_NegativeKoala",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Depresso (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -74654,6 +77445,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 20
    },
+   "tribe": "NegativeKoala",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -74663,6 +77455,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "A Digtoise possessing the strongest shell and the only drill capable of piercing it,\nponders the contradictions of the world in the popular children's tale, |Digtoise's Fable|.",
    "drops": [
@@ -74699,6 +77493,7 @@ window.PAL_DATA = {
    "iconFrom": "DrillGame",
    "id": "PREDATOR_DrillGame",
    "kind": "other",
+   "maleChance": 50,
    "name": "Digtoise",
    "no": "",
    "nocturnal": false,
@@ -74774,12 +77569,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "DrillGame",
    "unreleased": false,
    "work": {
     "mining": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 155000,
    "breedRank": 1550,
    "desc": "A Digtoise possessing the strongest shell and the only drill capable of piercing it,\nponders the contradictions of the world in the popular children's tale, |Digtoise's Fable|.",
    "drops": [],
@@ -74791,6 +77589,7 @@ window.PAL_DATA = {
    "iconFrom": "DrillGame",
    "id": "BOSS_DrillGame",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Digtoise (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -74854,12 +77653,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "DrillGame",
    "unreleased": false,
    "work": {
     "mining": 4
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "A Pal who once angered cannot be pacified.\nIt rages on and on like an inferno.\nThe phrase |step on a Dinossom's tail| has come to mean enraging someone.",
    "drops": [
@@ -74897,6 +77699,7 @@ window.PAL_DATA = {
    "iconFrom": "FlowerDinosaur",
    "id": "PREDATOR_FlowerDinosaur",
    "kind": "other",
+   "maleChance": 50,
    "name": "Dinossom",
    "no": "",
    "nocturnal": false,
@@ -74967,6 +77770,7 @@ window.PAL_DATA = {
     "support": 150,
     "walk": 120
    },
+   "tribe": "FlowerDinosaur",
    "unreleased": false,
    "work": {
     "lumbering": 3,
@@ -74974,6 +77778,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 210000,
    "breedRank": 2100,
    "desc": "A Pal who once angered cannot be pacified.\nIt rages on and on like an inferno.\nThe phrase |step on a Dinossom's tail| has come to mean enraging someone.",
    "drops": [
@@ -75011,6 +77817,7 @@ window.PAL_DATA = {
    "iconFrom": "FlowerDinosaur",
    "id": "BOSS_FlowerDinosaur",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Dinossom (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -75075,6 +77882,7 @@ window.PAL_DATA = {
     "support": 150,
     "walk": 120
    },
+   "tribe": "FlowerDinosaur",
    "unreleased": false,
    "work": {
     "lumbering": 3,
@@ -75082,6 +77890,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 189000,
    "breedRank": 1890,
    "desc": "Though struck by lightning, it lives on.\nThe phrase |struck by a Dinossom Lux's bolt| has come to mean\nnarrowly escaping death.",
    "drops": [
@@ -75119,6 +77929,7 @@ window.PAL_DATA = {
    "iconFrom": "FlowerDinosaur_Electric",
    "id": "BOSS_FlowerDinosaur_Electric",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Dinossom Lux (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -75187,6 +77998,7 @@ window.PAL_DATA = {
     "support": 150,
     "walk": 120
    },
+   "tribe": "FlowerDinosaur_Electric",
    "unreleased": false,
    "work": {
     "electricity": 3,
@@ -75194,6 +78006,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Long ago Direhowl would hunt alongside humans\nbut over the years this bond faded.",
    "drops": [
@@ -75236,6 +78050,7 @@ window.PAL_DATA = {
    "iconFrom": "Garm",
    "id": "PREDATOR_Garm",
    "kind": "other",
+   "maleChance": 50,
    "name": "Direhowl",
    "no": "",
    "nocturnal": false,
@@ -75303,12 +78118,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "Garm",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Long ago Direhowl would hunt alongside humans\nbut over the years this bond faded.",
    "drops": [
@@ -75351,6 +78169,7 @@ window.PAL_DATA = {
    "iconFrom": "Garm",
    "id": "PREDATOR_Garm_Quest",
    "kind": "other",
+   "maleChance": 50,
    "name": "Direhowl",
    "no": "",
    "nocturnal": false,
@@ -75420,12 +78239,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "Garm",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 268000,
    "breedRank": 2680,
    "desc": "Long ago Direhowl would hunt alongside humans\nbut over the years this bond faded.",
    "drops": [
@@ -75462,6 +78284,7 @@ window.PAL_DATA = {
    "iconFrom": "Garm",
    "id": "BOSS_Garm",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Direhowl (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -75529,12 +78352,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "Garm",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Striving for a state of selflessness, it meditates endlessly.\nAfter confronting its worldly desires, it eats a meal and reflects.\nIt ate too much today.",
    "drops": [
@@ -75565,6 +78391,7 @@ window.PAL_DATA = {
    "iconFrom": "SifuDog",
    "id": "PREDATOR_SifuDog",
    "kind": "other",
+   "maleChance": 50,
    "name": "Dogen",
    "no": "",
    "nocturnal": false,
@@ -75634,6 +78461,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 75
    },
+   "tribe": "SifuDog",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -75644,6 +78472,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 146000,
    "breedRank": 1460,
    "desc": "Striving for a state of selflessness, it meditates endlessly.\nAfter confronting its worldly desires, it eats a meal and reflects.\nIt ate too much today.",
    "drops": [
@@ -75674,6 +78504,7 @@ window.PAL_DATA = {
    "iconFrom": "SifuDog",
    "id": "BOSS_SifuDog",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Dogen (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -75735,6 +78566,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 75
    },
+   "tribe": "SifuDog",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -75745,6 +78577,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "A silent beast born of the abyss.\nThou shall not stand before the beast.\nThou shall not heed the beast.",
    "drops": [
@@ -75764,6 +78598,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BlackFurDragon",
    "kind": "other",
+   "maleChance": 50,
    "name": "Dragostrophe",
    "no": "",
    "nocturnal": true,
@@ -75792,10 +78627,13 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 110
    },
+   "tribe": "BlackFurDragon",
    "unreleased": true,
    "work": {}
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "A silent beast born of the abyss.\nThou shall not stand before the beast.\nThou shall not heed the beast.",
    "drops": [
@@ -75827,6 +78665,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BOSS_BlackFurDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Dragostrophe (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -75855,10 +78694,13 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 110
    },
+   "tribe": "BlackFurDragon",
    "unreleased": true,
    "work": {}
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 51000,
    "breedRank": 510,
    "desc": "One entity, two minds.\nWhen their wills clash, it's impossible to tell where the armor will wander until they reconcile.",
    "drops": [
@@ -75896,6 +78738,7 @@ window.PAL_DATA = {
    "iconFrom": "GrassGolem",
    "id": "BOSS_GrassGolem",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Dualith (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -75961,6 +78804,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "GrassGolem",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -75971,6 +78815,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 25000,
    "breedRank": 250,
    "desc": "One entity, two minds.\nThey rarely agree and bicker constantly, but once battle begins, mind and body instantly unite as one!",
    "drops": [
@@ -76008,6 +78854,7 @@ window.PAL_DATA = {
    "iconFrom": "GrassGolem_Dark",
    "id": "BOSS_GrassGolem_Dark",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Dualith Noct (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -76073,6 +78920,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "GrassGolem_Dark",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -76083,6 +78931,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 229000,
    "breedRank": 2290,
    "desc": "When too relaxed, its reaction time drastically declines.\nEven if it were sliced from head to tail,\nit probably wouldn't even realize that it should be dead until the next morning.",
    "drops": [
@@ -76120,6 +78970,7 @@ window.PAL_DATA = {
    "iconFrom": "LazyCatfish",
    "id": "BOSS_LazyCatfish",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Dumud (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -76149,6 +79000,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "LazyCatfish",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -76158,6 +79010,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 162000,
    "breedRank": 1620,
    "desc": "Its body reflects light with astounding clarity.\nEven more shocking, its reflexes are somehow even slower than Dumud.",
    "drops": [
@@ -76201,6 +79055,7 @@ window.PAL_DATA = {
    "iconFrom": "LazyCatfish_Gold",
    "id": "BOSS_LazyCatfish_Gold",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Dumud Gild (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -76230,6 +79085,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "LazyCatfish_Gold",
    "unreleased": false,
    "work": {
     "farming": 4,
@@ -76239,6 +79095,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 52000,
    "breedRank": 520,
    "desc": "A copy it created might quietly replace it,\nleaving even the Dupin itself unsure whether it is still the original.",
    "drops": [
@@ -76275,6 +79133,7 @@ window.PAL_DATA = {
    "iconFrom": "ClownRabbit",
    "id": "BOSS_ClownRabbit",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Dupin (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -76337,6 +79196,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "ClownRabbit",
    "unreleased": false,
    "work": {
     "handiwork": 5,
@@ -76346,6 +79206,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 140000,
    "breedRank": 1400,
    "desc": "With so little to eat at high altitudes,\nit will occasionally even feast on its enemies' brains.\nIt is thought that groups seeking a more dependable food source\ndescended to lower skies, ultimately diverging into Beakon.",
    "drops": [
@@ -76376,6 +79238,7 @@ window.PAL_DATA = {
    "iconFrom": "ThunderFluffyBird",
    "id": "BOSS_ThunderFluffyBird",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Dynamoff (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -76440,6 +79303,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "ThunderFluffyBird",
    "unreleased": false,
    "work": {
     "electricity": 6,
@@ -76448,6 +79312,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 30000,
    "breedRank": 300,
    "desc": "A new Pal that was only recently discovered.\nCalm and entirely docile, it spends its time as it pleases.\nIt is no longer bound by anything.",
    "drops": [
@@ -76485,6 +79351,7 @@ window.PAL_DATA = {
    "iconFrom": "GhostDragon",
    "id": "BOSS_GhostDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Eidrolon (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -76548,12 +79415,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "GhostDragon",
    "unreleased": false,
    "work": {
     "transporting": 6
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 14000,
    "breedRank": 140,
    "desc": "A new Pal that was only recently discovered.\nIt trusts nothing and no one, and its tempermental nature\nleads to it constantly venting its rage at the nearest target.",
    "drops": [
@@ -76597,6 +79467,7 @@ window.PAL_DATA = {
    "iconFrom": "GhostDragon_Fire",
    "id": "BOSS_GhostDragon_Fire",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Eidrolon Ignis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -76660,6 +79531,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "GhostDragon_Fire",
    "unreleased": false,
    "work": {
     "kindling": 6,
@@ -76667,6 +79539,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 271000,
    "breedRank": 2710,
    "desc": "The one who possesses the most impressive antlers\nbecomes the leader of the herd.\nIf their antlers are broken, they become depressed\nand leave the herd never to be seen again.",
    "drops": [
@@ -76703,6 +79577,7 @@ window.PAL_DATA = {
    "iconFrom": "Deer",
    "id": "BOSS_Deer",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Eikthyrdeer (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -76768,12 +79643,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "Deer",
    "unreleased": false,
    "work": {
     "lumbering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 258000,
    "breedRank": 2580,
    "desc": "The individual with the hardest horns becomes the leader.\nOnce the horns are lost, so too is its leadership status.\nIt leaves the herd amidst farewell glances and quietly returns to the earth.",
    "drops": [
@@ -76810,6 +79688,7 @@ window.PAL_DATA = {
    "iconFrom": "Deer_Ground",
    "id": "BOSS_Deer_Ground",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Eikthyrdeer Terra (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -76880,12 +79759,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "Deer_Ground",
    "unreleased": false,
    "work": {
     "lumbering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 202000,
    "breedRank": 2020,
    "desc": "The leaf on its horn cannot be removed, no matter how hard it is pulled.\nWhen the leaf falls on its own, Elgrove accepts its time has come.",
    "drops": [
@@ -76922,6 +79804,7 @@ window.PAL_DATA = {
    "iconFrom": "GrassMinotaur",
    "id": "BOSS_GrassMinotaur",
    "kind": "alpha",
+   "maleChance": 60,
    "name": "Elgrove (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -76983,6 +79866,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "GrassMinotaur",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -76993,6 +79877,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Its frozen horn stays solid through its life.\nWhen water begins to drip from this ice,\nElgrove Cryst feels the chill of its own life slipping away.",
    "drops": [
@@ -77035,6 +79921,7 @@ window.PAL_DATA = {
    "iconFrom": "GrassMinotaur_Ice",
    "id": "PREDATOR_GrassMinotaur_Ice",
    "kind": "other",
+   "maleChance": 60,
    "name": "Elgrove Cryst",
    "no": "",
    "nocturnal": false,
@@ -77104,6 +79991,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "GrassMinotaur_Ice",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -77113,6 +80001,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 44000,
    "breedRank": 440,
    "desc": "Its frozen horn stays solid through its life.\nWhen water begins to drip from this ice,\nElgrove Cryst feels the chill of its own life slipping away.",
    "drops": [
@@ -77155,6 +80045,7 @@ window.PAL_DATA = {
    "iconFrom": "GrassMinotaur_Ice",
    "id": "BOSS_GrassMinotaur_Ice",
    "kind": "alpha",
+   "maleChance": 60,
    "name": "Elgrove Cryst (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -77216,6 +80107,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "GrassMinotaur_Ice",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -77225,6 +80117,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 179000,
    "breedRank": 1790,
    "desc": "A chosen queen to rule over Beegardes.\nThere is a never ending stream of servants willing to work themselves to death\nfor the pleasure of serving their queen.",
    "drops": [
@@ -77261,6 +80155,7 @@ window.PAL_DATA = {
    "iconFrom": "QueenBee",
    "id": "BOSS_QueenBee",
    "kind": "alpha",
+   "maleChance": 10,
    "name": "Elizabee (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -77322,6 +80217,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 250
    },
+   "tribe": "QueenBee",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -77332,6 +80228,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It possesses a demeanor as pure as its appearance suggests.\nPerhaps because of this, it is sometimes unable to discern good from evil,\noften allowing wrongdoers to take advantage of it.",
    "drops": [
@@ -77362,6 +80260,7 @@ window.PAL_DATA = {
    "iconFrom": "FairyDragon",
    "id": "PREDATOR_FairyDragon",
    "kind": "other",
+   "maleChance": 50,
    "name": "Elphidran",
    "no": "",
    "nocturnal": false,
@@ -77431,12 +80330,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 83
    },
+   "tribe": "FairyDragon",
    "unreleased": false,
    "work": {
     "lumbering": 3
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 228000,
    "breedRank": 2280,
    "desc": "It possesses a demeanor as pure as its appearance suggests.\nPerhaps because of this, it is sometimes unable to discern good from evil,\noften allowing wrongdoers to take advantage of it.",
    "drops": [
@@ -77467,6 +80369,7 @@ window.PAL_DATA = {
    "iconFrom": "FairyDragon",
    "id": "BOSS_FairyDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Elphidran (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -77532,12 +80435,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 83
    },
+   "tribe": "FairyDragon",
    "unreleased": false,
    "work": {
     "lumbering": 3
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 164000,
    "breedRank": 1640,
    "desc": "It possesses a demeanor as pure as its appearance suggests.\nPerhaps because of this, it harbors no ill will in any of its actions\nand is indifferent even after killing someone.",
    "drops": [
@@ -77569,6 +80475,7 @@ window.PAL_DATA = {
    "iconFrom": "FairyDragon_Water",
    "id": "BOSS_FairyDragon_Water",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Elphidran Aqua (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -77633,6 +80540,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 83
    },
+   "tribe": "FairyDragon_Water",
    "unreleased": false,
    "work": {
     "lumbering": 3,
@@ -77640,6 +80548,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 310000,
    "breedRank": 3100,
    "desc": "[Tides of Terraria]\nA monster from another world, now tameable in this realm.",
    "drops": [
@@ -77658,6 +80568,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "YakushimaMonster002",
    "kind": "other",
+   "maleChance": 50,
    "name": "Enchanted Sword",
    "no": "",
    "nocturnal": false,
@@ -77692,12 +80603,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 300
    },
+   "tribe": "YakushimaMonster002",
    "unreleased": false,
    "work": {
     "lumbering": 1
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 310000,
    "breedRank": 3100,
    "desc": "[Tides of Terraria]\nA monster from another world, now tameable in this realm.",
    "drops": [
@@ -77716,6 +80630,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "YakushimaBoss001",
    "kind": "other",
+   "maleChance": 50,
    "name": "Eye of Cthulhu",
    "no": "",
    "nocturnal": true,
@@ -77753,12 +80668,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 450
    },
+   "tribe": "YakushimaBoss001",
    "unreleased": false,
    "work": {
     "transporting": 4
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 310000,
    "breedRank": 3100,
    "desc": "[Tides of Terraria]\nA monster from another world, now tameable in this realm.",
    "drops": [
@@ -77783,6 +80701,7 @@ window.PAL_DATA = {
    "iconFrom": "YakushimaBoss001",
    "id": "BOSS_YakushimaBoss001",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Eye of Cthulhu (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -77820,12 +80739,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 450
    },
+   "tribe": "YakushimaBoss001",
    "unreleased": false,
    "work": {
     "transporting": 4
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "When it finds its prey it unleashes a whirlwind of flames,\nburning the entire area to ash.\nFaleris breath is known for its pleasing scent.",
    "drops": [
@@ -77844,6 +80766,7 @@ window.PAL_DATA = {
    "iconFrom": "Horus",
    "id": "GYM_Horus",
    "kind": "other",
+   "maleChance": 100,
    "name": "Faleris",
    "no": "",
    "nocturnal": false,
@@ -77909,6 +80832,7 @@ window.PAL_DATA = {
     "support": 90,
     "walk": 200
    },
+   "tribe": "Horus",
    "unreleased": false,
    "work": {
     "kindling": 3,
@@ -77916,6 +80840,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "When it finds its prey it unleashes a whirlwind of flames,\nburning the entire area to ash.\nFaleris breath is known for its pleasing scent.",
    "drops": [
@@ -77934,6 +80860,7 @@ window.PAL_DATA = {
    "iconFrom": "Horus",
    "id": "GYM_Horus_2",
    "kind": "other",
+   "maleChance": 100,
    "name": "Faleris",
    "no": "",
    "nocturnal": false,
@@ -78007,6 +80934,7 @@ window.PAL_DATA = {
     "support": 90,
     "walk": 200
    },
+   "tribe": "Horus",
    "unreleased": false,
    "work": {
     "kindling": 3,
@@ -78014,6 +80942,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 50000,
    "breedRank": 500,
    "desc": "When it finds its prey it unleashes a whirlwind of flames,\nburning the entire area to ash.\nFaleris breath is known for its pleasing scent.",
    "drops": [
@@ -78044,6 +80974,7 @@ window.PAL_DATA = {
    "iconFrom": "Horus",
    "id": "BOSS_Horus",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Faleris (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -78113,6 +81044,7 @@ window.PAL_DATA = {
     "support": 90,
     "walk": 200
    },
+   "tribe": "Horus",
    "unreleased": false,
    "work": {
     "kindling": 6,
@@ -78120,6 +81052,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 50000,
    "breedRank": 500,
    "desc": "When it finds its prey it unleashes a whirlwind of flames,\nburning the entire area to ash.\nFaleris breath is known for its pleasing scent.",
    "drops": [
@@ -78168,6 +81102,7 @@ window.PAL_DATA = {
    "iconFrom": "Horus",
    "id": "BOSS_Horus_BossRush",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Faleris (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -78229,6 +81164,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "Horus",
    "unreleased": false,
    "work": {
     "kindling": 6,
@@ -78236,6 +81172,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "When it finds its prey, it unleashes a mighty torrent, sweeping the entire area.\nMore often than not, the prey gets swept away in the chaos,\nleaving one to wonder whether this truly counts as hunting.",
    "drops": [
@@ -78266,6 +81204,7 @@ window.PAL_DATA = {
    "iconFrom": "Horus_Water",
    "id": "PREDATOR_Horus_Water",
    "kind": "other",
+   "maleChance": 50,
    "name": "Faleris Aqua",
    "no": "",
    "nocturnal": false,
@@ -78339,6 +81278,7 @@ window.PAL_DATA = {
     "support": 90,
     "walk": 200
    },
+   "tribe": "Horus_Water",
    "unreleased": false,
    "work": {
     "transporting": 5,
@@ -78346,6 +81286,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 45000,
    "breedRank": 450,
    "desc": "When it finds its prey, it unleashes a mighty torrent, sweeping the entire area.\nMore often than not, the prey gets swept away in the chaos,\nleaving one to wonder whether this truly counts as hunting.",
    "drops": [
@@ -78376,6 +81318,7 @@ window.PAL_DATA = {
    "iconFrom": "Horus_Water",
    "id": "BOSS_Horus_Water",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Faleris Aqua (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -78441,6 +81384,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "Horus_Water",
    "unreleased": false,
    "work": {
     "transporting": 5,
@@ -78448,6 +81392,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 157000,
    "breedRank": 1570,
    "desc": "Attacking from the shadows,\nthis Pal traps its prey within its cloak-like wings.\nIt's probably best not to know what happens within them,\nor why the inside of its wings are stained red.",
    "drops": [
@@ -78484,6 +81430,7 @@ window.PAL_DATA = {
    "iconFrom": "CatVampire",
    "id": "BOSS_CatVampire",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Felbat (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -78546,12 +81493,15 @@ window.PAL_DATA = {
     "support": 110,
     "walk": 100
    },
+   "tribe": "CatVampire",
    "unreleased": false,
    "work": {
     "medicine": 3
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 196000,
    "breedRank": 1960,
    "desc": "In ages past, its beautiful visage was a common sight in paintings.\nAs time passed, its beautiful pelt and antlers were\noften seen in works of art.",
    "drops": [
@@ -78594,6 +81544,7 @@ window.PAL_DATA = {
    "iconFrom": "FengyunDeeper",
    "id": "BOSS_FengyunDeeper",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Fenglope (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -78658,12 +81609,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "FengyunDeeper",
    "unreleased": false,
    "work": {
     "lumbering": 3
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 90000,
    "breedRank": 900,
    "desc": "In ages past, it was believed that drawing a picture of Fenglope Lux\nwould result in being struck down by lightning.\nAs time passes, artworks depicting Fenglope Lux became revered as\ncharms to ward off lightning, making them a common presence.",
    "drops": [
@@ -78706,6 +81660,7 @@ window.PAL_DATA = {
    "iconFrom": "FengyunDeeper_Electric",
    "id": "BOSS_FengyunDeeper_Electric",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Fenglope Lux (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -78772,6 +81727,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "FengyunDeeper_Electric",
    "unreleased": false,
    "work": {
     "electricity": 5,
@@ -78779,6 +81735,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 245000,
    "breedRank": 2450,
    "desc": "It looks like something is peeking out from inside a costume,\nbut even if you reach inside, there’s nothing there.\nIn fact, you can keep reaching deeper and deeper.\nPerhaps the universe itself lies within.",
    "drops": [
@@ -78821,6 +81779,7 @@ window.PAL_DATA = {
    "iconFrom": "StuffedShark",
    "id": "BOSS_StuffedShark",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Finsider (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -78882,6 +81841,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "StuffedShark",
    "unreleased": false,
    "work": {
     "transporting": 1,
@@ -78889,6 +81849,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 224000,
    "breedRank": 2240,
    "desc": "Even if you reach into its mouth, there’s nothing inside—it just keeps going.\nThinking it might be an interdimensional space, one researcher\ntried climbing in like a sleeping bag.\nBut when the gag reflex kicked in, they realized...\nit’s definitely part of the creature’s body.",
    "drops": [
@@ -78932,6 +81894,7 @@ window.PAL_DATA = {
    "iconFrom": "StuffedShark_Fire",
    "id": "BOSS_StuffedShark_Fire",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Finsider Ignis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -78995,6 +81958,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "StuffedShark_Fire",
    "unreleased": false,
    "work": {
     "kindling": 2,
@@ -79003,6 +81967,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 270000,
    "breedRank": 2700,
    "desc": "When it starts crying, this Pal produces magma in place of tears.\nThe magma that pours out is absorbed back into its body,\ncausing it to get hotter and hotter.\nThe more it cries, the stronger it becomes.",
    "drops": [
@@ -79039,6 +82005,7 @@ window.PAL_DATA = {
    "iconFrom": "LavaGirl",
    "id": "BOSS_LavaGirl",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Flambelle (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -79101,6 +82068,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 98
    },
+   "tribe": "LavaGirl",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -79110,6 +82078,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 39000,
    "breedRank": 390,
    "desc": "It focuses its mind and reads the future through flames.\nShould it glimpse an inconvenient destiny, it relentlessly rerolls the prophecy until it gets a favorable result.\nThat is why the future of Flaracle is always exceptionally bright!",
    "drops": [
@@ -79146,6 +82116,7 @@ window.PAL_DATA = {
    "iconFrom": "FoxExorcist",
    "id": "BOSS_FoxExorcist",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Flaracle (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -79207,6 +82178,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "FoxExorcist",
    "unreleased": false,
    "work": {
     "handiwork": 6,
@@ -79215,6 +82187,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It prefers places that have an abundance of vegetation,\nbut hay fever has apparently become a problem for\nFlopie as of late.",
    "drops": [
@@ -79251,6 +82225,7 @@ window.PAL_DATA = {
    "iconFrom": "FlowerRabbit",
    "id": "PREDATOR_FlowerRabbit_Quest",
    "kind": "other",
+   "maleChance": 100,
    "name": "Flopie",
    "no": "",
    "nocturnal": false,
@@ -79310,6 +82285,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "FlowerRabbit",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -79320,6 +82296,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 266000,
    "breedRank": 2660,
    "desc": "It prefers places that have an abundance of vegetation,\nbut hay fever has apparently become a problem for\nFlopie as of late.",
    "drops": [
@@ -79356,6 +82334,7 @@ window.PAL_DATA = {
    "iconFrom": "FlowerRabbit",
    "id": "BOSS_FlowerRabbit",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Flopie (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -79417,6 +82396,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "FlowerRabbit",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -79427,6 +82407,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 197000,
    "breedRank": 1970,
    "desc": "On nights when the aurora is visible,\nit looks up towards the sky and begins to howl a beautiful song.\nThis does, however, leave it vulnerable to attacks from enemies.",
    "drops": [
@@ -79463,6 +82445,7 @@ window.PAL_DATA = {
    "iconFrom": "IceFox",
    "id": "BOSS_IceFox",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Foxcicle (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -79525,6 +82508,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "IceFox",
    "unreleased": false,
    "work": {
     "cooling": 4,
@@ -79532,6 +82516,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 299000,
    "breedRank": 2990,
    "desc": "It is unskilled at controlling fire from the moment it is born\nand tends to choke on the flames it breathes unintentionally.\nFoxparks sneezes are one of the leading causes of forest fires.",
    "drops": [
@@ -79568,6 +82554,7 @@ window.PAL_DATA = {
    "iconFrom": "Kitsunebi",
    "id": "BOSS_Kitsunebi",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Foxparks (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -79631,12 +82618,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "Kitsunebi",
    "unreleased": false,
    "work": {
     "kindling": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 250000,
    "breedRank": 2500,
    "desc": "It is unskilled at controlling cold air from the moment it is born\nand tends to choke on the frost it breathes unintentionally.\nWhen Foxparks Cryst catches a cold, its nasal discharge freezes,\nmaking it difficult to breathe and causing it to panic.",
    "drops": [
@@ -79673,6 +82663,7 @@ window.PAL_DATA = {
    "iconFrom": "Kitsunebi_Ice",
    "id": "BOSS_Kitsunebi_Ice",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Foxparks Cryst (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -79736,12 +82727,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "Kitsunebi_Ice",
    "unreleased": false,
    "work": {
     "cooling": 2
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 15000,
    "breedRank": 150,
    "desc": "Guardian deity of Palpagos Island, known as the Winter Caller.\nIn the past, when a calamity struck the land, it soared into the sky\nand sealed away the threat by casting the island into eternal winter.",
    "drops": [
@@ -79784,6 +82778,7 @@ window.PAL_DATA = {
    "iconFrom": "IceHorse",
    "id": "BOSS_IceHorse",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Frostallion (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -79859,12 +82854,15 @@ window.PAL_DATA = {
     "support": 70,
     "walk": 120
    },
+   "tribe": "IceHorse",
    "unreleased": false,
    "work": {
     "cooling": 7
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 11000,
    "breedRank": 110,
    "desc": "Guardian deity of Palpagos Island, known as the Night Caller.\nIn the past, when a calamity struck the land, it soared into the sky\nand sealed away the threat by casting the island into eternal darkness.",
    "drops": [
@@ -79907,6 +82905,7 @@ window.PAL_DATA = {
    "iconFrom": "IceHorse_Dark",
    "id": "BOSS_IceHorse_Dark",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Frostallion Noct (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -79986,12 +82985,15 @@ window.PAL_DATA = {
     "support": 70,
     "walk": 120
    },
+   "tribe": "IceHorse_Dark",
    "unreleased": false,
    "work": {
     "gathering": 7
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 86000,
    "breedRank": 860,
    "desc": "So precise is its sense of time that\nit awakens at the exact same hour every morning.\nAccording to Palpagos lore, a day was divided into 24 parts because\nwhen Frostplume spreads its tail feathers wide,\nit reveals a pattern with 24 distinct spaces.",
    "drops": [
@@ -80028,6 +83030,7 @@ window.PAL_DATA = {
    "iconFrom": "SnowPeafowl",
    "id": "BOSS_SnowPeafowl",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Frostplume (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -80087,6 +83090,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "SnowPeafowl",
    "unreleased": false,
    "work": {
     "cooling": 4,
@@ -80094,6 +83098,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 298000,
    "breedRank": 2980,
    "desc": "Using its own body water, this Pal can create waves anywhere.\nIt body surfs when in a hurry, but the resulting speed often ends\nin a fatal collision.",
    "drops": [
@@ -80130,6 +83136,7 @@ window.PAL_DATA = {
    "iconFrom": "BluePlatypus",
    "id": "BOSS_BluePlatypus",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Fuack (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -80191,6 +83198,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 105
    },
+   "tribe": "Blueplatypus",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -80199,6 +83207,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 230000,
    "breedRank": 2300,
    "desc": "With a belly built for friction, this Pal sparks flames as it body surfs.\nBut when it gets carried away, it often ends up a rolling fireball.",
    "drops": [
@@ -80242,6 +83252,7 @@ window.PAL_DATA = {
    "iconFrom": "BluePlatypus_Fire",
    "id": "BOSS_BluePlatypus_Fire",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Fuack Ignis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -80303,6 +83314,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 105
    },
+   "tribe": "BluePlatypus_Fire",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -80312,6 +83324,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 279000,
    "breedRank": 2790,
    "desc": "Its large claws boast of diamond-like hardness.\nHowever, sharpening these claws consumes most of its energy,\nleading it to sometimes spending entire days doing nothing else.",
    "drops": [
@@ -80342,6 +83356,7 @@ window.PAL_DATA = {
    "iconFrom": "CuteMole",
    "id": "BOSS_CuteMole",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Fuddler (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -80407,6 +83422,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "CuteMole",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -80415,6 +83431,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 257000,
    "breedRank": 2570,
    "desc": "A Pal that can easily take flight even while grasping a human.\nIt is, however, prone to letting go when tired,\nwhich has led to the sudden demise of more than a few souls.",
    "drops": [
@@ -80451,6 +83469,7 @@ window.PAL_DATA = {
    "iconFrom": "Eagle",
    "id": "BOSS_Eagle",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Galeclaw (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -80512,12 +83531,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "Eagle",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 88000,
    "breedRank": 880,
    "desc": "With its shining lure, it illuminates the darkness.\nThe wandering Pals drawn in by the light stand no chance of escape\nonce spotted by Ghangler.\nNo matter how far, it will keep guiding them until they get home\nsafe and sound.",
    "drops": [
@@ -80555,6 +83577,7 @@ window.PAL_DATA = {
    "iconFrom": "GhostAnglerfish",
    "id": "BOSS_GhostAnglerfish",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Ghangler (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -80585,6 +83608,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "GhostAnglerfish",
    "unreleased": false,
    "work": {
     "transporting": 2,
@@ -80592,6 +83616,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 72000,
    "breedRank": 720,
    "desc": "Its blazing lure doubles as a grill for roasting prey.\nDrawn in by the delicious aroma, Pals have no hope of escape once\nGhangler Ignis sets its sights on them.\nIn the end, they’re treated to a hearty meal—until everyone’s full.",
    "drops": [
@@ -80629,6 +83655,7 @@ window.PAL_DATA = {
    "iconFrom": "GhostAnglerfish_Fire",
    "id": "BOSS_GhostAnglerfish_Fire",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Ghangler Ignis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -80659,6 +83686,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "GhostAnglerfish_Fire",
    "unreleased": false,
    "work": {
     "kindling": 5,
@@ -80667,6 +83695,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "During the golden age of alchemy on the island,\nits ever-glowing golden fur was highly prized as a catalyst for transmuting gold.\nIn time, a remarkable revelation was made:\nthe same golden hue could be achieved simply by processing its mane.",
    "drops": [
@@ -80697,6 +83727,7 @@ window.PAL_DATA = {
    "iconFrom": "GoldenHorse",
    "id": "PREDATOR_GoldenHorse",
    "kind": "other",
+   "maleChance": 50,
    "name": "Gildane",
    "no": "",
    "nocturnal": false,
@@ -80781,12 +83812,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 270
    },
+   "tribe": "GoldenHorse",
    "unreleased": false,
    "work": {
     "gathering": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 73000,
    "breedRank": 730,
    "desc": "During the golden age of alchemy on the island,\nits ever-glowing golden fur was highly prized as a catalyst for transmuting gold.\nIn time, a remarkable revelation was made:\nthe same golden hue could be achieved simply by processing its mane.",
    "drops": [
@@ -80817,6 +83851,7 @@ window.PAL_DATA = {
    "iconFrom": "GoldenHorse",
    "id": "BOSS_GoldenHorse",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Gildane (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -80889,12 +83924,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 270
    },
+   "tribe": "GoldenHorse",
    "unreleased": false,
    "work": {
     "gathering": 5
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "The golden, bandage-like organs covering its body are highly elastic.\nHowever, they are prone to tearing under extremely dry conditions,\nso daily moisture checks are absolutely essential.",
    "drops": [
@@ -80932,6 +83970,7 @@ window.PAL_DATA = {
    "iconFrom": "MummyPal",
    "id": "PREDATOR_MummyPal",
    "kind": "other",
+   "maleChance": 50,
    "name": "Gildra",
    "no": "",
    "nocturnal": true,
@@ -81001,6 +84040,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "MummyPal",
    "unreleased": false,
    "work": {
     "handiwork": 5,
@@ -81009,6 +84049,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 117000,
    "breedRank": 1170,
    "desc": "The golden, bandage-like organs covering its body are highly elastic.\nHowever, they are prone to tearing under extremely dry conditions,\nso daily moisture checks are absolutely essential.",
    "drops": [
@@ -81046,6 +84088,7 @@ window.PAL_DATA = {
    "iconFrom": "MummyPal",
    "id": "BOSS_MummyPal",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Gildra (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -81107,6 +84150,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "MummyPal",
    "unreleased": false,
    "work": {
     "handiwork": 5,
@@ -81115,6 +84159,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 253000,
    "breedRank": 2530,
    "desc": "Be sure to check your plans for the next day before falling asleep with this Pal.\nIts suction cups leave marks that look suspiciously like hickeys.\nOne sleepy cuddle session could lead to some\ntruly awkward misunderstandings.",
    "drops": [
@@ -81152,6 +84198,7 @@ window.PAL_DATA = {
    "iconFrom": "OctopusGirl",
    "id": "BOSS_OctopusGirl",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Gloopie (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -81215,6 +84262,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "OctopusGirl",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -81223,6 +84271,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 163000,
    "breedRank": 1630,
    "desc": "Be sure to check your plans for the next day before falling asleep with this Pal.\nIts suction cups leave marks that look suspiciously like bite marks.\nOne sleepy cuddle session could lead to some\ntruly unnecessary concern.",
    "drops": [
@@ -81260,6 +84310,7 @@ window.PAL_DATA = {
    "iconFrom": "OctopusGirl_Neutral",
    "id": "BOSS_OctopusGirl_Neutral",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Gloopie Primo (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -81321,6 +84372,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "OctopusGirl_Neutral",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -81329,6 +84381,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 255000,
    "breedRank": 2550,
    "desc": "Long ago, it was a giant and powerful aquatic Pal.\nHowever, as food became scarce, it evolved to live on land.\nSince walking requires much energy, it gradually became smaller\nand is now a small and puny Pal.",
    "drops": [
@@ -81359,6 +84413,7 @@ window.PAL_DATA = {
    "iconFrom": "SharkKid",
    "id": "BOSS_SharkKid",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Gobfin (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -81421,6 +84476,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "SharkKid",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -81429,6 +84485,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 243000,
    "breedRank": 2430,
    "desc": "Long ago, it was a giant and powerful aquatic Pal.\nHowever, as food became scarce, it evolved to live on land.\nSince walking burns many calories, it astonishingly awakened its power\nto control fire!",
    "drops": [
@@ -81459,6 +84517,7 @@ window.PAL_DATA = {
    "iconFrom": "SharkKid_Fire",
    "id": "BOSS_SharkKid_Fire",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Gobfin Ignis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -81521,6 +84580,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "SharkKid_Fire",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -81529,6 +84589,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It beats the ground rhythmically to communicate with its comrades.\nThe meaning of each rhythm differs by troop, but the distinction\nbetween them is still largely unknown.",
    "drops": [
@@ -81565,6 +84627,7 @@ window.PAL_DATA = {
    "iconFrom": "Gorilla",
    "id": "PREDATOR_Gorilla",
    "kind": "other",
+   "maleChance": 50,
    "name": "Gorirat",
    "no": "",
    "nocturnal": false,
@@ -81636,6 +84699,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "Gorilla",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -81644,6 +84708,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 214000,
    "breedRank": 2140,
    "desc": "It beats the ground rhythmically to communicate with its comrades.\nThe meaning of each rhythm differs by troop, but the distinction\nbetween them is still largely unknown.",
    "drops": [
@@ -81680,6 +84746,7 @@ window.PAL_DATA = {
    "iconFrom": "Gorilla",
    "id": "BOSS_Gorilla",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Gorirat (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -81743,6 +84810,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "Gorilla",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -81751,6 +84819,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 188000,
    "breedRank": 1880,
    "desc": "It beats the ground rhythmically to communicate with its comrades.\nStronger than Gorirat, if every Gorirat Terra\nhit the ground at the same time, the island would sink in 1 second.",
    "drops": [
@@ -81787,6 +84857,7 @@ window.PAL_DATA = {
    "iconFrom": "Gorilla_Ground",
    "id": "BOSS_Gorilla_Ground",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Gorirat Terra (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -81854,6 +84925,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "Gorilla_Ground",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -81862,6 +84934,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 310000,
    "breedRank": 3100,
    "desc": "[Tides of Terraria]\nA monster from another world, now tameable in this realm.",
    "drops": [
@@ -81880,6 +84954,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "YakushimaMonster001",
    "kind": "other",
+   "maleChance": 50,
    "name": "Green Slime",
    "no": "",
    "nocturnal": false,
@@ -81913,12 +84988,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "YakushimaMonster001",
    "unreleased": false,
    "work": {
     "transporting": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 212000,
    "breedRank": 2120,
    "desc": "Grintale's eyes light up the moment\nanyone enters its territory.\nThis is no figure of speech—its eyes literally light up.",
    "drops": [
@@ -81949,6 +85027,7 @@ window.PAL_DATA = {
    "iconFrom": "NaughtyCat",
    "id": "BOSS_NaughtyCat",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Grintale (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -82012,12 +85091,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 64
    },
+   "tribe": "NaughtyCat",
    "unreleased": false,
    "work": {
     "gathering": 3
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "With a friendly smile and a hardy physique,\nit is docile towards one it recognizes as a partner.\nFor reasons unexplained, its personality undergoes a drastic change\nwhen wielding a minigun.",
    "drops": [
@@ -82042,6 +85124,7 @@ window.PAL_DATA = {
    "iconFrom": "ElecPanda",
    "id": "GYM_ElecPanda",
    "kind": "other",
+   "maleChance": 0,
    "name": "Grizzbolt",
    "no": "",
    "nocturnal": false,
@@ -82094,6 +85177,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "ElecPanda",
    "unreleased": false,
    "work": {
     "electricity": 3,
@@ -82103,6 +85187,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "With a friendly smile and a hardy physique,\nit is docile towards one it recognizes as a partner.\nFor reasons unexplained, its personality undergoes a drastic change\nwhen wielding a minigun.",
    "drops": [
@@ -82127,6 +85213,7 @@ window.PAL_DATA = {
    "iconFrom": "ElecPanda",
    "id": "GYM_ElecPanda_2",
    "kind": "other",
+   "maleChance": 0,
    "name": "Grizzbolt",
    "no": "",
    "nocturnal": false,
@@ -82195,6 +85282,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "ElecPanda",
    "unreleased": false,
    "work": {
     "electricity": 3,
@@ -82204,6 +85292,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 102000,
    "breedRank": 1020,
    "desc": "With a friendly smile and a hardy physique,\nit is docile towards one it recognizes as a partner.\nFor reasons unexplained, its personality undergoes a drastic change\nwhen wielding a minigun.",
    "drops": [
@@ -82228,6 +85318,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "GYM_ElecPanda_Otomo",
    "kind": "other",
+   "maleChance": -1,
    "name": "Grizzbolt",
    "no": "",
    "nocturnal": false,
@@ -82308,6 +85399,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "ElecPanda",
    "unreleased": false,
    "work": {
     "electricity": 5,
@@ -82317,6 +85409,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 102000,
    "breedRank": 1020,
    "desc": "With a friendly smile and a hardy physique,\nit is docile towards one it recognizes as a partner.\nFor reasons unexplained, its personality undergoes a drastic change\nwhen wielding a minigun.",
    "drops": [
@@ -82353,6 +85447,7 @@ window.PAL_DATA = {
    "iconFrom": "ElecPanda",
    "id": "BOSS_ElecPanda",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Grizzbolt (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -82421,6 +85516,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "ElecPanda",
    "unreleased": false,
    "work": {
     "electricity": 5,
@@ -82430,6 +85526,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 102000,
    "breedRank": 1020,
    "desc": "With a friendly smile and a hardy physique,\nit is docile towards one it recognizes as a partner.\nFor reasons unexplained, its personality undergoes a drastic change\nwhen wielding a minigun.",
    "drops": [
@@ -82478,6 +85576,7 @@ window.PAL_DATA = {
    "iconFrom": "ElecPanda",
    "id": "BOSS_ElecPanda_BossRush",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Grizzbolt (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -82538,6 +85637,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "ElecPanda",
    "unreleased": false,
    "work": {
     "electricity": 5,
@@ -82547,6 +85647,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 295000,
    "breedRank": 2950,
    "desc": "A strange Pal with a body resembling tree sap.\nIt gradually loses strength if it has nothing to cover\nits body with, eventually rotting away.",
    "drops": [
@@ -82584,6 +85686,7 @@ window.PAL_DATA = {
    "iconFrom": "PlantSlime",
    "id": "BOSS_PlantSlime",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Gumoss (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -82645,12 +85748,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "PlantSlime",
    "unreleased": false,
    "work": {
     "planting": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 295000,
    "breedRank": 2950,
    "desc": "A strange Pal with a body resembling tree sap.\nIt gradually loses strength if it has nothing to cover\nits body with, eventually rotting away.",
    "drops": [
@@ -82688,6 +85794,7 @@ window.PAL_DATA = {
    "iconFrom": "PlantSlime",
    "id": "BOSS_PlantSlime_Flower",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Gumoss (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -82749,12 +85856,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "PlantSlime",
    "unreleased": false,
    "work": {
     "planting": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 278000,
    "breedRank": 2780,
    "desc": "Its gigantic arms can rip apart even iron.\nAs a particularly cruel form of execution, serious criminals\nwould be strung up in a public square, and a Hangyu\nwould tear the skin right from their bones.",
    "drops": [
@@ -82791,6 +85901,7 @@ window.PAL_DATA = {
    "iconFrom": "WindChimes",
    "id": "BOSS_WindChimes",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Hangyu (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -82852,6 +85963,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "WindChimes",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -82860,6 +85972,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 251000,
    "breedRank": 2510,
    "desc": "Its gigantic arms can tear through blocks of ice.\nThere were times when great sinners were tied in the town square\nand had their hair torn out by Hangyu Cryst\nas a brutal form of public humiliation.",
    "drops": [
@@ -82896,6 +86010,7 @@ window.PAL_DATA = {
    "iconFrom": "WindChimes_Ice",
    "id": "BOSS_WindChimes_Ice",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Hangyu Cryst (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -82957,6 +86072,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "WindChimes_Ice",
    "unreleased": false,
    "work": {
     "cooling": 2,
@@ -82966,6 +86082,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "The silence is unsettling, yet strangely soothing.\nNo one else remains. All have been delivered.\nO King of Salvation, carry me too into eternal stillness.\n-The ancient text cuts off here.",
    "drops": [
@@ -82997,6 +86115,7 @@ window.PAL_DATA = {
    "iconFrom": "LegendDeer",
    "id": "RAID_LegendDeer",
    "kind": "other",
+   "maleChance": 50,
    "name": "Hartalis",
    "no": "",
    "nocturnal": false,
@@ -83057,12 +86176,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 600
    },
+   "tribe": "LegendDeer",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "The silence is unsettling, yet strangely soothing.\nNo one else remains. All have been delivered.\nO King of Salvation, carry me too into eternal stillness.\n-The ancient text cuts off here.",
    "drops": [
@@ -83094,6 +86216,7 @@ window.PAL_DATA = {
    "iconFrom": "LegendDeer",
    "id": "RAID_LegendDeer_2",
    "kind": "other",
+   "maleChance": 50,
    "name": "Hartalis",
    "no": "",
    "nocturnal": false,
@@ -83154,12 +86277,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 600
    },
+   "tribe": "LegendDeer",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 9000,
    "breedRank": 90,
    "desc": "The silence is unsettling, yet strangely soothing.\nNo one else remains. All have been delivered.\nO King of Salvation, carry me too into eternal stillness.\n-The ancient text cuts off here.",
    "drops": [
@@ -83202,6 +86328,7 @@ window.PAL_DATA = {
    "iconFrom": "LegendDeer",
    "id": "BOSS_LegendDeer",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Hartalis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -83268,6 +86395,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "LegendDeer",
    "unreleased": false,
    "work": {
     "gathering": 7,
@@ -83275,6 +86403,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 113000,
    "breedRank": 1130,
    "desc": "It calls forth lightning from the depths of hell.\nThose who dies from Helzephyr's lightning\nare sure to have their soul sent to the underworld.",
    "drops": [
@@ -83311,6 +86441,7 @@ window.PAL_DATA = {
    "iconFrom": "HadesBird",
    "id": "BOSS_HadesBird",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Helzephyr (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -83375,12 +86506,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "HadesBird",
    "unreleased": false,
    "work": {
     "transporting": 4
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It calls forth lightning from the depths of hell.\nWhile considered a subspecies of Helzephyr,\nthere's a theory that suggests Helzephyr Lux, struck by lightning from hell,\nwill transform into Helzephyr.",
    "drops": [
@@ -83418,6 +86552,7 @@ window.PAL_DATA = {
    "iconFrom": "HadesBird_Electric",
    "id": "PREDATOR_HadesBird_Electric",
    "kind": "other",
+   "maleChance": 50,
    "name": "Helzephyr Lux",
    "no": "",
    "nocturnal": true,
@@ -83490,6 +86625,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "HadesBird_Electric",
    "unreleased": false,
    "work": {
     "electricity": 3,
@@ -83497,6 +86633,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 96000,
    "breedRank": 960,
    "desc": "It calls forth lightning from the depths of hell.\nWhile considered a subspecies of Helzephyr,\nthere's a theory that suggests Helzephyr Lux, struck by lightning from hell,\nwill transform into Helzephyr.",
    "drops": [
@@ -83534,6 +86672,7 @@ window.PAL_DATA = {
    "iconFrom": "HadesBird_Electric",
    "id": "BOSS_HadesBird_Electric",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Helzephyr Lux (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -83598,6 +86737,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "HadesBird_Electric",
    "unreleased": false,
    "work": {
     "electricity": 4,
@@ -83605,6 +86745,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 263000,
    "breedRank": 2630,
    "desc": "When in doubt, punch it till it works—that’s Herbil's approach to fixing things.\nWith strength perfectly tuned for humans, sometimes just one punch is enough to restart a stopped heart.",
    "drops": [
@@ -83642,6 +86784,7 @@ window.PAL_DATA = {
    "iconFrom": "LeafMomonga",
    "id": "BOSS_LeafMomonga",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Herbil (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -83704,6 +86847,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 30
    },
+   "tribe": "LeafMomonga",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -83712,6 +86856,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 294000,
    "breedRank": 2940,
    "desc": "Often lost in thought, it sometimes\nfinds it difficult to sleep.\n|I think, therefore I am.|",
    "drops": [
@@ -83748,6 +86894,7 @@ window.PAL_DATA = {
    "iconFrom": "WizardOwl",
    "id": "BOSS_WizardOwl",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Hoocrates (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -83809,12 +86956,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 70
    },
+   "tribe": "WizardOwl",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 177000,
    "breedRank": 1770,
    "desc": "When it sleeps, it deflates.\nWhen it sleeps, it's no longer there.\nA sleeping Hoodle cannot exist;\nTherefore, Hoodle never sleeps.",
    "drops": [
@@ -83851,6 +87001,7 @@ window.PAL_DATA = {
    "iconFrom": "HoodGhost",
    "id": "BOSS_HoodGhost",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Hoodle (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -83913,6 +87064,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "HoodGhost",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -83920,6 +87072,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 126000,
    "breedRank": 1260,
    "desc": "Though its body melts in the heat, it just can’t resist sunbathing.\nThough its body melts in the warmth, it likes hot springs too much.\nIf it's going to melt anyway, it hopes it’ll be in a steaming outdoor bath\nunder a clear blue sky.",
    "drops": [
@@ -83950,6 +87104,7 @@ window.PAL_DATA = {
    "iconFrom": "IceWitch",
    "id": "BOSS_IceWitch",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Icelyn (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -84011,6 +87166,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "IceWitch",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -84020,6 +87176,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 310000,
    "breedRank": 3100,
    "desc": "[Tides of Terraria]\nA monster from another world, now tameable in this realm.",
    "drops": [
@@ -84038,6 +87196,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "YakushimaMonster003_Purple",
    "kind": "other",
+   "maleChance": 50,
    "name": "Illuminant Bat",
    "no": "",
    "nocturnal": false,
@@ -84071,12 +87230,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "YakushimaMonster003_Purple",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 310000,
    "breedRank": 3100,
    "desc": "[Tides of Terraria]\nA monster from another world, now tameable in this realm.",
    "drops": [
@@ -84095,6 +87257,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "YakushimaMonster001_Pink",
    "kind": "other",
+   "maleChance": 50,
    "name": "Illuminant Slime",
    "no": "",
    "nocturnal": false,
@@ -84128,12 +87291,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "YakushimaMonster001_Pink",
    "unreleased": false,
    "work": {
     "transporting": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 147000,
    "breedRank": 1470,
    "desc": "In the dark of night, this Pal snatches prey to bring back to its territory.\nWhat happens to those poor souls afterwards isn't too hard to imagine.",
    "drops": [
@@ -84171,6 +87337,7 @@ window.PAL_DATA = {
    "iconFrom": "Baphomet",
    "id": "BOSS_Baphomet",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Incineram (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -84232,6 +87399,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "Baphomet",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -84241,6 +87409,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It specifically targets baby Pals, taking them back to its domain.\nOne can only imagine the profound despair\nof a parent whose child has been taken away.",
    "drops": [
@@ -84277,6 +87447,7 @@ window.PAL_DATA = {
    "iconFrom": "Baphomet_Dark",
    "id": "PREDATOR_Baphomet_Dark",
    "kind": "other",
+   "maleChance": 50,
    "name": "Incineram Noct",
    "no": "",
    "nocturnal": true,
@@ -84350,6 +87521,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "Baphomet_Dark",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -84358,6 +87530,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 131000,
    "breedRank": 1310,
    "desc": "It specifically targets baby Pals, taking them back to its domain.\nOne can only imagine the profound despair\nof a parent whose child has been taken away.",
    "drops": [
@@ -84394,6 +87568,7 @@ window.PAL_DATA = {
    "iconFrom": "Baphomet_Dark",
    "id": "BOSS_Baphomet_Dark",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Incineram Noct (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -84459,6 +87634,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "Baphomet_Dark",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -84467,6 +87643,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 265000,
    "breedRank": 2650,
    "desc": "A Pal that closely resembles Jellroy.\nIt’s very social, so when plans overlap,\nit asks its good friend Jellroy to go in its place.\nAs thanks, one date.",
    "drops": [
@@ -84503,6 +87681,7 @@ window.PAL_DATA = {
    "iconFrom": "JellyfishFairy",
    "id": "BOSS_JellyfishFairy",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Jelliette (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -84565,6 +87744,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "JellyfishFairy",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -84573,6 +87753,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 259000,
    "breedRank": 2590,
    "desc": "A Pal that closely resembles Jelliette.\nIt sometimes appears as a substitute when Jelliette is unavailable.\nIts acting is so flawless that no one ever notices the switch.",
    "drops": [
@@ -84610,6 +87792,7 @@ window.PAL_DATA = {
    "iconFrom": "JellyfishGhost",
    "id": "BOSS_JellyfishGhost",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Jellroy (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -84671,6 +87854,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "JellyfishGhost",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -84680,6 +87864,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 7000,
    "breedRank": 70,
    "desc": "Watches over Palpagos Island from high above.\nWhen calamity returns to the land, the earth will split open,\nand the skies will burn.\nIt is destined to strike down the calamity in a flash of total destruction.",
    "drops": [
@@ -84722,6 +87908,7 @@ window.PAL_DATA = {
    "iconFrom": "JetDragon",
    "id": "BOSS_JetDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Jetragon (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -84797,12 +87984,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 800
    },
+   "tribe": "JetDragon",
    "unreleased": false,
    "work": {
     "gathering": 8
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 303000,
    "breedRank": 3030,
    "desc": "It releases the electricity stored in its body when under attack.\nThe voltage it generates exceeds 10 million volts,\nmaking it more lethal than any conventional heavy firearms when thrown.",
    "drops": [
@@ -84833,6 +88023,7 @@ window.PAL_DATA = {
    "iconFrom": "Hedgehog",
    "id": "BOSS_Hedgehog",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Jolthog (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -84895,12 +88086,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "Hedgehog",
    "unreleased": false,
    "work": {
     "electricity": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 285000,
    "breedRank": 2850,
    "desc": "It releases the cold air stored in its body when under attack.\nThe frigid blast it radiates is cold enough to freeze the surrounding air\nand easily pierces through any attacker's body.",
    "drops": [
@@ -84931,6 +88125,7 @@ window.PAL_DATA = {
    "iconFrom": "Hedgehog_Ice",
    "id": "BOSS_Hedgehog_Ice",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Jolthog Cryst (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -84993,12 +88188,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "Hedgehog_Ice",
    "unreleased": false,
    "work": {
     "cooling": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 59000,
    "breedRank": 590,
    "desc": "Legend says the Jormuntide was once a wise man who,\nafter being wrongly convicted and cast into a whirlpool,\nreturned as this Pal to annihilate the kingdom.",
    "drops": [
@@ -85030,6 +88228,7 @@ window.PAL_DATA = {
    "iconFrom": "Umihebi",
    "id": "BOSS_Umihebi",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Jormuntide (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -85101,12 +88300,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 175
    },
+   "tribe": "Umihebi",
    "unreleased": false,
    "work": {
     "watering": 7
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Legend says the Jormuntide Ignis was once a warrior who,\nafter being wrongly convicted and cast into a volcano,\nreturned as this Pal to annihilate the kingdom.",
    "drops": [
@@ -85144,6 +88346,7 @@ window.PAL_DATA = {
    "iconFrom": "Umihebi_Fire",
    "id": "PREDATOR_Umihebi_Fire",
    "kind": "other",
+   "maleChance": 50,
    "name": "Jormuntide Ignis",
    "no": "",
    "nocturnal": false,
@@ -85223,12 +88426,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 175
    },
+   "tribe": "Umihebi_Fire",
    "unreleased": false,
    "work": {
     "kindling": 7
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Legend says the Jormuntide Ignis was once a warrior who,\nafter being wrongly convicted and cast into a volcano,\nreturned as this Pal to annihilate the kingdom.",
    "drops": [
@@ -85266,6 +88472,7 @@ window.PAL_DATA = {
    "iconFrom": "Umihebi_Fire",
    "id": "PREDATOR_Umihebi_Fire_Quest",
    "kind": "other",
+   "maleChance": 50,
    "name": "Jormuntide Ignis",
    "no": "",
    "nocturnal": false,
@@ -85333,12 +88540,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 175
    },
+   "tribe": "Umihebi_Fire",
    "unreleased": false,
    "work": {
     "kindling": 7
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 17000,
    "breedRank": 170,
    "desc": "Legend says the Jormuntide Ignis was once a warrior who,\nafter being wrongly convicted and cast into a volcano,\nreturned as this Pal to annihilate the kingdom.",
    "drops": [
@@ -85376,6 +88586,7 @@ window.PAL_DATA = {
    "iconFrom": "Umihebi_Fire",
    "id": "BOSS_Umihebi_Fire",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Jormuntide Ignis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -85445,12 +88656,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 175
    },
+   "tribe": "Umihebi_Fire",
    "unreleased": false,
    "work": {
     "kindling": 7
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 204000,
    "breedRank": 2040,
    "desc": "With the power of shadows, it produces arcane phenomena.\nIt prefers to eat food raw and is particularly hostile towards Wixen.",
    "drops": [
@@ -85487,6 +88701,7 @@ window.PAL_DATA = {
    "iconFrom": "CatMage",
    "id": "BOSS_CatMage",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Katress (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -85549,6 +88764,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 145
    },
+   "tribe": "CatMage",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -85557,6 +88773,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 180000,
    "breedRank": 1800,
    "desc": "Due to its upbringing,\nit no longer cares about whether its food is raw enough.\nThis Pal stopped worrying about those details,\nand just prefers its food to be as spicy as possible.\nNot on good terms with Wixen Noct.",
    "drops": [
@@ -85600,6 +88818,7 @@ window.PAL_DATA = {
    "iconFrom": "CatMage_Fire",
    "id": "BOSS_CatMage_Fire",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Katress Ignis (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -85661,6 +88880,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 145
    },
+   "tribe": "CatMage_Fire",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -85670,6 +88890,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 281000,
    "breedRank": 2810,
    "desc": "Its personality changes depending\non the quality of the water it was born into.\nKelpsea born into polluted waters are generally\nill-tempered and quickly become delinquents.",
    "drops": [
@@ -85706,6 +88928,7 @@ window.PAL_DATA = {
    "iconFrom": "Kelpie",
    "id": "BOSS_Kelpie",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Kelpsea (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -85768,6 +88991,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "Kelpie",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -85775,6 +88999,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 247000,
    "breedRank": 2470,
    "desc": "Its personality changes depending\non the temperature of the water it was born into.\nKelpsea born in warm waters generally have\na passionate, motivated personality.",
    "drops": [
@@ -85811,6 +89037,7 @@ window.PAL_DATA = {
    "iconFrom": "Kelpie_Fire",
    "id": "BOSS_Kelpie_Fire",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Kelpsea Ignis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -85873,6 +89100,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "Kelpie_Fire",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -85880,6 +89108,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 231000,
    "breedRank": 2310,
    "desc": "A decade ago, Kikit soccer was popular.\nHowever, it quickly fell out of favor due to fierce opposition from\nthe Free Pal Alliance.\nNevertheless, the Kikit's themselves didn't mind\nbecause it helped shed their old carapace.",
    "drops": [
@@ -85922,6 +89152,7 @@ window.PAL_DATA = {
    "iconFrom": "SmallArmadillo",
    "id": "BOSS_SmallArmadillo",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Kikit (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -85983,12 +89214,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "SmallArmadillo",
    "unreleased": false,
    "work": {
     "mining": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 277000,
    "breedRank": 2770,
    "desc": "It wraps itself around an enemy's head, sucking out their insides.\nPal mummies are occasionally found, but these are in fact\nKillamari victims.",
    "drops": [
@@ -86026,6 +89260,7 @@ window.PAL_DATA = {
    "iconFrom": "NegativeOctopus",
    "id": "BOSS_NegativeOctopus",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Killamari (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -86087,6 +89322,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "NegativeOctopus",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -86095,6 +89331,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 254000,
    "breedRank": 2540,
    "desc": "It sinks its fangs into the enemy’s neck, draining every last drop of blood.\nWhen two Killamari Primos latch onto each other,\nthey become locked in a relentless struggle—each trying to suck the other dry until one withers away.",
    "drops": [
@@ -86132,6 +89370,7 @@ window.PAL_DATA = {
    "iconFrom": "NegativeOctopus_Neutral",
    "id": "BOSS_NegativeOctopus_Neutral",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Killamari Primo (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -86193,6 +89432,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "NegativeOctopus_Neutral",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -86201,6 +89441,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 222000,
    "breedRank": 2220,
    "desc": "Melpaca serve this Pal.\nContests between Kingpaca offer up their vassals as a wager.\nThose seen alone are losers of such contests.",
    "drops": [
@@ -86237,6 +89479,7 @@ window.PAL_DATA = {
    "iconFrom": "KingAlpaca",
    "id": "BOSS_KingAlpaca",
    "kind": "alpha",
+   "maleChance": 90,
    "name": "Kingpaca (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -86302,12 +89545,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "KingAlpaca",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 153000,
    "breedRank": 1530,
    "desc": "With a heart of ice, this Pal is terrible at expressing its emotions.\nA solitary individual is pitiable,\nseen as too clumsy in the eyes of a Melpaca.",
    "drops": [
@@ -86344,6 +89590,7 @@ window.PAL_DATA = {
    "iconFrom": "KingAlpaca_Ice",
    "id": "BOSS_KingAlpaca_Ice",
    "kind": "alpha",
+   "maleChance": 90,
    "name": "Kingpaca Cryst (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -86413,6 +89660,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "KingAlpaca_Ice",
    "unreleased": false,
    "work": {
     "cooling": 4,
@@ -86420,6 +89668,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Despite its appearance, Kitsun is extremely sensitive and will flee\ninto a cave when spooked.\nLong ago, it was considered an ill omen if one ran away from you.",
    "drops": [
@@ -86456,6 +89706,7 @@ window.PAL_DATA = {
    "iconFrom": "AmaterasuWolf",
    "id": "PREDATOR_AmaterasuWolf",
    "kind": "other",
+   "maleChance": 50,
    "name": "Kitsun",
    "no": "",
    "nocturnal": false,
@@ -86538,12 +89789,15 @@ window.PAL_DATA = {
     "support": 110,
     "walk": 130
    },
+   "tribe": "AmaterasuWolf",
    "unreleased": false,
    "work": {
     "kindling": 3
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 167000,
    "breedRank": 1670,
    "desc": "Despite its appearance, Kitsun is extremely sensitive and will flee\ninto a cave when spooked.\nLong ago, it was considered an ill omen if one ran away from you.",
    "drops": [
@@ -86580,6 +89834,7 @@ window.PAL_DATA = {
    "iconFrom": "AmaterasuWolf",
    "id": "BOSS_AmaterasuWolf",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Kitsun (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -86652,12 +89907,15 @@ window.PAL_DATA = {
     "support": 110,
     "walk": 130
    },
+   "tribe": "AmaterasuWolf",
    "unreleased": false,
    "work": {
     "kindling": 3
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 80000,
    "breedRank": 800,
    "desc": "Despite its appearance, Kitsun Noct is\nextremely sensitive and will flee into a cave when spooked.\nIt has become quite gloomy from being a shut-in for too long.",
    "drops": [
@@ -86688,6 +89946,7 @@ window.PAL_DATA = {
    "iconFrom": "AmaterasuWolf_Dark",
    "id": "AmaterasuWolf_Dark_Quest_Enemy",
    "kind": "other",
+   "maleChance": 50,
    "name": "Kitsun Noct",
    "no": "",
    "nocturnal": true,
@@ -86762,12 +90021,15 @@ window.PAL_DATA = {
     "support": 110,
     "walk": 130
    },
+   "tribe": "AmaterasuWolf_Dark",
    "unreleased": false,
    "work": {
     "kindling": 4
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 80000,
    "breedRank": 800,
    "desc": "Despite its appearance, Kitsun Noct is\nextremely sensitive and will flee into a cave when spooked.\nIt has become quite gloomy from being a shut-in for too long.",
    "drops": [
@@ -86798,6 +90060,7 @@ window.PAL_DATA = {
    "iconFrom": "AmaterasuWolf_Dark",
    "id": "AmaterasuWolf_Dark_Quest_Friend",
    "kind": "other",
+   "maleChance": 50,
    "name": "Kitsun Noct",
    "no": "",
    "nocturnal": true,
@@ -86872,12 +90135,15 @@ window.PAL_DATA = {
     "support": 110,
     "walk": 130
    },
+   "tribe": "AmaterasuWolf_Dark",
    "unreleased": false,
    "work": {
     "kindling": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 80000,
    "breedRank": 800,
    "desc": "Despite its appearance, Kitsun Noct is\nextremely sensitive and will flee into a cave when spooked.\nIt has become quite gloomy from being a shut-in for too long.",
    "drops": [
@@ -86920,6 +90186,7 @@ window.PAL_DATA = {
    "iconFrom": "AmaterasuWolf_Dark",
    "id": "BOSS_AmaterasuWolf_Dark",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Kitsun Noct (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -86992,12 +90259,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "AmaterasuWolf_Dark",
    "unreleased": false,
    "work": {
     "kindling": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 26000,
    "breedRank": 260,
    "desc": "Can be disassembled into 215 parts.\nIt is capable of being reassembled and functioning again\neven if the parts are scattered.\nMixing parts from different individuals will trigger\na malfunction due to mistaken identity.",
    "drops": [
@@ -87028,6 +90298,7 @@ window.PAL_DATA = {
    "iconFrom": "WingGolem",
    "id": "BOSS_WingGolem",
    "kind": "alpha",
+   "maleChance": 70,
    "name": "Knocklem (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -87091,6 +90362,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 190
    },
+   "tribe": "WingGolem",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -87099,6 +90371,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 21000,
    "breedRank": 210,
    "desc": "Upon disassembly, it is capable of being reassembled and functioning again.\nMixing parts from different individuals will trigger\na fatal cognitive error that causes its systems to overheat.",
    "drops": [
@@ -87135,6 +90409,7 @@ window.PAL_DATA = {
    "iconFrom": "WingGolem_Fire",
    "id": "BOSS_WingGolem_Fire",
    "kind": "alpha",
+   "maleChance": 70,
    "name": "Knocklem Ignis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -87198,6 +90473,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 190
    },
+   "tribe": "WingGolem_Fire",
    "unreleased": false,
    "work": {
     "kindling": 5,
@@ -87206,6 +90482,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 305000,
    "breedRank": 3050,
    "desc": "A walk up a hill tends to end with this Pal tumbling back down.\nThis causes it to become dizzy and unable to move,\nmaking it easy to capture and kill.\nAs a result, this Pal has tumbled down to the very bottom\nof the food chain itself.",
    "drops": [
@@ -87242,6 +90520,7 @@ window.PAL_DATA = {
    "iconFrom": "SheepBall",
    "id": "BOSS_SheepBall",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Lamball (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -87304,6 +90583,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 40
    },
+   "tribe": "SheepBall",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -87312,6 +90592,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 168000,
    "breedRank": 1680,
    "desc": "Listens to the earth as it runs, avoiding unstable footing with ease.\nHowever, uncooperative terrain will trick it into falling over constantly.",
    "drops": [
@@ -87342,6 +90624,7 @@ window.PAL_DATA = {
    "iconFrom": "BrownRabbit",
    "id": "BOSS_BrownRabbit",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Lapiron (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -87403,6 +90686,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "BrownRabbit",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -87412,6 +90696,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 81000,
    "breedRank": 810,
    "desc": "It uses the long, flowing fur on its hands to attract attention,\nalways taking the utmost care to keep them maintained.\nHighly sensitive to dirt and meticulously clean,\nkicking up dust nearby will invite a very disgusted glare.",
    "drops": [
@@ -87442,6 +90728,7 @@ window.PAL_DATA = {
    "iconFrom": "SleeveRabbit",
    "id": "BOSS_SleeveRabbit",
    "kind": "alpha",
+   "maleChance": 40,
    "name": "Lapure (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -87503,6 +90790,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 40
    },
+   "tribe": "SleeveRabbit",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -87510,6 +90798,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "To hone the martial art passed down through a single bloodline:\nDaily training is the only way!\n\nBeing distracted by romance? Unthinkable!\nDaily discipline is the only way!\n\nThe time has come! Shoot my shot!\nInstant rejection, that’s all there is!\n\nThe techniques of love were never passed down...\nLingering regret, that’s all there is!",
    "drops": [
@@ -87540,6 +90830,7 @@ window.PAL_DATA = {
    "iconFrom": "PandaGirl",
    "id": "PREDATOR_PandaGirl",
    "kind": "other",
+   "maleChance": 40,
    "name": "Leafan",
    "no": "",
    "nocturnal": false,
@@ -87613,6 +90904,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "PandaGirl",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -87622,6 +90914,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 141000,
    "breedRank": 1410,
    "desc": "To hone the martial art passed down through a single bloodline:\nDaily training is the only way!\n\nBeing distracted by romance? Unthinkable!\nDaily discipline is the only way!\n\nThe time has come! Shoot my shot!\nInstant rejection, that’s all there is!\n\nThe techniques of love were never passed down...\nLingering regret, that’s all there is!",
    "drops": [
@@ -87652,6 +90946,7 @@ window.PAL_DATA = {
    "iconFrom": "PandaGirl",
    "id": "BOSS_PandaGirl",
    "kind": "alpha",
+   "maleChance": 40,
    "name": "Leafan (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -87713,6 +91008,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "PandaGirl",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -87722,6 +91018,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 267000,
    "breedRank": 2670,
    "desc": "A Pal that always takes great care to maintain a stylish stance.\nAlways on the hunt for the coolest poses, if given a mirror\nit will spend all day posing in front of it.",
    "drops": [
@@ -87764,6 +91062,7 @@ window.PAL_DATA = {
    "iconFrom": "LizardMan",
    "id": "BOSS_LizardMan",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Leezpunk (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -87825,6 +91124,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "LizardMan",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -87833,6 +91133,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 264000,
    "breedRank": 2640,
    "desc": "A Pal that has an unusual obsession with their standing posture.\nAlways in search of the hottest pose,\nthis Pal's owner is constantly presented with fervent stances.",
    "drops": [
@@ -87875,6 +91177,7 @@ window.PAL_DATA = {
    "iconFrom": "LizardMan_Fire",
    "id": "BOSS_LizardMan_Fire",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Leezpunk Ignis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -87936,6 +91239,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "LizardMan_Fire",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -87945,6 +91249,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 302000,
    "breedRank": 3020,
    "desc": "Intelligent as a five to seven-year-old human child.\nIt makes a wonderful partner, but there have been more than a few cases\nwhere they've killed their master after learning to use weapons.",
    "drops": [
@@ -87981,6 +91287,7 @@ window.PAL_DATA = {
    "iconFrom": "Carbunclo",
    "id": "BOSS_Carbunclo",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Lifmunk (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -88045,6 +91352,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 40
    },
+   "tribe": "Carbunclo",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -88055,6 +91363,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 89000,
    "breedRank": 890,
    "desc": "Its lantern glows with an eerie light that lays bare the truth of the world.\nIf that light strikes you as blinding, then you most likely have something to hide.",
    "drops": [
@@ -88098,6 +91408,7 @@ window.PAL_DATA = {
    "iconFrom": "LanternButler",
    "id": "BOSS_LanternButler",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Loomen (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -88159,6 +91470,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "LanternButler",
    "unreleased": false,
    "work": {
     "handiwork": 4,
@@ -88167,6 +91479,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 211000,
    "breedRank": 2110,
    "desc": "The horns on its head grow under the moonlight.\nIt doesn't hate the sun, but its horns\nitch when sunlight hits them.",
    "drops": [
@@ -88197,6 +91511,7 @@ window.PAL_DATA = {
    "iconFrom": "Werewolf",
    "id": "BOSS_Werewolf",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Loupmoon (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -88259,12 +91574,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 175
    },
+   "tribe": "Werewolf",
    "unreleased": false,
    "work": {
     "handiwork": 2
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "The horns on its head are made of a mysterious ice that never melts.\nShaved ice made by breaking off a horn is truly exquisite,\nbut both the one who tries it and Loupmoon Cryst end up with a headache.",
    "drops": [
@@ -88295,6 +91613,7 @@ window.PAL_DATA = {
    "iconFrom": "Werewolf_Ice",
    "id": "PREDATOR_Werewolf_Ice",
    "kind": "other",
+   "maleChance": 50,
    "name": "Loupmoon Cryst",
    "no": "",
    "nocturnal": false,
@@ -88369,6 +91688,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 175
    },
+   "tribe": "Werewolf_Ice",
    "unreleased": false,
    "work": {
     "cooling": 4,
@@ -88376,6 +91696,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 129000,
    "breedRank": 1290,
    "desc": "The horns on its head are made of a mysterious ice that never melts.\nShaved ice made by breaking off a horn is truly exquisite,\nbut both the one who tries it and Loupmoon Cryst end up with a headache.",
    "drops": [
@@ -88406,6 +91728,7 @@ window.PAL_DATA = {
    "iconFrom": "Werewolf_Ice",
    "id": "BOSS_Werewolf_Ice",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Loupmoon Cryst (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -88468,6 +91791,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 175
    },
+   "tribe": "Werewolf_Ice",
    "unreleased": false,
    "work": {
     "cooling": 4,
@@ -88475,6 +91799,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Seeking a night of love, it is always chasing someone around.\nAt first it only showed interest in other Pals, but in recent years\neven humans have become the target of its debauchery.",
    "drops": [
@@ -88517,6 +91843,7 @@ window.PAL_DATA = {
    "iconFrom": "PinkLizard",
    "id": "PREDATOR_PinkLizard",
    "kind": "other",
+   "maleChance": 30,
    "name": "Lovander",
    "no": "",
    "nocturnal": true,
@@ -88585,6 +91912,7 @@ window.PAL_DATA = {
     "support": 140,
     "walk": 170
    },
+   "tribe": "PinkLizard",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -88594,6 +91922,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Seeking a night of love, it is always chasing someone around.\nAt first it only showed interest in other Pals, but in recent years\neven humans have become the target of its debauchery.",
    "drops": [
@@ -88636,6 +91966,7 @@ window.PAL_DATA = {
    "iconFrom": "PinkLizard",
    "id": "PREDATOR_PinkLizard_Quest",
    "kind": "other",
+   "maleChance": 30,
    "name": "Lovander",
    "no": "",
    "nocturnal": true,
@@ -88704,6 +92035,7 @@ window.PAL_DATA = {
     "support": 140,
     "walk": 170
    },
+   "tribe": "PinkLizard",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -88713,6 +92045,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 209000,
    "breedRank": 2090,
    "desc": "Seeking a night of love, it is always chasing someone around.\nAt first it only showed interest in other Pals, but in recent years\neven humans have become the target of its debauchery.",
    "drops": [
@@ -88749,6 +92083,7 @@ window.PAL_DATA = {
    "iconFrom": "PinkLizard",
    "id": "BOSS_PinkLizard",
    "kind": "alpha",
+   "maleChance": 30,
    "name": "Lovander (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -88821,6 +92156,7 @@ window.PAL_DATA = {
     "support": 140,
     "walk": 170
    },
+   "tribe": "PinkLizard",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -88830,6 +92166,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 199000,
    "breedRank": 1990,
    "desc": "In early spring, pollen floats on the wind throughout the island.\nFlopie's hay fever is Lullu's fault.",
    "drops": [
@@ -88866,6 +92204,7 @@ window.PAL_DATA = {
    "iconFrom": "LeafPrincess",
    "id": "BOSS_LeafPrincess",
    "kind": "alpha",
+   "maleChance": 30,
    "name": "Lullu (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -88928,6 +92267,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "LeafPrincess",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -88937,6 +92277,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 201000,
    "breedRank": 2010,
    "desc": "It can control those who carelessly stare into its eyes.\nThose seen with a Lunaris are in its mind,\nsimply under its control.",
    "drops": [
@@ -88967,6 +92309,7 @@ window.PAL_DATA = {
    "iconFrom": "Mutant",
    "id": "BOSS_Mutant",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Lunaris (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -89028,6 +92371,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "Mutant",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -89036,6 +92380,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "A docile Pal full of love.\nIt watches over small Pals who have lost their parents.\nIt uses a full-power Solar Blast to discipline naughty Pals.",
    "drops": [
@@ -89066,6 +92412,7 @@ window.PAL_DATA = {
    "iconFrom": "LilyQueen",
    "id": "GYM_LilyQueen",
    "kind": "other",
+   "maleChance": 0,
    "name": "Lyleen",
    "no": "",
    "nocturnal": false,
@@ -89116,6 +92463,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "LilyQueen",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -89125,6 +92473,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "A docile Pal full of love.\nIt watches over small Pals who have lost their parents.\nIt uses a full-power Solar Blast to discipline naughty Pals.",
    "drops": [
@@ -89155,6 +92505,7 @@ window.PAL_DATA = {
    "iconFrom": "LilyQueen",
    "id": "GYM_LilyQueen_2",
    "kind": "other",
+   "maleChance": 0,
    "name": "Lyleen",
    "no": "",
    "nocturnal": false,
@@ -89221,6 +92572,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "LilyQueen",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -89230,6 +92582,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 24000,
    "breedRank": 240,
    "desc": "A docile Pal full of love.\nIt watches over small Pals who have lost their parents.\nIt uses a full-power Solar Blast to discipline naughty Pals.",
    "drops": [
@@ -89266,6 +92620,7 @@ window.PAL_DATA = {
    "iconFrom": "LilyQueen",
    "id": "BOSS_LilyQueen",
    "kind": "alpha",
+   "maleChance": 30,
    "name": "Lyleen (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -89334,6 +92689,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "LilyQueen",
    "unreleased": false,
    "work": {
     "gathering": 6,
@@ -89343,6 +92699,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 24000,
    "breedRank": 240,
    "desc": "A docile Pal full of love.\nIt watches over small Pals who have lost their parents.\nIt uses a full-power Solar Blast to discipline naughty Pals.",
    "drops": [
@@ -89391,6 +92749,7 @@ window.PAL_DATA = {
    "iconFrom": "LilyQueen",
    "id": "BOSS_LilyQueen_BossRush",
    "kind": "alpha",
+   "maleChance": 30,
    "name": "Lyleen (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -89445,6 +92804,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "LilyQueen",
    "unreleased": false,
    "work": {
     "gathering": 6,
@@ -89454,6 +92814,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 22000,
    "breedRank": 220,
    "desc": "An elegant Pal full of grace.\nIt admonishes any who are disrespectful with a painful slap.\nSome Pals actively seek out this punishment.",
    "drops": [
@@ -89496,6 +92858,7 @@ window.PAL_DATA = {
    "iconFrom": "LilyQueen_Dark",
    "id": "BOSS_LilyQueen_Dark",
    "kind": "alpha",
+   "maleChance": 30,
    "name": "Lyleen Noct (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -89562,6 +92925,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "LilyQueen_Dark",
    "unreleased": false,
    "work": {
     "gathering": 6,
@@ -89570,6 +92934,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 101000,
    "breedRank": 1010,
    "desc": "It appears to be striking a heroic pose, but the reality is that it's simply\nbracing itself against the weight of its tail and hair to avoid toppling over.",
    "drops": [
@@ -89607,6 +92973,7 @@ window.PAL_DATA = {
    "iconFrom": "DarkFlameFox",
    "id": "BOSS_DarkFlameFox",
    "kind": "alpha",
+   "maleChance": 40,
    "name": "Majex (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -89668,6 +93035,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "DarkFlameFox",
    "unreleased": false,
    "work": {
     "handiwork": 5,
@@ -89677,6 +93045,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 134000,
    "breedRank": 1340,
    "desc": "The vegetation on its back varies between individuals.\nThere is a long history of appreciating this veritable garden of a Pal,\nand there are even Mammorest pruning specialists.",
    "drops": [
@@ -89714,6 +93084,7 @@ window.PAL_DATA = {
    "iconFrom": "GrassMammoth",
    "id": "BOSS_GrassMammoth",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Mammorest (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -89780,6 +93151,7 @@ window.PAL_DATA = {
     "support": 30,
     "walk": 135
    },
+   "tribe": "GrassMammoth",
    "unreleased": false,
    "work": {
     "lumbering": 4,
@@ -89788,6 +93160,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "The vegetation on its back varies between individuals.\nThere was a time when seeds of presumed extinct plants were found\nstill frozen on the back of a Mammorest Cryst.",
    "drops": [
@@ -89831,6 +93205,7 @@ window.PAL_DATA = {
    "iconFrom": "GrassMammoth_Ice",
    "id": "PREDATOR_GrassMammoth_Ice",
    "kind": "other",
+   "maleChance": 50,
    "name": "Mammorest Cryst",
    "no": "",
    "nocturnal": false,
@@ -89909,6 +93284,7 @@ window.PAL_DATA = {
     "support": 30,
     "walk": 135
    },
+   "tribe": "GrassMammoth_Ice",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -89917,6 +93293,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 107000,
    "breedRank": 1070,
    "desc": "The vegetation on its back varies between individuals.\nThere was a time when seeds of presumed extinct plants were found\nstill frozen on the back of a Mammorest Cryst.",
    "drops": [
@@ -89954,6 +93332,7 @@ window.PAL_DATA = {
    "iconFrom": "GrassMammoth_Ice",
    "id": "BOSS_GrassMammoth_Ice",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Mammorest Cryst (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -90020,6 +93399,7 @@ window.PAL_DATA = {
     "support": 30,
     "walk": 135
    },
+   "tribe": "GrassMammoth_Ice",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -90028,6 +93408,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It relishes the peculiar scent living things give off when they are near death.\nIf a Maraith has taken a liking to you,\nit is safe to assume that is why.",
    "drops": [
@@ -90070,6 +93452,7 @@ window.PAL_DATA = {
    "iconFrom": "GhostBeast",
    "id": "PREDATOR_GhostBeast",
    "kind": "other",
+   "maleChance": 50,
    "name": "Maraith",
    "no": "",
    "nocturnal": true,
@@ -90141,6 +93524,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "GhostBeast",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -90148,6 +93532,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 171000,
    "breedRank": 1710,
    "desc": "It relishes the peculiar scent living things give off when they are near death.\nIf a Maraith has taken a liking to you,\nit is safe to assume that is why.",
    "drops": [
@@ -90184,6 +93570,7 @@ window.PAL_DATA = {
    "iconFrom": "GhostBeast",
    "id": "BOSS_GhostBeast",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Maraith (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -90253,6 +93640,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "GhostBeast",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -90260,6 +93648,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 304000,
    "breedRank": 3040,
    "desc": "Its hard tail does not deteriorate even when cut off.\nSome believed these severed tails bring good luck,\nbut for the innumerable Mau who were\npoached as a result, they were anything but.",
    "drops": [
@@ -90296,6 +93686,7 @@ window.PAL_DATA = {
    "iconFrom": "Bastet",
    "id": "BOSS_Bastet",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Mau (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -90357,6 +93748,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 105
    },
+   "tribe": "Bastet",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -90364,6 +93756,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 275000,
    "breedRank": 2750,
    "desc": "Its crystalline tail is beautiful, but shatters when this Pal dies.\nSome believe it is good luck to raise them,\nso Mau Cryst in captivity are treated with great care.",
    "drops": [
@@ -90400,6 +93794,7 @@ window.PAL_DATA = {
    "iconFrom": "Bastet_Ice",
    "id": "BOSS_Bastet_Ice",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Mau Cryst (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -90461,6 +93856,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 105
    },
+   "tribe": "Bastet_Ice",
    "unreleased": false,
    "work": {
     "cooling": 1,
@@ -90468,6 +93864,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 272000,
    "breedRank": 2720,
    "desc": "Don't be fooled by this Pal's fluffy appearance.\nA hypersonic kick from one of its long legs may\nsend you flying to the other side of the world.",
    "drops": [
@@ -90504,6 +93902,7 @@ window.PAL_DATA = {
    "iconFrom": "Alpaca",
    "id": "BOSS_Alpaca",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Melpaca (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -90569,12 +93968,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 62
    },
+   "tribe": "Alpaca",
    "unreleased": false,
    "work": {
     "farming": 2
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Being made of pure energy, its insides are completely hollow.\nThis Pal crams still-living prey into its hollow body, where it absorbs them.\nHellish screams of pain can often be heard coming from inside this Pal.",
    "drops": [
@@ -90612,6 +94014,7 @@ window.PAL_DATA = {
    "iconFrom": "DarkScorpion",
    "id": "PREDATOR_DarkScorpion",
    "kind": "other",
+   "maleChance": 50,
    "name": "Menasting",
    "no": "",
    "nocturnal": true,
@@ -90682,6 +94085,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "DarkScorpion",
    "unreleased": false,
    "work": {
     "lumbering": 3,
@@ -90689,6 +94093,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 112000,
    "breedRank": 1120,
    "desc": "Being made of pure energy, its insides are completely hollow.\nThis Pal crams still-living prey into its hollow body, where it absorbs them.\nHellish screams of pain can often be heard coming from inside this Pal.",
    "drops": [
@@ -90732,6 +94138,7 @@ window.PAL_DATA = {
    "iconFrom": "DarkScorpion",
    "id": "BOSS_DarkScorpion",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Menasting (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -90798,6 +94205,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "DarkScorpion",
    "unreleased": false,
    "work": {
     "lumbering": 3,
@@ -90805,6 +94213,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 64000,
    "breedRank": 640,
    "desc": "Being made of pure energy, its insides are completely hollow.\nIt stuffs earth and minerals into its outer shell, achieving overwhelming mass.\nThose who are struck by it can only let out hellish groans.",
    "drops": [
@@ -90841,6 +94251,7 @@ window.PAL_DATA = {
    "iconFrom": "DarkScorpion_Ground",
    "id": "BOSS_DarkScorpion_Ground",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Menasting Terra (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -90903,6 +94314,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "DarkScorpion_Ground",
    "unreleased": false,
    "work": {
     "lumbering": 3,
@@ -90910,6 +94322,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 174000,
    "breedRank": 1740,
    "desc": "There was once a tradition of handing out an award\nto the person who met their end in the most foolish way.\nThe first award was given for\n|being unaware of Mimog, opening the chest, and being bitten to death.|",
    "drops": [
@@ -90952,6 +94366,7 @@ window.PAL_DATA = {
    "iconFrom": "MimicDog",
    "id": "BOSS_MimicDog",
    "kind": "alpha",
+   "maleChance": 80,
    "name": "Mimog (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -91014,6 +94429,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "MimicDog",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -91021,6 +94437,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "In a healthy individual, the lava on its back flows smoothly.\nHowever, a poor lifestyle will gradually worsen its circulation,\neventually causing a lava clog that results in a sudden, massive explosion.",
    "drops": [
@@ -91058,6 +94476,7 @@ window.PAL_DATA = {
    "iconFrom": "VolcanoDragon",
    "id": "PREDATOR_VolcanoDragon",
    "kind": "other",
+   "maleChance": 50,
    "name": "Moldron",
    "no": "",
    "nocturnal": false,
@@ -91134,6 +94553,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 220
    },
+   "tribe": "VolcanoDragon",
    "unreleased": false,
    "work": {
     "kindling": 5,
@@ -91141,6 +94561,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 75000,
    "breedRank": 750,
    "desc": "In a healthy individual, the lava on its back flows smoothly.\nHowever, a poor lifestyle will gradually worsen its circulation,\neventually causing a lava clog that results in a sudden, massive explosion.",
    "drops": [
@@ -91178,6 +94600,7 @@ window.PAL_DATA = {
    "iconFrom": "VolcanoDragon",
    "id": "BOSS_VolcanoDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Moldron (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -91242,6 +94665,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 220
    },
+   "tribe": "VolcanoDragon",
    "unreleased": false,
    "work": {
     "kindling": 5,
@@ -91249,6 +94673,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 38000,
    "breedRank": 380,
    "desc": "In a healthy individual, the substance flowing along its back maintains a stable temperature.\nHowever, if its heartbeat quickens, the temperature destabilizes,\neventually triggering vaporization or crystallization that results in a sudden,\nabrupt death from shock.",
    "drops": [
@@ -91286,6 +94712,7 @@ window.PAL_DATA = {
    "iconFrom": "VolcanoDragon_Ice",
    "id": "BOSS_VolcanoDragon_Ice",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Moldron Cryst (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -91351,6 +94778,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 220
    },
+   "tribe": "VolcanoDragon_Ice",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -91358,6 +94786,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 310000,
    "breedRank": 3100,
    "desc": "",
    "drops": [
@@ -91374,6 +94804,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "RAID_YakushimaBoss002",
    "kind": "other",
+   "maleChance": 50,
    "name": "Moon Lord",
    "no": "",
    "nocturnal": false,
@@ -91395,10 +94826,13 @@ window.PAL_DATA = {
     "support": 100,
     "walk": -1
    },
+   "tribe": "YakushimaBoss002",
    "unreleased": true,
    "work": {}
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "A Pal so powerful it's hard to believe.\nIn one experiment, this Pal tore through 3,000 sheets of paper at once!\nIt's only by some miracle that this Pal isn't a meat-eater.",
    "drops": [
@@ -91441,6 +94875,7 @@ window.PAL_DATA = {
    "iconFrom": "GrassPanda",
    "id": "PREDATOR_GrassPanda",
    "kind": "other",
+   "maleChance": 50,
    "name": "Mossanda",
    "no": "",
    "nocturnal": false,
@@ -91513,6 +94948,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "GrassPanda",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -91522,6 +94958,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 206000,
    "breedRank": 2060,
    "desc": "A Pal so powerful it's hard to believe.\nIn one experiment, this Pal tore through 3,000 sheets of paper at once!\nIt's only by some miracle that this Pal isn't a meat-eater.",
    "drops": [
@@ -91558,6 +94996,7 @@ window.PAL_DATA = {
    "iconFrom": "GrassPanda",
    "id": "BOSS_GrassPanda",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Mossanda (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -91622,6 +95061,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "GrassPanda",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -91631,6 +95071,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 144000,
    "breedRank": 1440,
    "desc": "A Pal whose power is truly shocking.\nBy altering the electrical currents in its body,\nthis Pal's been able to overload its own strength.\nWhen it comes to sheer power, this Pal may be top of the list.",
    "drops": [
@@ -91667,6 +95109,7 @@ window.PAL_DATA = {
    "iconFrom": "GrassPanda_Electric",
    "id": "BOSS_GrassPanda_Electric",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Mossanda Lux (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -91731,6 +95174,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "GrassPanda_Electric",
    "unreleased": false,
    "work": {
     "electricity": 4,
@@ -91740,6 +95184,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 280000,
    "breedRank": 2800,
    "desc": "Milk pours from this Pal like water from an open faucet,\nregardless of its gender.\nIt's truly a mystery of life, although this mystery may be better left unsolved.",
    "drops": [
@@ -91776,6 +95222,7 @@ window.PAL_DATA = {
    "iconFrom": "CowPal",
    "id": "BOSS_CowPal",
    "kind": "alpha",
+   "maleChance": 20,
    "name": "Mozzarina (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -91837,12 +95284,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 55
    },
+   "tribe": "CowPal",
    "unreleased": false,
    "work": {
     "farming": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 248000,
    "breedRank": 2480,
    "desc": "Its soft facial fluff softens any hit,\nbut it cannot groom itself well nor scratch its itches,\nleaving it in a constant state of mild frustration.",
    "drops": [
@@ -91873,6 +95323,7 @@ window.PAL_DATA = {
    "iconFrom": "FluffyBird",
    "id": "BOSS_FluffyBird",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Muffly (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -91934,6 +95385,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 110
    },
+   "tribe": "FluffyBird",
    "unreleased": false,
    "work": {
     "cooling": 2,
@@ -91941,6 +95393,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 213000,
    "breedRank": 2130,
    "desc": "The inside of its mouth stays pleasantly cold,\nmaking it a natural fridge when closed.\nIts saliva contains enzymes that prevent food from rotting.\nThus, it can serve as a food locker for humans—\nwhether it is sanitary or not is another matter entirely.",
    "drops": [
@@ -91984,6 +95438,7 @@ window.PAL_DATA = {
    "iconFrom": "IceCrocodile",
    "id": "BOSS_IceCrocodile",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Munchill (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -92045,6 +95500,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 40
    },
+   "tribe": "IceCrocodile",
    "unreleased": false,
    "work": {
     "cooling": 3,
@@ -92053,6 +95509,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 76000,
    "breedRank": 760,
    "desc": "It views humans as nothing more than convenient parasitic hosts.\nThe reason Mycora has taken this form is to deceive humans\ninto lowering their guard, allowing its spores to spread more efficiently.",
    "drops": [
@@ -92089,6 +95547,7 @@ window.PAL_DATA = {
    "iconFrom": "MushroomLady",
    "id": "BOSS_MushroomLady",
    "kind": "alpha",
+   "maleChance": 30,
    "name": "Mycora (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -92150,6 +95609,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "MushroomLady",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -92159,6 +95619,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 19000,
    "breedRank": 190,
    "desc": "Once one with Paladius.\nIts darkened form is the embodiment of negative emotions.\nHowever, a glimmer of compassion can still be seen deep within its eyes.",
    "drops": [
@@ -92195,6 +95657,7 @@ window.PAL_DATA = {
    "iconFrom": "BlackCentaur",
    "id": "BOSS_BlackCentaur",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Necromus (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -92270,6 +95733,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 350
    },
+   "tribe": "BlackCentaur",
    "unreleased": false,
    "work": {
     "lumbering": 6,
@@ -92277,6 +95741,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 242000,
    "breedRank": 2420,
    "desc": "Its spikes react to its emotions.\nA dearly cherished Needoll is something one may instinctively want to embrace.\nBut more often than not, it ends in a tragic accident.",
    "drops": [
@@ -92307,6 +95773,7 @@ window.PAL_DATA = {
    "iconFrom": "CactusDoll",
    "id": "BOSS_CactusDoll",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Needoll (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -92369,6 +95836,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "CactusDoll",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -92377,6 +95845,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 158000,
    "breedRank": 1580,
    "desc": "Its spikes react to its emotions.\nA well-loved Needoll Noct clings to its owner,\nbut accepting that love means accepting the pain too.",
    "drops": [
@@ -92414,6 +95884,7 @@ window.PAL_DATA = {
    "iconFrom": "CactusDoll_Dark",
    "id": "BOSS_CactusDoll_Dark",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Needoll Noct (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -92475,6 +95946,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "CactusDoll_Dark",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -92483,6 +95955,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 16000,
    "breedRank": 160,
    "desc": "After the sealing of the calamity, a champion from Feybreak emerged.\nIt stares out to sea, awaiting one it deems worthy.\nFor such encounters are no coincidence—they are fate.",
    "drops": [
@@ -92543,6 +96017,7 @@ window.PAL_DATA = {
    "iconFrom": "PoseidonOrca",
    "id": "BOSS_PoseidonOrca",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Neptilius (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -92613,12 +96088,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 300
    },
+   "tribe": "PoseidonOrca",
    "unreleased": false,
    "work": {
     "watering": 7
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 123000,
    "breedRank": 1230,
    "desc": "What it carries is its own soul.\nWhen it falls for someone,\nit forcibly extracts their soul and merges it with its own,\nyearning to become one.",
    "drops": [
@@ -92649,6 +96127,7 @@ window.PAL_DATA = {
    "iconFrom": "GhostRabbit",
    "id": "BOSS_GhostRabbit",
    "kind": "alpha",
+   "maleChance": 40,
    "name": "Nitemary (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -92710,6 +96189,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "GhostRabbit",
    "unreleased": false,
    "work": {
     "handiwork": 4,
@@ -92717,6 +96197,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 132000,
    "breedRank": 1320,
    "desc": "What it carries is its own soul.\nWhen it falls for someone,\nit flings its soul at them to merge it with theirs,\nyearning to become one.",
    "drops": [
@@ -92747,6 +96229,7 @@ window.PAL_DATA = {
    "iconFrom": "GhostRabbit_Grass",
    "id": "BOSS_GhostRabbit_Grass",
    "kind": "alpha",
+   "maleChance": 40,
    "name": "Nitemary Botan (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -92808,6 +96291,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "GhostRabbit_Grass",
    "unreleased": false,
    "work": {
     "handiwork": 4,
@@ -92816,6 +96300,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It carries newborn Pals to its nest and raises them\nas a surrogate parent.\nOnce the baby Pal has fattened up, it hunts them.",
    "drops": [
@@ -92846,6 +96332,7 @@ window.PAL_DATA = {
    "iconFrom": "POLICE",
    "id": "POLICE_HawkBird",
    "kind": "other",
+   "maleChance": -1,
    "name": "Nitewing",
    "no": "",
    "nocturnal": false,
@@ -92907,12 +96394,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "HawkBird",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 256000,
    "breedRank": 2560,
    "desc": "It carries newborn Pals to its nest and raises them\nas a surrogate parent.\nOnce the baby Pal has fattened up, it hunts them.",
    "drops": [
@@ -92943,6 +96433,7 @@ window.PAL_DATA = {
    "iconFrom": "HawkBird",
    "id": "BOSS_HawkBird",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Nitewing (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -93006,12 +96497,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "HawkBird",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 292000,
    "breedRank": 2920,
    "desc": "If you find Nox hair in your bedding, you should\nleave it where it lays and leave immediately.\nPicking it up is a one-way-ticket to a never ending night.",
    "drops": [
@@ -93048,6 +96542,7 @@ window.PAL_DATA = {
    "iconFrom": "NightFox",
    "id": "BOSS_NightFox",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Nox (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -93109,12 +96604,15 @@ window.PAL_DATA = {
     "support": 140,
     "walk": 60
    },
+   "tribe": "NightFox",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 125000,
    "breedRank": 1250,
    "desc": "Strongly dislikes anyone catching a glimpse of its concealed eye.\nIf you insist on trying, it'll burst into tears\nand ignore you for two weeks.",
    "drops": [
@@ -93145,6 +96643,7 @@ window.PAL_DATA = {
    "iconFrom": "BadCatgirl",
    "id": "BOSS_BadCatgirl",
    "kind": "alpha",
+   "maleChance": 40,
    "name": "Nyafia (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -93210,6 +96709,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "BadCatgirl",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -93219,6 +96719,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "The mask it wears is not its face, they say.\nIt seems in front, but it's not there, no way.\nFrom shadows deep, it watches night and day.\nGlance away, and closer it will stray.",
    "drops": [
@@ -93249,6 +96751,7 @@ window.PAL_DATA = {
    "iconFrom": "MysteryMask",
    "id": "PREDATOR_MysteryMask",
    "kind": "other",
+   "maleChance": 50,
    "name": "Omascul",
    "no": "",
    "nocturnal": true,
@@ -93314,12 +96817,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 70
    },
+   "tribe": "MysteryMask",
    "unreleased": false,
    "work": {
     "gathering": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 114000,
    "breedRank": 1140,
    "desc": "The mask it wears is not its face, they say.\nIt seems in front, but it's not there, no way.\nFrom shadows deep, it watches night and day.\nGlance away, and closer it will stray.",
    "drops": [
@@ -93350,6 +96856,7 @@ window.PAL_DATA = {
    "iconFrom": "MysteryMask",
    "id": "BOSS_MysteryMask",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Omascul (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -93411,12 +96918,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 70
    },
+   "tribe": "MysteryMask",
    "unreleased": false,
    "work": {
     "gathering": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 23000,
    "breedRank": 230,
    "desc": "Waters where Ophydias dwell are often filled with flowers that mimic its form.\nMany attempts have been made to directly propagate these blooms,\nbut they inevitably wither the moment human hands interfere.",
    "drops": [
@@ -93454,6 +96964,7 @@ window.PAL_DATA = {
    "iconFrom": "LotusDragon",
    "id": "BOSS_LotusDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Ophydia (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -93518,6 +97029,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 175
    },
+   "tribe": "LotusDragon",
    "unreleased": false,
    "work": {
     "planting": 7,
@@ -93525,6 +97037,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It sends electricity into its foes' wounds, roasting them from the inside out.\nFights between Orserk end in the blink of an eye.",
    "drops": [
@@ -93544,6 +97058,7 @@ window.PAL_DATA = {
    "iconFrom": "ThunderDragonMan",
    "id": "GYM_ThunderDragonMan",
    "kind": "other",
+   "maleChance": 100,
    "name": "Orserk",
    "no": "",
    "nocturnal": false,
@@ -93598,6 +97113,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 185
    },
+   "tribe": "ThunderDragonMan",
    "unreleased": false,
    "work": {
     "electricity": 8,
@@ -93606,6 +97122,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It sends electricity into its foes' wounds, roasting them from the inside out.\nFights between Orserk end in the blink of an eye.",
    "drops": [
@@ -93625,6 +97143,7 @@ window.PAL_DATA = {
    "iconFrom": "ThunderDragonMan",
    "id": "GYM_ThunderDragonMan_2",
    "kind": "other",
+   "maleChance": 100,
    "name": "Orserk",
    "no": "",
    "nocturnal": false,
@@ -93691,6 +97210,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 185
    },
+   "tribe": "ThunderDragonMan",
    "unreleased": false,
    "work": {
     "electricity": 8,
@@ -93699,6 +97219,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 12000,
    "breedRank": 120,
    "desc": "It sends electricity into its foes' wounds, roasting them from the inside out.\nFights between Orserk end in the blink of an eye.",
    "drops": [
@@ -93730,6 +97252,7 @@ window.PAL_DATA = {
    "iconFrom": "ThunderDragonMan",
    "id": "BOSS_ThunderDragonMan",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Orserk (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -93798,6 +97321,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 185
    },
+   "tribe": "ThunderDragonMan",
    "unreleased": false,
    "work": {
     "electricity": 8,
@@ -93806,6 +97330,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 12000,
    "breedRank": 120,
    "desc": "It sends electricity into its foes' wounds, roasting them from the inside out.\nFights between Orserk end in the blink of an eye.",
    "drops": [
@@ -93855,6 +97381,7 @@ window.PAL_DATA = {
    "iconFrom": "ThunderDragonMan",
    "id": "BOSS_ThunderDragonMan_BossRush",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Orserk (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -93909,6 +97436,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 185
    },
+   "tribe": "ThunderDragonMan",
    "unreleased": false,
    "work": {
     "electricity": 8,
@@ -93917,6 +97445,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 18000,
    "breedRank": 180,
    "desc": "Once one with Necromus.\nIts gleaming form is free of all negative emotions.\nHowever, a glimmer of hatred can still be seen deep within its eyes.",
    "drops": [
@@ -93953,6 +97483,7 @@ window.PAL_DATA = {
    "iconFrom": "SaintCentaur",
    "id": "BOSS_SaintCentaur",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Paladius (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -94028,6 +97559,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "SaintCentaur",
    "unreleased": false,
    "work": {
     "lumbering": 6,
@@ -94035,6 +97567,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 124000,
    "breedRank": 1240,
    "desc": "Disrupts enemies’ rhythm with a signature dance.\nIn turf battles, the first to fall in sync with the other’s rhythm loses.\nCourtship, boredom, battle—it all comes down to dance!\nNow then, what could a dance aimed at a human possibly mean?",
    "drops": [
@@ -94065,6 +97599,7 @@ window.PAL_DATA = {
    "iconFrom": "TropicalOstrich",
    "id": "BOSS_TropicalOstrich",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Palumba (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -94128,6 +97663,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "TropicalOstrich",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -94136,6 +97672,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 2000,
    "breedRank": 20,
    "desc": "The last of its species, keeping its sacred duty close to heart.\nEven should its long obligation ever be fulfilled,\nits cries for its mother would only be answered by a solitary echo.",
    "drops": [
@@ -94172,6 +97710,7 @@ window.PAL_DATA = {
    "iconFrom": "KingWhale",
    "id": "BOSS_KingWhale",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Panthalus (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -94236,10 +97775,13 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 500
    },
+   "tribe": "KingWhale",
    "unreleased": false,
    "work": {}
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 699,
    "breedRank": 20,
    "desc": "The last of its species, keeping its sacred duty close to heart.\nEven should its long obligation ever be fulfilled,\nits cries for its mother would only be answered by a solitary echo.",
    "drops": [
@@ -94264,6 +97806,7 @@ window.PAL_DATA = {
    "iconFrom": "KingWhale",
    "id": "BOSS_KingWhale_otomo",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Panthalus (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -94326,10 +97869,13 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 330
    },
+   "tribe": "KingWhale",
    "unreleased": false,
    "work": {}
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 296000,
    "breedRank": 2960,
    "desc": "The feathers of this Pal have all but disappeared,\nbut sadly, its desire to fly has remained as strong as ever.\nEven now, it tries to fly again in any way it can.",
    "drops": [
@@ -94367,6 +97913,7 @@ window.PAL_DATA = {
    "iconFrom": "Penguin",
    "id": "BOSS_Penguin",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Pengullet (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -94430,6 +97977,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "Penguin",
    "unreleased": false,
    "work": {
     "cooling": 1,
@@ -94439,6 +97987,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 249000,
    "breedRank": 2490,
    "desc": "The feathers of this Pal have all but disappeared, and it can no longer fly.\nYet its longing for the sky has turned to jealousy—\nso it harnessed electricity to strike down those who still soar.",
    "drops": [
@@ -94476,6 +98026,7 @@ window.PAL_DATA = {
    "iconFrom": "Penguin_Electric",
    "id": "BOSS_Penguin_Electric",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Pengullet Lux (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -94539,6 +98090,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "Penguin_Electric",
    "unreleased": false,
    "work": {
     "electricity": 2,
@@ -94548,6 +98100,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 207000,
    "breedRank": 2070,
    "desc": "Surprisingly, it is unrelated to Pengullet.\nHowever, since this Pal gets pampered as it pleases,\nfor now, it's doing its best to strut arrogantly.",
    "drops": [
@@ -94591,6 +98145,7 @@ window.PAL_DATA = {
    "iconFrom": "CaptainPenguin",
    "id": "BOSS_CaptainPenguin",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Penking (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -94653,6 +98208,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 110
    },
+   "tribe": "CaptainPenguin",
    "unreleased": false,
    "work": {
     "cooling": 2,
@@ -94663,6 +98219,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 185000,
    "breedRank": 1850,
    "desc": "Its body changed color after gaining electricity to improve underwater hunting.\nAs a result, it lost the affection of Pengullet—\nbut strangely enough, it now has a loyal follower: Pengullet Lux.",
    "drops": [
@@ -94700,6 +98258,7 @@ window.PAL_DATA = {
    "iconFrom": "CaptainPenguin_Black",
    "id": "BOSS_CaptainPenguin_Black",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Penking Lux (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -94762,6 +98321,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 110
    },
+   "tribe": "CaptainPenguin_Black",
    "unreleased": false,
    "work": {
     "electricity": 3,
@@ -94772,6 +98332,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 172000,
    "breedRank": 1720,
    "desc": "A Pal that transforms into a massive plant when at the end of its life.\nOnce every ten years, a beautiful flower blooms\nand a new Petallia is born.",
    "drops": [
@@ -94808,6 +98370,7 @@ window.PAL_DATA = {
    "iconFrom": "FlowerDoll",
    "id": "BOSS_FlowerDoll",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Petallia (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -94872,6 +98435,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "FlowerDoll",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -94882,6 +98446,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 82000,
    "breedRank": 820,
    "desc": "A Pal that burns away into a pile of ash upon the end of its life.\nThe surrounding soil becomes incredibly fertile,\nallowing an abundance of vegetation to thrive for the following decade.",
    "drops": [
@@ -94919,6 +98485,7 @@ window.PAL_DATA = {
    "iconFrom": "FlowerDoll_Fire",
    "id": "BOSS_FlowerDoll_Fire",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Petallia Ignis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -94982,6 +98549,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "FlowerDoll_Fire",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -94992,6 +98560,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 111000,
    "breedRank": 1110,
    "desc": "It smashes its body against harder rocks to maintain its preferred shape.\nThose with noticeable dents are best left alone, much like people with a botched haircut.",
    "drops": [
@@ -95034,6 +98604,7 @@ window.PAL_DATA = {
    "iconFrom": "RockBeast",
    "id": "BOSS_RockBeast",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Pierdon (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -95098,12 +98669,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "RockBeast",
    "unreleased": false,
    "work": {
     "mining": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 46000,
    "breedRank": 460,
    "desc": "It basks in the sun, rotating just enough to melt its ice into its preferred shape.\nLopsided ones should be left alone, much like a person who was a little too bold with their sideburns.",
    "drops": [
@@ -95140,6 +98714,7 @@ window.PAL_DATA = {
    "iconFrom": "RockBeast_Ice",
    "id": "BOSS_RockBeast_Ice",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Pierdon Cryst (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -95203,6 +98778,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "RockBeast_Ice",
    "unreleased": false,
    "work": {
     "cooling": 6,
@@ -95210,6 +98786,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 166000,
    "breedRank": 1660,
    "desc": "Among Polapups, the fastest slider on the snow earns the highest respect.\nSometimes, a too-forceful leap sends one tumbling from the sky—\na common sight during territorial season.\nForecast: clear skies with a chance of flying Polapups.",
    "drops": [
@@ -95241,6 +98819,7 @@ window.PAL_DATA = {
    "iconFrom": "IceSeal",
    "id": "BOSS_IceSeal",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Polapup (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -95304,6 +98883,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 45
    },
+   "tribe": "IceSeal",
    "unreleased": false,
    "work": {
     "cooling": 4,
@@ -95311,6 +98891,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 110000,
    "breedRank": 1100,
    "desc": "Among Polapup Terras, the fastest slider on the snow earns the highest respect.\nSometimes, a too-forceful leap leaves one buried in the snow—\na common sight during particularly competitive seasons.\nTraffic forecast: heavy Polapup Terra congestion.",
    "drops": [
@@ -95348,6 +98930,7 @@ window.PAL_DATA = {
    "iconFrom": "IceSeal_Ground",
    "id": "BOSS_IceSeal_Ground",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Polapup Terra (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -95411,6 +98994,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 45
    },
+   "tribe": "IceSeal_Ground",
    "unreleased": false,
    "work": {
     "cooling": 4,
@@ -95418,6 +99002,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It has about 5,000 types of venom.\nSome of them are deadly enough to cause instant death,\nbut none are present in a high enough concentration to have any effect.",
    "drops": [
@@ -95449,6 +99035,7 @@ window.PAL_DATA = {
    "iconFrom": "ScorpionMan",
    "id": "PREDATOR_ScorpionMan",
    "kind": "other",
+   "maleChance": 50,
    "name": "Prixter",
    "no": "",
    "nocturnal": true,
@@ -95519,6 +99106,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "ScorpionMan",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -95527,6 +99115,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 151000,
    "breedRank": 1510,
    "desc": "It has about 5,000 types of venom.\nSome of them are deadly enough to cause instant death,\nbut none are present in a high enough concentration to have any effect.",
    "drops": [
@@ -95558,6 +99148,7 @@ window.PAL_DATA = {
    "iconFrom": "ScorpionMan",
    "id": "BOSS_ScorpionMan",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Prixter (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -95620,6 +99211,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "ScorpionMan",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -95628,6 +99220,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 85000,
    "breedRank": 850,
    "desc": "It pierces foes with its tail to deliver an electric jolt directly into their bodies.\nHowever, the current it generates is extremely weak,\nso a simple punch would do far more damage.",
    "drops": [
@@ -95659,6 +99253,7 @@ window.PAL_DATA = {
    "iconFrom": "ScorpionMan_Electric",
    "id": "BOSS_ScorpionMan_Electric",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Prixter Lux (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -95720,6 +99315,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 180
    },
+   "tribe": "ScorpionMan_Electric",
    "unreleased": false,
    "work": {
     "electricity": 3,
@@ -95729,6 +99325,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 139000,
    "breedRank": 1390,
    "desc": "Intelligent and graceful in its demeanor,\nit was frequently employed as an attendant by the island's nobles.\nHowever, when encountered at night,\nits face looked so eerie that it quickly fell out of favor.",
    "drops": [
@@ -95772,6 +99370,7 @@ window.PAL_DATA = {
    "iconFrom": "BlueberryFairy",
    "id": "BOSS_BlueberryFairy",
    "kind": "alpha",
+   "maleChance": 40,
    "name": "Prunelia (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -95834,6 +99433,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "BlueberryFairy",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -95844,6 +99444,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 236000,
    "breedRank": 2360,
    "desc": "Its fluffy fur absorbs tremendous amounts of water when soaked.\nShaking it dry releases a powerful electrical discharge,\nmaking bath time together a serious gamble.",
    "drops": [
@@ -95874,6 +99476,7 @@ window.PAL_DATA = {
    "iconFrom": "ElecPomeranian",
    "id": "BOSS_ElecPomeranian",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Puffolt (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -95939,6 +99542,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 70
    },
+   "tribe": "ElecPomeranian",
    "unreleased": false,
    "work": {
     "electricity": 2,
@@ -95946,6 +99550,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 293000,
    "breedRank": 2930,
    "desc": "Pupperai territorial disputes begin with a staredown\nand end in a single, quick strike.\nTraining them to |stay| is risky business,\nas the |go| command triggers that same attack instinct.",
    "drops": [
@@ -95976,6 +99582,7 @@ window.PAL_DATA = {
    "iconFrom": "SamuraiDog",
    "id": "BOSS_SamuraiDog",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Pupperai (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -96041,6 +99648,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 45
    },
+   "tribe": "SamuraiDog",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -96049,6 +99657,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 310000,
    "breedRank": 3100,
    "desc": "[Tides of Terraria]\nA monster from another world, now tameable in this realm.",
    "drops": [
@@ -96067,6 +99677,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "YakushimaMonster001_Purple",
    "kind": "other",
+   "maleChance": 50,
    "name": "Purple Slime",
    "no": "",
    "nocturnal": true,
@@ -96100,12 +99711,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "YakushimaMonster001_Purple",
    "unreleased": false,
    "work": {
     "transporting": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 198000,
    "breedRank": 1980,
    "desc": "Its entire body has evolved into a highly efficient radiator,\ngifting it with astounding stamina.\nIf someone rides it, this Pal takes caution not to burn them.",
    "drops": [
@@ -96142,6 +99756,7 @@ window.PAL_DATA = {
    "iconFrom": "FireKirin",
    "id": "BOSS_FireKirin",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Pyrin (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -96206,6 +99821,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "FireKirin",
    "unreleased": false,
    "work": {
     "kindling": 4,
@@ -96213,6 +99829,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 187000,
    "breedRank": 1870,
    "desc": "It burns mysterious dark matter as energy\nand expels the remaining particles from its body.\nIf someone rides it, they should take care so as not to gallop down the path of darkness.",
    "drops": [
@@ -96250,6 +99868,7 @@ window.PAL_DATA = {
    "iconFrom": "FireKirin_Dark",
    "id": "BOSS_FireKirin_Dark",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Pyrin Noct (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -96314,6 +99933,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "FireKirin_Dark",
    "unreleased": false,
    "work": {
     "kindling": 4,
@@ -96321,6 +99941,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 121000,
    "breedRank": 1210,
    "desc": "Sleeping while cuddling a Quivern is said to be a heavenly experience,\nbut there are some who have been crushed and sent to heaven by ones\nthat toss and turn in their sleep.",
    "drops": [
@@ -96351,6 +99973,7 @@ window.PAL_DATA = {
    "iconFrom": "SkyDragon",
    "id": "BOSS_SkyDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Quivern (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -96415,6 +100038,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 240
    },
+   "tribe": "SkyDragon",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -96424,6 +100048,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 130000,
    "breedRank": 1300,
    "desc": "When you hug Quivern Botan,\nif it smells like sunshine and meadows, tomorrow will be sunny.\nIf it smells damp, tomorrow will be wet and miserable.",
    "drops": [
@@ -96467,6 +100093,7 @@ window.PAL_DATA = {
    "iconFrom": "SkyDragon_Grass",
    "id": "BOSS_SkyDragon_Grass",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Quivern Botan (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -96531,6 +100158,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 240
    },
+   "tribe": "SkyDragon_Grass",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -96541,6 +100169,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Some think it is a related species to Beakon, but there is in fact no connection.\nIt mainly eats rocks, and after many long years its\nbeak and head have hardened to accommodate this diet.",
    "drops": [
@@ -96571,6 +100201,7 @@ window.PAL_DATA = {
    "iconFrom": "RedArmorBird",
    "id": "PREDATOR_RedArmorBird",
    "kind": "other",
+   "maleChance": 50,
    "name": "Ragnahawk",
    "no": "",
    "nocturnal": false,
@@ -96651,6 +100282,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "RedArmorBird",
    "unreleased": false,
    "work": {
     "kindling": 4,
@@ -96658,6 +100290,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 105000,
    "breedRank": 1050,
    "desc": "Some think it is a related species to Beakon, but there is in fact no connection.\nIt mainly eats rocks, and after many long years its\nbeak and head have hardened to accommodate this diet.",
    "drops": [
@@ -96688,6 +100322,7 @@ window.PAL_DATA = {
    "iconFrom": "RedArmorBird",
    "id": "BOSS_RedArmorBird",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Ragnahawk (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -96756,6 +100391,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "RedArmorBird",
    "unreleased": false,
    "work": {
     "kindling": 4,
@@ -96763,6 +100399,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 310000,
    "breedRank": 3100,
    "desc": "[Tides of Terraria]\nA monster from another world, now tameable in this realm.",
    "drops": [
@@ -96781,6 +100419,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "YakushimaMonster001_Rainbow",
    "kind": "other",
+   "maleChance": 50,
    "name": "Rainbow Slime",
    "no": "",
    "nocturnal": false,
@@ -96814,12 +100453,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "YakushimaMonster001_Rainbow",
    "unreleased": false,
    "work": {
     "transporting": 1
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "At full speed, it could be mistaken for a bolt of lightning.\nWhen two Rayhounds collide, a thunderous roar echoes through the air.",
    "drops": [
@@ -96850,6 +100492,7 @@ window.PAL_DATA = {
    "iconFrom": "POLICE",
    "id": "POLICE_ThunderDog",
    "kind": "other",
+   "maleChance": -1,
    "name": "Rayhound",
    "no": "",
    "nocturnal": false,
@@ -96923,12 +100566,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 210
    },
+   "tribe": "ThunderDog",
    "unreleased": false,
    "work": {
     "electricity": 4
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "At full speed, it could be mistaken for a bolt of lightning.\nWhen two Rayhounds collide, a thunderous roar echoes through the air.",
    "drops": [
@@ -96959,6 +100605,7 @@ window.PAL_DATA = {
    "iconFrom": "ThunderDog",
    "id": "PREDATOR_ThunderDog",
    "kind": "other",
+   "maleChance": 50,
    "name": "Rayhound",
    "no": "",
    "nocturnal": false,
@@ -97033,12 +100680,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 210
    },
+   "tribe": "ThunderDog",
    "unreleased": false,
    "work": {
     "electricity": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 192000,
    "breedRank": 1920,
    "desc": "At full speed, it could be mistaken for a bolt of lightning.\nWhen two Rayhounds collide, a thunderous roar echoes through the air.",
    "drops": [
@@ -97069,6 +100719,7 @@ window.PAL_DATA = {
    "iconFrom": "ThunderDog",
    "id": "BOSS_ThunderDog",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Rayhound (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -97145,12 +100796,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 210
    },
+   "tribe": "ThunderDog",
    "unreleased": false,
    "work": {
     "electricity": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 160000,
    "breedRank": 1600,
    "desc": "Sprinting across the tundra at full speed kicks up a blinding blizzard,\nleading to constant Rayhound Cryst collisions due to zero visibility.",
    "drops": [
@@ -97181,6 +100835,7 @@ window.PAL_DATA = {
    "iconFrom": "ThunderDog_Ice",
    "id": "BOSS_ThunderDog_Ice",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Rayhound Cryst (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -97254,12 +100909,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 210
    },
+   "tribe": "ThunderDog_Ice",
    "unreleased": false,
    "work": {
     "cooling": 3
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 310000,
    "breedRank": 3100,
    "desc": "[Tides of Terraria]\nA monster from another world, now tameable in this realm.",
    "drops": [
@@ -97278,6 +100936,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "YakushimaMonster001_Red",
    "kind": "other",
+   "maleChance": 50,
    "name": "Red Slime",
    "no": "",
    "nocturnal": false,
@@ -97311,12 +100970,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "YakushimaMonster001_Red",
    "unreleased": false,
    "work": {
     "transporting": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 193000,
    "breedRank": 1930,
    "desc": "Its transparent cerulean antlers glow with the cold of absolute zero.\nAny who touch them with their bare hands are instantly frozen\nand smashed to pieces.",
    "drops": [
@@ -97353,6 +101015,7 @@ window.PAL_DATA = {
    "iconFrom": "IceDeer",
    "id": "BOSS_IceDeer",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Reindrix (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -97416,6 +101079,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 70
    },
+   "tribe": "IceDeer",
    "unreleased": false,
    "work": {
     "cooling": 3,
@@ -97423,6 +101087,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Contrary to its blasé appearance, it's quite ferocious.\nIt perceives everything in its sight as prey\nand will stop at nothing to devour it.",
    "drops": [
@@ -97460,6 +101126,7 @@ window.PAL_DATA = {
    "iconFrom": "LazyDragon",
    "id": "PREDATOR_LazyDragon",
    "kind": "other",
+   "maleChance": 50,
    "name": "Relaxaurus",
    "no": "",
    "nocturnal": false,
@@ -97534,6 +101201,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "LazyDragon",
    "unreleased": false,
    "work": {
     "transporting": 3,
@@ -97541,6 +101209,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 109000,
    "breedRank": 1090,
    "desc": "Contrary to its blasé appearance, it's quite ferocious.\nIt perceives everything in its sight as prey\nand will stop at nothing to devour it.",
    "drops": [
@@ -97578,6 +101248,7 @@ window.PAL_DATA = {
    "iconFrom": "LazyDragon",
    "id": "BOSS_LazyDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Relaxaurus (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -97644,6 +101315,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "LazyDragon",
    "unreleased": false,
    "work": {
     "transporting": 3,
@@ -97651,6 +101323,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 77000,
    "breedRank": 770,
    "desc": "One day, Relaxaurus had an idea.\nMaybe it was about time for a change.\nJust then, an electric shock raced through its body!",
    "drops": [
@@ -97688,6 +101362,7 @@ window.PAL_DATA = {
    "iconFrom": "LazyDragon_Electric",
    "id": "BOSS_LazyDragon_Electric",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Relaxaurus Lux (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -97752,6 +101427,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "LazyDragon_Electric",
    "unreleased": false,
    "work": {
     "electricity": 4,
@@ -97759,6 +101435,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 29000,
    "breedRank": 290,
    "desc": "At a glance, its movements appear exaggerated and full of openings.\nStrangely, however, any opponents become overwhelmed,\nand become unable to look away, as if transfixed.",
    "drops": [
@@ -97795,6 +101473,7 @@ window.PAL_DATA = {
    "iconFrom": "KabukiMan",
    "id": "BOSS_KabukiMan",
    "kind": "alpha",
+   "maleChance": 60,
    "name": "Renjishi (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -97856,6 +101535,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "KabukiMan",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -97865,6 +101545,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 106000,
    "breedRank": 1060,
    "desc": "Magma-like blood runs throughout its body.\nIf a large amount of water is thrown on it, the water rapidly heats,\ncausing an immense vapor explosion.",
    "drops": [
@@ -97896,6 +101578,7 @@ window.PAL_DATA = {
    "iconFrom": "VolcanicMonster",
    "id": "BOSS_VolcanicMonster",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Reptyro (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -97962,6 +101645,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "VolcanicMonster",
    "unreleased": false,
    "work": {
     "kindling": 5,
@@ -97969,6 +101653,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Ice cold blood runs throughout its body.\nIf heated rapidly, its blood evaporates,\ncausing an immense vapor explosion.",
    "drops": [
@@ -98000,6 +101686,7 @@ window.PAL_DATA = {
    "iconFrom": "VolcanicMonster_Ice",
    "id": "PREDATOR_VolcanicMonster_Ice",
    "kind": "other",
+   "maleChance": 50,
    "name": "Reptyro Cryst",
    "no": "",
    "nocturnal": false,
@@ -98076,6 +101763,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "VolcanicMonster_Ice",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -98083,6 +101771,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 60000,
    "breedRank": 600,
    "desc": "Ice cold blood runs throughout its body.\nIf heated rapidly, its blood evaporates,\ncausing an immense vapor explosion.",
    "drops": [
@@ -98114,6 +101804,7 @@ window.PAL_DATA = {
    "iconFrom": "VolcanicMonster_Ice",
    "id": "BOSS_VolcanicMonster_Ice",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Reptyro Cryst (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -98180,6 +101871,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "VolcanicMonster_Ice",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -98187,6 +101879,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 286000,
    "breedRank": 2860,
    "desc": "A Pal that's never without a bright smile.\nOccasionally, its tentacles get tied up in knots by Cattiva's pranks.\nDuring those moments, its expression turns demonic.",
    "drops": [
@@ -98223,6 +101917,7 @@ window.PAL_DATA = {
    "iconFrom": "PinkRabbit",
    "id": "BOSS_PinkRabbit",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Ribbuny (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -98285,6 +101980,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "PinkRabbit",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -98293,6 +101989,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 246000,
    "breedRank": 2460,
    "desc": "Always wears a cheerful smile.\nSometimes, thanks to Cattiva's pranks,\nthey end up tangled in tentacles and have to fight their way out!\nEven in tough situations, they keep smiling cheerfully.",
    "drops": [
@@ -98335,6 +102033,7 @@ window.PAL_DATA = {
    "iconFrom": "PinkRabbit_Grass",
    "id": "BOSS_PinkRabbit_Grass",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Ribbuny Botan (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -98397,6 +102096,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "PinkRabbit_Grass",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -98406,6 +102106,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 226000,
    "breedRank": 2260,
    "desc": "A Pal that is very similar to humans who hunt and live in the forests.\nIt may prove to be a key for understanding what Pals are\nand how they diverged from humans in the distant past.",
    "drops": [
@@ -98442,6 +102144,7 @@ window.PAL_DATA = {
    "iconFrom": "RobinHood",
    "id": "BOSS_RobinHood",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Robinquill (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -98503,6 +102206,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "RobinHood",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -98514,6 +102218,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 205000,
    "breedRank": 2050,
    "desc": "A Pal that is very similar to humans who hunt and live in the rocky areas.\nWhen Robinquill Terra bones are found in ruins,\nthere are always human bones found nearby as well.",
    "drops": [
@@ -98551,6 +102257,7 @@ window.PAL_DATA = {
    "iconFrom": "RobinHood_Ground",
    "id": "BOSS_RobinHood_Ground",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Robinquill Terra (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -98612,6 +102319,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "RobinHood_Ground",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -98622,6 +102330,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 287000,
    "breedRank": 2870,
    "desc": "Wild Rooby surprisingly never gets sick.\nEating one piece of charcoal a day, made by burning a branch,\nis the secret to its eternal health.",
    "drops": [
@@ -98658,6 +102368,7 @@ window.PAL_DATA = {
    "iconFrom": "FlameBambi",
    "id": "BOSS_FlameBambi",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Rooby (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -98720,6 +102431,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "FlameBambi",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -98727,6 +102439,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 53000,
    "breedRank": 530,
    "desc": "A thief by nature, it snatches items when no one is looking.\nNo reason to be concerned when caught in the act.\nOnce it swiftly steals your eyes, you won’t be seeing anything anyway.",
    "drops": [
@@ -98763,6 +102477,7 @@ window.PAL_DATA = {
    "iconFrom": "ThiefBird",
    "id": "BOSS_ThiefBird",
    "kind": "alpha",
+   "maleChance": 60,
    "name": "Roujay (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -98828,6 +102543,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 170
    },
+   "tribe": "ThiefBird",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -98835,6 +102551,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 288000,
    "breedRank": 2880,
    "desc": "Being an extremely aggressive Pal, it often picks fights before gauging its opponents' strength.\nThough small, its powerful charge can even send boulders flying.",
    "drops": [
@@ -98871,6 +102589,7 @@ window.PAL_DATA = {
    "iconFrom": "Boar",
    "id": "BOSS_Boar",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Rushoar (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -98935,12 +102654,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "Boar",
    "unreleased": false,
    "work": {
     "mining": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 87000,
    "breedRank": 870,
    "desc": "Once a fierce creature feared as a symbol of death.\nWhen Anubis claimed that mantle, wealthy elites looking for a replacement beguiled the species with wine.\nBefore long, Sekhmet became a symbol of high nobility.",
    "drops": [
@@ -98977,6 +102699,7 @@ window.PAL_DATA = {
    "iconFrom": "Sekhmet",
    "id": "BOSS_Sekhmet",
    "kind": "alpha",
+   "maleChance": 30,
    "name": "Sekhmet (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -99038,6 +102761,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "Sekhmet",
    "unreleased": false,
    "work": {
     "handiwork": 6,
@@ -99046,6 +102770,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "The object floating behind, resembling the moon,\nis said to gradually become more circular with each passing generation.\nNo one knows what will happen when the moon is full.",
    "drops": [
@@ -99071,6 +102797,7 @@ window.PAL_DATA = {
    "iconFrom": "MoonQueen",
    "id": "GYM_MoonQueen",
    "kind": "other",
+   "maleChance": 0,
    "name": "Selyne",
    "no": "",
    "nocturnal": true,
@@ -99134,6 +102861,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "MoonQueen",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -99141,6 +102869,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "The object floating behind, resembling the moon,\nis said to gradually become more circular with each passing generation.\nNo one knows what will happen when the moon is full.",
    "drops": [
@@ -99166,6 +102896,7 @@ window.PAL_DATA = {
    "iconFrom": "MoonQueen",
    "id": "GYM_MoonQueen_2",
    "kind": "other",
+   "maleChance": 0,
    "name": "Selyne",
    "no": "",
    "nocturnal": true,
@@ -99241,6 +102972,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "MoonQueen",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -99248,6 +102980,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "The object floating behind, resembling the moon,\nis said to gradually become more circular with each passing generation.\nNo one knows what will happen when the moon is full.",
    "drops": [
@@ -99273,6 +103007,7 @@ window.PAL_DATA = {
    "iconFrom": "MoonQueen",
    "id": "GYM_MoonQueen_2_Servant",
    "kind": "other",
+   "maleChance": 0,
    "name": "Selyne",
    "no": "",
    "nocturnal": true,
@@ -99336,6 +103071,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "MoonQueen",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -99343,6 +103079,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 36000,
    "breedRank": 360,
    "desc": "The object floating behind, resembling the moon,\nis said to gradually become more circular with each passing generation.\nNo one knows what will happen when the moon is full.",
    "drops": [
@@ -99380,6 +103118,7 @@ window.PAL_DATA = {
    "iconFrom": "MoonQueen",
    "id": "BOSS_MoonQueen",
    "kind": "alpha",
+   "maleChance": 20,
    "name": "Selyne (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -99447,6 +103186,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "MoonQueen",
    "unreleased": false,
    "work": {
     "handiwork": 7,
@@ -99455,6 +103195,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 36000,
    "breedRank": 360,
    "desc": "The object floating behind, resembling the moon,\nis said to gradually become more circular with each passing generation.\nNo one knows what will happen when the moon is full.",
    "drops": [
@@ -99504,6 +103246,7 @@ window.PAL_DATA = {
    "iconFrom": "MoonQueen",
    "id": "BOSS_MoonQueen_BossRush",
    "kind": "alpha",
+   "maleChance": 20,
    "name": "Selyne (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -99567,6 +103310,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "MoonQueen",
    "unreleased": false,
    "work": {
     "handiwork": 7,
@@ -99575,6 +103319,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Born from the depths of insanity, its very existence defies reason.\nHaving lost all genetic ties to other Pals,\none wonders if it could still even be considered a Pal.",
    "drops": [
@@ -99611,6 +103357,7 @@ window.PAL_DATA = {
    "iconFrom": "BlackGriffon",
    "id": "GYM_BlackGriffon",
    "kind": "other",
+   "maleChance": 100,
    "name": "Shadowbeak",
    "no": "",
    "nocturnal": true,
@@ -99674,12 +103421,15 @@ window.PAL_DATA = {
     "support": 90,
     "walk": 80
    },
+   "tribe": "BlackGriffon",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Born from the depths of insanity, its very existence defies reason.\nHaving lost all genetic ties to other Pals,\none wonders if it could still even be considered a Pal.",
    "drops": [
@@ -99716,6 +103466,7 @@ window.PAL_DATA = {
    "iconFrom": "BlackGriffon",
    "id": "GYM_BlackGriffon_2",
    "kind": "other",
+   "maleChance": 100,
    "name": "Shadowbeak",
    "no": "",
    "nocturnal": true,
@@ -99783,12 +103534,15 @@ window.PAL_DATA = {
     "support": 90,
     "walk": 80
    },
+   "tribe": "BlackGriffon",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Born from the depths of insanity, its very existence defies reason.\nHaving lost all genetic ties to other Pals,\none wonders if it could still even be considered a Pal.",
    "drops": [
@@ -99825,6 +103579,7 @@ window.PAL_DATA = {
    "iconFrom": "BlackGriffon",
    "id": "GYM_BlackGriffon_2_Avatar",
    "kind": "other",
+   "maleChance": 100,
    "name": "Shadowbeak",
    "no": "",
    "nocturnal": true,
@@ -99892,12 +103647,15 @@ window.PAL_DATA = {
     "support": 90,
     "walk": 80
    },
+   "tribe": "BlackGriffon",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 55000,
    "breedRank": 550,
    "desc": "Born from the depths of insanity, its very existence defies reason.\nHaving lost all genetic ties to other Pals,\none wonders if it could still even be considered a Pal.",
    "drops": [
@@ -99934,6 +103692,7 @@ window.PAL_DATA = {
    "iconFrom": "BlackGriffon",
    "id": "BOSS_BlackGriffon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Shadowbeak (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -100001,12 +103760,15 @@ window.PAL_DATA = {
     "support": 90,
     "walk": 80
    },
+   "tribe": "BlackGriffon",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 55000,
    "breedRank": 550,
    "desc": "Born from the depths of insanity, its very existence defies reason.\nHaving lost all genetic ties to other Pals,\none wonders if it could still even be considered a Pal.",
    "drops": [
@@ -100055,6 +103817,7 @@ window.PAL_DATA = {
    "iconFrom": "BlackGriffon",
    "id": "BOSS_BlackGriffon_BossRush",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Shadowbeak (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -100118,12 +103881,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "BlackGriffon",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Its ring is reserved for a special occasion: upon meeting its destined companion,\nthe rings are traded, a symbol of their eternal partnership.",
    "drops": [
@@ -100155,6 +103921,7 @@ window.PAL_DATA = {
    "iconFrom": "BlueSkyDragon",
    "id": "GYM_BlueSkyDragon",
    "kind": "other",
+   "maleChance": 50,
    "name": "Shaolong",
    "no": "",
    "nocturnal": false,
@@ -100219,6 +103986,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 300
    },
+   "tribe": "BlueSkyDragon",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -100226,6 +103994,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Its ring is reserved for a special occasion: upon meeting its destined companion,\nthe rings are traded, a symbol of their eternal partnership.",
    "drops": [
@@ -100257,6 +104027,7 @@ window.PAL_DATA = {
    "iconFrom": "BlueSkyDragon",
    "id": "GYM_BlueSkyDragon_2",
    "kind": "other",
+   "maleChance": 50,
    "name": "Shaolong",
    "no": "",
    "nocturnal": false,
@@ -100325,6 +104096,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 300
    },
+   "tribe": "BlueSkyDragon",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -100332,6 +104104,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 4000,
    "breedRank": 40,
    "desc": "Its ring is reserved for a special occasion: upon meeting its destined companion,\nthe rings are traded, a symbol of their eternal partnership.",
    "drops": [
@@ -100375,6 +104149,7 @@ window.PAL_DATA = {
    "iconFrom": "BlueSkyDragon",
    "id": "BOSS_BlueSkyDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Shaolong (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -100439,6 +104214,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 300
    },
+   "tribe": "BlueSkyDragon",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -100446,6 +104222,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 4000,
    "breedRank": 40,
    "desc": "Its ring is reserved for a special occasion: upon meeting its destined companion,\nthe rings are traded, a symbol of their eternal partnership.",
    "drops": [
@@ -100495,6 +104273,7 @@ window.PAL_DATA = {
    "iconFrom": "BlueSkyDragon",
    "id": "BOSS_BlueSkyDragon_BossRush",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Shaolong (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -100559,6 +104338,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 300
    },
+   "tribe": "BlueSkyDragon",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -100566,6 +104346,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Inhaling large amounts of its spores will put you into a trance.\nSometimes, if Shroomer appears motionless,\nit's not because it's mimicking a mushroom,\nbut rather because it's high off its own spores.",
    "drops": [
@@ -100602,6 +104384,7 @@ window.PAL_DATA = {
    "iconFrom": "MushroomDragon",
    "id": "PREDATOR_MushroomDragon",
    "kind": "other",
+   "maleChance": 55,
    "name": "Shroomer",
    "no": "",
    "nocturnal": false,
@@ -100672,6 +104455,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "MushroomDragon",
    "unreleased": false,
    "work": {
     "farming": 3,
@@ -100682,6 +104466,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 152000,
    "breedRank": 1520,
    "desc": "Inhaling large amounts of its spores will put you into a trance.\nSometimes, if Shroomer appears motionless,\nit's not because it's mimicking a mushroom,\nbut rather because it's high off its own spores.",
    "drops": [
@@ -100724,6 +104510,7 @@ window.PAL_DATA = {
    "iconFrom": "MushroomDragon",
    "id": "BOSS_MushroomDragon",
    "kind": "alpha",
+   "maleChance": 55,
    "name": "Shroomer (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -100788,6 +104575,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "MushroomDragon",
    "unreleased": false,
    "work": {
     "farming": 3,
@@ -100798,6 +104586,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 145000,
    "breedRank": 1450,
    "desc": "The abundance of spores released by this Pal blocks out sunlight.\nSometimes, if Shroomer Noct appears motionless,\nit's not because it's mimicking a mushroom,\nbut rather because its own spores don't let it see anything.",
    "drops": [
@@ -100835,6 +104625,7 @@ window.PAL_DATA = {
    "iconFrom": "MushroomDragon_Dark",
    "id": "BOSS_MushroomDragon_Dark",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Shroomer Noct (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -100899,6 +104690,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "MushroomDragon_Dark",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -100908,6 +104700,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 181000,
    "breedRank": 1810,
    "desc": "A Pal that likes the rain, and will often bask in rain showers\nuntil the weather clears up.\nOn rainy days, Foxparks can often be found taking shelter beneath it.",
    "drops": [
@@ -100944,6 +104738,7 @@ window.PAL_DATA = {
    "iconFrom": "WhiteMoth",
    "id": "BOSS_WhiteMoth",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Sibelyx (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -101006,6 +104801,7 @@ window.PAL_DATA = {
     "support": 90,
     "walk": 100
    },
+   "tribe": "WhiteMoth",
    "unreleased": false,
    "work": {
     "cooling": 3,
@@ -101014,6 +104810,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 65000,
    "breedRank": 650,
    "desc": "A Pal that loves gazing into the void,\nand will often remain completely still.\nIt frequently becomes a gathering spot for smaller Pals.",
    "drops": [
@@ -101050,6 +104848,7 @@ window.PAL_DATA = {
    "iconFrom": "WhiteMoth_Neutral",
    "id": "BOSS_WhiteMoth_Neutral",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Sibelyx Primo (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -101112,6 +104911,7 @@ window.PAL_DATA = {
     "support": 90,
     "walk": 100
    },
+   "tribe": "WhiteMoth_Neutral",
    "unreleased": false,
    "work": {
     "farming": 4,
@@ -101119,6 +104919,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 8000,
    "breedRank": 80,
    "desc": "Since ancient times, it has remained within the World Tree, continuing its vigil.\nWhat it protects, and for what purpose, Silvance does not know.\nAfter all, the World Tree will tell it everything.\nThe spores it commands surely know who the enemy is.",
    "drops": [
@@ -101161,6 +104963,7 @@ window.PAL_DATA = {
    "iconFrom": "Mothman",
    "id": "BOSS_Mothman",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Silvance (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -101222,6 +105025,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "Mothman",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -101232,6 +105036,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "The metallic components around its neck possess magnetic properties.\nIf the leg pieces get too close, they cling to it.\nWhen metal debris builds up on its neck, it grudgingly begins cleaning,\nand grows frustrated when they won't come off easily.",
    "drops": [
@@ -101262,6 +105068,7 @@ window.PAL_DATA = {
    "iconFrom": "WhiteShieldDragon",
    "id": "PREDATOR_WhiteShieldDragon_Quest",
    "kind": "other",
+   "maleChance": 50,
    "name": "Silvegis",
    "no": "",
    "nocturnal": false,
@@ -101323,6 +105130,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "WhiteShieldDragon",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -101331,6 +105139,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 56000,
    "breedRank": 560,
    "desc": "The metallic components around its neck possess magnetic properties.\nIf the leg pieces get too close, they cling to it.\nWhen metal debris builds up on its neck, it grudgingly begins cleaning,\nand grows frustrated when they won't come off easily.",
    "drops": [
@@ -101361,6 +105171,7 @@ window.PAL_DATA = {
    "iconFrom": "WhiteShieldDragon",
    "id": "BOSS_WhiteShieldDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Silvegis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -101426,12 +105237,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "WhiteShieldDragon",
    "unreleased": false,
    "work": {
     "lumbering": 6
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 142000,
    "breedRank": 1420,
    "desc": "A bizarre species which temporarily separates its body\nand uses its bones to slice through enemies,\nat the risk of perishing itself upon taking too long.\n\nWhile unconfirmed, older individuals are said to deliberately stay separated\nin order to trigger their survival instincts and prolong their lifespans.",
    "drops": [
@@ -101456,6 +105270,7 @@ window.PAL_DATA = {
    "iconFrom": "SwordCutlassfish",
    "id": "BOSS_SwordCutlassfish",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Skutlass (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -101517,6 +105332,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "SwordCutlassfish",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -101525,6 +105341,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 159000,
    "breedRank": 1590,
    "desc": "A bizarre species which temporarily separates its body and uses its bones to slice through enemies, at the risk of perishing itself upon taking too long.\n\nWhile unconfirmed, older individuals are said to deliberately stay separated in order to trigger their survival instincts and prolong their lifespans.",
    "drops": [
@@ -101556,6 +105374,7 @@ window.PAL_DATA = {
    "iconFrom": "SwordCutlassfish_Fire",
    "id": "BOSS_SwordCutlassfish_Fire",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Skutlass Ignis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -101617,6 +105436,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "SwordCutlassfish_Fire",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -101626,6 +105446,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 175000,
    "breedRank": 1750,
    "desc": "Doing as they please, sleeping when they wish, and eating whatever they like.\nSurely, Slowatt must be toiling in secret to maintain such a luxury.\n...Or so the old islanders told themselves, just to get by.",
    "drops": [
@@ -101662,6 +105484,7 @@ window.PAL_DATA = {
    "iconFrom": "ElecLizard",
    "id": "BOSS_ElecLizard",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Slowatt (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -101723,12 +105546,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 110
    },
+   "tribe": "ElecLizard",
    "unreleased": false,
    "work": {
     "electricity": 3
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 176000,
    "breedRank": 1760,
    "desc": "The black flames are merely warm to the touch,\nbut anything left in contact with them slowly melts from the inside.\nHold some cheese over them, and it becomes a true delicacy.",
    "drops": [
@@ -101759,6 +105585,7 @@ window.PAL_DATA = {
    "iconFrom": "BlackPuppy",
    "id": "BOSS_BlackPuppy",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Smokie (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -101830,12 +105657,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "BlackPuppy",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 161000,
    "breedRank": 1610,
    "desc": "The blue flames are merely cool to the touch,\nbut anything left in contact with them slowly freezes.\nHold a milk bottle over them, and you get a frozen milkshake!",
    "drops": [
@@ -101873,6 +105703,7 @@ window.PAL_DATA = {
    "iconFrom": "BlackPuppy_Ice",
    "id": "BOSS_BlackPuppy_Ice",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Smokie Cryst (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -101938,6 +105769,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "BlackPuppy_Ice",
    "unreleased": false,
    "work": {
     "cooling": 2,
@@ -101945,6 +105777,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 178000,
    "breedRank": 1780,
    "desc": "Tossing an Snock into the bath for a shock spa\nis considered a traditional health practice.\nThat is to say, the results may be rather shocking.",
    "drops": [
@@ -101981,6 +105815,7 @@ window.PAL_DATA = {
    "iconFrom": "ElecSnail",
    "id": "BOSS_ElecSnail",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Snock (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -102042,12 +105877,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "ElecSnail",
    "unreleased": false,
    "work": {
     "electricity": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 150000,
    "breedRank": 1500,
    "desc": "Tossing a heated Snock Terra into the bath for a scorching spa\nwas once a fad of the distant past.\nOwing to a recent revival, it is now quite literally a hot trend.",
    "drops": [
@@ -102085,6 +105923,7 @@ window.PAL_DATA = {
    "iconFrom": "ElecSnail_Ground",
    "id": "BOSS_ElecSnail_Ground",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Snock Terra (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -102146,12 +105985,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "ElecSnail_Ground",
    "unreleased": false,
    "work": {
     "electricity": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 239000,
    "breedRank": 2390,
    "desc": "“To look at a Snugloo's eyes”\nis an expression which means to seek the unseen essence of things.\nIronically, no researcher has ever confirmed\nwhether Snugloos have eyes in the first place.",
    "drops": [
@@ -102188,6 +106030,7 @@ window.PAL_DATA = {
    "iconFrom": "SmallYeti",
    "id": "BOSS_SmallYeti",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Snugloo (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -102249,6 +106092,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 85
    },
+   "tribe": "SmallYeti",
    "unreleased": false,
    "work": {
     "cooling": 3,
@@ -102258,6 +106102,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Joy and misery come in equal measure for Solenne.\nThose who choose to take care of one must be prepared for what that entails.",
    "drops": [
@@ -102295,6 +106141,7 @@ window.PAL_DATA = {
    "iconFrom": "MonochromeQueen",
    "id": "PREDATOR_MonochromeQueen",
    "kind": "other",
+   "maleChance": 30,
    "name": "Solenne",
    "no": "",
    "nocturnal": true,
@@ -102360,6 +106207,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "MonochromeQueen",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -102368,6 +106216,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 28000,
    "breedRank": 280,
    "desc": "Joy and misery come in equal measure for Solenne.\nThose who choose to take care of one must be prepared for what that entails.",
    "drops": [
@@ -102405,6 +106255,7 @@ window.PAL_DATA = {
    "iconFrom": "MonochromeQueen",
    "id": "BOSS_MonochromeQueen",
    "kind": "alpha",
+   "maleChance": 30,
    "name": "Solenne (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -102466,6 +106317,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "MonochromeQueen",
    "unreleased": false,
    "work": {
     "gathering": 4,
@@ -102474,6 +106326,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 137000,
    "breedRank": 1370,
    "desc": "Its corkscrew tail acts as a propeller.\nResearch claims that if its body could withstand the strain,\nit could reach speeds beyond 88 mph.",
    "drops": [
@@ -102504,6 +106358,7 @@ window.PAL_DATA = {
    "iconFrom": "KingSunfish",
    "id": "BOSS_KingSunfish",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Solmora (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -102568,12 +106423,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "KingSunfish",
    "unreleased": false,
    "work": {
     "watering": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 100000,
    "breedRank": 1000,
    "desc": "Its corkscrew tail acts as a propeller.\nResearch claims that if its body could withstand the strain,\nit could generate over 1.21 gigawatts of power.",
    "drops": [
@@ -102611,6 +106469,7 @@ window.PAL_DATA = {
    "iconFrom": "KingSunfish_Thunder",
    "id": "BOSS_KingSunfish_Thunder",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Solmora Lux (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -102676,6 +106535,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 50
    },
+   "tribe": "KingSunfish_Thunder",
    "unreleased": false,
    "work": {
     "electricity": 6,
@@ -102683,6 +106543,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It was once believed that as the world approached its end,\nthe flame would weaken.\nDoomsayers would repeatedly rejoice when the flame began to weaken,\nbut in the end, it turned out to be a prank by Sootseer.\nAt least, for now.",
    "drops": [
@@ -102726,6 +106588,7 @@ window.PAL_DATA = {
    "iconFrom": "CandleGhost",
    "id": "PREDATOR_CandleGhost",
    "kind": "other",
+   "maleChance": 50,
    "name": "Sootseer",
    "no": "",
    "nocturnal": true,
@@ -102800,6 +106663,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 250
    },
+   "tribe": "CandleGhost",
    "unreleased": false,
    "work": {
     "farming": 2,
@@ -102810,6 +106674,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 98000,
    "breedRank": 980,
    "desc": "It was once believed that as the world approached its end,\nthe flame would weaken.\nDoomsayers would repeatedly rejoice when the flame began to weaken,\nbut in the end, it turned out to be a prank by Sootseer.\nAt least, for now.",
    "drops": [
@@ -102847,6 +106713,7 @@ window.PAL_DATA = {
    "iconFrom": "CandleGhost",
    "id": "BOSS_CandleGhost",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Sootseer (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -102909,6 +106776,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 250
    },
+   "tribe": "CandleGhost",
    "unreleased": false,
    "work": {
     "farming": 2,
@@ -102919,6 +106787,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 200000,
    "breedRank": 2000,
    "desc": "Its fluff can be used to hide away unpleasant memories.\nOnce carried off by the wind, you can bid farewell to the darkness they carried.",
    "drops": [
@@ -102949,6 +106819,7 @@ window.PAL_DATA = {
    "iconFrom": "DandelionGirl",
    "id": "BOSS_DandelionGirl",
    "kind": "alpha",
+   "maleChance": 40,
    "name": "Souffline (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -103010,6 +106881,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "DandelionGirl",
    "unreleased": false,
    "work": {
     "planting": 2,
@@ -103017,6 +106889,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 301000,
    "breedRank": 3010,
    "desc": "During the dry season,\nthis Pal is always on the verge of blowing a fuse.\nSparks can fly with even the slightest provocation,\neven amongst allies.",
    "drops": [
@@ -103047,6 +106921,7 @@ window.PAL_DATA = {
    "iconFrom": "ElecCat",
    "id": "BOSS_ElecCat",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Sparkit (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -103109,6 +106984,7 @@ window.PAL_DATA = {
     "support": 80,
     "walk": 80
    },
+   "tribe": "ElecCat",
    "unreleased": false,
    "work": {
     "electricity": 1,
@@ -103118,6 +106994,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It has an uncontrollable urge to tear its prey apart.\nEach individual has their own meticulous order for dismemberment.\nIf caught by Splatterina, pray that your head is taken first.",
    "drops": [
@@ -103148,6 +107026,7 @@ window.PAL_DATA = {
    "iconFrom": "GrimGirl",
    "id": "PREDATOR_GrimGirl",
    "kind": "other",
+   "maleChance": 38,
    "name": "Splatterina",
    "no": "",
    "nocturnal": true,
@@ -103217,6 +107096,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "GrimGirl",
    "unreleased": false,
    "work": {
     "handiwork": 6,
@@ -103226,6 +107106,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 78000,
    "breedRank": 780,
    "desc": "It has an uncontrollable urge to tear its prey apart.\nEach individual has their own meticulous order for dismemberment.\nIf caught by Splatterina, pray that your head is taken first.",
    "drops": [
@@ -103256,6 +107138,7 @@ window.PAL_DATA = {
    "iconFrom": "GrimGirl",
    "id": "BOSS_GrimGirl",
    "kind": "alpha",
+   "maleChance": 38,
    "name": "Splatterina (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -103319,6 +107202,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "GrimGirl",
    "unreleased": false,
    "work": {
     "handiwork": 6,
@@ -103328,6 +107212,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It takes great pride in its flowing, gorgeous mane.\nIf it finds a split end, it becomes so mortified it can't focus on running properly.\nBecause static electricity makes its hair frizzy, it avoids Azurmane at all costs.",
    "drops": [
@@ -103364,6 +107250,7 @@ window.PAL_DATA = {
    "iconFrom": "NightBlueHorse",
    "id": "PREDATOR_NightBlueHorse",
    "kind": "other",
+   "maleChance": 50,
    "name": "Starryon",
    "no": "",
    "nocturnal": true,
@@ -103443,12 +107330,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "NightBlueHorse",
    "unreleased": false,
    "work": {
     "gathering": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 115000,
    "breedRank": 1150,
    "desc": "It takes great pride in its flowing, gorgeous mane.\nIf it finds a split end, it becomes so mortified it can't focus on running properly.\nBecause static electricity makes its hair frizzy, it avoids Azurmane at all costs.",
    "drops": [
@@ -103485,6 +107375,7 @@ window.PAL_DATA = {
    "iconFrom": "NightBlueHorse",
    "id": "BOSS_NightBlueHorse",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Starryon (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -103552,12 +107443,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "NightBlueHorse",
    "unreleased": false,
    "work": {
     "gathering": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 43000,
    "breedRank": 430,
    "desc": "It takes great pride in its glowing, gorgeous mane.\nIf it gets even slightly dirty, it becomes so mortified\nit can't focus on running properly.\nBecause skin oils ruin its coat, it wants to avoid being touched too much,\neven by its favorite Pal Tamer.",
    "drops": [
@@ -103594,6 +107488,7 @@ window.PAL_DATA = {
    "iconFrom": "NightBlueHorse_Neutral",
    "id": "BOSS_NightBlueHorse_Neutral",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Starryon Primo (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -103657,12 +107552,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "NightBlueHorse_Neutral",
    "unreleased": false,
    "work": {
     "gathering": 7
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 244000,
    "breedRank": 2440,
    "desc": "Its hydrodynamic form is well suited for activities on water.\nPoachers often catch them and use them in place of surfboards.",
    "drops": [
@@ -103693,6 +107591,7 @@ window.PAL_DATA = {
    "iconFrom": "Serpent",
    "id": "BOSS_Serpent",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Surfent (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -103757,6 +107656,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "Serpent",
    "unreleased": false,
    "work": {
     "farming": 2,
@@ -103764,6 +107664,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 184000,
    "breedRank": 1840,
    "desc": "Its aerodynamic form is well suited for activities on sand.\nPoachers often catch them and use them in place of surfboards.",
    "drops": [
@@ -103800,6 +107702,7 @@ window.PAL_DATA = {
    "iconFrom": "Serpent_Ground",
    "id": "BOSS_Serpent_Ground",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Surfent Terra (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -103864,12 +107767,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "Serpent_Ground",
    "unreleased": false,
    "work": {
     "gathering": 3
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "It was once believed to usher in the dry season.\nWhenever there was a drought the previous year,\npeople would relentlessly seek to cull its numbers,\nhoping to bring about a plentiful harvest in the next year.",
    "drops": [
@@ -103900,6 +107806,7 @@ window.PAL_DATA = {
    "iconFrom": "Suzaku",
    "id": "PREDATOR_Suzaku",
    "kind": "other",
+   "maleChance": 50,
    "name": "Suzaku",
    "no": "",
    "nocturnal": false,
@@ -103971,12 +107878,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "Suzaku",
    "unreleased": false,
    "work": {
     "kindling": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 120000,
    "breedRank": 1200,
    "desc": "It was once believed to usher in the dry season.\nWhenever there was a drought the previous year,\npeople would relentlessly seek to cull its numbers,\nhoping to bring about a plentiful harvest in the next year.",
    "drops": [
@@ -104013,6 +107923,7 @@ window.PAL_DATA = {
    "iconFrom": "Suzaku",
    "id": "BOSS_Suzaku",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Suzaku (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -104076,12 +107987,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "Suzaku",
    "unreleased": false,
    "work": {
     "kindling": 5
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 74000,
    "breedRank": 740,
    "desc": "It was once believed to usher in the rainy season.\nWhenever there was a flood the previous year,\npeople would relentlessly seek to cull its numbers,\nhoping to avert disaster in the coming year.",
    "drops": [
@@ -104112,6 +108026,7 @@ window.PAL_DATA = {
    "iconFrom": "Suzaku_Water",
    "id": "BOSS_Suzaku_Water",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Suzaku Aqua (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -104175,12 +108090,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "Suzaku_Water",
    "unreleased": false,
    "work": {
     "watering": 6
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 284000,
    "breedRank": 2840,
    "desc": "Crawling along the ground, it eats microscopic organic matter.\nAfter a while, it discharges any substances that provide no nutrition.\nBy using it as a mop for cleaning, everyone wins!",
    "drops": [
@@ -104217,6 +108135,7 @@ window.PAL_DATA = {
    "iconFrom": "MopBaby",
    "id": "BOSS_MopBaby",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Swee (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -104278,6 +108197,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "MopBaby",
    "unreleased": false,
    "work": {
     "cooling": 1,
@@ -104285,6 +108205,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 215000,
    "breedRank": 2150,
    "desc": "While hibernating, a large number of Swee\nhide within its voluminous body hair.\nThe most ever recorded is 101.",
    "drops": [
@@ -104315,6 +108237,7 @@ window.PAL_DATA = {
    "iconFrom": "MopKing",
    "id": "BOSS_MopKing",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Sweepa (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -104379,6 +108302,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "MopKing",
    "unreleased": false,
    "work": {
     "cooling": 3,
@@ -104386,6 +108310,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 290000,
    "breedRank": 2900,
    "desc": "Long ago, this Pal used long objects like tree branches as weapons.\nAfter coming into contact with humans, however,\nit found something slightly more effective: guns.",
    "drops": [
@@ -104416,6 +108342,7 @@ window.PAL_DATA = {
    "iconFrom": "Monkey",
    "id": "BOSS_Monkey",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Tanzee (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -104480,6 +108407,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 48
    },
+   "tribe": "Monkey",
    "unreleased": false,
    "work": {
     "gathering": 1,
@@ -104490,6 +108418,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 283000,
    "breedRank": 2830,
    "desc": "Its palms have evolved to handle burning objects without getting scorched.\nWhen its gun runs out of ammo,\nit may grab the heated barrel with its bare hands and use it to club its foes.",
    "drops": [
@@ -104526,6 +108456,7 @@ window.PAL_DATA = {
    "iconFrom": "Monkey_Fire",
    "id": "BOSS_Monkey_Fire",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Tanzee Ignis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -104590,6 +108521,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 48
    },
+   "tribe": "Monkey_Fire",
    "unreleased": false,
    "work": {
     "handiwork": 1,
@@ -104599,6 +108531,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Extremely sticky and clingy.\nThe more it's resisted, the more tenacious it becomes.\nSuch is its |personality.|",
    "drops": [
@@ -104635,6 +108569,7 @@ window.PAL_DATA = {
    "iconFrom": "PurpleSpider",
    "id": "PREDATOR_PurpleSpider",
    "kind": "other",
+   "maleChance": 50,
    "name": "Tarantriss",
    "no": "",
    "nocturnal": true,
@@ -104711,6 +108646,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "PurpleSpider",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -104720,6 +108656,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 173000,
    "breedRank": 1730,
    "desc": "Extremely sticky and clingy.\nThe more it's resisted, the more tenacious it becomes.\nSuch is its |personality.|",
    "drops": [
@@ -104756,6 +108694,7 @@ window.PAL_DATA = {
    "iconFrom": "PurpleSpider",
    "id": "BOSS_PurpleSpider",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Tarantriss (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -104820,6 +108759,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 160
    },
+   "tribe": "PurpleSpider",
    "unreleased": false,
    "work": {
     "gathering": 3,
@@ -104829,6 +108769,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 307000,
    "breedRank": 3070,
    "desc": "Large amounts of water pour from what is thought to be its nose,\nthough some say that it is, in fact, just snot.\nThis has sparked a fierce debate among Pal scholars.",
    "drops": [
@@ -104859,6 +108801,7 @@ window.PAL_DATA = {
    "iconFrom": "Ganesha",
    "id": "BOSS_Ganesha",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Teafant (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -104921,12 +108864,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "Ganesha",
    "unreleased": false,
    "work": {
     "watering": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 79000,
    "breedRank": 790,
    "desc": "Those stones on its back are not just cargo.\nSet them down somewhere distant and they will slowly make their way back home.",
    "drops": [
@@ -104963,6 +108909,7 @@ window.PAL_DATA = {
    "iconFrom": "CubeTurtle",
    "id": "BOSS_CubeTurtle",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Tetroise (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -105028,12 +108975,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "CubeTurtle",
    "unreleased": false,
    "work": {
     "mining": 4
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 20000,
    "breedRank": 200,
    "desc": "Even if the stones on its back were to be removed,\nTetroise Primo will know where they are.\nNo matter how far apart, it will always track them down.",
    "drops": [
@@ -105070,6 +109020,7 @@ window.PAL_DATA = {
    "iconFrom": "CubeTurtle_Neutral",
    "id": "BOSS_CubeTurtle_Neutral",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Tetroise Primo (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -105133,12 +109084,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 80
    },
+   "tribe": "CubeTurtle_Neutral",
    "unreleased": false,
    "work": {
     "mining": 6
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 273000,
    "breedRank": 2730,
    "desc": "A frightening Pal that produces exploding eggs.\nIt often fires these eggs from its rear end as a form of defense,\nbut when spent, the Pal itself explodes.",
    "drops": [
@@ -105175,6 +109129,7 @@ window.PAL_DATA = {
    "iconFrom": "ColorfulBird",
    "id": "BOSS_ColorfulBird",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Tocotoco (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -105238,12 +109193,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 60
    },
+   "tribe": "ColorfulBird",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 234000,
    "breedRank": 2340,
    "desc": "Often appears out of the blue to flaunt its prized wings in front of other Pals.\nAlthough this appears to be an intimidation tactic,\nthe Pal seems to derive some kind of pleasure from the display.",
    "drops": [
@@ -105280,6 +109238,7 @@ window.PAL_DATA = {
    "iconFrom": "CatBat",
    "id": "BOSS_CatBat",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Tombat (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -105341,6 +109300,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 140
    },
+   "tribe": "CatBat",
    "unreleased": false,
    "work": {
     "gathering": 2,
@@ -105349,6 +109309,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "While some say that it flails around to mimic flowers\nswaying in the wind and avoid predators,\nothers argue that a crimson flower thrashing violently at high speeds is simply so unsettling that nothing dares approach it.",
    "drops": [
@@ -105385,6 +109347,7 @@ window.PAL_DATA = {
    "iconFrom": "RedFlowerBird",
    "id": "PREDATOR_RedFlowerBird",
    "kind": "other",
+   "maleChance": 50,
    "name": "Tropicaw",
    "no": "",
    "nocturnal": false,
@@ -105458,6 +109421,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "RedFlowerBird",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -105465,6 +109429,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 135000,
    "breedRank": 1350,
    "desc": "While some say that it flails around to mimic flowers\nswaying in the wind and avoid predators,\nothers argue that a crimson flower thrashing violently at high speeds is simply so unsettling that nothing dares approach it.",
    "drops": [
@@ -105501,6 +109467,7 @@ window.PAL_DATA = {
    "iconFrom": "RedFlowerBird",
    "id": "BOSS_RedFlowerBird",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Tropicaw (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -105562,6 +109529,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "RedFlowerBird",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -105569,6 +109537,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 310000,
    "breedRank": 3100,
    "desc": "",
    "drops": [],
@@ -105578,6 +109548,7 @@ window.PAL_DATA = {
    "iconFrom": "YakushimaBoss001",
    "id": "RAID_YakushimaBoss001_Green",
    "kind": "other",
+   "maleChance": 50,
    "name": "True Eye of Cthulhu",
    "no": "",
    "nocturnal": false,
@@ -105599,10 +109570,13 @@ window.PAL_DATA = {
     "support": 100,
     "walk": -1
    },
+   "tribe": "YakushimaBoss001_Green",
    "unreleased": false,
    "work": {}
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 241000,
    "breedRank": 2410,
    "desc": "To protect its fragile body, it developed an incredibly tough shell.\nUnfortunately, it's utterly defenseless underneath.\nEven a little tickle could knock it out cold.",
    "drops": [
@@ -105639,6 +109613,7 @@ window.PAL_DATA = {
    "iconFrom": "TentacleTurtle",
    "id": "BOSS_TentacleTurtle",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Turtacle (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -105700,6 +109675,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "TentacleTurtle",
    "unreleased": false,
    "work": {
     "mining": 1,
@@ -105708,6 +109684,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 133000,
    "breedRank": 1330,
    "desc": "To protect its fragile body, it developed an incredibly tough shell.\nWith most of its senses concentrated in its limbs and shell,\nit can’t even tell if someone quietly touches its core.",
    "drops": [
@@ -105745,6 +109723,7 @@ window.PAL_DATA = {
    "iconFrom": "TentacleTurtle_Ground",
    "id": "BOSS_TentacleTurtle_Ground",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Turtacle Terra (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -105808,6 +109787,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "TentacleTurtle_Ground",
    "unreleased": false,
    "work": {
     "mining": 3,
@@ -105816,6 +109796,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "",
    "drops": [],
@@ -105828,6 +109810,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "CandleWitch",
    "kind": "other",
+   "maleChance": 50,
    "name": "Unidentified Pal",
    "no": "",
    "nocturnal": true,
@@ -105849,6 +109832,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": -1
    },
+   "tribe": "CandleWitch",
    "unreleased": true,
    "work": {
     "handiwork": 4,
@@ -105857,6 +109841,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "",
    "drops": [],
@@ -105868,6 +109854,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "StrawHatCat",
    "kind": "other",
+   "maleChance": 50,
    "name": "Unidentified Pal",
    "no": "",
    "nocturnal": false,
@@ -105889,6 +109876,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": -1
    },
+   "tribe": "Strawhatcat",
    "unreleased": true,
    "work": {
     "farming": 3,
@@ -105896,6 +109884,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "",
    "drops": [],
@@ -105908,6 +109898,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "VolcanicTurtle",
    "kind": "other",
+   "maleChance": 50,
    "name": "Unidentified Pal",
    "no": "",
    "nocturnal": false,
@@ -105929,6 +109920,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": -1
    },
+   "tribe": "VolcanicTurtle",
    "unreleased": true,
    "work": {
     "kindling": 5,
@@ -105936,6 +109928,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "",
    "drops": [],
@@ -105948,6 +109942,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BOSS_CandleWitch",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Unidentified Pal (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -105969,6 +109964,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": -1
    },
+   "tribe": "CandleWitch",
    "unreleased": true,
    "work": {
     "handiwork": 4,
@@ -105977,6 +109973,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "",
    "drops": [],
@@ -105988,6 +109986,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BOSS_StrawHatCat",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Unidentified Pal (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -106009,6 +110008,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": -1
    },
+   "tribe": "Strawhatcat",
    "unreleased": true,
    "work": {
     "farming": 3,
@@ -106016,6 +110016,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "",
    "drops": [],
@@ -106028,6 +110030,7 @@ window.PAL_DATA = {
    "iconFrom": null,
    "id": "BOSS_VolcanicTurtle",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Unidentified Pal (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -106049,6 +110052,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": -1
    },
+   "tribe": "VolcanicTurtle",
    "unreleased": true,
    "work": {
     "kindling": 5,
@@ -106056,6 +110060,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 227000,
    "breedRank": 2270,
    "desc": "It used to be considered an emissary of the Thunder God,\nand thus was not hunted by people.\nHowever, after witnesses observed one die from a lightning strike,\nits reverence faded, and it quite literally fell into the role of a workhorse.",
    "drops": [
@@ -106092,6 +110098,7 @@ window.PAL_DATA = {
    "iconFrom": "Kirin",
    "id": "BOSS_Kirin",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Univolt (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -106161,6 +110168,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "Kirin",
    "unreleased": false,
    "work": {
     "electricity": 3,
@@ -106168,6 +110176,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 54000,
    "breedRank": 540,
    "desc": "It used to be considered an emissary of the Winter God,\nand thus was not hunted by people.\nHowever, after witnesses observed one lose its footing on the ice,\nits reverence faded, and it quite literally slid into the role of a workhorse.",
    "drops": [
@@ -106210,6 +110220,7 @@ window.PAL_DATA = {
    "iconFrom": "Kirin_Ice",
    "id": "BOSS_Kirin_Ice",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Univolt Cryst (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -106274,6 +110285,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "Kirin_Ice",
    "unreleased": false,
    "work": {
     "cooling": 6,
@@ -106281,6 +110293,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 148000,
    "breedRank": 1480,
    "desc": "The castle was filled with the king's favorite flowers.\nA great battle ensued, and flames approached the castle.\nAmidst the chaos, the spirit of a flower appeared.\n- From the fairy tale, |The King's Flower.|",
    "drops": [
@@ -106323,6 +110337,7 @@ window.PAL_DATA = {
    "iconFrom": "VioletFairy",
    "id": "BOSS_VioletFairy",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Vaelet (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -106386,6 +110401,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 150
    },
+   "tribe": "VioletFairy",
    "unreleased": false,
    "work": {
     "farming": 2,
@@ -106397,6 +110413,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 190000,
    "breedRank": 1900,
    "desc": "In older paintings, it is depicted as much smaller than it is today.\nFor reasons unknown, various parts of its body have begun to\nelongate rapidly in recent years, and it is predicted to reach nearly\nten times its current size within the next century.",
    "drops": [
@@ -106427,6 +110445,7 @@ window.PAL_DATA = {
    "iconFrom": "LongCat",
    "id": "BOSS_LongCat",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Valentail (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -106488,12 +110507,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 70
    },
+   "tribe": "LongCat",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "The melodies of a flute made from the exoskeleton of a Vanwyrm\nare said to cross whole mountain ranges.\nIn ages past, such flutes were used to signal an attack.",
    "drops": [
@@ -106537,6 +110559,7 @@ window.PAL_DATA = {
    "iconFrom": "BirdDragon",
    "id": "PREDATOR_BirdDragon",
    "kind": "other",
+   "maleChance": 50,
    "name": "Vanwyrm",
    "no": "",
    "nocturnal": true,
@@ -106614,6 +110637,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 350
    },
+   "tribe": "BirdDragon",
    "unreleased": false,
    "work": {
     "kindling": 2,
@@ -106621,6 +110645,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 165000,
    "breedRank": 1650,
    "desc": "The melodies of a flute made from the exoskeleton of a Vanwyrm\nare said to cross whole mountain ranges.\nIn ages past, such flutes were used to signal an attack.",
    "drops": [
@@ -106658,6 +110684,7 @@ window.PAL_DATA = {
    "iconFrom": "BirdDragon",
    "id": "BOSS_BirdDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Vanwyrm (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -106727,6 +110754,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 350
    },
+   "tribe": "BirdDragon",
    "unreleased": false,
    "work": {
     "kindling": 2,
@@ -106734,6 +110762,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 143000,
    "breedRank": 1430,
    "desc": "The melodies of a flute made from the exoskeleton of a Vanwyrm Cryst\nare said to cross whole mountain ranges.\nIn ages past, such flutes were used to signal victory in battle.",
    "drops": [
@@ -106771,6 +110801,7 @@ window.PAL_DATA = {
    "iconFrom": "BirdDragon_Ice",
    "id": "BOSS_BirdDragon_Ice",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Vanwyrm Cryst (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -106840,6 +110871,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 350
    },
+   "tribe": "BirdDragon_Ice",
    "unreleased": false,
    "work": {
     "cooling": 2,
@@ -106847,6 +110879,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Whenever it's confused, it resorts to consulting with the snakes on its head.\nHowever, since they're all ultimately the same being, it comes to understand that nothing is understood.",
    "drops": [
@@ -106883,6 +110917,7 @@ window.PAL_DATA = {
    "iconFrom": "SnakeGirl",
    "id": "PREDATOR_SnakeGirl",
    "kind": "other",
+   "maleChance": 40,
    "name": "Venusa",
    "no": "",
    "nocturnal": true,
@@ -106948,6 +110983,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "SnakeGirl",
    "unreleased": false,
    "work": {
     "gathering": 6,
@@ -106957,6 +110993,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 97000,
    "breedRank": 970,
    "desc": "Whenever it's confused, it resorts to consulting with the snakes on its head.\nHowever, since they're all ultimately the same being, it comes to understand that nothing is understood.",
    "drops": [
@@ -106993,6 +111031,7 @@ window.PAL_DATA = {
    "iconFrom": "SnakeGirl",
    "id": "BOSS_SnakeGirl",
    "kind": "alpha",
+   "maleChance": 40,
    "name": "Venusa (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -107054,6 +111093,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "SnakeGirl",
    "unreleased": false,
    "work": {
     "gathering": 6,
@@ -107063,6 +111103,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 116000,
    "breedRank": 1160,
    "desc": "Land that Verdash has run across becomes extremely fertile,\nwith thick vegetation growing soon after.\nIt will not run anywhere that herbicide has been used.",
    "drops": [
@@ -107105,6 +111147,7 @@ window.PAL_DATA = {
    "iconFrom": "GrassRabbitMan",
    "id": "BOSS_GrassRabbitMan",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Verdash (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -107170,6 +111213,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 195
    },
+   "tribe": "GrassRabbitMan",
    "unreleased": false,
    "work": {
     "gathering": 5,
@@ -107180,6 +111224,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 306000,
    "breedRank": 3060,
    "desc": "The idol of Palpagos Island.\nIf you bully a Vixy,\nyou best be prepared to become enemies with the whole world.",
    "drops": [
@@ -107216,6 +111262,7 @@ window.PAL_DATA = {
    "iconFrom": "CuteFox",
    "id": "BOSS_CuteFox",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Vixy (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -107277,6 +111324,7 @@ window.PAL_DATA = {
     "support": 140,
     "walk": 60
    },
+   "tribe": "CuteFox",
    "unreleased": false,
    "work": {
     "farming": 1,
@@ -107284,6 +111332,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 128000,
    "breedRank": 1280,
    "desc": "The ultra-hard armor surrounding its body is\nextremely strong and heat resistant.\nEven a napalm blast would hardly leave a scratch.",
    "drops": [
@@ -107321,6 +111371,7 @@ window.PAL_DATA = {
    "iconFrom": "HerculesBeetle",
    "id": "BOSS_HerculesBeetle",
    "kind": "alpha",
+   "maleChance": 85,
    "name": "Warsect (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -107384,6 +111435,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 110
    },
+   "tribe": "HerculesBeetle",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -107393,6 +111445,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 63000,
    "breedRank": 630,
    "desc": "The ultra-hard armor surrounding its body is\nextremely strong and heat resistant.\nIt doesn't flinch even if a Mammorest steps on it.",
    "drops": [
@@ -107423,6 +111477,7 @@ window.PAL_DATA = {
    "iconFrom": "HerculesBeetle_Ground",
    "id": "BOSS_HerculesBeetle_Ground",
    "kind": "alpha",
+   "maleChance": 85,
    "name": "Warsect Terra (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -107486,6 +111541,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 110
    },
+   "tribe": "HerculesBeetle_Ground",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -107494,6 +111550,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 71000,
    "breedRank": 710,
    "desc": "When it sleeps, Pals often mistake it for a drifting piece of ice and rest on it.\nAlthough gentle and unwilling to push them away when awake,\nit feels quietly stressed by the intrusion on its personal space.",
    "drops": [
@@ -107543,6 +111601,7 @@ window.PAL_DATA = {
    "iconFrom": "IceNarwhal",
    "id": "BOSS_IceNarwhal",
    "kind": "alpha",
+   "maleChance": 58,
    "name": "Whalaska (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -107608,6 +111667,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 250
    },
+   "tribe": "IceNarwhal",
    "unreleased": false,
    "work": {
     "cooling": 6,
@@ -107615,6 +111675,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 37000,
    "breedRank": 370,
    "desc": "Determined never to be mistaken for drift ice again,\nit turned bright red through sheer will.\nUnfortunately, some Pals can’t see red.\nSo despite its efforts, its personal space continues to be invaded.",
    "drops": [
@@ -107664,6 +111726,7 @@ window.PAL_DATA = {
    "iconFrom": "IceNarwhal_Fire",
    "id": "BOSS_IceNarwhal_Fire",
    "kind": "alpha",
+   "maleChance": 42,
    "name": "Whalaska Ignis (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -107729,6 +111792,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 250
    },
+   "tribe": "IceNarwhal_Fire",
    "unreleased": false,
    "work": {
     "cooling": 6,
@@ -107736,6 +111800,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 225000,
    "breedRank": 2250,
    "desc": "The ghostly hands behind it embody the souls of all humans\nwho have raised its kind.\nLately, they seem to have reached a unanimous consensus to dote on Wispaw.",
    "drops": [
@@ -107772,6 +111838,7 @@ window.PAL_DATA = {
    "iconFrom": "GhostBlackCat",
    "id": "BOSS_GhostBlackCat",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Wispaw (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -107833,6 +111900,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 120
    },
+   "tribe": "GhostBlackCat",
    "unreleased": false,
    "work": {
     "handiwork": 2,
@@ -107842,6 +111910,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 118000,
    "breedRank": 1180,
    "desc": "At the end of its life, a new star appears somewhere in the skies,\nglowing with the weight of its memories.",
    "drops": [
@@ -107878,6 +111948,7 @@ window.PAL_DATA = {
    "iconFrom": "MoonChild",
    "id": "BOSS_MoonChild",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Wistella (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -107939,6 +112010,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 130
    },
+   "tribe": "MoonChild",
    "unreleased": false,
    "work": {
     "handiwork": 6,
@@ -107947,6 +112019,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 208000,
    "breedRank": 2080,
    "desc": "With the power of light, it produces arcane phenomena.\nIt prefers to eat food well-done and is particularly hostile towards Katress.",
    "drops": [
@@ -107983,6 +112057,7 @@ window.PAL_DATA = {
    "iconFrom": "FoxMage",
    "id": "BOSS_FoxMage",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Wixen (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -108044,6 +112119,7 @@ window.PAL_DATA = {
     "support": 120,
     "walk": 145
    },
+   "tribe": "FoxMage",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -108052,6 +112128,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 149000,
    "breedRank": 1490,
    "desc": "Due to its upbringing,\nit no longer cares about whether its food is cooked enough.\nThis Pal stopped worrying about those details,\nand just prefers its food to be as sweet as possible.\nNot on good terms with Katress Ignis.",
    "drops": [
@@ -108089,6 +112167,7 @@ window.PAL_DATA = {
    "iconFrom": "FoxMage_Dark",
    "id": "BOSS_FoxMage_Dark",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Wixen Noct (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -108150,6 +112229,7 @@ window.PAL_DATA = {
     "support": 120,
     "walk": 145
    },
+   "tribe": "FoxMage_Dark",
    "unreleased": false,
    "work": {
     "handiwork": 4,
@@ -108158,6 +112238,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 282000,
    "breedRank": 2820,
    "desc": "Its entire body is 18,000 times sweeter than sugar.\nCarnivorous Pals lured by its scent will find themselves\noverwhelmed by sweetness\nand even pass out should they take a bite of this Pal.",
    "drops": [
@@ -108194,6 +112276,7 @@ window.PAL_DATA = {
    "iconFrom": "SweetsSheep",
    "id": "BOSS_SweetsSheep",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Woolipop (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -108256,12 +112339,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "SweetsSheep",
    "unreleased": false,
    "work": {
     "farming": 1
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 203000,
    "breedRank": 2030,
    "desc": "Its fur emits a sweet smell, but its meat is disgustingly bitter.\nCarnivorous Pals lured by its scent into taking a bite will find themselves overwhelmed by the foul taste and pass out.",
    "drops": [
@@ -108298,6 +112384,7 @@ window.PAL_DATA = {
    "iconFrom": "SweetsSheep_Ground",
    "id": "BOSS_SweetsSheep_Ground",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Woolipop Terra (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -108360,12 +112447,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "SweetsSheep_Ground",
    "unreleased": false,
    "work": {
     "farming": 1
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "Researchers once tried to shave off its hair to reveal its true form.\nIn the end, only hair was left, as if that was all there was to begin with.",
    "drops": [
@@ -108402,6 +112492,7 @@ window.PAL_DATA = {
    "iconFrom": "Yeti",
    "id": "PREDATOR_Yeti",
    "kind": "other",
+   "maleChance": 50,
    "name": "Wumpo",
    "no": "",
    "nocturnal": false,
@@ -108476,6 +112567,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "Yeti",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -108485,6 +112577,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 83000,
    "breedRank": 830,
    "desc": "Researchers once tried to shave off its hair to reveal its true form.\nIn the end, only hair was left, as if that was all there was to begin with.",
    "drops": [
@@ -108521,6 +112615,7 @@ window.PAL_DATA = {
    "iconFrom": "Yeti",
    "id": "BOSS_Yeti",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Wumpo (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -108591,6 +112686,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "Yeti",
    "unreleased": false,
    "work": {
     "cooling": 5,
@@ -108600,6 +112696,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 61000,
    "breedRank": 610,
    "desc": "Researchers once tried to cut the grass off its body to reveal its true form.\nIn the end, only grass was left, as if that was all there was to begin with.",
    "drops": [
@@ -108630,6 +112728,7 @@ window.PAL_DATA = {
    "iconFrom": "Yeti_Grass",
    "id": "BOSS_Yeti_Grass",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Wumpo Botan (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -108700,6 +112799,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 100
    },
+   "tribe": "Yeti_Grass",
    "unreleased": false,
    "work": {
     "handiwork": 3,
@@ -108709,6 +112809,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 99000,
    "breedRank": 990,
    "desc": "Consumes information and turns it into energy.\nRegularly seems to be sending information to someone.\n- Hello? What was the message you just sent? I devoured it before checking.",
    "drops": [
@@ -108745,6 +112847,7 @@ window.PAL_DATA = {
    "iconFrom": "WhiteAlienDragon",
    "id": "BOSS_WhiteAlienDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Xenogard (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -108811,12 +112914,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 230
    },
+   "tribe": "WhiteAlienDragon",
    "unreleased": false,
    "work": {
     "mining": 4
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "-Destination reached. Priority: Locate entity |Supersonic Dragon|\n-Note: Conquest deadline exceeded by years.\n-Update: No conquest traces found. Naturalization confirmed. Commence elimination protocol.\n-Staff Memo: Refrain from forgetting or consuming critical data!",
    "drops": [
@@ -108836,6 +112942,7 @@ window.PAL_DATA = {
    "iconFrom": "DarkMechaDragon",
    "id": "RAID_DarkMechaDragon",
    "kind": "other",
+   "maleChance": 50,
    "name": "Xenolord",
    "no": "",
    "nocturnal": true,
@@ -108915,12 +113022,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 3000
    },
+   "tribe": "DarkMechaDragon",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 999900,
    "breedRank": 9999,
    "desc": "-Destination reached. Priority: Locate entity |Supersonic Dragon|\n-Note: Conquest deadline exceeded by years.\n-Update: No conquest traces found. Naturalization confirmed. Commence elimination protocol.\n-Staff Memo: Refrain from forgetting or consuming critical data!",
    "drops": [
@@ -108940,6 +113050,7 @@ window.PAL_DATA = {
    "iconFrom": "DarkMechaDragon",
    "id": "RAID_DarkMechaDragon_2",
    "kind": "other",
+   "maleChance": 50,
    "name": "Xenolord",
    "no": "",
    "nocturnal": true,
@@ -109043,12 +113154,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 3000
    },
+   "tribe": "DarkMechaDragon",
    "unreleased": false,
    "work": {
     "gathering": 1
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 40000,
    "breedRank": 400,
    "desc": "-Destination reached. Priority: Locate entity |Supersonic Dragon|\n-Note: Conquest deadline exceeded by years.\n-Update: No conquest traces found. Naturalization confirmed. Commence elimination protocol.\n-Staff Memo: Refrain from forgetting or consuming critical data!",
    "drops": [
@@ -109080,6 +113194,7 @@ window.PAL_DATA = {
    "iconFrom": "DarkMechaDragon",
    "id": "BOSS_DarkMechaDragon",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Xenolord (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -109146,12 +113261,15 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 200
    },
+   "tribe": "DarkMechaDragon",
    "unreleased": false,
    "work": {
     "gathering": 2
    }
   },
   {
+   "breedIgnore": true,
+   "breedPriority": 182000,
    "breedRank": 1820,
    "desc": "Can send information and convert it into energy by forgetting it.\nRegularly seems to be sending information to someone.\n- Respond. Target located. Proceed to immediate destruction.",
    "drops": [
@@ -109182,6 +113300,7 @@ window.PAL_DATA = {
    "iconFrom": "DarkAlien",
    "id": "BOSS_DarkAlien",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Xenovader (Alpha)",
    "no": "",
    "nocturnal": true,
@@ -109245,6 +113364,7 @@ window.PAL_DATA = {
     "support": 100,
     "walk": 245
    },
+   "tribe": "DarkAlien",
    "unreleased": false,
    "work": {
     "lumbering": 3,
@@ -109252,6 +113372,8 @@ window.PAL_DATA = {
    }
   },
   {
+   "breedIgnore": false,
+   "breedPriority": 223000,
    "breedRank": 2230,
    "desc": "It has a strong sense of justice and despises evil.\nIn the past they were faithful and loving companions to the islanders.\nNowadays, Yakumos are hostile to humans wherever they spot them.",
    "drops": [
@@ -109282,6 +113404,7 @@ window.PAL_DATA = {
    "iconFrom": "GuardianDog",
    "id": "BOSS_GuardianDog",
    "kind": "alpha",
+   "maleChance": 50,
    "name": "Yakumo (Alpha)",
    "no": "",
    "nocturnal": false,
@@ -109353,6 +113476,7 @@ window.PAL_DATA = {
     "support": 110,
     "walk": 110
    },
+   "tribe": "GuardianDog",
    "unreleased": false,
    "work": {
     "gathering": 2

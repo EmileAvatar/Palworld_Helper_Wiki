@@ -306,6 +306,11 @@ for key, m in monsters.items():
         "food": m.get("FoodAmount", 0),
         "nocturnal": bool(m.get("Nocturnal")),
         "breedRank": m.get("CombiRank", 0),
+        # breeding: tie-breaker when two Pals have the same rank (lower wins), "only from special pairs", male chance %
+        "breedPriority": m.get("CombiDuplicatePriority", 0),
+        "tribe": enum(m.get("Tribe")) or key,   # species for breeding (an Alpha breeds as its normal Pal)
+        "breedIgnore": bool(m.get("IgnoreCombi")),
+        "maleChance": m.get("MaleProbability", 50),
         "price": m.get("Price", 0),
         "drops": drops_by_pal.get(key) or drops_by_pal.get(base) or [],
         "partner": partner_skill(key, base, m),   # {name, desc, groups, gear} or None
@@ -514,6 +519,19 @@ for bid, b in build_rows.items():
     buildings.append(e)
 buildings.sort(key=lambda x: (x["cat"], x["sort"], x["name"], x["id"]))
 
+# ---------------- breeding: special parent pairs (override the breeding-rank rule) ----------------
+# DT_PalCombiUnique: parents are species ("tribes"), optionally with a gender; the child is a Pal id.
+# It also holds "X + X = X" rows: the only way to breed Pals flagged IgnoreCombi (e.g. Jetragon).
+GENDER = {"Male": "m", "Female": "f"}
+breed_unique = []
+for _, u in sorted(rows(os.path.join(DT, "Character", "DT_PalCombiUnique.json")).items(), key=lambda kv: int(kv[0]) if kv[0].isdigit() else 0):
+    pair = {"a": enum(u.get("ParentTribeA")), "b": enum(u.get("ParentTribeB")), "child": u.get("ChildCharacterID")}
+    for side in ("A", "B"):
+        g = GENDER.get(enum(u.get(f"ParentGender{side}")))
+        if g:
+            pair["g" + side.lower()] = g
+    breed_unique.append(pair)
+
 # ---------------- write ----------------
 os.makedirs(OUT, exist_ok=True)
 with open(os.path.join(OUT, "data.js"), "w", encoding="utf-8", newline="\n") as f:
@@ -521,7 +539,8 @@ with open(os.path.join(OUT, "data.js"), "w", encoding="utf-8", newline="\n") as 
     json.dump({"pals": pals, "items": items, "stations": stations, "buildings": buildings,
                "work": [{"key": k, "name": n} for _, k, n in WORK],
                "skillGroups": [{"key": k, "name": n} for k, n, _ in SKILL_GROUPS],
-               "activeSkills": active_skills, "passiveSkills": passive_skills}, f, indent=1, sort_keys=True, ensure_ascii=False)
+               "activeSkills": active_skills, "passiveSkills": passive_skills,
+               "breedUnique": breed_unique}, f, indent=1, sort_keys=True, ensure_ascii=False)
     f.write(";\n")
 icons = sum(len(files) for _, _, files in os.walk(os.path.join(OUT, "icons")))
 print(f"pals {len(pals)} ({sum(p['kind'] == 'dex' for p in pals)} Paldeck) | items {len(items)} "

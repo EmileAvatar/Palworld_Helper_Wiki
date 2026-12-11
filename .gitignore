@@ -16,3 +16,4 @@ desktop.ini
 
 # local dev copy of index.html (kept for future work, not published)
 mockup.html
+tools/paldb_cache/

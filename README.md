@@ -19,9 +19,14 @@ A single-page reference for Palworld Pals and crafting:
   - **Right side:** the total base resources, the **production chain** from raw material to finished item with the crafting station for each step, which Pals drop it, and what it's used in.
 - **Buildings** (top-right tab): every building, by build-menu category and type, plus an **Ancient Technology** group; ordered by tech level or name. Storage shows its slot count.
   - **Right side:** build cost and base resources, tech level and points, power use, the **Pal work** it needs, what has to be done first (tower boss, lab research, earlier tech), and for crafting stations everything made there.
+- **Breeding** (top-right tab), using the game's own breeding data (breeding power, tie-breakers and the special parent pairs):
+  - **Calculator:** Parent A + Parent B = child (with ♂/♀ for the pairs where gender matters). Click any Pal to see every pair that makes it, the ones you can breed now first.
+  - **Path finder:** the fewest generations from the Pals you have to a target. If it can't be reached yet, it suggests Pals to catch.
+  - **My Pals:** tick the Pals you have (saved in your browser only). **Special pairs:** every combination that overrides the normal rule.
+  - Every Pal's info box also has a **Breed** tab listing the pairs that make it.
 - **Search** jumps to any Pal, item or building.
 
-Technology, Breeding and a Map are planned.
+Technology and a Map are planned.
 
 ## Links
 
@@ -38,8 +43,11 @@ Open `index.html` in a browser. There's no server or build step, and it works of
 ```
 index.html              the whole site (HTML, CSS and JS in one file)
 assets/data.js          generated game data: Pals, items, stations, skills
+assets/breeding.js      the breeding calculator (game rule), used by the site and the check script
 assets/icons/           Pal, item and building icons used by the site
 tools/export_data.py    rebuilds assets/ from a local export of the game files
+tools/check_breeding.js   checks assets/breeding.js against a local copy of paldb.gg's breeding answers
+tools/fetch_paldb_breeding.py  makes that local copy (slowly, once per Pal; not published)
 ```
 
 ## Refreshing the data after a game update
