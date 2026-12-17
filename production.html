@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Production · Palworld Helper Wiki (unofficial)</title>
+<meta name="description" content="Unofficial, non-commercial fan tool for Palworld: how much raw material an item or building needs, and what can be made from each ore.">
+<link rel="icon" type="image/png" href="assets/icons/pals/T_SheepBall_icon_normal.png">
+<!-- assets/data.js is made by tools/export_data.py from the game's own files -->
+<script src="assets/data.js"></script>
+<style>
+  :root {
+    --bg: #18222b; --bg2: #1f2d38; --box: #283a48; --box2: #314757; --line: #43596b;
+    --glow: #5fd4c4; --text: #e2ebf0; --muted: #91a6b5; --warn: #f2b84b; --raw: #d4a25e;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.4 "Segoe UI", system-ui, sans-serif;
+    display: grid; grid-template-rows: auto 1fr auto; overflow: hidden; }
+  button, input { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  a { color: var(--glow); }
+  img.ico { object-fit: contain; flex: none; }
+
+  header { display: flex; align-items: center; gap: 10px; padding: 10px 16px; background: var(--bg2); border-bottom: 1px solid var(--line); }
+  header h1 { font-size: 16px; margin: 0; font-weight: 600; white-space: nowrap; display: flex; align-items: center; gap: 8px; }
+  header h1 img { width: 30px; height: 30px; }
+  header h1 span { color: var(--muted); font-weight: 400; }
+  header nav { margin-left: auto; display: flex; gap: 8px; }
+  header nav a { text-decoration: none; padding: 5px 12px; border: 1px solid var(--line); border-radius: 4px; color: var(--text); }
+  header nav a:hover { border-color: var(--glow); }
+
+  main { display: grid; grid-template-columns: 320px 1fr; min-height: 0; }
+
+  /* ---------- left ---------- */
+  #side { display: flex; flex-direction: column; min-height: 0; background: var(--bg2); border-right: 1px solid var(--line); }
+  .pick { padding: 10px; border-bottom: 1px solid var(--line); }
+  .pick .lbl, .rawhead { font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  #grp { width: 100%; margin-top: 4px; padding: 7px 8px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; color: var(--text); font: inherit; }
+  #grp:focus { outline: none; border-color: var(--glow); }
+  #grp optgroup { color: var(--muted); font-style: normal; }
+  #grp option { color: var(--text); background: var(--bg2); }
+  #results .sub { padding: 6px 8px 2px 14px; font-size: 11px; color: var(--glow); font-weight: 600; }
+  .chooser { position: relative; margin-top: 6px; }
+  .chooser input { width: 100%; padding: 7px 10px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; }
+  .chooser input:focus { outline: none; border-color: var(--glow); }
+  #results { position: absolute; top: 100%; left: 0; right: 0; z-index: 20; background: var(--bg2); border: 1px solid var(--line);
+    max-height: 60vh; overflow-y: auto; display: none; box-shadow: 0 6px 16px rgba(0,0,0,.5); }
+  #results.open { display: block; }
+  #results .grp { padding: 6px 8px 2px; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  #results .r { display: flex; align-items: center; gap: 8px; padding: 3px 8px; cursor: pointer; }
+  #results .r:hover, #results .r.hi { background: var(--box2); }
+  #results .r img { width: 26px; height: 26px; }
+  #results .r small { margin-left: auto; color: var(--muted); }
+  .qty { display: flex; align-items: center; gap: 6px; margin-top: 8px; }
+  .qty button { width: 30px; height: 30px; background: var(--box); border: 1px solid var(--line); border-radius: 4px; }
+  .qty button:hover { border-color: var(--glow); }
+  .qty input { width: 80px; padding: 5px 8px; text-align: center; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; }
+  .qty span { color: var(--muted); font-size: 12px; }
+  #raws { overflow-y: auto; padding: 8px 10px 14px; }
+  .rawgrp { margin-bottom: 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--box); }
+  .rawgrp > summary { list-style: none; display: flex; align-items: center; gap: 8px; padding: 7px 10px; cursor: pointer; font-weight: 600; }
+  .rawgrp > summary::-webkit-details-marker { display: none; }
+  .rawgrp > summary::before { content: "▸"; color: var(--muted); transition: transform .15s; }
+  .rawgrp[open] > summary::before { transform: rotate(90deg); }
+  .rawgrp > summary small { margin-left: auto; color: var(--muted); font-weight: 400; }
+  .raw { display: flex; align-items: center; gap: 8px; width: 100%; padding: 4px 10px; background: none; border: 0; border-top: 1px solid var(--line); text-align: left; }
+  .raw:hover { background: var(--box2); }
+  .raw img { width: 26px; height: 26px; }
+  .raw .nm { flex: 1; }
+  .raw small { color: var(--muted); font-size: 12px; }
+  .raw b { color: var(--raw); font-weight: 600; }
+  .raw.dim { opacity: .38; }
+  .raw.sel { background: var(--box2); box-shadow: inset 3px 0 0 var(--glow); }
+
+  /* ---------- right ---------- */
+  #out { overflow-y: auto; padding: 16px 20px 30px; }
+  .hello { max-width: 640px; color: var(--muted); }
+  .hello h2 { color: var(--text); }
+  .title { display: flex; align-items: center; gap: 14px; margin-bottom: 6px; }
+  .title img { width: 64px; height: 64px; }
+  .title h2 { margin: 0; font-size: 22px; }
+  .title p { margin: 2px 0 0; color: var(--muted); }
+  h3 { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 22px 0 8px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { display: flex; align-items: center; gap: 8px; padding: 5px 12px 5px 6px; background: var(--box); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
+  .chip:hover { border-color: var(--glow); }
+  .chip img { width: 34px; height: 34px; }
+  .chip b { font-size: 16px; color: var(--raw); }
+  .chip.small img { width: 26px; height: 26px; }
+  .chip.small b { font-size: 14px; color: var(--text); }
+  table { border-collapse: collapse; width: 100%; max-width: 980px; }
+  th { text-align: left; font-size: 11px; color: var(--muted); font-weight: 600; padding: 4px 8px; border-bottom: 1px solid var(--line); }
+  td { padding: 4px 8px; border-bottom: 1px solid #2c3d4a; vertical-align: middle; }
+  td.n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td .it { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+  td .it:hover span { color: var(--glow); }
+  td .it img { width: 28px; height: 28px; }
+  td .spare { color: var(--muted); font-size: 12px; }
+  .st { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); }
+  .st img { width: 24px; height: 24px; }
+  .st i { font-style: normal; font-size: 12px; }
+  .step { color: var(--muted); font-size: 12px; }
+  tr.sec td { padding-top: 12px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--glow); font-weight: 700; border-bottom-color: var(--line); }
+  tr.sec td .step { text-transform: none; letter-spacing: 0; font-weight: 400; }
+  .src { display: flex; flex-direction: column; gap: 3px; }
+  .src .line { display: flex; align-items: center; gap: 6px; }
+  .src .how { flex: none; width: 46px; text-align: center; font-size: 11px; padding: 1px 0; border-radius: 3px; background: #4a2f2a; color: #ffb4a0; }
+  .src .how.ranch { background: #2f4a2c; color: #b6f0a8; }
+  .src .how.alpha { background: #4a3f22; color: #f2d58b; }
+  .src .morebtn { padding: 1px 7px; background: var(--box); border: 1px solid var(--line); border-radius: 10px; font-size: 12px; color: var(--muted); }
+  .src .morebtn:hover { color: var(--text); border-color: var(--glow); }
+  .src .rest { display: none; flex-wrap: wrap; gap: 2px; margin-left: 52px; }
+  .src .rest.open { display: flex; }
+  .src .pals { display: inline-flex; align-items: center; gap: 2px; }
+  .src a.pal img { width: 28px; height: 28px; object-fit: contain; border-radius: 50%; background: var(--box); }
+  .src a.pal:hover img { outline: 2px solid var(--glow); }
+  .src .more { font-size: 12px; color: var(--muted); margin-left: 3px; cursor: help; }
+
+  /* tree */
+  .tree, .tree ul { list-style: none; margin: 0; padding: 0; }
+  .tree ul { margin-left: 15px; padding-left: 14px; border-left: 1px dashed var(--line); }
+  .tree li { margin: 2px 0; }
+  .tree .node { display: inline-flex; align-items: center; gap: 7px; padding: 2px 8px 2px 3px; border-radius: 5px; cursor: pointer; }
+  .tree .node:hover { background: var(--box2); }
+  .tree .node img { width: 26px; height: 26px; }
+  .tree .node b { font-variant-numeric: tabular-nums; }
+  .tree .node.leaf b { color: var(--raw); }
+  .tree .node small { color: var(--muted); }
+  .tree .tog { display: inline-block; width: 16px; color: var(--muted); cursor: pointer; user-select: none; }
+  .tree li.shut > ul { display: none; }
+  h3 label { margin-left: 14px; text-transform: none; letter-spacing: 0; font-size: 13px; color: var(--text); font-weight: 400; cursor: pointer; }
+  h3 label input { vertical-align: -2px; margin-right: 4px; accent-color: var(--glow); }
+
+  /* ore first: stages from gathering (top) to the finished item (bottom) */
+  .stage { border: 1px solid var(--line); border-radius: 6px; background: var(--box); padding: 8px 10px 10px; max-width: 1100px; }
+  .stage .sh { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 6px; }
+  .stage .sh span { text-transform: none; letter-spacing: 0; font-weight: 400; }
+  .stage.gather { border-color: var(--raw); }
+  .stage.make { border-color: var(--glow); }
+  .arrow { text-align: center; color: var(--muted); font-size: 18px; line-height: 1; padding: 4px 0; max-width: 1100px; }
+  .cards { display: flex; flex-wrap: wrap; gap: 6px; }
+  .card { display: flex; align-items: center; gap: 7px; padding: 4px 10px 4px 5px; background: var(--bg2); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; transition: opacity .1s; }
+  .card img { width: 30px; height: 30px; }
+  .card b { font-variant-numeric: tabular-nums; }
+  .gather .card b { color: var(--raw); }
+  .card small { display: inline-flex; align-items: center; gap: 2px; color: var(--muted); margin-left: 4px; }
+  .card small img { width: 18px; height: 18px; }
+  .stages.hov .card { opacity: .35; }
+  .stages.hov .card.me { opacity: 1; border-color: var(--text); }
+  .stages.hov .card.in { opacity: 1; border-color: var(--raw); }
+  .stages.hov .card.out { opacity: 1; border-color: var(--glow); }
+
+  /* uses (what a raw material goes into) */
+  .lvl { margin-bottom: 14px; }
+  .lvl .chips { gap: 6px; }
+  .lvl .chip { padding: 3px 10px 3px 4px; }
+  .lvl .chip img { width: 26px; height: 26px; }
+  .lvl .chip span { font-size: 13px; }
+
+  footer { padding: 6px 16px; background: var(--bg2); border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+
+  @media (max-width: 760px) {
+    body { overflow: auto; display: block; }
+    main { display: block; }
+    #side { border-right: 0; border-bottom: 1px solid var(--line); }
+    #raws { max-height: 40vh; }
+    header nav a { padding: 4px 8px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1><img class="ico" src="assets/icons/pals/T_SheepBall_icon_normal.png" alt="">Palworld Helper Wiki <span>· production · unofficial</span></h1>
+  <nav><a href="map.html">Map</a><a href="index.html">← Wiki</a></nav>
+</header>
+<main>
+  <aside id="side">
+    <div class="pick">
+      <div class="lbl">Make</div>
+      <select id="grp" title="Group"></select>
+      <div class="chooser"><input id="q" placeholder="Choose an item, or type to search all…" autocomplete="off"><div id="results"></div></div>
+      <div class="qty"><button id="minus" title="Fewer">−</button><input id="n" type="number" min="1" value="1"><button id="plus" title="More">+</button><span id="qtyNote"></span></div>
+    </div>
+    <div id="raws"></div>
+  </aside>
+  <section id="out"></section>
+</main>
+<footer><b>Unofficial fan tool</b>, not affiliated with Pocketpair · <i>Palworld</i> © Pocketpair, Inc. · Recipes are read from the game's own files.</footer>
+
+<script>
+const D = window.PAL_DATA;
+if (!D) { document.body.innerHTML = "<p style='padding:20px'>Couldn't load assets/data.js. Run tools/export_data.py first.</p>"; throw new Error("no data"); }
+const BASE = "assets/";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const fmt = n => (Math.round(n * 100) / 100).toLocaleString();
+
+// ---------------- data ----------------
+// Building costs sometimes spell ids in lower case ("stone", "wood"), so look items up ignoring case.
+const itemById = {}, itemLower = {};
+for (const i of D.items) { itemById[i.id] = i; itemLower[i.id.toLowerCase()] = i; }
+const item = id => itemById[id] || itemLower[String(id).toLowerCase()];
+const norm = id => item(id)?.id || id;
+const stationById = Object.fromEntries([...D.buildings, ...D.stations].map(s => [s.id, s]));
+
+// Every "thing you can make": items with a recipe, and buildings with a cost (key "b:<id>").
+const MAKE = {};
+for (const i of D.items) if (i.recipe && Object.keys(i.recipe.inputs || {}).length)
+  MAKE[i.id] = { id: i.id, name: i.name, icon: i.icon, kind: i.typeA || "Item", amount: i.recipe.amount || 1,
+    inputs: Object.fromEntries(Object.entries(i.recipe.inputs).map(([k, v]) => [norm(k), v])),
+    stations: i.recipe.stations || [], hand: i.recipe.handcraft, work: i.recipe.work || 0 };
+for (const b of D.buildings) if (b.cost && Object.keys(b.cost).length)
+  MAKE["b:" + b.id] = { id: "b:" + b.id, name: b.name, icon: b.icon, kind: "Building", building: true, amount: 1,
+    inputs: Object.fromEntries(Object.entries(b.cost).map(([k, v]) => [norm(k), v])), stations: [], work: b.work || 0, cat: b.catName };
+
+// Items that turn into each other (e.g. Pal upgrade stones) would loop forever: treat those as raw.
+const LOOP = new Set();
+(function findLoops() {
+  const st = {};
+  const dfs = (id, path) => {
+    if (st[id] === 1) { path.slice(path.indexOf(id)).forEach(x => LOOP.add(x)); return; }
+    if (st[id] === 2) return;
+    st[id] = 1; path.push(id);
+    for (const k in MAKE[id]?.inputs || {}) dfs(k, path);
+    path.pop(); st[id] = 2;
+  };
+  Object.keys(MAKE).forEach(id => dfs(id, []));
+})();
+const recipeOf = id => LOOP.has(id) ? null : MAKE[id];
+const info = id => { const m = MAKE[id], i = item(id); return { name: m?.name || i?.name || id, icon: m?.icon || i?.icon }; };
+const img = (id, cls = "ico") => { const ic = info(id).icon; return ic ? `<img class="${cls}" src="${BASE + ic}" alt="" loading="lazy">` : `<span style="width:26px;display:inline-block"></span>`; };
+
+// Raw materials: used somewhere, never made (or part of a loop).
+const usedIn = {};  // raw/intermediate id -> [maker ids]
+for (const m of Object.values(MAKE)) for (const k in m.inputs) (usedIn[k] = usedIn[k] || []).push(m.id);
+const RAW = Object.keys(usedIn).filter(id => !recipeOf(id));
+const RAW_GROUPS = [
+  { id: "ore", name: "Ores & minerals", test: i => /MaterialOre|MaterialStone/.test(i?.typeB) },
+  { id: "wood", name: "Wood", test: i => i?.typeB === "MaterialWood" },
+  { id: "pal", name: "Pal drops", test: i => i?.typeB === "MaterialMonster" || i?.typeB === "MaterialJewelry" },
+  { id: "food", name: "Food & farming", test: i => i?.typeA === "Food" },
+  { id: "other", name: "Other", test: () => true },
+];
+const rawGroup = {};
+for (const id of RAW) rawGroup[id] = RAW_GROUPS.find(g => g.test(item(id))).id;
+
+// ---------------- where Pal materials come from ----------------
+// Hunt: the game's drop table (each Pal's drops). Ranch: read from the Pal's partner skill text, the sentence
+// that mentions the Ranch (e.g. "Sometimes drops Wool when assigned to Ranch.").
+const PAL_SRC = {};   // item id -> { hunt: [{ pal, rate, min, max }], alpha: [...same], ranch: [pal] }
+const src = id => PAL_SRC[id] || (PAL_SRC[id] = { hunt: [], alpha: [], ranch: [] });
+const ALPHAS = D.pals.filter(p => p.kind === "alpha" && !p.unreleased).length;
+const NAMES = D.items.map(i => [i.name, i.id]).filter(([n]) => n && n.length > 2).sort((a, b) => b[0].length - a[0].length);
+for (const p of D.pals) {
+  if ((p.kind !== "dex" && p.kind !== "alpha") || p.unreleased) continue;
+  for (const d of p.drops || []) src(norm(d.item))[p.kind === "alpha" ? "alpha" : "hunt"].push({ pal: p, rate: d.rate, min: d.min, max: d.max });
+  if (p.kind !== "dex") continue;
+  if (!p.partner?.groups?.includes("ranch")) continue;
+  for (let s of (p.partner.desc || "").split(/(?<=\.)\s+/).filter(s => /Ranch/.test(s))) {
+    for (const [n, id] of NAMES) if (s.includes(n)) { src(id).ranch.push(p); s = s.split(n).join("\u0000"); }  // longest names first
+  }
+}
+// Paldeck order (#001 first) so early-game Pals come first. Alphas use their normal Pal's number.
+const DEX_NO = {};
+for (const p of D.pals) if (p.kind === "dex" && p.no) DEX_NO[p.tribe || p.id] = DEX_NO[p.tribe || p.id] || p.no;
+const palNo = p => String(p.no || DEX_NO[p.tribe] || DEX_NO[p.id] || "999");
+const byDex = (a, b) => palNo(a).localeCompare(palNo(b), undefined, { numeric: true });
+for (const v of Object.values(PAL_SRC)) {
+  for (const k of ["hunt", "alpha"]) v[k].sort((a, b) => byDex(a.pal, b.pal));
+  v.ranch = [...new Set(v.ranch)].sort(byDex);
+}
+const fromPals = id => { const s = PAL_SRC[id]; return s && (s.hunt.length || s.alpha.length || s.ranch.length) ? s : null; };
+function palIcon(x) {
+  const p = x.pal || x;
+  const t = p.name + (x.rate != null ? ` · ${x.rate}% chance, ${x.min === x.max ? x.min : x.min + "–" + x.max}` : "");
+  return `<a class="pal" href="index.html#${esc(p.id)}" title="${esc(t)}"><img src="${BASE + p.icon}" alt="${esc(p.name)}" loading="lazy"></a>`;
+}
+// One line of Pals: the first `max`, then a small arrow that opens the rest underneath (same table cell).
+function palLine(tag, cls, list, max) {
+  const more = list.length - max;
+  return `<div class="line"><span class="how ${cls}">${tag}</span><span class="pals">${list.slice(0, max).map(palIcon).join("")}</span>`
+    + (more > 0 ? `<button class="morebtn" title="Show all ${list.length}">+${more} ▾</button></div><div class="rest">${list.slice(max).map(palIcon).join("")}</div>` : "</div>");
+}
+
+// ---------------- groups for the "Make" picker ----------------
+// Top dropdown = group; the list under it = that group's sub-groups and items. An item can sit in two groups
+// (High Quality Recovery Meds: an intermediate and a consumable).
+const SUB = {   // item typeB -> sub-group name (this order is the list order)
+  MaterialIngot: "Ingots & bars", MaterialProccessing: "Processed materials", MaterialMonster: "Pal souls",
+  WeaponMelee: "Melee", WeaponBow: "Bows & crossbows", WeaponCrossbow: "Bows & crossbows", WeaponHandgun: "Handguns",
+  WeaponAssaultRifle: "Rifles", WeaponShotgun: "Shotguns", WeaponGatlingGun: "Heavy guns", WeaponFlameThrower: "Heavy guns",
+  WeaponRocketLauncher: "Launchers", WeaponThrowObject: "Grenades", WeaponFishingRod: "Fishing rods", WeaponMetalDetector: "Tools",
+  ConsumeBullet: "Ammo", SPWeaponCaptureBall: "Spheres", CaptureItemModifier: "Sphere modules",
+  ArmorBody: "Body armor", ArmorHead: "Helmets", Shield: "Shields", Accessory: "Accessories", Essential_PalGear: "Pal Gear",
+  Drug: "Medicine", Medicine: "Medicine", ConsumePalRevive: "Medicine", ConsumeGainStatusPoints: "Remedies & elixirs",
+  ConsumePalAwakening: "Pal boosts", ConsumePalTalentUp: "Pal boosts", ConsumePalGainExp: "Pal boosts",
+  ConsumeFishingBait: "Bait", ConsumeOther: "Other", ReturnToBaseCamp: "Other",
+  FoodDishMeat: "Meat dishes", FoodDishFish: "Fish dishes", FoodDishVegetable: "Vegetable dishes",
+  Essential_AdditionalInventory: "Pouches", Essential_Lamp: "Lanterns", Glider: "Gliders", Essential_UnlockPlayerFuture: "Kits & feed bags",
+};
+const SUB_ORDER = [...new Set(Object.values(SUB)), "Other"];
+const GROUPS = [
+  { id: "inter", name: "Intermediates", sec: "Intermediates" },
+  { id: "weapons", name: "Weapons", sec: "Items" }, { id: "ammo", name: "Ammo", sec: "Items" },
+  { id: "spheres", name: "Spheres & modules", sec: "Items" }, { id: "armor", name: "Armor", sec: "Items" },
+  { id: "acc", name: "Accessories", sec: "Items" }, { id: "palgear", name: "Pal Gear", sec: "Items" },
+  { id: "consume", name: "Consumables", sec: "Items" }, { id: "food", name: "Food", sec: "Items" },
+  { id: "gear", name: "Gear & other", sec: "Items" },
+];
+const bcats = [];
+for (const b of D.buildings) if (b.catName && !bcats.includes(b.catName)) bcats.push(b.catName);
+for (const c of bcats) GROUPS.push({ id: "b:" + c, name: c, sec: "Buildings", label: "Buildings · " + c });
+for (const g of GROUPS) g.label = g.label || g.name;
+const groupById = Object.fromEntries(GROUPS.map(g => [g.id, g]));
+
+function itemGroup(i) {
+  const a = i.typeA, b = i.typeB;
+  if (a === "Weapon") return "weapons";
+  if (a === "Ammo") return "ammo";
+  if (a === "SpecialWeapon" || a === "CaptureItemModifier") return "spheres";
+  if (a === "Armor") return "armor";
+  if (a === "Accessory") return "acc";
+  if (b === "Essential_PalGear") return "palgear";
+  if (a === "Consume") return "consume";
+  if (a === "Food") return "food";
+  return "gear";
+}
+for (const m of Object.values(MAKE)) {
+  if (m.building) { const b = D.buildings.find(x => "b:" + x.id === m.id); m.groups = [["b:" + (b.catName || "Other"), b.typeName || "Other"]]; continue; }
+  const i = item(m.id), used = !!usedIn[m.id], g = [];
+  if (used || i.typeA === "Material") g.push(["inter", { MaterialIngot: 1, MaterialProccessing: 1, MaterialMonster: 1 }[i.typeB] ? SUB[i.typeB] : "Other"]);
+  if (i.typeA !== "Material" && !(used && i.typeA === "Food")) g.push([itemGroup(i), SUB[i.typeB] || "Other"]);
+  m.groups = g;
+}
+for (const g of GROUPS) g.count = Object.values(MAKE).filter(m => m.groups.some(x => x[0] === g.id)).length;
+
+function stationHtml(m) {
+  if (m.building) return `<span class="st"><i>Build${m.cat ? " · " + esc(m.cat) : ""}</i></span>`;
+  const s = m.stations.map(id => stationById[id]).filter(Boolean);
+  const first = s[0];
+  const all = s.map(x => x.name).join(", ");
+  return `<span class="st" title="${esc((m.hand ? "Hand craft, " : "") + all)}">${first?.icon ? `<img src="${BASE + first.icon}" alt="">` : ""}${first ? esc(first.name) : (m.hand ? "Hand craft" : "?")}${s.length > 1 ? `<i>+${s.length - 1} more</i>` : ""}</span>`;
+}
+
+// ---------------- the calculation ----------------
+// Totals: each made item's demand is collected from all its users first (longest-path order),
+// then rounded up to whole crafts, so shared parts are only made once.
+function plan(target, n) {
+  const depth = {};
+  const walk = (id, d) => {
+    if (depth[id] >= d) return;
+    depth[id] = d;
+    const m = recipeOf(id); if (m) for (const k in m.inputs) walk(k, d + 1);
+  };
+  walk(target, 0);
+  const need = { [target]: n }, crafts = {}, raw = {};
+  for (const id of Object.keys(depth).sort((a, b) => depth[a] - depth[b])) {
+    const m = recipeOf(id), q = need[id] || 0;
+    if (!m) { raw[id] = q; continue; }
+    const c = crafts[id] = Math.ceil(q / m.amount - 1e-9);
+    for (const k in m.inputs) need[k] = (need[k] || 0) + c * m.inputs[k];
+  }
+  return { depth, need, crafts, raw };
+}
+
+// Tree: per-path amounts (what this branch alone needs), with whole crafts at each step.
+function treeHtml(id, q, path) {
+  const m = recipeOf(id), i = info(id);
+  if (!m) return `<li><span class="node leaf" data-id="${esc(id)}">${img(id)}<b>${fmt(q)}</b> ${esc(i.name)}</span></li>`;
+  const c = Math.ceil(q / m.amount - 1e-9);
+  const kids = Object.entries(m.inputs).map(([k, v]) => path.includes(k) ? "" : treeHtml(k, c * v, [...path, k])).join("");
+  return `<li${path.length > 3 ? ' class="shut"' : ""}><span class="tog">▾</span><span class="node" data-id="${esc(id)}">${img(id)}<b>${fmt(q)}</b> ${esc(i.name)} <small>· ${c} craft${c === 1 ? "" : "s"}${m.amount > 1 ? ` of ${m.amount}` : ""}</small></span><ul>${kids}</ul></li>`;
+}
+
+// Ore first: the same totals as stages. Raw materials on top, then each item at the first step where
+// everything it needs exists, down to the finished item at the bottom.
+function stagesHtml(p) {
+  const stage = {};
+  const st = id => stage[id] ?? (stage[id] = recipeOf(id) ? 1 + Math.max(...Object.keys(recipeOf(id).inputs).map(st)) : 0);
+  Object.keys(p.depth).forEach(st);
+  const last = stage[state.target], rows = [];
+  for (let s = 0; s <= last; s++) {
+    let ids = Object.keys(stage).filter(id => stage[id] === s);
+    if (!ids.length) continue;
+    ids = s === 0 ? ids.sort((a, b) => (RAW_GROUPS.findIndex(g => g.id === rawGroup[a]) - RAW_GROUPS.findIndex(g => g.id === rawGroup[b])) || p.raw[b] - p.raw[a])
+                  : ids.sort((a, b) => info(a).name.localeCompare(info(b).name));
+    const card = id => {
+      const m = recipeOf(id), c = p.crafts[id];
+      const from = m ? `<small>← ${Object.entries(m.inputs).map(([k, v]) => `<span title="${esc(info(k).name)}">${img(k)}${fmt(v * c)}</span>`).join(" ")}</small>` : "";
+      return `<span class="card" data-id="${esc(id)}">${img(id)}<span>${esc(info(id).name)}</span><b>${fmt(s === 0 ? p.raw[id] : p.need[id])}</b>${from}</span>`;
+    };
+    const cls = s === 0 ? "gather" : s === last ? "make" : "";
+    const head = s === 0 ? `Gather <span>· get these first</span>` : s === last ? `Make <span>· ${MAKE[state.target].building ? "build" : esc(stationText(MAKE[state.target]))}</span>` : `Step ${s} <span>· made from the rows above</span>`;
+    rows.push(`<div class="stage ${cls}"><div class="sh">${head}</div><div class="cards">${ids.map(card).join("")}</div></div>`);
+  }
+  return `<div class="stages">${rows.join(`<div class="arrow">↓</div>`)}</div>`;
+}
+function stationText(m) { const s = stationById[m.stations[0]]; return s ? s.name : (m.hand ? "Hand craft" : ""); }
+
+// ---------------- state ----------------
+const state = { target: null, n: 1, raw: null, group: localStorage.getItem("palworldHelper.makeGroup") || "inter",
+  oreFirst: localStorage.getItem("palworldHelper.oreFirst") === "1" };
+if (!groupById[state.group]) state.group = "inter";
+function readHash() {
+  const h = new URLSearchParams(location.hash.slice(1));
+  const t = h.get("make"), r = h.get("raw");
+  state.target = t && MAKE[t] ? t : null;
+  state.n = Math.max(1, parseInt(h.get("n")) || 1);
+  state.raw = !state.target && r && usedIn[r] ? r : null;
+}
+function writeHash() {
+  const h = state.target ? `make=${encodeURIComponent(state.target)}${state.n > 1 ? "&n=" + state.n : ""}` : state.raw ? `raw=${encodeURIComponent(state.raw)}` : "";
+  history.replaceState(null, "", h ? "#" + h : location.pathname);
+}
+function setTarget(id, n) {
+  if (!MAKE[id]) { if (usedIn[id]) return setRaw(id); return; }
+  state.target = id; state.raw = null; if (n) state.n = n;
+  followGroup();
+  render();
+}
+function setRaw(id) { state.raw = id; state.target = null; render(); }
+
+// ---------------- left: raw list ----------------
+const rawsEl = document.getElementById("raws");
+function renderRaws(p) {
+  const open = {}; rawsEl.querySelectorAll("details").forEach(d => open[d.dataset.g] = d.open);
+  rawsEl.innerHTML = `<div class="rawhead" style="padding:2px 2px 6px">Raw materials</div>` + RAW_GROUPS.map(g => {
+    const ids = RAW.filter(id => rawGroup[id] === g.id).sort((a, b) => usedIn[b].length - usedIn[a].length || info(a).name.localeCompare(info(b).name));
+    if (!ids.length) return "";
+    const needed = p ? ids.filter(id => p.raw[id]).length : 0;
+    const isOpen = open[g.id] ?? (g.id === "ore" || g.id === "wood");
+    return `<details class="rawgrp" data-g="${g.id}"${isOpen || needed ? " open" : ""}><summary>${esc(g.name)} <small>${p ? needed + " needed" : ids.length}</small></summary>
+      ${ids.map(id => `<button class="raw${p && !p.raw[id] ? " dim" : ""}${state.raw === id ? " sel" : ""}" data-raw="${esc(id)}" title="Used in ${usedIn[id].length} recipe${usedIn[id].length === 1 ? "" : "s"}">
+        ${img(id)}<span class="nm">${esc(info(id).name)}</span>${p && p.raw[id] ? `<b>${fmt(p.raw[id])}</b>` : `<small>${usedIn[id].length}</small>`}</button>`).join("")}</details>`;
+  }).join("");
+}
+rawsEl.addEventListener("click", e => { const b = e.target.closest("[data-raw]"); if (b) setRaw(b.dataset.raw); });
+
+// ---------------- right ----------------
+const out = document.getElementById("out");
+function renderOut(p) {
+  if (state.target) {
+    const t = MAKE[state.target], made = p.crafts[state.target] * t.amount;
+    const steps = Object.keys(p.crafts).filter(id => id !== state.target).sort((a, b) => p.depth[b] - p.depth[a] || info(a).name.localeCompare(info(b).name));
+    const rawIds = Object.keys(p.raw).sort((a, b) => (RAW_GROUPS.findIndex(g => g.id === rawGroup[a]) - RAW_GROUPS.findIndex(g => g.id === rawGroup[b])) || p.raw[b] - p.raw[a]);
+    const palRaw = rawIds.filter(id => fromPals(id) && rawGroup[id] !== "ore" && rawGroup[id] !== "wood");   // mined / chopped stay out
+    const palRow = id => {
+      const s = fromPals(id);
+      // an Alpha of a species that already drops it adds nothing: show only the Alphas that are different
+      const tribes = new Set(s.hunt.map(h => h.pal.tribe || h.pal.id));
+      const alphas = s.alpha.length > ALPHAS / 2 ? s.alpha : s.alpha.filter(a => !tribes.has(a.pal.tribe || a.pal.id));
+      return `<tr><td><span class="it" data-id="${esc(id)}">${img(id)}<span>${esc(info(id).name)}</span></span></td>
+        <td class="n">${fmt(p.raw[id])}</td><td class="n"></td>
+        <td colspan="3"><div class="src">${s.ranch.length ? palLine("Ranch", "ranch", s.ranch, 8) : ""}
+          ${s.hunt.length ? palLine("Hunt", "", s.hunt, 8) : ""}
+          ${alphas.length > ALPHAS / 2 ? `<div class="line"><span class="how alpha">Alpha</span><span class="more" title="Alpha Pals are the big glowing ones with a name, found at set spots">Most Alpha Pals (${alphas.length})</span></div>`
+            : alphas.length ? palLine("Alpha", "alpha", alphas, 8) : ""}</div></td></tr>`;
+    };
+    const row = id => {
+      const m = recipeOf(id), c = p.crafts[id], spare = c * m.amount - p.need[id];
+      return `<tr><td><span class="it" data-id="${esc(id)}">${img(id)}<span>${esc(info(id).name)}</span></span></td>
+        <td class="n">${fmt(p.need[id])}${spare > 0 ? ` <span class="spare">(+${fmt(spare)} spare)</span>` : ""}</td>
+        <td class="n">${c}${m.amount > 1 ? ` <span class="spare">× ${m.amount}</span>` : ""}</td>
+        <td class="it-in">${Object.entries(m.inputs).map(([k, v]) => `<span class="st" title="${esc(info(k).name)}">${img(k)}${fmt(v * c)}</span>`).join(" ")}</td>
+        <td>${stationHtml(m)}</td><td class="n">${m.work ? fmt(m.work * c) : ""}</td></tr>`;
+    };
+    out.innerHTML = `
+      <div class="title">${img(state.target)}<div><h2>${state.n > 1 ? fmt(state.n) + " × " : ""}${esc(t.name)}</h2>
+        <p>${t.building ? "Building" : esc(t.kind)} · ${t.amount > 1 ? `one craft makes ${t.amount} · ${p.crafts[state.target]} craft${p.crafts[state.target] === 1 ? "" : "s"} make ${made}` : `${p.crafts[state.target]} craft${p.crafts[state.target] === 1 ? "" : "s"}`} · ${stationHtml(t)}</p></div></div>
+      <h3>Raw materials needed</h3>
+      <div class="chips">${rawIds.map(id => `<span class="chip" data-id="${esc(id)}" title="What else uses ${esc(info(id).name)}?">${img(id)}<span>${esc(info(id).name)}</span><b>${fmt(p.raw[id])}</b></span>`).join("")}</div>
+      <h3>Direct ingredients (for ${fmt(state.n)})</h3>
+      <div class="chips">${Object.entries(t.inputs).map(([k, v]) => `<span class="chip small" data-id="${esc(k)}">${img(k)}<span>${esc(info(k).name)}</span><b>${fmt(v * p.crafts[state.target])}</b></span>`).join("")}</div>
+      ${steps.length || palRaw.length ? `<h3>Make these first <span class="step">(top to bottom: each row only needs rows above it and raw materials)</span></h3>
+      <table><thead><tr><th>Item</th><th class="n">Need</th><th class="n">Crafts</th><th>Uses</th><th>Made at</th><th class="n">Work</th></tr></thead>
+        <tbody>${palRaw.length ? `<tr class="sec"><td colspan="6">From Pals <span class="step">· hunt them (drops) or keep them at a Ranch. Point at a Pal for the drop chance, click to open it.</span></td></tr>${palRaw.map(palRow).join("")}` : ""}
+        ${steps.length && palRaw.length ? `<tr class="sec"><td colspan="6">Crafted</td></tr>` : ""}${steps.map(row).join("")}</tbody></table>` : ""}
+      <h3>Production tree <label title="Turn the tree upside down: raw materials first, the finished item last"><input type="checkbox" id="oreFirst"${state.oreFirst ? " checked" : ""}>Ore first</label></h3>
+      ${state.oreFirst ? stagesHtml(p) : `<ul class="tree">${treeHtml(state.target, state.n, [state.target])}</ul>`}`;
+    return;
+  }
+  if (state.raw) {
+    // what can be made from this raw material, level by level
+    const seen = new Set([state.raw]), levels = []; let cur = [state.raw];
+    while (cur.length) {
+      const next = [];
+      for (const id of cur) for (const u of usedIn[id] || []) if (!seen.has(u)) { seen.add(u); next.push(u); }
+      if (next.length) levels.push(next);
+      cur = next.filter(id => !MAKE[id]?.building);
+    }
+    const total = seen.size - 1, i = item(state.raw);
+    const chip = id => `<span class="chip" data-id="${esc(id)}">${img(id)}<span>${esc(info(id).name)}</span></span>`;
+    out.innerHTML = `
+      <div class="title">${img(state.raw)}<div><h2>${esc(info(state.raw).name)}</h2>
+        <p>Raw material · used directly in ${usedIn[state.raw].length} recipe${usedIn[state.raw].length === 1 ? "" : "s"} · ${total} things can be made from it in the end</p></div></div>
+      ${i?.desc ? `<p style="color:var(--muted);max-width:700px;white-space:pre-line">${esc(i.desc)}</p>` : ""}
+      ${levels.map((lv, n) => {
+        const items = lv.filter(id => !MAKE[id].building).sort((a, b) => info(a).name.localeCompare(info(b).name));
+        const blds = lv.filter(id => MAKE[id].building).sort((a, b) => info(a).name.localeCompare(info(b).name));
+        return `<div class="lvl"><h3>${n === 0 ? "Made directly from it" : `Step ${n + 1}: made from the step ${n} items`} <span class="step">(${lv.length})</span></h3>
+          ${items.length ? `<div class="chips">${items.map(chip).join("")}</div>` : ""}
+          ${blds.length ? `<h3 style="margin-top:10px">Buildings</h3><div class="chips">${blds.map(chip).join("")}</div>` : ""}</div>`;
+      }).join("")}`;
+    return;
+  }
+  out.innerHTML = `<div class="hello"><h2>Production</h2>
+    <p>Choose an item or building at the top left to see how much raw material it takes, what to make first, and where.</p>
+    <p>Or click a raw material on the left to see everything that can be made from it.</p>
+    <h3>Try</h3><div class="chips">${["IronIngot", "PalMetalIngot", "Cement", "Polymer", "CircuitBoard", "b:BlastFurnace2"].filter(id => MAKE[id]).map(id => `<span class="chip" data-id="${esc(id)}">${img(id)}<span>${esc(info(id).name)}</span></span>`).join("")}</div></div>`;
+}
+out.addEventListener("click", e => {
+  const mb = e.target.closest(".morebtn");
+  if (mb) { const r = mb.parentElement.nextElementSibling, open = r.classList.toggle("open");
+    mb.textContent = open ? "less ▴" : `+${r.children.length} ▾`; return; }
+  const tg = e.target.closest(".tog");
+  if (tg) { tg.parentElement.classList.toggle("shut"); return; }
+  if (e.target.closest("label")) return;
+  const el = e.target.closest("[data-id]");
+  if (el) { setTarget(el.dataset.id, 1); out.scrollTop = 0; }
+});
+out.addEventListener("change", e => {
+  if (e.target.id !== "oreFirst") return;
+  state.oreFirst = e.target.checked; localStorage.setItem("palworldHelper.oreFirst", state.oreFirst ? "1" : "0"); render();
+});
+// Ore first: pointing at a card lights up what it's made from (orange) and what it goes into (teal).
+out.addEventListener("mouseover", e => {
+  const c = e.target.closest(".stages .card"), box = out.querySelector(".stages");
+  if (!box) return;
+  box.classList.toggle("hov", !!c);
+  box.querySelectorAll(".card").forEach(x => x.classList.remove("me", "in", "out"));
+  if (!c) return;
+  const id = c.dataset.id, ins = recipeOf(id)?.inputs || {};
+  box.querySelectorAll(".card").forEach(x => {
+    const k = x.dataset.id;
+    if (k === id) x.classList.add("me");
+    else if (ins[k]) x.classList.add("in");
+    else if (recipeOf(k)?.inputs[id]) x.classList.add("out");
+  });
+});
+
+// ---------------- chooser ----------------
+const q = document.getElementById("q"), res = document.getElementById("results"), nIn = document.getElementById("n");
+const grpSel = document.getElementById("grp");
+grpSel.innerHTML = ["Intermediates", "Items", "Buildings"].map(sec => `<optgroup label="${sec}">${GROUPS.filter(g => g.sec === sec)
+  .map(g => `<option value="${esc(g.id)}">${esc(g.name)} (${g.count})</option>`).join("")}</optgroup>`).join("");
+grpSel.value = state.group;
+grpSel.addEventListener("change", () => {
+  state.group = grpSel.value; localStorage.setItem("palworldHelper.makeGroup", state.group);
+  q.value = ""; q.focus(); search(false);   // empty the box and open the new group's list
+});
+// After picking an item, the group dropdown follows it (stays put if the item is also in the current group).
+function followGroup() {
+  const gs = MAKE[state.target]?.groups || [];
+  if (gs.length && !gs.some(x => x[0] === state.group)) state.group = gs[0][0];
+  grpSel.value = state.group; localStorage.setItem("palworldHelper.makeGroup", state.group);
+}
+const subOf = (m, gid) => (m.groups.find(x => x[0] === gid) || m.groups[0])[1];
+const subRank = s => { const i = SUB_ORDER.indexOf(s); return i < 0 ? 999 : i; };
+let hits = [], hi = 0;
+function search(all) {
+  const s = all ? q.value.trim().toLowerCase() : "";
+  const row = (m, i, label) => `<div class="r${i === hi ? " hi" : ""}" data-i="${i}">${m.icon ? `<img class="ico" src="${BASE + m.icon}" alt="" loading="lazy">` : ""}<span>${esc(m.name)}</span><small>${label}</small></div>`;
+  hi = 0;
+  if (!s) {   // the chosen group, by sub-group
+    const g = state.group;
+    hits = Object.values(MAKE).filter(m => m.groups.some(x => x[0] === g))
+      .sort((a, b) => (subRank(subOf(a, g)) - subRank(subOf(b, g))) || subOf(a, g).localeCompare(subOf(b, g)) || a.name.localeCompare(b.name));
+    let last = "";
+    res.innerHTML = `<div class="grp">${esc(groupById[g].label)}</div>` + hits.map((m, i) => {
+      const sub = subOf(m, g), head = sub !== last ? `<div class="sub">${esc(last = sub)}</div>` : "";
+      return head + row(m, i, "");
+    }).join("");
+  } else {      // typing: search everything; the label says where it lives
+    hits = Object.values(MAKE).filter(m => m.name.toLowerCase().includes(s))
+      .sort((a, b) => (b.name.toLowerCase().startsWith(s) - a.name.toLowerCase().startsWith(s)) || a.name.localeCompare(b.name));
+    res.innerHTML = hits.slice(0, 300).map((m, i) => row(m, i, esc(m.groups.map(x => groupById[x[0]].label + " · " + x[1]).join(" / ")))).join("")
+      || `<div class="grp">Nothing found</div>`;
+  }
+  res.classList.add("open");
+  res.querySelector(".r.hi")?.scrollIntoView({ block: "nearest" });
+}
+q.addEventListener("input", () => search(true));
+q.addEventListener("focus", () => { q.select(); search(false); });
+q.addEventListener("keydown", e => {
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); hi = Math.max(0, Math.min(Math.min(hits.length, 300) - 1, hi + (e.key === "ArrowDown" ? 1 : -1)));
+    res.querySelectorAll(".r").forEach(r => r.classList.toggle("hi", +r.dataset.i === hi)); res.querySelector(".r.hi")?.scrollIntoView({ block: "nearest" }); }
+  if (e.key === "ArrowDown" && !res.classList.contains("open")) search(false);
+  if (e.key === "Enter" && hits[hi]) { setTarget(hits[hi].id); q.blur(); res.classList.remove("open"); }
+  if (e.key === "Escape") { q.blur(); res.classList.remove("open"); }
+});
+res.addEventListener("mousedown", e => { const r = e.target.closest(".r"); if (r) { e.preventDefault(); setTarget(hits[+r.dataset.i].id); q.blur(); res.classList.remove("open"); } });
+q.addEventListener("blur", () => setTimeout(() => { res.classList.remove("open"); q.value = state.target ? MAKE[state.target].name : ""; }, 100));
+const setN = v => { state.n = Math.max(1, Math.min(99999, Math.round(v) || 1)); nIn.value = state.n; if (state.target) render(); };
+document.getElementById("minus").onclick = () => setN(state.n - 1);
+document.getElementById("plus").onclick = () => setN(state.n + 1);
+nIn.addEventListener("change", () => setN(+nIn.value));
+
+// ---------------- render ----------------
+function render() {
+  const p = state.target ? plan(state.target, state.n) : null;
+  q.value = state.target ? MAKE[state.target].name : "";
+  nIn.value = state.n;
+  document.getElementById("qtyNote").textContent = state.target && MAKE[state.target].amount > 1 ? `(${MAKE[state.target].amount} per craft)` : "";
+  renderRaws(p); renderOut(p); writeHash();
+}
+out.addEventListener("mouseleave", () => out.querySelector(".stages")?.classList.remove("hov"));
+window.addEventListener("hashchange", () => { readHash(); if (state.target) followGroup(); render(); });
+readHash(); if (state.target) followGroup(); render();
+</script>
+</body>
+</html>

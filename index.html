@@ -29,7 +29,8 @@
   header h1 { font-size: 16px; margin: 0 6px 0 0; font-weight: 600; white-space: nowrap; display: flex; align-items: center; gap: 8px; }
   header h1 img { width: 30px; height: 30px; }
   header h1 span { color: var(--muted); font-weight: 400; }
-  .search { position: relative; width: 300px; }
+  .search { position: relative; width: 300px; flex: 0 1 300px; min-width: 150px; }
+  @media (min-width: 1220px) { .topics { flex-shrink: 0; } }   /* wide enough: the search box gives way so the topics stay on one row */
   .search input { width: 100%; padding: 7px 10px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; color: var(--text); font: inherit; }
   .search input:focus { outline: none; border-color: var(--glow); }
   .results { position: absolute; top: 100%; left: 0; right: 0; z-index: 20; background: var(--bg2); border: 1px solid var(--line); max-height: 380px; overflow-y: auto; display: none; }
@@ -41,6 +42,8 @@
   .topics { display: flex; gap: 6px; margin-left: auto; flex-wrap: wrap; justify-content: flex-end; }
   .topic { display: flex; align-items: center; gap: 6px; padding: 4px 12px 4px 4px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; }
   .topic img { width: 28px; height: 28px; }
+  a.topic { color: var(--text); text-decoration: none; }
+  a.topic:hover { border-color: var(--glow); }
   .topic.on { border-color: var(--glow); background: var(--box); box-shadow: 0 0 8px #5fd4c455; }
   .topic.soon { opacity: .45; cursor: default; }
   .topic.soon small { font-size: 10px; color: var(--muted); }
@@ -380,7 +383,8 @@ const TOPICS = [
   { key: "buildings", name: "Buildings", icon: "buildings/T_icon_buildObject_WorkBench.png" },
   { key: "tech", name: "Technology", soon: true },
   { key: "breeding", name: "Breeding", icon: (D.items.find(i => /^PalEgg_/.test(i.id) && i.icon)?.icon || "").replace(/^icons\//, "") || null },
-  { key: "map", name: "Map", soon: true },
+  { key: "production", name: "Production", icon: "items/T_itemicon_Material_CopperOre.png", href: "production.html" },  // own page
+  { key: "map", name: "Map", icon: "items/T_itemicon_Consume_TreasureMap01.png", href: "map.html" },                      // own page
 ];
 // item categories (sub grouping) from the game's TypeA
 const ITEM_CATS = [
@@ -444,6 +448,7 @@ const goPal = (id, inner, cls = "chip") => `<span class="${cls}" data-go="pals:$
 function renderTopics() {
   $("#topics").innerHTML = TOPICS.map(t => t.soon
     ? `<span class="topic soon" title="Coming later">${esc(t.name)} <small>soon</small></span>`
+    : t.href ? `<a class="topic" href="${t.href}" title="Opens the ${esc(t.name)} page">${t.icon ? `<img class="ico" src="${src("icons/" + t.icon)}" alt="">` : ""}${esc(t.name)}</a>`
     : `<button class="topic${t.key === state.topic ? " on" : ""}" data-topic="${t.key}">${t.icon ? `<img class="ico" src="${src("icons/" + t.icon)}" alt="">` : ""}${esc(t.name)}</button>`).join("");
 }
 
@@ -1023,6 +1028,7 @@ function renderMobileNav() {
   $("#mnav").innerHTML = html;
 }
 function setFilter(key, val) {
+  if (key === "topic" && TOPICS.find(t => t.key === val)?.href) { location.href = TOPICS.find(t => t.key === val).href; return; }
   if (key === "topic") { if (TOPICS.find(t => t.key === val)?.soon) return render(); state.topic = val; state.sub = "All"; state.minor = "All"; state.skill = "All"; }
   else { state[key] = val; if (key === "sub" && state.topic !== "pals") state.minor = "All"; }
   render();

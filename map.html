@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Map · Palworld Helper Wiki (unofficial)</title>
+<meta name="description" content="Unofficial, non-commercial fan map for Palworld: where to find ore, coal, sulfur, quartz, Paldium and other resources. Not affiliated with Pocketpair, Inc.">
+<link rel="icon" type="image/png" href="assets/icons/pals/T_SheepBall_icon_normal.png">
+<!-- assets/map/resources.js is made by tools/export_map.py, assets/map/tiles/ by tools/build_map_tiles.py, both from the game's own files -->
+<script src="assets/map/resources.js"></script>
+<style>
+  :root {
+    --bg: #18222b; --bg2: #1f2d38; --box: #283a48; --box2: #314757; --line: #43596b;
+    --glow: #5fd4c4; --text: #e2ebf0; --muted: #91a6b5; --sea: #0d161e;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.4 "Segoe UI", system-ui, sans-serif;
+    display: grid; grid-template-rows: auto 1fr auto; overflow: hidden; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  a { color: var(--glow); }
+
+  header { display: flex; align-items: center; gap: 14px; padding: 10px 16px; background: var(--bg2); border-bottom: 1px solid var(--line); }
+  header h1 { font-size: 16px; margin: 0; font-weight: 600; white-space: nowrap; display: flex; align-items: center; gap: 8px; }
+  header h1 img { width: 30px; height: 30px; }
+  header h1 span { color: var(--muted); font-weight: 400; }
+  header .back { margin-left: auto; text-decoration: none; padding: 5px 12px; border: 1px solid var(--line); border-radius: 4px; color: var(--text); }
+  header .back:hover { border-color: var(--glow); }
+
+  main { display: grid; grid-template-columns: 290px 1fr; min-height: 0; }
+
+  /* left: groups of layers */
+  #side { background: var(--bg2); border-right: 1px solid var(--line); overflow-y: auto; padding: 10px; }
+  .grp { margin-bottom: 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--box); }
+  .grp > summary { list-style: none; display: flex; align-items: center; gap: 8px; padding: 8px 10px; cursor: pointer; font-weight: 600; }
+  .grp > summary::-webkit-details-marker { display: none; }
+  .grp > summary::before { content: "▸"; color: var(--muted); transition: transform .15s; }
+  .grp[open] > summary::before { transform: rotate(90deg); }
+  .grp > summary small { color: var(--muted); font-weight: 400; margin-left: auto; }
+  .grp .acts { display: flex; gap: 6px; padding: 0 10px 8px; }
+  .grp .acts button { flex: 1; padding: 3px 0; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; font-size: 12px; color: var(--muted); }
+  .grp .acts button:hover { color: var(--text); border-color: var(--glow); }
+  .lay { display: flex; align-items: center; gap: 8px; width: 100%; padding: 5px 10px; background: none; border: 0; border-top: 1px solid var(--line); text-align: left; }
+  .lay:hover { background: var(--box2); }
+  .lay img { width: 28px; height: 28px; object-fit: contain; opacity: .45; }
+  .lay .dot { width: 12px; height: 12px; border-radius: 50%; flex: none; border: 2px solid var(--line); background: transparent; }
+  .lay .nm { flex: 1; color: var(--muted); }
+  .lay small { color: var(--muted); font-size: 12px; }
+  .lay.on { background: var(--box2); }
+  .lay.on img { opacity: 1; }
+  .lay.on .nm { color: var(--text); }
+  .lay.on .dot { background: var(--c); border-color: rgba(0,0,0,.6); box-shadow: 0 0 0 1px var(--ring, transparent); }
+  .note { color: var(--muted); font-size: 12px; padding: 4px 2px; }
+
+  /* right: the map */
+  #wrap { position: relative; overflow: hidden; background: var(--sea); touch-action: none; cursor: grab; }
+  #wrap.drag { cursor: grabbing; }
+  #map { display: block; width: 100%; height: 100%; }
+  .zoom { position: absolute; top: 10px; right: 10px; display: flex; flex-direction: column; gap: 4px; }
+  .zoom button { width: 34px; height: 34px; background: var(--bg2); border: 1px solid var(--line); border-radius: 4px; font-size: 18px; line-height: 1; }
+  .zoom button:hover { border-color: var(--glow); }
+  #tip { position: absolute; pointer-events: none; display: none; z-index: 5; max-width: 260px; padding: 8px 10px;
+    background: var(--bg2); border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.5); font-size: 13px; }
+  #tip b { display: flex; align-items: center; gap: 6px; }
+  #tip img { width: 24px; height: 24px; object-fit: contain; }
+  #tip div { color: var(--muted); margin-top: 3px; }
+  #tip span.it { color: var(--text); }
+  #count { position: absolute; left: 10px; bottom: 10px; padding: 3px 8px; background: rgba(13,22,30,.8); border-radius: 4px; color: var(--muted); font-size: 12px; pointer-events: none; }
+
+  footer { padding: 6px 16px; background: var(--bg2); border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+
+  @media (max-width: 700px) {
+    header { padding: 8px 10px; }
+    header h1 { font-size: 15px; }
+    main { grid-template-columns: 1fr; grid-template-rows: minmax(0, 36vh) 1fr; }
+    #side { border-right: 0; border-bottom: 1px solid var(--line); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1><img src="assets/icons/pals/T_SheepBall_icon_normal.png" alt="">Palworld Helper Wiki <span>· map · unofficial</span></h1>
+  <a class="back" href="index.html">← Wiki</a>
+</header>
+<main>
+  <aside id="side"></aside>
+  <div id="wrap">
+    <canvas id="map"></canvas>
+    <div class="zoom"><button id="zin" title="Zoom in">+</button><button id="zout" title="Zoom out">−</button><button id="zfit" title="Show the whole map">⤢</button></div>
+    <div id="tip"></div>
+    <div id="count"></div>
+  </div>
+</main>
+<footer><b>Unofficial fan tool</b>, not affiliated with Pocketpair · <i>Palworld</i> © Pocketpair, Inc. · Map image and positions are read from the game's own files.</footer>
+
+<script>
+const M = window.PAL_MAP;
+if (!M) { document.body.innerHTML = "<p style='padding:20px'>Couldn't load assets/map/resources.js. Run tools/export_map.py first.</p>"; throw new Error("no map data"); }
+const BASE = "assets/", TILE = 256, MAXZ = Math.log2(M.size / TILE), SEA = "#0d161e";
+const STORE = "palworldHelper.mapLayers";
+const layers = M.groups.flatMap(g => g.layers);
+const byId = Object.fromEntries(layers.map(l => [l.id, l]));
+let on = new Set(JSON.parse(localStorage.getItem(STORE) || "[]").filter(id => byId[id]));
+const save = () => localStorage.setItem(STORE, JSON.stringify([...on]));
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+// ---------------- left bar ----------------
+const side = document.getElementById("side");
+function renderSide() {
+  side.innerHTML = M.groups.map(g => `
+    <details class="grp" open data-g="${g.id}">
+      <summary>${esc(g.name)} <small>${g.layers.filter(l => on.has(l.id)).length} / ${g.layers.length} shown</small></summary>
+      <div class="acts"><button data-all="${g.id}">Show all</button><button data-none="${g.id}">Hide all</button></div>
+      ${g.layers.map(l => `<button class="lay${on.has(l.id) ? " on" : ""}" data-l="${l.id}" style="--c:${l.color};${isDark(l.color) ? "--ring:#e2ebf0" : ""}" title="${esc(givesText(l))}">
+        <span class="dot"></span>${l.icon ? `<img src="${BASE + l.icon}" alt="" loading="lazy">` : ""}<span class="nm">${esc(l.name)}</span><small>${l.count.toLocaleString()}</small></button>`).join("")}
+    </details>`).join("") + `<p class="note">Click a resource to show where it is. Drag to move the map, scroll or pinch to zoom. Point at a dot to see what it gives.</p>`;
+}
+side.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.l) on.has(b.dataset.l) ? on.delete(b.dataset.l) : on.add(b.dataset.l);
+  const g = M.groups.find(g => g.id === (b.dataset.all || b.dataset.none));
+  if (g) g.layers.forEach(l => b.dataset.all ? on.add(l.id) : on.delete(l.id));
+  const open = [...side.querySelectorAll("details")].map(d => d.open), top = side.scrollTop;
+  save(); renderSide(); side.querySelectorAll("details").forEach((d, i) => d.open = open[i]); side.scrollTop = top;
+  hideTip(); draw();
+});
+function isDark(hex) { const n = parseInt(hex.slice(1), 16); return ((n >> 16) * 299 + ((n >> 8) & 255) * 587 + (n & 255) * 114) / 1000 < 80; }
+function givesText(l) { return l.gives.map(d => d.map(i => i.num ? `${i.name} ×${i.num}` : i.name).join(", ")).join("  or  "); }
+
+// ---------------- map view ----------------
+const wrap = document.getElementById("wrap"), cv = document.getElementById("map"), g = cv.getContext("2d");
+let W = 0, H = 0, DPR = 1;
+const view = { s: 0.1, x: 0, y: 0 };     // screen = map * s + (x, y), in CSS pixels
+let minS = 0.05; const maxS = 3;
+function resize() {
+  DPR = window.devicePixelRatio || 1;
+  const r = wrap.getBoundingClientRect(); W = r.width; H = r.height;
+  cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR);
+  minS = Math.min(W, H) / M.size * 0.9;
+}
+function fit() { view.s = Math.min(W, H) / M.size; view.x = (W - M.size * view.s) / 2; view.y = (H - M.size * view.s) / 2; }
+function clampView() {
+  view.s = Math.max(minS, Math.min(maxS, view.s));
+  const sz = M.size * view.s, pad = 80;   // keep part of the map on screen
+  view.x = Math.min(W - pad, Math.max(pad - sz, view.x));
+  view.y = Math.min(H - pad, Math.max(pad - sz, view.y));
+}
+function zoomAt(f, sx, sy) {
+  const s2 = Math.max(minS, Math.min(maxS, view.s * f)); f = s2 / view.s;
+  view.x = sx - (sx - view.x) * f; view.y = sy - (sy - view.y) * f; view.s = s2;
+  clampView(); draw();
+}
+
+// tiles: z0 is the whole map in one 256 px tile; z = MAXZ is full size. Flat sea tiles don't exist (404 -> skip).
+const tiles = new Map();
+function tile(z, x, y) {
+  const k = z + "/" + x + "_" + y; let t = tiles.get(k);
+  if (!t) { t = new Image(); t.ok = false; t.onload = () => { t.ok = true; draw(); }; t.onerror = () => { t.bad = true; }; t.src = `${BASE}map/tiles/${k}.webp`; tiles.set(k, t); }
+  return t;
+}
+function drawTiles() {
+  const want = Math.max(0, Math.min(MAXZ, Math.ceil(Math.log2(M.size * view.s * DPR / TILE))));
+  for (let z = 0; z <= want; z++) {
+    const n = 1 << z, ts = M.size / n * view.s;  // tile size on screen
+    const x0 = Math.max(0, Math.floor(-view.x / ts)), x1 = Math.min(n - 1, Math.floor((W - view.x) / ts));
+    const y0 = Math.max(0, Math.floor(-view.y / ts)), y1 = Math.min(n - 1, Math.floor((H - view.y) / ts));
+    for (let x = x0; x <= x1; x++) for (let y = y0; y <= y1; y++) {
+      const t = (z === want || tiles.has(z + "/" + x + "_" + y)) ? tile(z, x, y) : null;  // lower levels only as fill-in
+      if (t && t.ok) g.drawImage(t, view.x + x * ts, view.y + y * ts, ts + 0.5, ts + 0.5);
+    }
+  }
+}
+
+// dots: one pre-drawn sprite per layer, so thousands of dots stay fast
+const sprites = {};
+function sprite(l, r) {
+  const k = l.id + "@" + r; if (sprites[k]) return sprites[k];
+  const c = document.createElement("canvas"), d = Math.ceil((r + 2) * 2 * DPR); c.width = c.height = d;
+  const x = c.getContext("2d"); x.scale(DPR, DPR);
+  x.beginPath(); x.arc(r + 2, r + 2, r, 0, Math.PI * 2); x.fillStyle = l.color; x.fill();
+  x.lineWidth = 1.4; x.strokeStyle = isDark(l.color) ? "#e2ebf0" : "rgba(0,0,0,.75)"; x.stroke();
+  return sprites[k] = c;
+}
+const dotR = () => Math.max(2.6, Math.min(7, 2.6 + (view.s - minS) * 5));
+
+let raf = 0;
+function draw() { if (!raf) raf = requestAnimationFrame(paint); }
+function paint() {
+  raf = 0;
+  g.setTransform(DPR, 0, 0, DPR, 0, 0);
+  g.fillStyle = SEA; g.fillRect(0, 0, W, H);
+  drawTiles();
+  const r = dotR(); let shown = 0;
+  for (const l of layers) {
+    if (!on.has(l.id)) continue;
+    const sp = sprite(l, r), o = r + 2, p = l.pts, sz = sp.width / DPR;
+    for (let i = 0; i < p.length; i += 2) {
+      const sx = p[i] * view.s + view.x, sy = p[i + 1] * view.s + view.y;
+      if (sx < -o || sy < -o || sx > W + o || sy > H + o) continue;
+      g.drawImage(sp, sx - o, sy - o, sz, sz); shown++;
+    }
+  }
+  document.getElementById("count").textContent = on.size ? `${shown.toLocaleString()} shown here` : "Pick a resource on the left";
+}
+
+// ---------------- pan / zoom (mouse, touch, pinch) ----------------
+const ptrs = new Map(); let pinch = null, moved = false;
+wrap.addEventListener("pointerdown", e => {
+  if (e.target.closest(".zoom")) return;
+  wrap.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY }); moved = false;
+  if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; pinch = { d: Math.hypot(a.x - b.x, a.y - b.y) }; }
+  wrap.classList.add("drag"); hideTip();
+});
+wrap.addEventListener("pointermove", e => {
+  const p = ptrs.get(e.pointerId);
+  if (!p) { hover(e); return; }
+  const dx = e.clientX - p.x, dy = e.clientY - p.y;
+  if (Math.abs(dx) + Math.abs(dy) > 3) moved = true;
+  p.x = e.clientX; p.y = e.clientY;
+  if (ptrs.size === 2 && pinch) {
+    const [a, b] = [...ptrs.values()], d = Math.hypot(a.x - b.x, a.y - b.y), r = wrap.getBoundingClientRect();
+    zoomAt(d / pinch.d, (a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top); pinch.d = d;
+  } else if (ptrs.size === 1) { view.x += dx; view.y += dy; clampView(); draw(); }
+});
+const up = e => {
+  const was = ptrs.has(e.pointerId); ptrs.delete(e.pointerId);
+  if (ptrs.size < 2) pinch = null;
+  if (!ptrs.size) wrap.classList.remove("drag");
+  if (was && !moved && e.type === "pointerup") hover(e, true);   // tap / click: show what's there
+};
+wrap.addEventListener("pointerup", up); wrap.addEventListener("pointercancel", up);
+wrap.addEventListener("pointerleave", e => { if (!ptrs.size && !tipPinned) hideTip(); });
+wrap.addEventListener("wheel", e => {
+  e.preventDefault(); const r = wrap.getBoundingClientRect();
+  zoomAt(Math.exp(-e.deltaY * (e.deltaMode ? 0.05 : 0.0015)), e.clientX - r.left, e.clientY - r.top);
+}, { passive: false });
+wrap.addEventListener("dblclick", e => { const r = wrap.getBoundingClientRect(); zoomAt(2, e.clientX - r.left, e.clientY - r.top); });
+document.getElementById("zin").onclick = () => zoomAt(1.6, W / 2, H / 2);
+document.getElementById("zout").onclick = () => zoomAt(1 / 1.6, W / 2, H / 2);
+document.getElementById("zfit").onclick = () => { fit(); clampView(); draw(); };
+
+// ---------------- what's under the pointer ----------------
+const tip = document.getElementById("tip"); let tipPinned = false;
+function hideTip() { tip.style.display = "none"; tipPinned = false; }
+function hover(e, pin) {
+  if (tipPinned && !pin) return;
+  const r = wrap.getBoundingClientRect(), sx = e.clientX - r.left, sy = e.clientY - r.top;
+  const mx = (sx - view.x) / view.s, my = (sy - view.y) / view.s, lim = (dotR() + 4) / view.s;
+  let best = null, bd = lim * lim, hits = 0;
+  for (const l of layers) {
+    if (!on.has(l.id)) continue;
+    const p = l.pts;
+    for (let i = 0; i < p.length; i += 2) {
+      const dx = p[i] - mx, dy = p[i + 1] - my, d = dx * dx + dy * dy;
+      if (d <= lim * lim) hits++;
+      if (d < bd) { bd = d; best = { l, x: p[i], y: p[i + 1] }; }
+    }
+  }
+  if (!best) { if (pin || !tipPinned) hideTip(); return; }
+  const l = best.l;
+  tip.innerHTML = `<b>${l.icon ? `<img src="${BASE + l.icon}" alt="">` : ""}${esc(l.name)}</b>
+    <div>${l.id === "CrudeOil" ? "Oil field: build a Crude Oil Extractor here." : "One node gives: " + l.gives.map(d => d.map(i => `<span class="it">${esc(i.name)} ×${i.num}</span>`).join(", ")).join(" <i>or</i> ")}</div>
+    ${hits > 1 ? `<div>${hits} nodes here, zoom in to split them.</div>` : ""}`;
+  tip.style.display = "block";
+  const tw = tip.offsetWidth, th = tip.offsetHeight;
+  tip.style.left = Math.min(W - tw - 6, sx + 14) + "px"; tip.style.top = Math.max(6, Math.min(H - th - 6, sy + 14)) + "px";
+  tipPinned = !!pin;
+}
+
+// ---------------- start ----------------
+renderSide();
+resize(); fit(); clampView(); draw();
+new ResizeObserver(() => { const c = { x: (W / 2 - view.x) / view.s, y: (H / 2 - view.y) / view.s }; resize(); view.x = W / 2 - c.x * view.s; view.y = H / 2 - c.y * view.s; clampView(); draw(); }).observe(wrap);
+</script>
+</body>
+</html>
