@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farm · Palworld Helper Wiki (unofficial)</title>
+<meta name="description" content="Unofficial, non-commercial fan tool for Palworld: every item you can get from Pals, by Ranch, hunting or Alpha Pals. Not affiliated with Pocketpair, Inc.">
+<link rel="icon" type="image/png" href="assets/icons/pals/T_SheepBall_icon_normal.png">
+<!-- assets/data.js is made by tools/export_data.py from the game's own files -->
+<script src="assets/data.js"></script>
+<script src="assets/pal_sources.js"></script>
+<style>
+  :root {
+    --bg: #18222b; --bg2: #1f2d38; --box: #283a48; --box2: #314757; --line: #43596b;
+    --glow: #5fd4c4; --text: #e2ebf0; --muted: #91a6b5; --raw: #d4a25e;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.4 "Segoe UI", system-ui, sans-serif;
+    display: grid; grid-template-rows: auto 1fr auto; overflow: hidden; }
+  button, input { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  a { color: var(--glow); }
+
+  header { display: flex; align-items: center; gap: 10px; padding: 10px 16px; background: var(--bg2); border-bottom: 1px solid var(--line); }
+  header h1 { font-size: 16px; margin: 0; font-weight: 600; white-space: nowrap; display: flex; align-items: center; gap: 8px; }
+  header h1 img { width: 30px; height: 30px; }
+  header h1 span { color: var(--muted); font-weight: 400; }
+  header nav { margin-left: auto; display: flex; gap: 8px; }
+  header nav a { text-decoration: none; padding: 5px 12px; border: 1px solid var(--line); border-radius: 4px; color: var(--text); }
+  header nav a:hover { border-color: var(--glow); }
+
+  main { display: grid; grid-template-columns: 270px 1fr; min-height: 0; }
+
+  /* left: filters */
+  #side { background: var(--bg2); border-right: 1px solid var(--line); overflow-y: auto; padding: 10px; }
+  .lbl { font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin: 12px 2px 5px; }
+  .lbl:first-child { margin-top: 0; }
+  #q { width: 100%; padding: 7px 10px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; }
+  #q:focus { outline: none; border-color: var(--glow); }
+  .opts { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: var(--box); }
+  .opt { display: flex; align-items: center; gap: 8px; padding: 5px 10px; background: none; border: 0; border-top: 1px solid var(--line); text-align: left; }
+  .opt:first-child { border-top: 0; }
+  .opt:hover { background: var(--box2); }
+  .opt.on { background: var(--box2); box-shadow: inset 3px 0 0 var(--glow); }
+  .opt img { width: 24px; height: 24px; object-fit: contain; }
+  .opt .tag { font-size: 11px; padding: 1px 6px; border-radius: 3px; width: 46px; text-align: center; }
+  .opt .tag.ranch { background: #2f4a2c; color: #b6f0a8; }
+  .opt .tag.hunt { background: #4a2f2a; color: #ffb4a0; }
+  .opt .tag.alpha { background: #4a3f22; color: #f2d58b; }
+  .opt span.nm { flex: 1; }
+  .opt small { color: var(--muted); }
+  .chk { display: flex; align-items: flex-start; gap: 7px; margin: 12px 2px 0; color: var(--muted); font-size: 13px; cursor: pointer; }
+  .chk input { accent-color: var(--glow); margin-top: 3px; }
+  .note { color: var(--muted); font-size: 12px; margin: 14px 2px 0; }
+
+  /* right: the list */
+  #out { overflow-y: auto; padding: 14px 20px 30px; }
+  #out h2 { margin: 0 0 2px; font-size: 20px; }
+  #out .sub { color: var(--muted); margin: 0 0 12px; }
+  table { border-collapse: collapse; width: 100%; max-width: 1200px; }
+  th { text-align: left; font-size: 11px; color: var(--muted); font-weight: 600; padding: 4px 8px; border-bottom: 1px solid var(--line); }
+  td { padding: 6px 8px; border-bottom: 1px solid #2c3d4a; vertical-align: middle; }
+  tr.sec td { padding-top: 16px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--glow); font-weight: 700; border-bottom-color: var(--line); }
+  tr.sec td small { text-transform: none; letter-spacing: 0; font-weight: 400; color: var(--muted); }
+  .it { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); min-width: 190px; }
+  .it img { width: 36px; height: 36px; object-fit: contain; flex: none; }
+  .it:hover span { color: var(--glow); }
+  .it small { display: block; color: var(--muted); font-size: 12px; }
+  .it .craft { color: var(--raw); }
+  td.use { white-space: nowrap; font-size: 13px; }
+  td.use a { text-decoration: none; }
+  td.use span { color: var(--muted); }
+  .empty { color: var(--muted); padding: 30px 0; }
+
+  .cake-title { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  .cake-title img { width: 64px; height: 64px; object-fit: contain; }
+  .cake-title .sub { margin: 2px 0 0; }
+  .cake-title h2 { margin-bottom: 4px; }
+  p.desc { margin: 2px 0 0; color: var(--muted); max-width: 760px; }
+  p.desc.bonus { color: #f2d58b; font-weight: 600; }
+  .cakeopt { align-items: flex-start; }
+  .cakeopt img { margin-top: 2px; }
+  .opt small.bonus { display: block; color: var(--muted); font-size: 11.5px; line-height: 1.3; margin-top: 1px; }
+  .opt.on small.bonus { color: #f2d58b; }
+  .dishes { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 8px; margin-bottom: 10px; max-width: 1200px; }
+  .dish { display: flex; gap: 10px; padding: 8px 10px; background: var(--box); border: 1px solid var(--line); border-radius: 6px; text-decoration: none; color: var(--text); }
+  .dish:hover { border-color: var(--glow); }
+  .dish > img { width: 44px; height: 44px; object-fit: contain; flex: none; }
+  .dish small { display: block; color: var(--muted); font-size: 12px; line-height: 1.3; margin-top: 2px; }
+  .dish small.at { display: flex; align-items: center; gap: 4px; color: #9be8b0; }
+  .dish small.at img { width: 18px; height: 18px; object-fit: contain; }
+  .qty { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+  .qty button { width: 30px; height: 30px; background: var(--box); border: 1px solid var(--line); border-radius: 4px; }
+  .qty button:hover { border-color: var(--glow); }
+  .qty b { min-width: 24px; text-align: center; font-size: 16px; }
+  .cooks { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 6px; }
+  .cook { display: flex; align-items: center; gap: 8px; padding: 6px 12px 6px 6px; background: var(--box); border: 1px solid var(--glow); border-radius: 6px; }
+  .cook img { width: 36px; height: 36px; object-fit: contain; }
+  .cook span { font-weight: 600; }
+  .cook small { color: #9be8b0; font-size: 12px; display: inline-flex; align-items: center; gap: 4px; }
+  .cook small img { width: 20px; height: 20px; }
+  .cook.off { border-color: var(--line); opacity: .4; filter: grayscale(1); }
+  .cook.off small { color: var(--muted); }
+  .cook.step { border-color: var(--raw); }
+  .cook.step small { color: var(--muted); }
+  td.n { text-align: right; white-space: nowrap; }
+  th.n { text-align: right; }
+  .muted { color: var(--muted); font-size: 13px; }
+  .src .how.grow { background: #24414a; color: #9fe3f2; }
+  .growat { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; }
+  .growat img { width: 28px; height: 28px; object-fit: contain; }
+
+  footer { padding: 6px 16px; background: var(--bg2); border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+
+  @media (max-width: 760px) {
+    body { overflow: auto; display: block; }
+    main { display: block; }
+    #side { border-right: 0; border-bottom: 1px solid var(--line); }
+    header { flex-wrap: wrap; }
+    td.use { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1><img src="assets/icons/pals/T_SheepBall_icon_normal.png" alt="">Palworld Helper Wiki <span>· farm · unofficial</span></h1>
+  <nav><a href="production.html">Production</a><a href="map.html">Map</a><a href="index.html">← Wiki</a></nav>
+</header>
+<main>
+  <aside id="side"></aside>
+  <section id="out"></section>
+</main>
+<footer><b>Unofficial fan tool</b>, not affiliated with Pocketpair · <i>Palworld</i> © Pocketpair, Inc. · Drops are read from the game's own files; Ranch items from each Pal's partner skill text.</footer>
+
+<script>
+const D = window.PAL_DATA;
+if (!D) { document.body.innerHTML = "<p style='padding:20px'>Couldn't load assets/data.js. Run tools/export_data.py first.</p>"; throw new Error("no data"); }
+const BASE = "assets/";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const PS = PalSources(D, BASE);
+
+// ---------------- data ----------------
+const itemById = Object.fromEntries(D.items.map(i => [i.id, i]));
+const crafted = i => !!(i.recipe && Object.keys(i.recipe.inputs || {}).length);
+// how many recipes / buildings use each item (ids in costs are sometimes lower case)
+const lower = {}; for (const i of D.items) lower[i.id.toLowerCase()] = i.id;
+const usedIn = {};
+const use = k => { const id = lower[k.toLowerCase()] || k; usedIn[id] = (usedIn[id] || 0) + 1; };
+for (const i of D.items) if (crafted(i)) Object.keys(i.recipe.inputs).forEach(use);
+for (const b of D.buildings) Object.keys(b.cost || {}).forEach(use);
+
+const CATS = [   // [id, name, test]
+  ["seeds", "Seeds", i => / Seeds$/.test(i.name)],
+  ["pal", "Pal materials", i => ["MaterialMonster", "Drug"].includes(i.typeB) || (i.typeA === "Material" && i.typeB === "MaterialMonster")],
+  ["meat", "Meat, fish, eggs & milk", i => i.typeB === "FoodMeat" || i.typeB === "FoodFish"],
+  ["plant", "Berries, honey & treats", i => i.typeA === "Food"],
+  ["ore", "Ores, stone & wood", i => /MaterialOre|MaterialStone|MaterialWood|MaterialIngot/.test(i.typeB)],
+  ["gem", "Gems & coins", i => i.typeB === "MaterialJewelry" || i.typeB === "Money"],
+  ["other", "Keys, manuals & other", () => true],
+];
+const TESTS = [...CATS];   // tests run in the order above (seeds before Pal materials)
+const catOf = i => TESTS.find(c => c[2](i))[0];
+// list order: what new players need most first
+const SHOW = ["pal", "meat", "plant", "seeds", "ore", "gem", "other"];
+CATS.sort((a, b) => SHOW.indexOf(a[0]) - SHOW.indexOf(b[0]));
+const catName = Object.fromEntries(CATS.map(c => [c[0], c[1]]));
+
+const ALL = Object.keys(PS.all).map(id => itemById[id]).filter(i => i && PS.of(i.id))
+  .map(i => ({ i, s: PS.of(i.id), cat: catOf(i), crafted: crafted(i) }));
+
+// ---------------- cakes ----------------
+// every cooked dish; the breeding cakes are the ones that go in a Breeding Farm's chest
+const DISHES = D.items.filter(i => /FoodDish/.test(i.typeB) && crafted(i)).sort((a, b) => (a.sort || 0) - (b.sort || 0));
+const cakeById = Object.fromEntries(DISHES.map(c => [c.id, c]));   // any dish can be opened like a cake
+const CAKES = DISHES.filter(i => /Breeding Farm/.test(i.desc || ""));
+const DISH_KINDS = [["FoodDishMeat", "Meat dishes"], ["FoodDishFish", "Fish dishes"], ["FoodDishVegetable", "Vegetable dishes & cakes"]];
+// a cake's own bonus: its description minus the lines every cake shares
+const GENERIC = /^(A dish eaten during celebrations\.|(Put|Place) it in the chest at a Breeding Farm to make Pals lay a particularly healthy egg\.)$/;
+const bonusOf = c => (c.desc || "").split("\n").map(l => l.trim()).filter(l => l && !GENERIC.test(l)).join(" ") || "A healthy egg, no extra bonus";
+// cooking stations: everything in the Food build category that cooks dishes, weakest first
+const COOKS = D.stations.filter(s => s.category === "Food" && (s.typesB || []).some(t => /FoodDish/.test(t))).sort((a, b) => a.rankMax - b.rankMax);
+const stationById = Object.fromEntries([...D.buildings, ...D.stations].map(s => [s.id, s]));
+// what a Plantation grows: "Wheat Plantation" -> items whose name starts like "whea"
+const PLANTS = D.buildings.filter(b => / Plantation$/.test(b.name)).map(b => ({ b, stem: b.name.replace(/ Plantation$/, "").slice(0, 4).toLowerCase() }));
+const plantOf = i => PLANTS.find(p => i.name.toLowerCase().split(" ").some(w => w.startsWith(p.stem)) && !/seed/i.test(i.name))?.b;
+// break a recipe down to what you gather: crafted inputs (e.g. Flour) are made from their own inputs
+function breakdown(id, n) {
+  const raw = {}, steps = {};
+  const walk = (k, q) => {
+    const i = itemById[lower[k.toLowerCase()] || k], r = i && crafted(i) ? i.recipe : null;
+    if (!r) { raw[i?.id || k] = (raw[i?.id || k] || 0) + q; return; }
+    const c = Math.ceil(q / (r.amount || 1));
+    if (i.id !== id) { const st = steps[i.id] || (steps[i.id] = { need: 0, crafts: 0 }); st.need += q; st.crafts += c; }
+    for (const [x, v] of Object.entries(r.inputs)) walk(x, c * v);
+  };
+  walk(id, n);
+  return { raw, steps };
+}
+
+// ---------------- state ----------------
+const STORE = "palworldHelper.farm";
+const state = Object.assign({ how: "all", cat: "all", q: "", craft: false, cake: null, n: 1 }, JSON.parse(localStorage.getItem(STORE) || "{}"));
+if (!cakeById[state.cake]) state.cake = null;
+const hc = new URLSearchParams(location.hash.slice(1)).get("cake"); if (cakeById[hc]) state.cake = hc;
+const save = () => { localStorage.setItem(STORE, JSON.stringify({ how: state.how, cat: state.cat, craft: state.craft, cake: state.cake, n: state.n }));
+  history.replaceState(null, "", state.cake ? "#cake=" + state.cake : location.pathname); };
+const HOWS = [["all", "Any way", ""], ["ranch", "Ranch", "ranch"], ["hunt", "Hunt", "hunt"], ["alpha", "Alpha", "alpha"]];
+const has = (x, how) => how === "all" || (how === "ranch" ? x.s.ranch.length : how === "hunt" ? x.s.hunt.length : x.s.alphaNew.length) > 0;
+
+function pool(skip) {   // items passing every filter except `skip` (for the counts)
+  const q = state.q.trim().toLowerCase();
+  return ALL.filter(x => (state.craft || !x.crafted) && (!q || x.i.name.toLowerCase().includes(q))
+    && (skip === "how" || has(x, state.how)) && (skip === "cat" || state.cat === "all" || state.cat === "dish" || x.cat === state.cat));
+}
+
+// ---------------- left ----------------
+const side = document.getElementById("side");
+function renderSide() {
+  const forHow = pool("how"), forCat = pool("cat");
+  side.innerHTML = `
+    <div class="lbl">Search</div><input id="q" placeholder="Item name…" autocomplete="off" value="${esc(state.q)}">
+    <div class="lbl">Get it by</div>
+    <div class="opts">${HOWS.map(([k, n, cls]) => `<button class="opt${state.how === k ? " on" : ""}" data-how="${k}">${cls ? `<span class="tag ${cls}">${n}</span><span class="nm"></span>` : `<span class="nm">${n}</span>`}<small>${forHow.filter(x => has(x, k)).length}</small></button>`).join("")}</div>
+    <div class="lbl">Breeding cakes <span style="text-transform:none;letter-spacing:0;font-weight:400">· what to farm for one</span></div>
+    <div class="opts">${CAKES.map(c => `<button class="opt cakeopt${state.cake === c.id ? " on" : ""}" data-cake="${esc(c.id)}"><img src="${BASE + c.icon}" alt=""><span class="nm">${esc(c.name)}<small class="bonus">${esc(bonusOf(c))}</small></span></button>`).join("")}</div>
+    <div class="lbl">Kind</div>
+    <div class="opts"><button class="opt${!state.cake && state.cat === "all" ? " on" : ""}" data-cat="all"><span class="nm">All kinds</span><small>${forCat.length}</small></button>
+      <button class="opt${!state.cake && state.cat === "dish" ? " on" : ""}" data-cat="dish"><img src="${BASE + (DISHES.find(d => d.id === "Cake") || DISHES[0]).icon}" alt=""><span class="nm">Cooked food</span><small>${DISHES.length}</small></button>
+      ${CATS.map(([k, n]) => { const c = forCat.filter(x => x.cat === k); const ex = c[0] || ALL.find(x => x.cat === k);
+        return ALL.some(x => x.cat === k) ? `<button class="opt${!state.cake && state.cat === k ? " on" : ""}" data-cat="${k}">${ex?.i.icon ? `<img src="${BASE + ex.i.icon}" alt="">` : ""}<span class="nm">${n}</span><small>${c.length}</small></button>` : ""; }).join("")}</div>
+    <label class="chk"><input type="checkbox" id="craft"${state.craft ? " checked" : ""}>Also show items that can be crafted too (Pal souls, Paldium, Gold Coin, Cloth…)</label>
+    <p class="note">Earliest Pals first: each list is in Paldeck order, so the Pals you meet first come first. Point at a Pal for its drop chance, click to open it.</p>`;
+}
+side.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.cake) { state.cake = state.cake === b.dataset.cake ? null : b.dataset.cake; state.from = "cakes"; }   // click again: back to the list
+  if (b.dataset.how) { state.how = b.dataset.how; state.cake = null; }
+  if (b.dataset.cat) { state.cat = b.dataset.cat; state.cake = null; }
+  save(); render();
+});
+side.addEventListener("input", e => {
+  if (e.target.id !== "q") return;
+  state.q = e.target.value; state.cake = null; save(); renderOut();
+  const pos = e.target.selectionStart; renderSide(); const q = document.getElementById("q"); q.focus(); q.setSelectionRange(pos, pos);
+});
+side.addEventListener("change", e => { if (e.target.id === "craft") { state.craft = e.target.checked; save(); render(); } });
+
+// ---------------- right ----------------
+const out = document.getElementById("out");
+PS.wire(out);
+function renderCake() {
+  const c = cakeById[state.cake], r = c.recipe, n = state.n;
+  const { raw, steps } = breakdown(c.id, n);
+  const can = new Set(r.stations);
+  const fromPal = Object.keys(raw).filter(id => PS.of(id)), other = Object.keys(raw).filter(id => !PS.of(id));
+  const ico = id => { const i = itemById[id]; return i?.icon ? `<img src="${BASE + i.icon}" alt="">` : ""; };
+  const nm = id => esc(itemById[id]?.name || id);
+  const row = id => {
+    const pl = plantOf(itemById[id] || { name: id });
+    const grow = pl ? `<div class="line"><span class="how grow">Grow</span><span class="growat">${pl.icon ? `<img src="${BASE + pl.icon}" alt="">` : ""}${esc(pl.name)}</span></div>` : "";
+    const cell = PS.cell(id, 8);
+    return `<tr><td><a class="it" href="index.html#${esc(id)}">${ico(id)}<span>${nm(id)}</span></a></td><td class="n"><b>${raw[id].toLocaleString()}</b></td>
+      <td>${cell ? cell.replace(/<\/div>$/, grow + "</div>") : grow ? `<div class="src">${grow}</div>` : `<span class="muted">Not from Pals: gather or buy it</span>`}</td></tr>`;
+  };
+  out.innerHTML = `
+    <div class="cake-title"><img src="${BASE + c.icon}" alt=""><div><h2>${n > 1 ? n + " × " : ""}${esc(c.name)}</h2>
+      ${(c.desc || "").split("\n").filter(l => l.trim()).map(l => `<p class="desc${GENERIC.test(l.trim()) ? "" : " bonus"}">${esc(l.trim())}</p>`).join("")}
+      ${state.from === "dish" ? `<p class="desc"><a href="#" data-back="1">← All cooked food</a></p>` : ""}</div>
+      <div class="qty"><button data-n="-1" title="Fewer">−</button><b>${n}</b><button data-n="1" title="More">+</button></div></div>
+    <div class="lbl" style="margin-left:0">Cook it at</div>
+    <div class="cooks">${COOKS.map(s => `<div class="cook${can.has(s.id) ? "" : " off"}" title="${can.has(s.id) ? "Can cook " + esc(c.name) : "Can't cook " + esc(c.name)}">
+      ${s.icon ? `<img src="${BASE + s.icon}" alt="">` : ""}<span>${esc(s.name)}</span><small>${can.has(s.id) ? "✓ can cook" : "✕ can't"}</small></div>`).join("")}</div>
+    ${Object.keys(steps).length ? `<div class="lbl" style="margin-left:0">Make first</div><div class="cooks">${Object.entries(steps).map(([id, st]) => {
+      const ir = itemById[id].recipe, s0 = stationById[ir.stations[0]];
+      return `<div class="cook step">${ico(id)}<span>${nm(id)} ×${st.need}</span><small>from ${Object.entries(ir.inputs).map(([k, v]) => `${v * st.crafts} ${nm(lower[k.toLowerCase()] || k)}`).join(" + ")}${s0 ? ` · at ${s0.icon ? `<img src="${BASE + s0.icon}" alt="">` : ""}${esc(s0.name)}` : ""}</small></div>`; }).join("")}</div>` : ""}
+    <div class="lbl" style="margin-left:0">What to farm / hunt${n > 1 ? ` for ${n}` : ""}</div>
+    <table><thead><tr><th>Ingredient</th><th class="n">Need</th><th>Where to get it</th></tr></thead><tbody>
+      ${fromPal.map(row).join("")}
+      ${other.length ? `<tr class="sec"><td colspan="3">Not from Pals</td></tr>${other.map(row).join("")}` : ""}
+    </tbody></table>
+    <p class="sub" style="margin-top:12px"><a href="production.html#make=${encodeURIComponent(c.id)}${n > 1 ? "&n=" + n : ""}">Open in Production →</a></p>`;
+}
+out.addEventListener("click", e => {
+  const d = e.target.closest("[data-dish]");
+  if (d) { e.preventDefault(); state.cake = d.dataset.dish; state.from = "dish"; state.n = 1; save(); render(); out.scrollTop = 0; return; }
+  if (e.target.closest("[data-back]")) { e.preventDefault(); state.cake = null; state.cat = "dish"; save(); render(); return; }
+  const b = e.target.closest("[data-n]"); if (!b) return;
+  state.n = Math.max(1, Math.min(999, state.n + +b.dataset.n)); save(); renderOut();
+});
+// The game wraps descriptions mid-sentence, so join the lines and keep the sentences that say what eating it does.
+function effectOf(d) {
+  const ss = (d.desc || "").replace(/\s*\n\s*/g, " ").match(/[^.!?]+[.!?]*/g) || [];
+  if (/Breeding Farm/.test(d.desc || "")) return bonusOf(d);
+  const fx = ss.map(s => s.trim()).filter(s => /^(Eating it|When eaten)|\b(increase|decrease|nullif|fuller|full longer)/i.test(s));
+  return (fx.length ? fx : ss.map(s => s.trim())).join(" ");
+}
+function renderDishes() {
+  const q = state.q.trim().toLowerCase(), list = DISHES.filter(d => !q || d.name.toLowerCase().includes(q));
+  const lowest = d => COOKS.find(s => d.recipe.stations.includes(s.id));
+  out.innerHTML = `<h2>Cooked food</h2><p class="sub">Every dish you can cook (${list.length}). Click one to see what to farm or hunt for it, and where it can be cooked.</p>
+    ${DISH_KINDS.map(([k, n]) => { const ds = list.filter(d => d.typeB === k); return ds.length ? `<div class="lbl" style="margin-left:0">${esc(n)} · ${ds.length}</div>
+      <div class="dishes">${ds.map(d => { const st = lowest(d); return `<a class="dish" href="#" data-dish="${esc(d.id)}"><img src="${BASE + d.icon}" alt="" loading="lazy">
+        <span><b>${esc(d.name)}</b><small title="${esc((d.desc || "").replace(/\s*\n\s*/g, " "))}">${esc(effectOf(d))}</small>
+        ${st ? `<small class="at">${st.icon ? `<img src="${BASE + st.icon}" alt="">` : ""}${esc(st.name)}${d.recipe.stations.length > 1 ? " or better" : ""}</small>` : ""}</span></a>`; }).join("")}</div>` : ""; }).join("") || `<p class="empty">Nothing matches.</p>`}`;
+}
+function renderOut() {
+  if (state.cake) return renderCake();
+  if (state.cat === "dish") return renderDishes();
+  const list = pool().sort((a, b) => PS.byDex(a.s.first, b.s.first) || a.i.name.localeCompare(b.i.name));
+  const cats = CATS.map(c => c[0]).filter(k => list.some(x => x.cat === k));
+  const row = x => {
+    const n = usedIn[x.i.id] || 0;
+    return `<tr><td><a class="it" href="index.html#${esc(x.i.id)}" title="Open ${esc(x.i.name)} in the wiki"><img src="${BASE + x.i.icon}" alt="" loading="lazy">
+        <span>${esc(x.i.name)}${x.crafted ? ` <small class="craft">also crafted</small>` : ""}<small>from #${esc(PS.palNo(x.s.first))} ${esc(x.s.first.name)}</small></span></a></td>
+      <td>${PS.cell(x.i.id, 8)}</td>
+      <td class="use">${n ? `<a href="production.html#raw=${encodeURIComponent(x.i.id)}" title="See what it's used for">Used in ${n} →</a>` : `<span>Not used in crafting</span>`}</td></tr>`;
+  };
+  out.innerHTML = `<h2>Farm</h2>
+    <p class="sub">Everything you can get from Pals: keep them at a <b>Ranch</b>, <b>hunt</b> them, or beat an <b>Alpha</b>. ${list.length} item${list.length === 1 ? "" : "s"}${state.craft ? "" : ", crafted items left out"}.</p>
+    ${list.length ? `<table><thead><tr><th>Item</th><th>Where to get it</th><th>Used in</th></tr></thead><tbody>
+      ${cats.map(k => `<tr class="sec"><td colspan="3">${esc(catName[k])} <small>· ${list.filter(x => x.cat === k).length}</small></td></tr>${list.filter(x => x.cat === k).map(row).join("")}`).join("")}
+    </tbody></table>` : `<p class="empty">Nothing matches. Try another filter.</p>`}`;
+}
+function render() { renderSide(); renderOut(); }
+render();
+</script>
+</body>
+</html>

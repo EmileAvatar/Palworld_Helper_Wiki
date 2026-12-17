@@ -8,6 +8,7 @@
 <link rel="icon" type="image/png" href="assets/icons/pals/T_SheepBall_icon_normal.png">
 <!-- assets/data.js is made by tools/export_data.py from the game's own files -->
 <script src="assets/data.js"></script>
+<script src="assets/pal_sources.js"></script>
 <style>
   :root {
     --bg: #18222b; --bg2: #1f2d38; --box: #283a48; --box2: #314757; --line: #43596b;
@@ -103,15 +104,6 @@
   .step { color: var(--muted); font-size: 12px; }
   tr.sec td { padding-top: 12px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--glow); font-weight: 700; border-bottom-color: var(--line); }
   tr.sec td .step { text-transform: none; letter-spacing: 0; font-weight: 400; }
-  .src { display: flex; flex-direction: column; gap: 3px; }
-  .src .line { display: flex; align-items: center; gap: 6px; }
-  .src .how { flex: none; width: 46px; text-align: center; font-size: 11px; padding: 1px 0; border-radius: 3px; background: #4a2f2a; color: #ffb4a0; }
-  .src .how.ranch { background: #2f4a2c; color: #b6f0a8; }
-  .src .how.alpha { background: #4a3f22; color: #f2d58b; }
-  .src .morebtn { padding: 1px 7px; background: var(--box); border: 1px solid var(--line); border-radius: 10px; font-size: 12px; color: var(--muted); }
-  .src .morebtn:hover { color: var(--text); border-color: var(--glow); }
-  .src .rest { display: none; flex-wrap: wrap; gap: 2px; margin-left: 52px; }
-  .src .rest.open { display: flex; }
   .src .pals { display: inline-flex; align-items: center; gap: 2px; }
   .src a.pal img { width: 28px; height: 28px; object-fit: contain; border-radius: 50%; background: var(--box); }
   .src a.pal:hover img { outline: 2px solid var(--glow); }
@@ -172,7 +164,7 @@
 <body>
 <header>
   <h1><img class="ico" src="assets/icons/pals/T_SheepBall_icon_normal.png" alt="">Palworld Helper Wiki <span>· production · unofficial</span></h1>
-  <nav><a href="map.html">Map</a><a href="index.html">← Wiki</a></nav>
+  <nav><a href="map.html">Map</a><a href="farm.html">Farm</a><a href="index.html">← Wiki</a></nav>
 </header>
 <main>
   <aside id="side">
@@ -244,43 +236,9 @@ const RAW_GROUPS = [
 const rawGroup = {};
 for (const id of RAW) rawGroup[id] = RAW_GROUPS.find(g => g.test(item(id))).id;
 
-// ---------------- where Pal materials come from ----------------
-// Hunt: the game's drop table (each Pal's drops). Ranch: read from the Pal's partner skill text, the sentence
-// that mentions the Ranch (e.g. "Sometimes drops Wool when assigned to Ranch.").
-const PAL_SRC = {};   // item id -> { hunt: [{ pal, rate, min, max }], alpha: [...same], ranch: [pal] }
-const src = id => PAL_SRC[id] || (PAL_SRC[id] = { hunt: [], alpha: [], ranch: [] });
-const ALPHAS = D.pals.filter(p => p.kind === "alpha" && !p.unreleased).length;
-const NAMES = D.items.map(i => [i.name, i.id]).filter(([n]) => n && n.length > 2).sort((a, b) => b[0].length - a[0].length);
-for (const p of D.pals) {
-  if ((p.kind !== "dex" && p.kind !== "alpha") || p.unreleased) continue;
-  for (const d of p.drops || []) src(norm(d.item))[p.kind === "alpha" ? "alpha" : "hunt"].push({ pal: p, rate: d.rate, min: d.min, max: d.max });
-  if (p.kind !== "dex") continue;
-  if (!p.partner?.groups?.includes("ranch")) continue;
-  for (let s of (p.partner.desc || "").split(/(?<=\.)\s+/).filter(s => /Ranch/.test(s))) {
-    for (const [n, id] of NAMES) if (s.includes(n)) { src(id).ranch.push(p); s = s.split(n).join("\u0000"); }  // longest names first
-  }
-}
-// Paldeck order (#001 first) so early-game Pals come first. Alphas use their normal Pal's number.
-const DEX_NO = {};
-for (const p of D.pals) if (p.kind === "dex" && p.no) DEX_NO[p.tribe || p.id] = DEX_NO[p.tribe || p.id] || p.no;
-const palNo = p => String(p.no || DEX_NO[p.tribe] || DEX_NO[p.id] || "999");
-const byDex = (a, b) => palNo(a).localeCompare(palNo(b), undefined, { numeric: true });
-for (const v of Object.values(PAL_SRC)) {
-  for (const k of ["hunt", "alpha"]) v[k].sort((a, b) => byDex(a.pal, b.pal));
-  v.ranch = [...new Set(v.ranch)].sort(byDex);
-}
-const fromPals = id => { const s = PAL_SRC[id]; return s && (s.hunt.length || s.alpha.length || s.ranch.length) ? s : null; };
-function palIcon(x) {
-  const p = x.pal || x;
-  const t = p.name + (x.rate != null ? ` · ${x.rate}% chance, ${x.min === x.max ? x.min : x.min + "–" + x.max}` : "");
-  return `<a class="pal" href="index.html#${esc(p.id)}" title="${esc(t)}"><img src="${BASE + p.icon}" alt="${esc(p.name)}" loading="lazy"></a>`;
-}
-// One line of Pals: the first `max`, then a small arrow that opens the rest underneath (same table cell).
-function palLine(tag, cls, list, max) {
-  const more = list.length - max;
-  return `<div class="line"><span class="how ${cls}">${tag}</span><span class="pals">${list.slice(0, max).map(palIcon).join("")}</span>`
-    + (more > 0 ? `<button class="morebtn" title="Show all ${list.length}">+${more} ▾</button></div><div class="rest">${list.slice(max).map(palIcon).join("")}</div>` : "</div>");
-}
+// ---------------- where Pal materials come from (assets/pal_sources.js) ----------------
+const PS = PalSources(D, BASE);
+const fromPals = PS.of;
 
 // ---------------- groups for the "Make" picker ----------------
 // Top dropdown = group; the list under it = that group's sub-groups and items. An item can sit in two groups
@@ -444,18 +402,8 @@ function renderOut(p) {
     const steps = Object.keys(p.crafts).filter(id => id !== state.target).sort((a, b) => p.depth[b] - p.depth[a] || info(a).name.localeCompare(info(b).name));
     const rawIds = Object.keys(p.raw).sort((a, b) => (RAW_GROUPS.findIndex(g => g.id === rawGroup[a]) - RAW_GROUPS.findIndex(g => g.id === rawGroup[b])) || p.raw[b] - p.raw[a]);
     const palRaw = rawIds.filter(id => fromPals(id) && rawGroup[id] !== "ore" && rawGroup[id] !== "wood");   // mined / chopped stay out
-    const palRow = id => {
-      const s = fromPals(id);
-      // an Alpha of a species that already drops it adds nothing: show only the Alphas that are different
-      const tribes = new Set(s.hunt.map(h => h.pal.tribe || h.pal.id));
-      const alphas = s.alpha.length > ALPHAS / 2 ? s.alpha : s.alpha.filter(a => !tribes.has(a.pal.tribe || a.pal.id));
-      return `<tr><td><span class="it" data-id="${esc(id)}">${img(id)}<span>${esc(info(id).name)}</span></span></td>
-        <td class="n">${fmt(p.raw[id])}</td><td class="n"></td>
-        <td colspan="3"><div class="src">${s.ranch.length ? palLine("Ranch", "ranch", s.ranch, 8) : ""}
-          ${s.hunt.length ? palLine("Hunt", "", s.hunt, 8) : ""}
-          ${alphas.length > ALPHAS / 2 ? `<div class="line"><span class="how alpha">Alpha</span><span class="more" title="Alpha Pals are the big glowing ones with a name, found at set spots">Most Alpha Pals (${alphas.length})</span></div>`
-            : alphas.length ? palLine("Alpha", "alpha", alphas, 8) : ""}</div></td></tr>`;
-    };
+    const palRow = id => `<tr><td><span class="it" data-id="${esc(id)}">${img(id)}<span>${esc(info(id).name)}</span></span></td>
+        <td class="n">${fmt(p.raw[id])}</td><td class="n"></td><td colspan="3">${PS.cell(id, 8)}</td></tr>`;
     const row = id => {
       const m = recipeOf(id), c = p.crafts[id], spare = c * m.amount - p.need[id];
       return `<tr><td><span class="it" data-id="${esc(id)}">${img(id)}<span>${esc(info(id).name)}</span></span></td>
@@ -508,10 +456,9 @@ function renderOut(p) {
     <p>Or click a raw material on the left to see everything that can be made from it.</p>
     <h3>Try</h3><div class="chips">${["IronIngot", "PalMetalIngot", "Cement", "Polymer", "CircuitBoard", "b:BlastFurnace2"].filter(id => MAKE[id]).map(id => `<span class="chip" data-id="${esc(id)}">${img(id)}<span>${esc(info(id).name)}</span></span>`).join("")}</div></div>`;
 }
+PS.wire(out);
 out.addEventListener("click", e => {
-  const mb = e.target.closest(".morebtn");
-  if (mb) { const r = mb.parentElement.nextElementSibling, open = r.classList.toggle("open");
-    mb.textContent = open ? "less ▴" : `+${r.children.length} ▾`; return; }
+  if (e.target.closest(".morebtn, a.pal")) return;
   const tg = e.target.closest(".tog");
   if (tg) { tg.parentElement.classList.toggle("shut"); return; }
   if (e.target.closest("label")) return;
