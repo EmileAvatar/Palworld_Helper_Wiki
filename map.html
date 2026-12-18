@@ -8,9 +8,6 @@
 <link rel="icon" type="image/png" href="assets/icons/pals/T_SheepBall_icon_normal.png">
 <!-- assets/map/resources.js is made by tools/export_map.py, assets/map/tiles/ by tools/build_map_tiles.py, both from the game's own files -->
 <script src="assets/map/resources.js"></script>
-<!-- Optional, only on your own computer: layers from your own save, made by save_reader/read_save.py next to this
-     repo folder. On the website this file doesn't exist and is simply skipped. -->
-<script src="../save_reader/out/my_map.js" onerror="this.remove()"></script>
 <script src="assets/OodleDecode.js"></script><!-- GPL-3.0-or-later (ooz-wasm): reads Oodle-packed saves -->
 <script src="assets/LoadSave.js"></script>
 <style>
@@ -75,12 +72,42 @@
   .zoom { position: absolute; top: 10px; right: 10px; display: flex; flex-direction: column; gap: 4px; }
   .zoom button { width: 34px; height: 34px; background: var(--bg2); border: 1px solid var(--line); border-radius: 4px; font-size: 18px; line-height: 1; }
   .zoom button:hover { border-color: var(--glow); }
+  .zoom button.on { background: var(--glow); color: #0d161e; border-color: var(--glow); }
+  .zoom button svg { width: 20px; height: 20px; vertical-align: middle; }
+  #wrap.basemode { cursor: crosshair; }
   #tip { position: absolute; pointer-events: none; display: none; z-index: 5; max-width: 260px; padding: 8px 10px;
     background: var(--bg2); border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.5); font-size: 13px; }
   #tip b { display: flex; align-items: center; gap: 6px; }
   #tip img { width: 24px; height: 24px; object-fit: contain; }
   #tip div { color: var(--muted); margin-top: 3px; }
   #tip span.it { color: var(--text); }
+  #ring { position: absolute; pointer-events: none; display: none; z-index: 5; padding: 6px 10px; min-width: 110px;
+    background: var(--bg2); border: 1px solid var(--glow); border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.5); font-size: 13px; }
+  #ring div { color: var(--muted); }
+  #ring div b { color: var(--text); font-weight: 600; }
+  .spot { display: flex; align-items: flex-start; gap: 8px; padding: 6px 10px; border-top: 1px solid var(--line); }
+  .spot input { margin: 3px 0 0; accent-color: #ffc83c; cursor: pointer; }
+  .spot .go { flex: 1; text-align: left; background: none; border: 0; padding: 0; color: var(--muted); }
+  .spot .go b { color: var(--text); font-weight: 600; }
+  .spot .go span { display: block; padding-left: 14px; font-size: 12px; }
+  .spot .go:hover b { color: #ffc83c; }
+  .spot .del { background: none; border: 1px solid transparent; border-radius: 4px; color: var(--muted); padding: 0 6px; }
+  .spot .del:hover { color: #ff8a7a; border-color: #ff8a7a; }
+  .spot:not(.on) .go { opacity: .55; }
+  .spots .acts button.clear:hover { color: #ff8a7a; border-color: #ff8a7a; }
+  #hint { position: absolute; top: 10px; right: 54px; pointer-events: none; text-align: right; font-size: 12px; }
+  #hint div { display: inline-block; margin-bottom: 4px; padding: 3px 8px; background: rgba(13,22,30,.8); border-radius: 4px; color: var(--muted); }
+  #hint div.mid { color: #ffc83c; }
+  .base { border-top: 1px solid var(--line); }
+  .base .bh { display: flex; align-items: center; gap: 6px; padding: 6px 10px; }
+  .base .bh .go { flex: 1; text-align: left; background: none; border: 0; padding: 0; color: var(--text); font-weight: 600; }
+  .base .bh .go:hover { color: var(--glow); }
+  .base .bh .view { padding: 2px 8px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; font-size: 12px; color: var(--muted); }
+  .base .bh .view:hover, .base.open .bh .view { color: var(--text); border-color: var(--glow); }
+  .base .bb { padding: 0 10px 8px 22px; font-size: 12px; color: var(--muted); }
+  .base .bb h4 { margin: 6px 0 2px; font-size: 12px; color: var(--text); font-weight: 600; }
+  .base .bb span { display: flex; align-items: center; gap: 6px; }
+  .base .bb img { width: 20px; height: 20px; object-fit: contain; }
   #count { position: absolute; left: 10px; bottom: 10px; padding: 3px 8px; background: rgba(13,22,30,.8); border-radius: 4px; color: var(--muted); font-size: 12px; pointer-events: none; }
 
   footer { padding: 6px 16px; background: var(--bg2); border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
@@ -102,8 +129,10 @@
   <aside id="side"></aside>
   <div id="wrap">
     <canvas id="map"></canvas>
-    <div class="zoom"><button id="zin" title="Zoom in">+</button><button id="zout" title="Zoom out">−</button><button id="zfit" title="Show the whole map">⤢</button></div>
+    <div class="zoom"><button id="zin" title="Zoom in">+</button><button id="zout" title="Zoom out">−</button><button id="zfit" title="Show the whole map">⤢</button><button id="zbase" title="Base size: show a base's area (35 m) under the pointer and count the ticked nodes inside. Middle-click the map to save the spot." aria-pressed="false"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7.5"/><path d="M7 13V9l3-2.5L13 9v4z" fill="currentColor" stroke="none"/></svg></button></div>
     <div id="tip"></div>
+    <div id="ring"></div>
+    <div id="hint"></div>
     <div id="count"></div>
   </div>
 </main>
@@ -114,21 +143,27 @@ const M = window.PAL_MAP;
 if (!M) { document.body.innerHTML = "<p style='padding:20px'>Couldn't load assets/map/resources.js. Run tools/export_map.py first.</p>"; throw new Error("no map data"); }
 // ---------------- "From my save" ----------------
 // Visitors load their own Level.sav here; it's read in the browser (nothing is uploaded) and only the result
-// (base positions) is kept in localStorage. Loading another save replaces it. On the developer's computer,
-// save_reader/out/my_map.js (from save_reader/read_save.py) can add more layers to the same group.
+// (base positions and the mining sites at each) is kept in localStorage. Loading another save replaces it.
+// The bases get their own group, "My bases", under it.
 const SAVESTORE = "palworldHelper.mapSave";
-const saveGrp = (window.PAL_MAP_SAVE && window.PAL_MAP_SAVE.groups[0]) || { id: "save", name: "From my save", layers: [] };
-M.groups.unshift(saveGrp);
+const saveGrp = { id: "save", name: "From my save", layers: [] };
+const basesGrp = { id: "bases", name: "My bases", layers: [] };
+M.groups.unshift(saveGrp, basesGrp);
 let saveMsg = "";
 function storedSave() { try { return JSON.parse(localStorage.getItem(SAVESTORE) || "null"); } catch { return null; } }
 function applyStoredSave() {
   const sv = storedSave();
-  if (!sv) return;
-  saveGrp.layers = saveGrp.layers.filter(l => l.id !== "save_bases");
-  saveGrp.layers.push({ id: "save_bases", name: "My bases (Palbox)", icon: "icons/buildings/T_icon_buildObject_PalBoxV2.png",
-    color: "#5fd4c4", gives: [[{ id: "PalBox", name: "Your Palbox", num: 0 }]], pts: sv.pts, count: sv.pts.length / 2 });
+  basesGrp.layers = sv ? [{ id: "save_bases", name: "Show my bases on the map", icon: "icons/buildings/T_icon_buildObject_PalBoxV2.png",
+    color: "#5fd4c4", gives: [[{ id: "PalBox", name: "Your Palbox", num: 0 }]], pts: sv.pts, count: sv.pts.length / 2 }] : [];
 }
 applyStoredSave();
+// production buildings that mine a resource by themselves (DT building type "Deforest_Mining", minus logging)
+const MINES = { CopperPit: "Ore Mining Site", CopperPit_2: "Ore Mining Site II", CoalPit: "Coal Quarry", SulfurPit: "Sulfur Quarry",
+  QuartzPit: "Pure Quartz Quarry", StonePit: "Stone Pit", CrystalPit: "Hexolite Quartz Mine", SkyIslandOrePit: "Soralite Quarry",
+  OilPump: "Crude Oil Extractor", OilPump02: "High-Pressure Crude Oil Extractor" };
+// open/closed state of each left-bar group; "From my save" starts closed once a save is loaded
+const grpOpen = { save: !storedSave() };
+const baseOpen = new Set();   // bases whose "View" list is open
 const BASE = "assets/", TILE = 256, MAXZ = Math.log2(M.size / TILE), SEA = "#0d161e";
 // map pixel -> the coordinates the game shows on its map (world X/Y from DT_WorldMapUIData row MainMap)
 function gameXY(px, py) {
@@ -151,36 +186,178 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;",
 const side = document.getElementById("side");
 function renderSide() {
   side.innerHTML = `<form class="goto" id="goto" title="The coordinates the game shows at the top of its map, e.g. 33, -50">
-      <input id="gxy" placeholder="Go to map x, y  (e.g. 33, -50)" inputmode="text" autocomplete="off"><button>Go</button></form>` + M.groups.map(g => `
-    <details class="grp" open data-g="${g.id}">
-      <summary>${esc(g.name)} <small>${g.layers.filter(l => on.has(l.id)).length} / ${g.layers.length} shown</small></summary>
+      <input id="gxy" placeholder="Go to map x, y  (e.g. 33, -50)" inputmode="text" autocomplete="off"><button>Go</button></form>` + M.groups.map(g => {
+    if (g.id === "bases" && !g.layers.length) return spotsBox();   // no save loaded: no "My bases" group
+    const lay = l => `<button class="lay${on.has(l.id) ? " on" : ""}" data-l="${l.id}" style="--c:${l.color};${isDark(l.color) ? "--ring:#e2ebf0" : ""}" title="${esc(givesText(l))}">
+        <span class="dot"></span>${l.icon ? `<img src="${BASE + l.icon}" alt="" loading="lazy">` : ""}<span class="nm">${esc(l.name)}</span><small>${l.count.toLocaleString()}</small></button>`;
+    const small = g.id === "save" ? (storedSave() ? "loaded" : "") : g.id === "bases" ? `${g.layers[0].count} base${g.layers[0].count === 1 ? "" : "s"}`
+      : `${g.layers.filter(l => on.has(l.id)).length} / ${g.layers.length} shown`;
+    return `
+    <details class="grp" ${grpOpen[g.id] ?? true ? "open" : ""} data-g="${g.id}">
+      <summary>${esc(g.name)} <small>${small}</small></summary>
       ${g.id === "save" ? saveBox() : ""}
-      ${g.layers.length ? `<div class="acts"><button data-all="${g.id}">Show all</button><button data-none="${g.id}">Hide all</button></div>` : ""}
-      ${g.layers.map(l => `<button class="lay${on.has(l.id) ? " on" : ""}" data-l="${l.id}" style="--c:${l.color};${isDark(l.color) ? "--ring:#e2ebf0" : ""}" title="${esc(givesText(l))}">
-        <span class="dot"></span>${l.icon ? `<img src="${BASE + l.icon}" alt="" loading="lazy">` : ""}<span class="nm">${esc(l.name)}</span><small>${l.count.toLocaleString()}</small></button>`).join("")}
-    </details>`).join("") + `<p class="note">Click a resource to show where it is. Drag to move the map, scroll or pinch to zoom. Point at a dot to see what it gives.</p>`;
+      ${g.layers.length > 1 ? `<div class="acts"><button data-all="${g.id}">Show all</button><button data-none="${g.id}">Hide all</button></div>` : ""}
+      ${g.layers.map(lay).join("")}
+      ${g.id === "bases" ? basesList() : ""}
+    </details>` + (g.id === "bases" ? spotsBox() : "");
+  }).join("") + `<p class="note">Click a resource to show where it is. Drag to move the map, scroll or pinch to zoom. Point at a dot to see what it gives.</p>`;
 }
 side.addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
+  if (spotClick(b) || baseClick(b)) return;
   if (b.hasAttribute("data-loadsave")) { loadSave(); return; }
   if (b.hasAttribute("data-forget")) {
-    localStorage.removeItem(SAVESTORE); saveGrp.layers = saveGrp.layers.filter(l => l.id !== "save_bases");
+    if (!confirm("Forget the loaded save (your bases) in this browser? Your saved base spots are kept.")) return;
+    localStorage.removeItem(SAVESTORE); applyStoredSave(); grpOpen.save = true; baseOpen.clear();
     on.delete("save_bases"); relayer(); save(); saveMsg = ""; rerenderSide(); hideTip(); draw(); return;
   }
   if (b.closest("form")) return;
   if (b.dataset.l) on.has(b.dataset.l) ? on.delete(b.dataset.l) : on.add(b.dataset.l);
   const g = M.groups.find(g => g.id === (b.dataset.all || b.dataset.none));
   if (g) g.layers.forEach(l => b.dataset.all ? on.add(l.id) : on.delete(l.id));
-  const open = [...side.querySelectorAll("details")].map(d => d.open), top = side.scrollTop;
-  save(); renderSide(); side.querySelectorAll("details").forEach((d, i) => d.open = open[i]); side.scrollTop = top;
-  hideTip(); draw();
+  save(); rerenderSide(); hideTip(); draw();
 });
+side.addEventListener("toggle", e => { const d = e.target; if (d.dataset && d.dataset.g) grpOpen[d.dataset.g] = d.open; }, true);
+// "My bases": one row per Palbox; "View" opens what's around it (every resource, ticked or not) and its mining sites
+function allCounts(mx, my) {
+  const c = [], R2 = BASE_R * BASE_R;
+  for (const g of M.groups) {
+    if (g.id === "save" || g.id === "bases") continue;
+    for (const l of g.layers) {
+      let n = 0; const p = l.pts;
+      for (let i = 0; i < p.length; i += 2) { const dx = p[i] - mx, dy = p[i + 1] - my; if (dx * dx + dy * dy <= R2) n++; }
+      if (n) c.push([n, l.name, l.icon]);
+    }
+  }
+  return c.sort((a, b) => b[0] - a[0]);
+}
+function basesList() {
+  const sv = storedSave(); if (!sv) return "";
+  const bases = sv.bases || [];
+  return Array.from({ length: sv.pts.length / 2 }, (_, i) => {
+    const x = sv.pts[2 * i], y = sv.pts[2 * i + 1], open = baseOpen.has(i), sites = bases[i] && bases[i].sites;
+    let body = "";
+    if (open) {
+      const res = allCounts(x, y);
+      body = `<div class="bb"><h4>Resources in range</h4>` +
+        (res.length ? res.map(([n, nm, ic]) => `<span>${ic ? `<img src="${BASE + ic}" alt="">` : ""}${n}x ${esc(nm)}</span>`).join("") : `<span>No nodes in range</span>`) +
+        `<h4>Mining sites built here</h4>` +
+        (!sites ? `<span>Load your save again to see these.</span>`
+          : Object.keys(sites).length ? Object.entries(sites).sort((a, b) => b[1] - a[1]).map(([id, n]) =>
+              `<span><img src="${BASE}icons/buildings/T_icon_buildObject_${id}.png" alt="">${n}x ${esc(MINES[id] || id)}</span>`).join("")
+          : `<span>None</span>`) + `</div>`;
+    }
+    return `<div class="base${open ? " open" : ""}"><div class="bh">
+      <button class="go" data-basego="${i}" title="Go to this base">Base ${i + 1} · ${gameXY(x, y).join(", ")}</button>
+      <button class="view" data-baseview="${i}" aria-expanded="${open}">${open ? "Hide ▴" : "View ▾"}</button></div>${body}</div>`;
+  }).join("");
+}
+function baseClick(b) {
+  const d = b.dataset, sv = storedSave();
+  if ("baseview" in d) { const i = +d.baseview; baseOpen.has(i) ? baseOpen.delete(i) : baseOpen.add(i); rerenderSide(); return true; }
+  if ("basego" in d && sv) {
+    const i = +d.basego, x = sv.pts[2 * i], y = sv.pts[2 * i + 1];
+    on.add("save_bases"); save();
+    view.s = Math.max(view.s, 2); view.x = W / 2 - x * view.s; view.y = H / 2 - y * view.s; clampView();
+    rerenderSide(); draw(); return true;
+  }
+  return false;
+}
+// ---------------- "My base spots" ----------------
+// Spots clicked with the base button on. Kept in their own localStorage key, so loading or forgetting a save
+// doesn't touch them. Only the position and on/off are stored; the counts are worked out from the map data.
+const SPOTSTORE = "palworldHelper.baseSpots";
+let spots = (() => {
+  try { const a = JSON.parse(localStorage.getItem(SPOTSTORE) || "[]"); return Array.isArray(a) ? a.filter(s => isFinite(s.x) && isFinite(s.y)) : []; }
+  catch { return []; }
+})();
+const saveSpots = () => localStorage.setItem(SPOTSTORE, JSON.stringify(spots));
+const SPOT = "#ffc83c";
+// nodes of the ticked layers inside a base circle around map pixel (mx, my), most first
+function ringCounts(mx, my) {
+  const c = [], R2 = BASE_R * BASE_R;
+  for (const l of layers) {
+    if (!on.has(l.id)) continue;
+    let n = 0; const p = l.pts;
+    for (let i = 0; i < p.length; i += 2) { const dx = p[i] - mx, dy = p[i + 1] - my; if (dx * dx + dy * dy <= R2) n++; }
+    if (n) c.push([n, l.name]);
+  }
+  return c.sort((a, b) => b[0] - a[0]);
+}
+const countLines = c => c.length ? c.map(([n, nm]) => `<span>${n}x ${esc(nm)}</span>`).join("") : `<span>Nothing ticked here</span>`;
+const spotXY = s => gameXY(s.x, s.y).join(", ");
+function spotsBox() {
+  const shown = spots.filter(s => s.on).length;
+  return `<details class="grp spots" ${grpOpen.spots ?? true ? "open" : ""} data-g="spots">
+      <summary>My base spots <small>${shown} / ${spots.length} shown</small></summary>
+      ${spots.length ? `<div class="acts"><button data-spotall>Show all</button><button data-spotnone>Hide all</button><button class="clear" data-spotclear>Clear all</button></div>`
+        : `<p class="savebox">Turn on the base button on the right of the map, then <b>middle-click</b> the map (tap on a touchscreen) to save a spot here.</p>`}
+      ${spots.map((s, i) => `<div class="spot${s.on ? " on" : ""}">
+        <input type="checkbox" data-spottog="${i}" ${s.on ? "checked" : ""} title="Show this spot on the map">
+        <button class="go" data-spotgo="${i}" title="Go to this spot"><b>${i + 1}. ${spotXY(s)}</b>${countLines(ringCounts(s.x, s.y))}</button>
+        <button class="del" data-spotdel="${i}" title="Delete this spot">✕</button></div>`).join("")}
+    </details>`;
+}
+function spotClick(b) {
+  const d = b.dataset;
+  if ("spotgo" in d) {
+    const s = spots[+d.spotgo]; s.on = true; saveSpots();
+    view.s = Math.max(view.s, 2); view.x = W / 2 - s.x * view.s; view.y = H / 2 - s.y * view.s; clampView();
+  } else if ("spotdel" in d) {
+    const i = +d.spotdel;
+    if (!confirm(`Delete base spot ${i + 1} (${spotXY(spots[i])})?`)) return true;
+    spots.splice(i, 1); saveSpots();
+  } else if ("spotclear" in d) {
+    if (!confirm(`Delete all ${spots.length} saved base spots?`)) return true;
+    spots = []; saveSpots();
+  } else if ("spotall" in d || "spotnone" in d) {
+    spots.forEach(s => s.on = "spotall" in d); saveSpots();
+  } else return false;
+  rerenderSide(); draw(); return true;
+}
+side.addEventListener("change", e => {
+  const t = e.target; if (!t.matches("[data-spottog]")) return;
+  spots[+t.dataset.spottog].on = t.checked; saveSpots(); rerenderSide(); draw();
+});
+let spotTimer = 0;
+function addSpot(sx, sy) {   // delayed a little so a double-click (zoom) doesn't also save a spot
+  clearTimeout(spotTimer);
+  spotTimer = setTimeout(() => {
+    const x = (sx - view.x) / view.s, y = (sy - view.y) / view.s, near = Math.max(4 / view.s, 200 / (1448800 / M.size));
+    if (spots.some(s => Math.hypot(s.x - x, s.y - y) < near)) return;
+    spots.push({ x: Math.round(x * 10) / 10, y: Math.round(y * 10) / 10, on: true }); saveSpots(); rerenderSide(); draw();
+  }, 260);
+}
+// blue base-area circle around each of your Palboxes (shown with "Show my bases on the map")
+function drawMyBases() {
+  const l = byId.save_bases; if (!l || !on.has("save_bases")) return;
+  const r = Math.max(BASE_R * view.s, 6), p = l.pts;
+  g.fillStyle = "rgba(77,163,255,.12)"; g.strokeStyle = "#4da3ff"; g.lineWidth = 2;
+  for (let i = 0; i < p.length; i += 2) {
+    const sx = p[i] * view.s + view.x, sy = p[i + 1] * view.s + view.y;
+    if (sx < -r || sy < -r || sx > W + r || sy > H + r) continue;
+    g.beginPath(); g.arc(sx, sy, r, 0, Math.PI * 2); g.fill(); g.stroke();
+  }
+}
+function drawSpots() {
+  spots.forEach((s, i) => {
+    if (!s.on) return;
+    const sx = s.x * view.s + view.x, sy = s.y * view.s + view.y, r = Math.max(BASE_R * view.s, 6);
+    if (sx < -r - 20 || sy < -r - 20 || sx > W + r + 20 || sy > H + r + 20) return;
+    g.fillStyle = "rgba(255,200,60,.12)"; g.strokeStyle = SPOT; g.lineWidth = 2;
+    g.beginPath(); g.arc(sx, sy, r, 0, Math.PI * 2); g.fill(); g.stroke();
+    g.font = "bold 12px Segoe UI, sans-serif"; g.textAlign = "center"; g.textBaseline = "middle";
+    const ly = r > 14 ? sy - r : sy - r - 8;
+    g.fillStyle = SPOT; g.beginPath(); g.arc(sx, ly, 8, 0, Math.PI * 2); g.fill();
+    g.fillStyle = "#0d161e"; g.fillText(String(i + 1), sx, ly + 0.5);
+  });
+}
 function saveBox() {
   const sv = storedSave();
   return `<div class="savebox"><div class="row"><button data-loadsave>${sv ? "Load another save" : "Load my save (Level.sav)"}</button>${sv ? `<button class="forget" data-forget title="Remove the loaded save data from this browser">Forget</button>` : ""}</div>
     ${sv ? `<p>Loaded <b>${esc(sv.file)}</b> · ${new Date(sv.at).toLocaleString()} · ${sv.pts.length / 2} base${sv.pts.length === 2 ? "" : "s"}</p>` : ""}
     ${saveMsg ? `<p class="${saveMsg.startsWith("!") ? "err" : ""}">${esc(saveMsg.replace(/^!/, ""))}</p>` : ""}
-    <p>Pick <b>Level.sav</b> from <code>${esc(LoadSave.SAVE_FOLDER)}\\&lt;id&gt;\\&lt;world&gt;</code>. It's read in your browser, nothing is uploaded, and only your base positions are kept (in this browser).</p></div>`;
+    <p>Pick <b>Level.sav</b> from <code>${esc(LoadSave.SAVE_FOLDER)}\\&lt;id&gt;\\&lt;world&gt;</code>. It's read in your browser, nothing is uploaded, and only your base positions and mining sites are kept (in this browser).</p></div>`;
 }
 // base positions out of the save: every placed object has a "MapObjectId" tag; Palboxes are "PalBox...", and the
 // first 3 doubles after the tag that fall inside the world are its position.
@@ -193,20 +370,29 @@ async function readSaveBases(file) {
   if (start < 0 || end < 0) throw new Error("no placed objects in this file. Pick Level.sav (not a player or Pal storage file).");
   const key = fstr("MapObjectId"), marks = [];
   for (let i = find(key, start); i !== -1 && i < end; i = find(key, i + 1)) marks.push(i);
-  const k = 1448800 / M.size, pts = [];
+  const k = 1448800 / M.size, pts = [], mines = [];
   marks.forEach((a, m) => {
     let [, p] = str(a); [, p] = str(p); p += 8 + 1;              // name, type, size, hasGuid
     const [id] = str(p);
-    if (!id.startsWith("PalBox")) return;
+    const box = id.startsWith("PalBox");
+    if (!box && !MINES[id]) return;
     const z = Math.min(marks[m + 1] ?? end, a + 3000);
     for (let q = a; q + 24 <= z; q++) {
       const X = dv.getFloat64(q, true), Y = dv.getFloat64(q + 8, true), Z = dv.getFloat64(q + 16, true);
       if (X > -1.2e6 && X < 4e5 && Y > -8e5 && Y < 8e5 && Z > -3e4 && Z < 9e4 && Math.abs(X) > 500 && Math.abs(Y) > 500) {
-        pts.push(Math.round((Y + 724400) / k * 10) / 10, Math.round((349400 - X) / k * 10) / 10); break;
+        const px = Math.round((Y + 724400) / k * 10) / 10, py = Math.round((349400 - X) / k * 10) / 10;
+        box ? pts.push(px, py) : mines.push([id, px, py]); break;
       }
     }
   });
-  return pts;
+  // each mining site belongs to the nearest Palbox within reach of its base area
+  const bases = Array.from({ length: pts.length / 2 }, () => ({ sites: {} }));
+  for (const [id, x, y] of mines) {
+    let best = -1, bd = BASE_R * 1.5;
+    for (let i = 0; i < bases.length; i++) { const d = Math.hypot(pts[2 * i] - x, pts[2 * i + 1] - y); if (d < bd) { bd = d; best = i; } }
+    if (best >= 0) bases[best].sites[id] = (bases[best].sites[id] || 0) + 1;
+  }
+  return { pts, bases };
 }
 async function loadSave() {
   const files = await LoadSave.pick();
@@ -214,17 +400,17 @@ async function loadSave() {
   const file = files.find(f => /^level\.sav$/i.test(f.name)) || files[0];
   saveMsg = "Reading " + file.name + "…"; rerenderSide();
   try {
-    const pts = await readSaveBases(file);
+    const { pts, bases } = await readSaveBases(file);
     if (!pts.length) throw new Error("no Palbox found in " + file.name + ". Pick the world's Level.sav.");
-    localStorage.setItem(SAVESTORE, JSON.stringify({ file: file.name, at: Date.now(), pts }));   // replaces the old one
+    localStorage.setItem(SAVESTORE, JSON.stringify({ file: file.name, at: Date.now(), pts, bases }));   // replaces the old one
     saveMsg = ""; applyStoredSave(); relayer(); on.add("save_bases"); save();
+    grpOpen.save = false; grpOpen.bases = true; baseOpen.clear();   // done with "From my save": fold it away
     if (pts.length >= 2) { const x = pts[0], y = pts[1]; view.s = Math.max(view.s, 0.6); view.x = W / 2 - x * view.s; view.y = H / 2 - y * view.s; clampView(); }
   } catch (err) { saveMsg = "!Couldn't read it: " + err.message; }
   rerenderSide(); draw();
 }
 function rerenderSide() {
-  const open = [...side.querySelectorAll("details")].map(d => d.open), top = side.scrollTop;
-  renderSide(); side.querySelectorAll("details").forEach((d, i) => d.open = open[i] ?? true); side.scrollTop = top;
+  const top = side.scrollTop; renderSide(); side.scrollTop = top;   // open/closed comes from grpOpen
 }
 function isDark(hex) { const n = parseInt(hex.slice(1), 16); return ((n >> 16) * 299 + ((n >> 8) & 255) * 587 + (n & 255) * 114) / 1000 < 80; }
 function givesText(l) { return l.gives.map(d => d.map(i => i.num ? `${i.name} ×${i.num}` : i.name).join(", ")).join("  or  "); }
@@ -296,6 +482,38 @@ function sprite(l, r) {
 const dotR = () => Math.max(2.6, Math.min(7, 2.6 + (view.s - minS) * 5));
 
 let raf = 0, countText = "", pointerXY = "";
+// "Base size" mode: a ring the size of a base (BaseCampAreaRange 3500 = 35 m) follows the pointer, at true scale
+const BASE_R = 3500 / (1448800 / M.size);   // in map pixels
+let baseMode = false, cur = null;
+document.getElementById("zbase").onclick = () => {
+  baseMode = !baseMode;
+  const b = document.getElementById("zbase"); b.classList.toggle("on", baseMode); b.setAttribute("aria-pressed", baseMode);
+  wrap.classList.toggle("basemode", baseMode); hideTip(); showHint(); draw();
+};
+// how-to labels, top right next to the zoom buttons
+const touchOnly = matchMedia("(pointer: coarse)").matches && !matchMedia("(any-pointer: fine)").matches;
+function showHint() {
+  document.getElementById("hint").innerHTML =
+    `<div>${touchOnly ? "Drag to move the map" : "Left mouse click and drag to move the map"}</div>` +
+    (baseMode ? `<br><div class="mid">${touchOnly ? "Tap to save a base spot" : "Middle click to save a base spot"}</div>` : "");
+}
+showHint();
+const ringBox = document.getElementById("ring");
+function drawBaseRing() {
+  if (!baseMode || !cur) { ringBox.style.display = "none"; return; }
+  const r = BASE_R * view.s, mx = (cur.x - view.x) / view.s, my = (cur.y - view.y) / view.s;
+  g.fillStyle = "rgba(95,212,196,.14)"; g.strokeStyle = "#5fd4c4"; g.lineWidth = 2;
+  g.beginPath(); g.arc(cur.x, cur.y, Math.max(r, 3), 0, Math.PI * 2); g.fill(); g.stroke();
+  // what's inside, from the ticked layers, in a box beside the ring
+  ringBox.innerHTML = `<div><b>${gameXY(mx, my).join(", ")}</b></div>` +
+    (ringCounts(mx, my).map(([n, nm]) => `<div>${n}x ${esc(nm)}</div>`).join("") || `<div>Nothing ticked here</div>`);
+  ringBox.style.display = "block";
+  const tw = ringBox.offsetWidth, th = ringBox.offsetHeight, gap = Math.max(r, 3) * 0.72 + 10;
+  let x = cur.x + gap, y = cur.y + gap;
+  if (x + tw > W - 50) x = cur.x - gap - tw;
+  if (y + th > H - 6) y = cur.y - gap - th;
+  ringBox.style.left = Math.max(6, x) + "px"; ringBox.style.top = Math.max(6, y) + "px";
+}
 function showCount() { document.getElementById("count").textContent = countText + (pointerXY ? "  ·  map " + pointerXY : ""); }
 function draw() { if (!raf) raf = requestAnimationFrame(paint); }
 function paint() {
@@ -319,23 +537,32 @@ function paint() {
     g.beginPath(); g.arc(sx, sy, Math.max(rr, 8), 0, Math.PI * 2); g.stroke();
     g.beginPath(); g.moveTo(sx - 12, sy); g.lineTo(sx + 12, sy); g.moveTo(sx, sy - 12); g.lineTo(sx, sy + 12); g.stroke();
   }
+  drawMyBases();
+  drawSpots();
+  drawBaseRing();
   countText = on.size ? `${shown.toLocaleString()} shown here` : "Pick a resource on the left";
   showCount();
 }
 
 // ---------------- pan / zoom (mouse, touch, pinch) ----------------
-const ptrs = new Map(); let pinch = null, moved = false;
+const ptrs = new Map(); let pinch = null, moved = false, midDown = null;
+// middle mouse button: save a base spot (base mode). Its own path, so it never drags the map.
+wrap.addEventListener("mousedown", e => { if (e.button === 1) e.preventDefault(); });   // no auto-scroll
+wrap.addEventListener("auxclick", e => { if (e.button === 1) e.preventDefault(); });
 wrap.addEventListener("pointerdown", e => {
   if (e.target.closest(".zoom")) return;
+  if (e.button === 1) { e.preventDefault(); midDown = baseMode ? { x: e.clientX, y: e.clientY } : null; return; }
+  if (e.button > 1) return;
   wrap.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY }); moved = false;
   if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; pinch = { d: Math.hypot(a.x - b.x, a.y - b.y) }; }
   wrap.classList.add("drag"); hideTip();
 });
 wrap.addEventListener("pointermove", e => {
+  { const r = wrap.getBoundingClientRect(); cur = { x: e.clientX - r.left, y: e.clientY - r.top }; if (baseMode) draw(); }
   const p = ptrs.get(e.pointerId);
   if (!p) {
     const r = wrap.getBoundingClientRect(), [gx, gy] = gameXY((e.clientX - r.left - view.x) / view.s, (e.clientY - r.top - view.y) / view.s);
-    pointerXY = gx + ", " + gy; showCount(); hover(e); return;
+    pointerXY = gx + ", " + gy; showCount(); if (!baseMode) hover(e); return;
   }
   const dx = e.clientX - p.x, dy = e.clientY - p.y;
   if (Math.abs(dx) + Math.abs(dy) > 3) moved = true;
@@ -346,18 +573,29 @@ wrap.addEventListener("pointermove", e => {
   } else if (ptrs.size === 1) { view.x += dx; view.y += dy; clampView(); draw(); }
 });
 const up = e => {
+  if (e.button === 1) {   // middle click without moving: save a base spot
+    const m = midDown; midDown = null;
+    if (m && baseMode && e.type === "pointerup" && Math.hypot(e.clientX - m.x, e.clientY - m.y) < 6) {
+      const r = wrap.getBoundingClientRect(); addSpot(e.clientX - r.left, e.clientY - r.top);
+    }
+    return;
+  }
   const was = ptrs.has(e.pointerId); ptrs.delete(e.pointerId);
   if (ptrs.size < 2) pinch = null;
   if (!ptrs.size) wrap.classList.remove("drag");
-  if (was && !moved && e.type === "pointerup") hover(e, true);   // tap / click: show what's there
+  if (was && !moved && e.type === "pointerup") {   // tap / click
+    const r = wrap.getBoundingClientRect();
+    // base mode: a mouse's left button only drags; on touch (no middle button) a tap saves the spot
+    if (!baseMode) hover(e, true); else if (e.pointerType !== "mouse") addSpot(e.clientX - r.left, e.clientY - r.top);
+  }
 };
 wrap.addEventListener("pointerup", up); wrap.addEventListener("pointercancel", up);
-wrap.addEventListener("pointerleave", e => { if (!ptrs.size && !tipPinned) hideTip(); });
+wrap.addEventListener("pointerleave", e => { cur = null; if (baseMode) draw(); if (!ptrs.size && !tipPinned) hideTip(); });
 wrap.addEventListener("wheel", e => {
   e.preventDefault(); const r = wrap.getBoundingClientRect();
   zoomAt(Math.exp(-e.deltaY * (e.deltaMode ? 0.05 : 0.0015)), e.clientX - r.left, e.clientY - r.top);
 }, { passive: false });
-wrap.addEventListener("dblclick", e => { const r = wrap.getBoundingClientRect(); zoomAt(2, e.clientX - r.left, e.clientY - r.top); });
+wrap.addEventListener("dblclick", e => { clearTimeout(spotTimer); const r = wrap.getBoundingClientRect(); zoomAt(2, e.clientX - r.left, e.clientY - r.top); });
 document.getElementById("zin").onclick = () => zoomAt(1.6, W / 2, H / 2);
 document.getElementById("zout").onclick = () => zoomAt(1 / 1.6, W / 2, H / 2);
 document.getElementById("zfit").onclick = () => { fit(); clampView(); draw(); };
