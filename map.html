@@ -8,6 +8,11 @@
 <link rel="icon" type="image/png" href="assets/icons/pals/T_SheepBall_icon_normal.png">
 <!-- assets/map/resources.js is made by tools/export_map.py, assets/map/tiles/ by tools/build_map_tiles.py, both from the game's own files -->
 <script src="assets/map/resources.js"></script>
+<!-- Optional, only on your own computer: layers from your own save, made by save_reader/read_save.py next to this
+     repo folder. On the website this file doesn't exist and is simply skipped. -->
+<script src="../save_reader/out/my_map.js" onerror="this.remove()"></script>
+<script src="assets/OodleDecode.js"></script><!-- GPL-3.0-or-later (ooz-wasm): reads Oodle-packed saves -->
+<script src="assets/LoadSave.js"></script>
 <style>
   :root {
     --bg: #18222b; --bg2: #1f2d38; --box: #283a48; --box2: #314757; --line: #43596b;
@@ -51,6 +56,17 @@
   .lay.on .nm { color: var(--text); }
   .lay.on .dot { background: var(--c); border-color: rgba(0,0,0,.6); box-shadow: 0 0 0 1px var(--ring, transparent); }
   .note { color: var(--muted); font-size: 12px; padding: 4px 2px; }
+  .goto { display: flex; gap: 6px; margin-bottom: 10px; }
+  .goto input { flex: 1; min-width: 0; padding: 6px 8px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; color: var(--text); font: inherit; }
+  .goto button { padding: 6px 10px; background: var(--box); border: 1px solid var(--line); border-radius: 4px; }
+  .goto button:hover { border-color: var(--glow); }
+  #tip .xy { font-size: 12px; }
+  .savebox { padding: 2px 10px 10px; font-size: 12px; color: var(--muted); }
+  .savebox .row { display: flex; gap: 6px; }
+  .savebox button { flex: 1; padding: 5px 0; background: var(--bg); border: 1px solid var(--glow); border-radius: 4px; color: var(--text); }
+  .savebox button.forget { flex: none; padding: 5px 10px; border-color: var(--line); color: var(--muted); }
+  .savebox p { margin: 6px 0 0; }
+  .savebox .err { color: #ff8a7a; }
 
   /* right: the map */
   #wrap { position: relative; overflow: hidden; background: var(--sea); touch-action: none; cursor: grab; }
@@ -96,10 +112,37 @@
 <script>
 const M = window.PAL_MAP;
 if (!M) { document.body.innerHTML = "<p style='padding:20px'>Couldn't load assets/map/resources.js. Run tools/export_map.py first.</p>"; throw new Error("no map data"); }
+// ---------------- "From my save" ----------------
+// Visitors load their own Level.sav here; it's read in the browser (nothing is uploaded) and only the result
+// (base positions) is kept in localStorage. Loading another save replaces it. On the developer's computer,
+// save_reader/out/my_map.js (from save_reader/read_save.py) can add more layers to the same group.
+const SAVESTORE = "palworldHelper.mapSave";
+const saveGrp = (window.PAL_MAP_SAVE && window.PAL_MAP_SAVE.groups[0]) || { id: "save", name: "From my save", layers: [] };
+M.groups.unshift(saveGrp);
+let saveMsg = "";
+function storedSave() { try { return JSON.parse(localStorage.getItem(SAVESTORE) || "null"); } catch { return null; } }
+function applyStoredSave() {
+  const sv = storedSave();
+  if (!sv) return;
+  saveGrp.layers = saveGrp.layers.filter(l => l.id !== "save_bases");
+  saveGrp.layers.push({ id: "save_bases", name: "My bases (Palbox)", icon: "icons/buildings/T_icon_buildObject_PalBoxV2.png",
+    color: "#5fd4c4", gives: [[{ id: "PalBox", name: "Your Palbox", num: 0 }]], pts: sv.pts, count: sv.pts.length / 2 });
+}
+applyStoredSave();
 const BASE = "assets/", TILE = 256, MAXZ = Math.log2(M.size / TILE), SEA = "#0d161e";
+// map pixel -> the coordinates the game shows on its map (world X/Y from DT_WorldMapUIData row MainMap)
+function gameXY(px, py) {
+  const k = 1448800 / M.size, X = 349400 - py * k, Y = px * k - 724400;
+  return [Math.round((Y - 157664.56) / 462.96), Math.round((X + 123467.16) / 462.96)];
+}
+function gameToPx(gx, gy) {
+  const k = 1448800 / M.size, Y = gx * 462.96 + 157664.56, X = gy * 462.96 - 123467.16;
+  return [(Y + 724400) / k, (349400 - X) / k];
+}
 const STORE = "palworldHelper.mapLayers";
-const layers = M.groups.flatMap(g => g.layers);
-const byId = Object.fromEntries(layers.map(l => [l.id, l]));
+let layers = M.groups.flatMap(g => g.layers);
+let byId = Object.fromEntries(layers.map(l => [l.id, l]));
+function relayer() { layers = M.groups.flatMap(g => g.layers); byId = Object.fromEntries(layers.map(l => [l.id, l])); }
 let on = new Set(JSON.parse(localStorage.getItem(STORE) || "[]").filter(id => byId[id]));
 const save = () => localStorage.setItem(STORE, JSON.stringify([...on]));
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -107,16 +150,24 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;",
 // ---------------- left bar ----------------
 const side = document.getElementById("side");
 function renderSide() {
-  side.innerHTML = M.groups.map(g => `
+  side.innerHTML = `<form class="goto" id="goto" title="The coordinates the game shows at the top of its map, e.g. 33, -50">
+      <input id="gxy" placeholder="Go to map x, y  (e.g. 33, -50)" inputmode="text" autocomplete="off"><button>Go</button></form>` + M.groups.map(g => `
     <details class="grp" open data-g="${g.id}">
       <summary>${esc(g.name)} <small>${g.layers.filter(l => on.has(l.id)).length} / ${g.layers.length} shown</small></summary>
-      <div class="acts"><button data-all="${g.id}">Show all</button><button data-none="${g.id}">Hide all</button></div>
+      ${g.id === "save" ? saveBox() : ""}
+      ${g.layers.length ? `<div class="acts"><button data-all="${g.id}">Show all</button><button data-none="${g.id}">Hide all</button></div>` : ""}
       ${g.layers.map(l => `<button class="lay${on.has(l.id) ? " on" : ""}" data-l="${l.id}" style="--c:${l.color};${isDark(l.color) ? "--ring:#e2ebf0" : ""}" title="${esc(givesText(l))}">
         <span class="dot"></span>${l.icon ? `<img src="${BASE + l.icon}" alt="" loading="lazy">` : ""}<span class="nm">${esc(l.name)}</span><small>${l.count.toLocaleString()}</small></button>`).join("")}
     </details>`).join("") + `<p class="note">Click a resource to show where it is. Drag to move the map, scroll or pinch to zoom. Point at a dot to see what it gives.</p>`;
 }
 side.addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
+  if (b.hasAttribute("data-loadsave")) { loadSave(); return; }
+  if (b.hasAttribute("data-forget")) {
+    localStorage.removeItem(SAVESTORE); saveGrp.layers = saveGrp.layers.filter(l => l.id !== "save_bases");
+    on.delete("save_bases"); relayer(); save(); saveMsg = ""; rerenderSide(); hideTip(); draw(); return;
+  }
+  if (b.closest("form")) return;
   if (b.dataset.l) on.has(b.dataset.l) ? on.delete(b.dataset.l) : on.add(b.dataset.l);
   const g = M.groups.find(g => g.id === (b.dataset.all || b.dataset.none));
   if (g) g.layers.forEach(l => b.dataset.all ? on.add(l.id) : on.delete(l.id));
@@ -124,8 +175,69 @@ side.addEventListener("click", e => {
   save(); renderSide(); side.querySelectorAll("details").forEach((d, i) => d.open = open[i]); side.scrollTop = top;
   hideTip(); draw();
 });
+function saveBox() {
+  const sv = storedSave();
+  return `<div class="savebox"><div class="row"><button data-loadsave>${sv ? "Load another save" : "Load my save (Level.sav)"}</button>${sv ? `<button class="forget" data-forget title="Remove the loaded save data from this browser">Forget</button>` : ""}</div>
+    ${sv ? `<p>Loaded <b>${esc(sv.file)}</b> · ${new Date(sv.at).toLocaleString()} · ${sv.pts.length / 2} base${sv.pts.length === 2 ? "" : "s"}</p>` : ""}
+    ${saveMsg ? `<p class="${saveMsg.startsWith("!") ? "err" : ""}">${esc(saveMsg.replace(/^!/, ""))}</p>` : ""}
+    <p>Pick <b>Level.sav</b> from <code>${esc(LoadSave.SAVE_FOLDER)}\\&lt;id&gt;\\&lt;world&gt;</code>. It's read in your browser, nothing is uploaded, and only your base positions are kept (in this browser).</p></div>`;
+}
+// base positions out of the save: every placed object has a "MapObjectId" tag; Palboxes are "PalBox...", and the
+// first 3 doubles after the tag that fall inside the world are its position.
+async function readSaveBases(file) {
+  const b = await LoadSave.gvas(file), dv = new DataView(b.buffer, b.byteOffset, b.byteLength);
+  const fstr = s => { const u = new Uint8Array(5 + s.length); new DataView(u.buffer).setInt32(0, s.length + 1, true); for (let i = 0; i < s.length; i++) u[4 + i] = s.charCodeAt(i); return u; };
+  const find = (n, from = 0) => { const f = n[0]; outer: for (let i = b.indexOf(f, from); i !== -1; i = b.indexOf(f, i + 1)) { for (let j = 1; j < n.length; j++) if (b[i + j] !== n[j]) continue outer; return i; } return -1; };
+  const str = p => { const n = dv.getInt32(p, true); return n > 0 ? [String.fromCharCode(...b.subarray(p + 4, p + 3 + n)), p + 4 + n] : ["", p + 4]; };
+  const start = find(fstr("MapObjectSaveData")), end = find(fstr("ItemContainerSaveData"), Math.max(0, start));
+  if (start < 0 || end < 0) throw new Error("no placed objects in this file. Pick Level.sav (not a player or Pal storage file).");
+  const key = fstr("MapObjectId"), marks = [];
+  for (let i = find(key, start); i !== -1 && i < end; i = find(key, i + 1)) marks.push(i);
+  const k = 1448800 / M.size, pts = [];
+  marks.forEach((a, m) => {
+    let [, p] = str(a); [, p] = str(p); p += 8 + 1;              // name, type, size, hasGuid
+    const [id] = str(p);
+    if (!id.startsWith("PalBox")) return;
+    const z = Math.min(marks[m + 1] ?? end, a + 3000);
+    for (let q = a; q + 24 <= z; q++) {
+      const X = dv.getFloat64(q, true), Y = dv.getFloat64(q + 8, true), Z = dv.getFloat64(q + 16, true);
+      if (X > -1.2e6 && X < 4e5 && Y > -8e5 && Y < 8e5 && Z > -3e4 && Z < 9e4 && Math.abs(X) > 500 && Math.abs(Y) > 500) {
+        pts.push(Math.round((Y + 724400) / k * 10) / 10, Math.round((349400 - X) / k * 10) / 10); break;
+      }
+    }
+  });
+  return pts;
+}
+async function loadSave() {
+  const files = await LoadSave.pick();
+  if (!files.length) return;
+  const file = files.find(f => /^level\.sav$/i.test(f.name)) || files[0];
+  saveMsg = "Reading " + file.name + "…"; rerenderSide();
+  try {
+    const pts = await readSaveBases(file);
+    if (!pts.length) throw new Error("no Palbox found in " + file.name + ". Pick the world's Level.sav.");
+    localStorage.setItem(SAVESTORE, JSON.stringify({ file: file.name, at: Date.now(), pts }));   // replaces the old one
+    saveMsg = ""; applyStoredSave(); relayer(); on.add("save_bases"); save();
+    if (pts.length >= 2) { const x = pts[0], y = pts[1]; view.s = Math.max(view.s, 0.6); view.x = W / 2 - x * view.s; view.y = H / 2 - y * view.s; clampView(); }
+  } catch (err) { saveMsg = "!Couldn't read it: " + err.message; }
+  rerenderSide(); draw();
+}
+function rerenderSide() {
+  const open = [...side.querySelectorAll("details")].map(d => d.open), top = side.scrollTop;
+  renderSide(); side.querySelectorAll("details").forEach((d, i) => d.open = open[i] ?? true); side.scrollTop = top;
+}
 function isDark(hex) { const n = parseInt(hex.slice(1), 16); return ((n >> 16) * 299 + ((n >> 8) & 255) * 587 + (n & 255) * 114) / 1000 < 80; }
 function givesText(l) { return l.gives.map(d => d.map(i => i.num ? `${i.name} ×${i.num}` : i.name).join(", ")).join("  or  "); }
+
+let mark = null;   // [px, py] of the last "Go to"
+side.addEventListener("submit", e => {
+  e.preventDefault();
+  const m = (document.getElementById("gxy").value.match(/-?\d+(\.\d+)?/g) || []).map(Number);
+  if (m.length < 2) return;
+  mark = gameToPx(m[0], m[1]);
+  view.s = Math.max(view.s, 1.2); view.x = W / 2 - mark[0] * view.s; view.y = H / 2 - mark[1] * view.s;
+  clampView(); draw();
+});
 
 // ---------------- map view ----------------
 const wrap = document.getElementById("wrap"), cv = document.getElementById("map"), g = cv.getContext("2d");
@@ -183,7 +295,8 @@ function sprite(l, r) {
 }
 const dotR = () => Math.max(2.6, Math.min(7, 2.6 + (view.s - minS) * 5));
 
-let raf = 0;
+let raf = 0, countText = "", pointerXY = "";
+function showCount() { document.getElementById("count").textContent = countText + (pointerXY ? "  ·  map " + pointerXY : ""); }
 function draw() { if (!raf) raf = requestAnimationFrame(paint); }
 function paint() {
   raf = 0;
@@ -200,7 +313,14 @@ function paint() {
       g.drawImage(sp, sx - o, sy - o, sz, sz); shown++;
     }
   }
-  document.getElementById("count").textContent = on.size ? `${shown.toLocaleString()} shown here` : "Pick a resource on the left";
+  if (mark) {   // crosshair and base-sized ring (35 m) where "Go to" pointed
+    const sx = mark[0] * view.s + view.x, sy = mark[1] * view.s + view.y, rr = 3500 / (1448800 / M.size) * view.s;
+    g.strokeStyle = "#5fd4c4"; g.lineWidth = 2;
+    g.beginPath(); g.arc(sx, sy, Math.max(rr, 8), 0, Math.PI * 2); g.stroke();
+    g.beginPath(); g.moveTo(sx - 12, sy); g.lineTo(sx + 12, sy); g.moveTo(sx, sy - 12); g.lineTo(sx, sy + 12); g.stroke();
+  }
+  countText = on.size ? `${shown.toLocaleString()} shown here` : "Pick a resource on the left";
+  showCount();
 }
 
 // ---------------- pan / zoom (mouse, touch, pinch) ----------------
@@ -213,7 +333,10 @@ wrap.addEventListener("pointerdown", e => {
 });
 wrap.addEventListener("pointermove", e => {
   const p = ptrs.get(e.pointerId);
-  if (!p) { hover(e); return; }
+  if (!p) {
+    const r = wrap.getBoundingClientRect(), [gx, gy] = gameXY((e.clientX - r.left - view.x) / view.s, (e.clientY - r.top - view.y) / view.s);
+    pointerXY = gx + ", " + gy; showCount(); hover(e); return;
+  }
   const dx = e.clientX - p.x, dy = e.clientY - p.y;
   if (Math.abs(dx) + Math.abs(dy) > 3) moved = true;
   p.x = e.clientX; p.y = e.clientY;
@@ -259,7 +382,9 @@ function hover(e, pin) {
   if (!best) { if (pin || !tipPinned) hideTip(); return; }
   const l = best.l;
   tip.innerHTML = `<b>${l.icon ? `<img src="${BASE + l.icon}" alt="">` : ""}${esc(l.name)}</b>
-    <div>${l.id === "CrudeOil" ? "Oil field: build a Crude Oil Extractor here." : "One node gives: " + l.gives.map(d => d.map(i => `<span class="it">${esc(i.name)} ×${i.num}</span>`).join(", ")).join(" <i>or</i> ")}</div>
+    <div>${l.id === "CrudeOil" ? "Oil field: build a Crude Oil Extractor here." : l.id === "save_bases" ? "Your base (Palbox), read from your save." : "One node gives: " + l.gives.map(d => d.map(i => `<span class="it">${esc(i.name)} ×${i.num}</span>`).join(", ")).join(" <i>or</i> ")}</div>
+    ${l.id.startsWith("save_") && l.id !== "save_bases" ? `<div>Not in the game's world files: it only exists in your save.</div>` : ""}
+    <div class="xy">Map ${gameXY(best.x, best.y).join(", ")}</div>
     ${hits > 1 ? `<div>${hits} nodes here, zoom in to split them.</div>` : ""}`;
   tip.style.display = "block";
   const tw = tip.offsetWidth, th = tip.offsetHeight;

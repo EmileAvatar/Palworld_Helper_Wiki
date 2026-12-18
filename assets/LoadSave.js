@@ -12,6 +12,7 @@
  *
  * API: LoadSave.pick()            -> File[] (opens the file dialog; remembers the save folder)
  *      LoadSave.read(file)         -> { file, pals: [{ id, gender: "m"|"f"|null, level }] }
+ *      LoadSave.gvas(file)         -> Uint8Array, the unpacked save (for reading other fields)
  *      LoadSave.SAVE_FOLDER        -> where the saves are, to paste into the file dialog
  */
 (function () {
@@ -118,5 +119,12 @@
     return { file: file.name, pals: parse(await unpack(buf)) };
   }
 
-  window.LoadSave = { pick, read, SAVE_FOLDER };
+  // the unpacked GVAS bytes of a save, for pages that read other things than Pals (e.g. map.html: base positions)
+  async function gvas(file) {
+    const buf = new Uint8Array(await file.arrayBuffer());
+    if (buf.length < 16) throw new Error(`${file.name} is too small to be a save`);
+    return unpack(buf);
+  }
+
+  window.LoadSave = { pick, read, gvas, SAVE_FOLDER };
 })();
