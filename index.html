@@ -794,6 +794,16 @@ function saveToDex(id) {                                  // save id -> Paldeck 
   const d = p && dexOf(p.id);
   return d && d.kind === "dex" ? d.id : null;
 }
+// The site has one loaded save (LoadSave.stored(), shared with Map and Production). When a newer one was
+// loaded on any page, My Pals is re-ticked from it: every kind of Pal in that save.
+const TICKED_FROM = "palworldHelper.myPalsFrom";
+(() => {
+  const s = LoadSave.stored();
+  if (!s || !(s.at > +(localStorage.getItem(TICKED_FROM) || 0))) return;
+  myPals.clear();
+  for (const p of s.pals) { const id = saveToDex(p.id); if (id) myPals.add(id); }
+  saveMine(); localStorage.setItem(TICKED_FROM, String(s.at));
+})();
 async function importSave() {
   const files = await LoadSave.pick();
   if (!files.length) return;
@@ -801,7 +811,12 @@ async function importSave() {
   try {
     const found = {}, skipped = new Set(), names = [];
     for (const f of files) {
-      const r = await LoadSave.read(f); names.push(`${f.name} (${r.pals.length})`);
+      // Level.sav becomes the site's loaded save (Map and Production use it too); other files are only read here.
+      // The Add / Replace buttons below decide the ticks, so the "re-tick from a newer save" above is marked done.
+      let r;
+      if (/^level\.sav$/i.test(f.name)) { const s = await LoadSave.load(f); r = { pals: s.allPals }; localStorage.setItem(TICKED_FROM, String(s.at)); }
+      else r = await LoadSave.read(f);
+      names.push(`${f.name} (${r.pals.length})`);
       for (const s of r.pals) {
         const id = saveToDex(s.id);
         if (!id) { skipped.add(s.id); continue; }

@@ -194,6 +194,114 @@
   .keep b { color: var(--glow); }
   .bottle { margin: 8px 0; padding: 8px 12px; border-left: 3px solid var(--warn); background: var(--box); max-width: 1250px; }
 
+  /* sections that fold */
+  .sech { cursor: pointer; user-select: none; }
+  .sech .caret { display: inline-block; width: 14px; color: var(--muted); transition: transform .15s; }
+  .psec.shut > .sech .caret { transform: rotate(-90deg); }
+  .psec.shut > .secb { display: none; }
+  .sech:hover { color: var(--text); }
+
+  /* header: base designs */
+  header .bases { display: flex; gap: 6px; margin-left: 10px; }
+  header .bases button { padding: 4px 12px; background: var(--box); border: 1px solid var(--line); border-radius: 4px; }
+  header .bases button:hover { border-color: var(--glow); }
+  header .bases button.on { border-color: var(--glow); background: var(--glow); color: #10201e; font-weight: 600; }
+  .title { position: relative; }
+  .addbase { margin-left: auto; align-self: flex-start; padding: 5px 12px; background: var(--box); border: 1px solid var(--glow); border-radius: 4px; color: var(--glow); }
+  .addbase.back + .addbase { margin-left: 8px; }
+  .btab.need select.swap { margin-left: 8px; max-width: 260px; }
+  .btab.need tr.cont td { border-top-color: transparent; }
+  .btab .mk.it, .btab .mk .it { cursor: pointer; }
+  .btab .mk .it:hover span, .btab .mk.it:hover span { text-decoration: underline; }
+  .addbase:hover { background: var(--box2); }
+  .addbase small { color: var(--muted); }
+
+  /* base design view */
+  #out button:not(.addbase):not(.morebtn) { padding: 3px 10px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; font-size: 12px; }
+  #out button:not(.addbase):not(.morebtn):hover:not(:disabled) { border-color: var(--glow); }
+  #out button:disabled { opacity: .4; cursor: default; }
+  #out select, #out input.num, #out input#goalq, #out input.bname, #out .opts input[type=number] { padding: 3px 6px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; color: var(--text); font: inherit; font-size: 12px; }
+  #out input.num { width: 80px; text-align: right; }
+  #out input.bname { width: 200px; margin-left: 8px; }
+  #out .opts { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
+  #out .opts input[type=checkbox], .guild input { accent-color: var(--glow); vertical-align: -2px; margin-right: 4px; }
+  #out .opts input[type=number] { width: 60px; text-align: center; }
+  table.goals { max-width: 900px; }
+  .addgoal { display: flex; gap: 6px; margin-top: 8px; }
+  #out input#goalq { width: 320px; font-size: 13px; padding: 5px 8px; }
+  .summary .row, #out .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+  .bottle2 { color: var(--muted); }
+  .bottle2 b { color: var(--text); }
+  .summary .pl .badchip { border-color: #ff8a7a; }
+  .summary .pl small { color: var(--muted); }
+  .ucards { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 10px; max-width: 1400px; }
+  .ucard { border: 1px solid var(--line); border-radius: 6px; background: var(--box); padding: 8px 10px; display: flex; flex-direction: column; gap: 6px; }
+  .ucard.warn { border-color: #b8664f; }
+  .ucard .uh { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+  .ucard .uh img { width: 30px; height: 30px; }
+  .ucard .uh small { color: var(--muted); }
+  .ucard .ctl { margin-left: auto; display: inline-flex; gap: 4px; align-items: center; }
+  .ucard .ctl small { color: var(--muted); font-size: 11px; }
+  .inst .ctl { margin-left: 0; }
+  .slots, .inst { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+  .inst { padding-top: 6px; border-top: 1px solid #2c3d4a; }
+  .inst .iname { color: var(--muted); font-size: 12px; min-width: 22px; }
+  .slot { display: inline-flex; align-items: center; gap: 4px; }
+  .slot select { width: 220px; text-overflow: ellipsis; }
+  .slot .sp { display: inline-flex; align-items: center; gap: 3px; color: var(--muted); font-size: 11px; }
+  .slot .sp img { width: 22px; height: 22px; }
+  .job { display: inline-flex; flex-direction: column; gap: 2px; }
+  .job small { color: var(--muted); font-size: 11px; }
+  .job .slot select { width: 170px; }
+  .uo { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; font-size: 13px; }
+  .uo img { width: 22px; height: 22px; }
+  .uo.else { margin-top: 10px; }
+  .uo .mk { display: inline-flex; align-items: center; gap: 4px; }
+  .uo .mk small { color: var(--glow); }
+  .uo .mk select.tier { max-width: 150px; }
+  .bad, .uo.bad { color: #ff8a7a; }
+  .guild { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin-top: 10px; }
+  .guild label { display: inline-flex; align-items: center; gap: 4px; cursor: pointer; }
+  .guild img { width: 22px; height: 22px; }
+
+  /* base design: building picker (same look as the Make picker), building list, tables */
+  .bpick { display: flex; gap: 8px; align-items: flex-start; max-width: 720px; }
+  #out .bpick select { padding: 7px 8px; font-size: 14px; }
+  .bpick .chooser { flex: 1; margin-top: 0; }
+  #out .bpick input { width: 100%; padding: 7px 10px; font-size: 14px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; }
+  #out .bpick input:focus { outline: none; border-color: var(--glow); }
+  .bres { position: absolute; top: 100%; left: 0; right: 0; z-index: 20; background: var(--bg2); border: 1px solid var(--line);
+    max-height: 60vh; overflow-y: auto; display: none; box-shadow: 0 6px 16px rgba(0,0,0,.5); }
+  .bres.open { display: block; }
+  .bres .grp { padding: 6px 8px 2px; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  .bres .sub { padding: 6px 8px 2px 14px; font-size: 11px; color: var(--glow); font-weight: 600; }
+  .bres .r { display: flex; align-items: center; gap: 8px; padding: 3px 8px; cursor: pointer; }
+  .bres .r:hover, .bres .r.hi { background: var(--box2); }
+  .bres .r img { width: 26px; height: 26px; }
+  .bres .r small { margin-left: auto; color: var(--muted); }
+  .bres .r .hv { color: var(--glow); font-size: 12px; }
+  .havelist { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; max-width: 1400px; }
+  .hb { display: inline-flex; align-items: center; gap: 8px; padding: 3px 6px 3px 6px; background: var(--box); border: 1px solid var(--line); border-radius: 6px; }
+  .hb .it img, .nb .it img, .btab .it img { width: 26px; height: 26px; }
+  .ctl { display: inline-flex; align-items: center; gap: 4px; }
+  .ctl b { min-width: 18px; text-align: center; }
+  #out .ctl button { padding: 1px 8px; }
+  .next { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 10px; padding: 8px 12px; border-left: 3px solid var(--warn); background: var(--box); max-width: 1250px; }
+  .nb { display: inline-flex; align-items: center; gap: 6px; padding: 2px 6px; background: var(--bg2); border: 1px solid var(--line); border-radius: 6px; }
+  table.btab { max-width: 1500px; }
+  .btab td { vertical-align: top; padding-top: 6px; padding-bottom: 6px; }
+  .btab td .it { white-space: nowrap; }
+  .btab tr.miss td { background: rgba(255, 138, 122, .06); }
+  .btab tr.warn td:first-child { box-shadow: inset 3px 0 0 #b8664f; }
+  .btab .inst { border-top: 0; padding-top: 0; margin-bottom: 4px; }
+  .btab .uo, .btab td .mk { font-size: 13px; }
+  .btab td .mk { display: flex; align-items: center; gap: 4px; margin-bottom: 3px; }
+  .btab td .mk img { width: 22px; height: 22px; }
+  .btab td .mk small { color: var(--glow); }
+  .btab td .mk select.tier { max-width: 160px; margin-left: 4px; }
+  .spots { color: var(--muted); font-size: 11px; }
+  .btab td > img.ico { width: 26px; height: 26px; vertical-align: middle; margin-right: 6px; }
+
   footer { padding: 6px 16px; background: var(--bg2); border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
 
   @media (max-width: 760px) {
@@ -208,6 +316,7 @@
 <body>
 <header>
   <h1><img class="ico" src="assets/icons/pals/T_SheepBall_icon_normal.png" alt="">Palworld Helper Wiki <span>· production · unofficial</span></h1>
+  <div class="bases"><button data-base="1" title="Base design 1: pick what it makes and which Pal works where">Base 1</button></div>
   <nav><button id="savebtn" title="Load your Level.sav to pick from your own Pals (read in your browser, nothing is uploaded)">Load save</button><a href="map.html">Map</a><a href="farm.html">Farm</a><a href="index.html">← Wiki</a></nav>
 </header>
 <main>
@@ -347,15 +456,17 @@ function stationHtml(m) {
 // ---------------- the calculation ----------------
 // Totals: each made item's demand is collected from all its users first (longest-path order),
 // then rounded up to whole crafts, so shared parts are only made once.
-function plan(target, n) {
+// goals = [[id, n], ...]: several things at once (a base design); shared parts are still made once.
+function planMany(goals) {
   const depth = {};
   const walk = (id, d) => {
     if (depth[id] >= d) return;
     depth[id] = d;
     const m = recipeOf(id); if (m) for (const k in m.inputs) walk(k, d + 1);
   };
-  walk(target, 0);
-  const need = { [target]: n }, crafts = {}, raw = {};
+  for (const [t] of goals) walk(t, 0);
+  const need = {}, crafts = {}, raw = {};
+  for (const [t, n] of goals) need[t] = (need[t] || 0) + n;
   for (const id of Object.keys(depth).sort((a, b) => depth[a] - depth[b])) {
     const m = recipeOf(id), q = need[id] || 0;
     if (!m) { raw[id] = q; continue; }
@@ -364,6 +475,7 @@ function plan(target, n) {
   }
   return { depth, need, crafts, raw };
 }
+const plan = (target, n) => planMany([[target, n]]);
 
 // Tree: per-path amounts (what this branch alone needs), with whole crafts at each step.
 function treeHtml(id, q, path) {
@@ -627,28 +739,490 @@ function autoHtml(p, A) {
   return `<div class="auto">${summary}${opts}${slow}${manual}${resTable}${stTable}${pw}${food}</div>`;
 }
 
+// ---------------- sections that open and close ----------------
+// Every section on the right can be folded; all start open, and what you fold stays folded (also on other items).
+const SECKEY = "palworldHelper.sections";
+const secShut = (() => { try { return JSON.parse(localStorage.getItem(SECKEY) || "{}"); } catch { return {}; } })();
+const sec = (key, title, body) => `<div class="psec${secShut[key] ? " shut" : ""}" data-sec="${key}"><h3 class="sech"><span class="caret">▾</span>${title}</h3><div class="secb">${body}</div></div>`;
+
+// ================= base designs =================
+// A base design is a plan, not one of your real bases. It has
+//   goals:     any items or buildings to make (the Goals picker, or "+ Add to Base 1" on an item's page), and
+//   buildings: what stands in the base (the Buildings picker: Infrastructure, Production, Storage, Farms & Ranch).
+//              More than one of a kind is fine. Goals never add buildings: only you do.
+// The page lists the buildings the goals need (and which are still missing) and, with the Pals you put into each
+// building's work spots, how fast everything goes. Also kept per design: tech (your tech level, null = from the
+// save or 11), goalGroup / pickGroup (the pickers' groups).
+// Saved in this browser: palworldHelper.baseDesigns = { "1": design, ... } (room for 10; only Base 1 has a button for now).
+const BKEY = "palworldHelper.baseDesigns";
+const designs = (() => { try { const o = JSON.parse(localStorage.getItem(BKEY) || "{}"); return o && typeof o === "object" ? o : {}; } catch { return {}; } })();
+const saveDesigns = () => localStorage.setItem(BKEY, JSON.stringify(designs));
+function design(n) {
+  const d = designs[n] || (designs[n] = {});
+  if (d.count || d.nslots) { delete d.count; delete d.nslots; delete d.gen; d.slots = {}; }   // older test build
+  return Object.assign(d, Object.assign({ name: "", goals: [], have: {}, tier: {}, helpers: 1, limit: 15, food: false, guild: false, fromGuild: {}, site: {}, slots: {}, pickGroup: "" }, d));
+}
+// Work spots (how many Pals can work a building at once) = the PalWorkFacingComponents in the building's blueprint
+// (game_export ...Blueprint/MapObject/BuildObject/BP_BuildObject_<id>.json). Checks: Crusher 1, High-Quality Workbench 1,
+// Production Assembly Line 3, Logging Site 3, Ancient Furnace 2 all match the wiki. Generators and the Ranch have no
+// spots in their blueprint: theirs are DT_MapObjectAssignData WorkerMaxNum (as are farm plots: 2 per job).
+// Buildings whose blueprint isn't in the export are guessed ("est.").
+const SPOTS = {"CookingStove":1,"ElectricKitchen":1,"HugeKitchen":4,"AncientCookingStove":2,"WorkBench":1,"WorkBench_SkillUnlock":1,"Factory_Hard_01":1,"Factory_Hard_02":3,"Factory_Hard_03":4,"AncientWorkBench":2,"Factory_Money":3,"SphereFactory_Black_02":3,"SphereFactory_Black_03":4,"SphereFactory_Black_04":4,"WeaponFactory_Dirty_02":3,"WeaponFactory_Dirty_03":4,"StationDeforest2":3,"StationDeforest3":3,"StonePit":3,"CopperPit":3,"CopperPit_2":3,"CoalPit":3,"SulfurPit":3,"QuartzPit":3,"CrystalPit":3,"SkyIslandOrePit":3,"BlastFurnace":1,"BlastFurnace3":1,"BlastFurnace4":4,"AncientBlastFurnace":2,"FlourMill":1,"Crusher":1,"IceCrusher":1,"MedicineFacility_01":1,"MedicineFacility_02":1,"MedicineFacility_03":1,
+  "ElectricGenerator": 1, "ElectricGenerator_Large": 2, "MonsterFarm": 4};
+const SPOTS_GUESS = { Factory_Hard_04: 4, WeaponFactory_Dirty_04: 4, BlastFurnace2: 1, SphereFactory_Black_01: 1, WeaponFactory_Dirty_01: 1 };
+const spotsOf = b => SPOTS[b] ? { n: SPOTS[b] } : { n: SPOTS_GUESS[b] || 1, est: true };
+const GENS = ["ElectricGenerator", "ElectricGenerator_Large"].filter(b => bldById[b]);
+// power per second = the Pal's Electricity work speed × the generator's rate per Pal (wiki: Power Generator 1, Large 3)
+const GEN_RATE = { ElectricGenerator: 1, ElectricGenerator_Large: 3 };
+const SITE_B = new Set(SITES.map(s => s.b)), FARM_B = new Set(Object.values(CROPS).map(c => c[0]));
+const KITCHENS = ["CookingStove", "ElectricKitchen", "HugeKitchen", "AncientCookingStove"];
+const isStation = b => bldById[b]?.palWork?.length && !SITE_B.has(b) && !FARM_B.has(b) && !GENS.includes(b) && b !== "MonsterFarm";
+const BUILDABLE = new Set(Object.values(MAKE).filter(m => m.building).map(m => m.id.slice(2)));
+
+// A slot holds a Pal ref: "m:<id>:<work>:<level>" = one of your own (from the save), "a:<id>:<work>" = any Pal of that kind.
+function refPal(r) {
+  if (!r) return null;
+  const [k, id, w, lv] = r.split(":"), pal = palById[id]; if (!pal) return null;
+  return { mine: k === "m", id, pal, w, lv: k === "m" ? +lv : pal.work?.[w] || 0 };
+}
+const refSpeed = r => { const x = refPal(r); return x ? (SPEED[x.w] || SPD_STD)[Math.min(10, x.lv)] || 0 : 0; };
+function ownedCount() {
+  if (palCache.owned) return palCache.owned;
+  const n = {}; for (const m of myPals()?.pals || []) { const id = m.id.replace(/^BOSS_/i, ""); n[id] = (n[id] || 0) + 1; }
+  return (palCache.owned = n);
+}
+// the dropdown for one slot: your own Pals (if a save is loaded), then every Pal; only Pals that can do the work
+function slotOptions(works, only) {
+  const key = "opt:" + works.join("+") + (only ? ":" + [...only].join(",") : "");
+  if (palCache[key]) return palCache[key];
+  const sp = myPals(), mine = {}, all = {}, own = ownedCount();
+  for (const w of works) {
+    if (sp) for (const o of myPalsFor(w)) { if (only && !only.has(o.pal.id)) continue; if (!mine[o.pal.id] || mine[o.pal.id].lv < o.lv) mine[o.pal.id] = { pal: o.pal, lv: o.lv, level: o.level, w }; }
+    for (const p of allPalsFor(w)) { if (only && !only.has(p.id)) continue; if (!all[p.id] || all[p.id].lv < p.work[w]) all[p.id] = { pal: p, lv: p.work[w], w }; }
+  }
+  const srt = (a, b) => b.lv - a.lv || a.pal.name.localeCompare(b.pal.name);
+  const wn = w => esc(WORKNAME[w] || w);
+  const m = Object.values(mine).sort(srt), a = Object.values(all).sort(srt);
+  return (palCache[key] = `<option value="">— empty —</option>` +
+    (m.length ? `<optgroup label="My Pals">${m.map(o => `<option value="m:${o.pal.id}:${o.w}:${o.lv}">${esc(o.pal.name)} Lv ${o.level} · ${wn(o.w)} ${o.lv}${own[o.pal.id] > 1 ? ` (×${own[o.pal.id]})` : ""}</option>`).join("")}</optgroup>` : "") +
+    `<optgroup label="All Pals">${a.map(o => `<option value="a:${o.pal.id}:${o.w}">${esc(o.pal.name)} · ${wn(o.w)} ${o.lv}</option>`).join("")}</optgroup>`);
+}
+
+// ---- tech level: which station makes an item by default ----
+// Your level = the one typed in Settings, else the player level in the loaded save, else 11 (High-Quality Workbench
+// unlocked). A goal above it raises it to just below the goal's own level: the goal's parts are made with what you had
+// before unlocking it. Default station = the best one you've unlocked that needs no power (Primitive Workbench, then
+// High-Quality Workbench from 11); if only powered ones are unlocked, the lowest of those. The item's dropdown (in the
+// needs table and in Production buildings) wins over everything: swap to a bigger building there.
+const TECH_DEFAULT = 11;
+const techOf = b => bldById[b]?.tech?.lv || 0;
+const unlockOf = id => { const m = MAKE[id]; if (!m) return 0; if (m.building) return techOf(m.id.slice(2)); return m.stations.length ? Math.min(...m.stations.map(techOf)) : 0; };
+function baseTech(d) {
+  const save = myPals()?.level || null, own = d.tech || save || TECH_DEFAULT;
+  let lv = own, by = null;
+  for (const g of d.goals) { const t = unlockOf(g.id) - 1; if (MAKE[g.id] && t > lv) { lv = t; by = g.id; } }
+  return { own, lv, by, from: d.tech ? "set" : save ? "save" : "default", save };
+}
+function defaultStation(m, lv, have) {
+  const hi = list => list.reduce((a, b) => techOf(b) > techOf(a) ? b : a), lo = list => list.reduce((a, b) => techOf(b) < techOf(a) ? b : a);
+  const open = m.stations.filter(s => techOf(s) <= lv), cold = open.filter(s => !stPower(s));
+  return cold.length ? hi(cold) : open.length ? lo(open) : lo(m.stations);   // bigger ones only if you pick them (dropdown)
+}
+
+// Everything a design needs, worked out from its goals, its buildings and the Pals in their work spots.
+function baseModel(d) {
+  const have = b => Math.max(0, d.have[b] || 0), T = baseTech(d);
+  const goals = d.goals.filter(g => MAKE[g.id] && g.n > 0);
+  const p = goals.length ? planMany(goals.map(g => [g.id, g.n])) : null;
+  const units = [];
+  const unit = (key, kind, b, works, extra = {}) => {
+    const sp = kind === "farmjob" ? { n: 2 } : kind === "helper" ? { n: Math.max(1, Math.min(10, d.helpers || 1)) } : kind === "auto" ? { n: 0 } : spotsOf(b);
+    const slots = (d.slots[key] || []).slice(0, sp.n); while (slots.length < sp.n) slots.push("");
+    const u = { key, kind, b, works, n: sp.n, est: sp.est, slots, ...extra };
+    u.spd = kind === "auto" ? extra.auto : slots.reduce((a, r) => a + refSpeed(r), 0);
+    units.push(u); return u;
+  };
+  // which building makes each item: the one picked in its dropdown, else defaultStation (tech level rule above);
+  // one the base doesn't have shows as "to build"
+  const where = {}, hand = [];
+  if (p) for (const id of Object.keys(p.crafts)) {
+    const m = recipeOf(id);
+    if (m.building || !m.stations.length) { hand.push(id); continue; }
+    where[id] = m.stations.includes(d.tier[id]) ? d.tier[id] : defaultStation(m, T.lv, have);
+  }
+  const types = {};
+  for (const id in where) (types[where[id]] = types[where[id]] || []).push(id);
+  if (d.food && !KITCHENS.some(have)) types.CookingStove = types.CookingStove || [];
+  const stations = [];
+  for (const b of new Set([...Object.keys(types), ...Object.keys(d.have).filter(b => have(b) && isStation(b))])) {
+    const inst = [];
+    for (let i = 0; i < have(b); i++) inst.push(unit(`${b}:${i}`, "station", b, stWork(b).length ? stWork(b) : ["handiwork"], { power: stPower(b) }));
+    // one building per item (user rule): every item and part has its own, so they all work at once. Item k goes to
+    // building k; with fewer buildings than items they take turns (round robin) until more are built.
+    const items = types[b] || [];
+    stations.push({ b, items, inst, spd: inst.reduce((a, u) => a + u.spd, 0), needed: !!types[b], food: KITCHENS.includes(b) && d.food,
+      need: types[b] ? Math.max(1, items.length) : 0, at: k => inst.length ? k % inst.length : -1 });
+  }
+  // raw materials
+  const res = [], ranchRes = [], usedB = new Set();
+  const siteUnits = (r, b, mk) => { usedB.add(b); r.count = have(b); for (let i = 0; i < r.count; i++) r.units.push(mk(i)); };
+  const addCrop = (id, q, food) => {
+    const [b, w, grow] = CROPS[id], r = { id, q, kind: "crop", farm: b, units: [], farms: [], food };
+    siteUnits(r, b, i => { const jobs = ["planting", "watering", "gathering"].map(j => unit(`${b}:${i}:${j}`, "farmjob", b, [j], { job: j })); r.farms.push(jobs); return jobs; });
+    r.units = r.units.flat();
+    r.rate = r.farms.reduce((a, [pl, wa, ga]) => a + (pl.spd && wa.spd && ga.spd ? 9 * 3600 / (w / pl.spd + w / wa.spd + grow + w / ga.spd) : 0), 0);
+    return r;
+  };
+  if (p) for (const id in p.raw) {
+    const kind = rawKind(id), other = d.guild && !!d.fromGuild[id];
+    if (kind === "crop" && !other) { res.push(addCrop(id, p.raw[id])); continue; }
+    const r = { id, q: p.raw[id], kind, other, units: [] };
+    res.push(r);
+    if (other) continue;
+    if (kind === "site") {
+      const opts = SITES.filter(s => s.item === id), owned = opts.filter(s => have(s.b));
+      r.opts = opts;
+      r.site = owned.find(s => s.b === d.site[id]) || owned[owned.length - 1] || opts.find(s => s.b === d.site[id])
+        || opts.find(s => s.b === defaultStation({ stations: opts.map(x => x.b) }, T.lv, () => 0)) || opts[0];
+      siteUnits(r, r.site.b, i => r.site.auto ? unit(`${r.site.b}:${i}`, "auto", r.site.b, [], { auto: r.site.auto, power: stPower(r.site.b) })
+        : unit(`${r.site.b}:${i}`, "site", r.site.b, [r.site.pal], { power: stPower(r.site.b) }));
+      r.rate = r.units.reduce((a, u) => a + 3600 * u.spd / r.site.work, 0);
+    } else if (kind === "ranch") { r.ranch = fromPals(id).ranch; ranchRes.push(r); }
+  }
+  if (d.food) for (const id of ["Tomato", "Lettuce"]) if (!res.some(r => r.id === id)) res.push(addCrop(id, 0, true));
+  // Ranch: any Pal that drops one of the needed items; each gives about RANCH_PER_HOUR
+  const ranchU = [];
+  if (ranchRes.length || have("MonsterFarm")) {
+    usedB.add("MonsterFarm");
+    const only = ranchRes.length ? new Set(ranchRes.flatMap(r => r.ranch.map(x => x.id))) : null;
+    for (let i = 0; i < have("MonsterFarm"); i++) ranchU.push(unit(`MonsterFarm:${i}`, "ranch", "MonsterFarm", ["farming"], { only }));
+    for (const r of ranchRes) {
+      const ids = new Set(r.ranch.map(x => x.id));
+      r.units = ranchU; r.rate = ranchU.reduce((a, u) => a + u.slots.filter(s => ids.has(refPal(s)?.id)).length * RANCH_PER_HOUR, 0);
+    }
+  }
+  // sites and farms in the base that no goal needs (their Pals still count)
+  const extra = [];
+  for (const b of Object.keys(d.have)) if (have(b) && !usedB.has(b) && (SITE_B.has(b) || FARM_B.has(b))) {
+    const crop = Object.keys(CROPS).find(k => CROPS[k][0] === b);
+    if (crop) { extra.push(addCrop(crop, 0)); continue; }
+    const s = SITES.find(x => x.b === b), r = { id: s.item, q: 0, kind: "site", site: s, opts: [s], units: [], extra: true };
+    siteUnits(r, b, i => s.auto ? unit(`${b}:${i}`, "auto", b, [], { auto: s.auto, power: stPower(b) }) : unit(`${b}:${i}`, "site", b, [s.pal], { power: stPower(b) }));
+    r.rate = r.units.reduce((a, u) => a + 3600 * u.spd / s.work, 0); extra.push(r);
+  }
+  unit("helper:transport", "helper", null, ["transporting"]);
+  // power
+  const use = units.reduce((a, u) => a + (u.power || 0), 0);
+  const gens = GENS.flatMap(g => Array.from({ length: have(g) }, (_, i) => unit(`${g}:${i}`, "gen", g, ["electricity"])));
+  for (const u of gens) u.spd *= GEN_RATE[u.b] || 1;
+  const made = gens.reduce((a, u) => a + u.spd, 0);
+  // Pals: a Pal in a fixed job (site, farm, ranch, generator, carrying) is one Pal per spot. Crafting Pals can go
+  // between stations: the same Pal in several stations counts once (but several in one station are different Pals).
+  const who = {};
+  for (const u of units) {
+    const inUnit = {};
+    u.slots.forEach(s => { const x = refPal(s); if (x) inUnit[x.id] = (inUnit[x.id] || 0) + 1; });
+    for (const id in inUnit) {
+      const o = who[id] || (who[id] = { pal: palById[id], fixed: 0, craft: 0, craftUnits: [], mine: false, units: [] });
+      o.units.push(u);
+      if (u.slots.some(s => refPal(s)?.id === id && refPal(s).mine)) o.mine = true;
+      if (u.kind === "station") { o.craft = Math.max(o.craft, inUnit[id]); o.craftUnits.push(u); } else o.fixed += inUnit[id];
+    }
+  }
+  for (const o of Object.values(who)) o.n = o.fixed + o.craft;
+  const total = Object.values(who).reduce((a, o) => a + o.n, 0);
+  // what the goals still need built
+  const toBuild = [...stations.filter(s => s.needed && s.inst.length < s.need).map(s => s.b),
+    ...res.filter(r => !r.other && (r.kind === "site" || r.kind === "crop") && !r.count).map(r => r.site?.b || r.farm),
+    ...(ranchRes.length && !ranchU.length ? ["MonsterFarm"] : []), ...(use && !gens.length ? [GENS[0]] : [])];
+  const missing = stations.reduce((a, s) => a + Math.max(0, s.need - s.inst.length), 0) + toBuild.filter(b => !stations.some(s => s.b === b)).length;
+  return { T, goals, p, where, units, hand, stations, res, extra, ranchRes, ranchU, use, made, gens, who, total, toBuild: [...new Set(toBuild)], missing };
+}
+// how long a plan takes in this design: every item has its own building (item k -> building k, see baseModel), all
+// working at once (with the 1.1 Production Queue set on each); the slowest building sets the time
+function timesFor(M, pp) {
+  const parts = [], stT = {};
+  for (const s of M.stations) {
+    const w = s.inst.map(() => 0), own = {};
+    let any = false;
+    s.items.forEach((id, k) => { const x = (recipeOf(id).work || 0) * (pp.crafts[id] || 0); if (!x) return; any = true;
+      const i = s.at(k); if (i >= 0) { w[i] += x; (own[i] = own[i] || []).push(id); } });
+    if (!any) continue;
+    if (!s.inst.length) { parts.push({ name: bldById[s.b]?.name || s.b, s: Infinity, why: "not built" }); continue; }
+    s.inst.forEach((u, i) => { if (!w[i]) return; const t = u.spd ? w[i] / u.spd : Infinity; stT[u.key] = u.spd ? t : 0;
+      parts.push({ name: `${bldById[s.b]?.name || s.b}${s.inst.length > 1 ? " #" + (i + 1) : ""} (${own[i].map(id => info(id).name).join(", ")})`, s: t, why: "no Pal" }); });
+  }
+  for (const r of M.res) if (!r.other && "rate" in r && pp.raw[r.id]) parts.push({ name: info(r.id).name, s: r.rate ? pp.raw[r.id] / r.rate * 3600 : Infinity, why: r.count === 0 ? "no " + (bldById[r.site?.b || r.farm]?.name || "site") : "no Pal" });
+  for (const o of Object.values(M.who)) if (o.craftUnits.length > 1) {   // a Pal shared by stations does them one after another
+    const s = o.craftUnits.reduce((a, u) => a + (stT[u.key] || 0), 0);
+    if (s) parts.push({ name: `${o.pal.name} (works ${o.craftUnits.length} stations in turn)`, s });
+  }
+  return parts.reduce((a, b) => (b.s > (a?.s ?? -1) ? b : a), null);
+}
+
+// ---- the two pickers of a base: Goals (anything that can be made) and Buildings (base groups only) ----
+// Both look like the main "Make" picker: a group dropdown, and a box that lists the group or searches as you type.
+const FARM_GROUP = { id: "b:FarmsRanch", name: "Farms & Ranch", sec: "Buildings", label: "Buildings · Farms & Ranch" };
+const FARM_SUB = b => b === "MonsterFarm" ? "Ranch" : KITCHENS.includes(b) ? "Kitchens" : "Plantations";
+const FARM_SET = new Set(["MonsterFarm", ...FARM_B, ...KITCHENS].filter(b => MAKE["b:" + b]));
+FARM_GROUP.count = FARM_SET.size;
+const BGROUPS = [...["Infrastructure", "Production", "Storage"].map(c => groupById["b:" + c]).filter(Boolean), FARM_GROUP];
+const pgroup = id => id === FARM_GROUP.id ? FARM_GROUP : groupById[id];
+const inGroup = (m, g) => g === FARM_GROUP.id ? m.building && FARM_SET.has(m.id.slice(2)) : m.groups.some(x => x[0] === g);
+const subIn = (m, g) => g === FARM_GROUP.id ? FARM_SUB(m.id.slice(2)) : subOf(m, g);
+const PK = {
+  g: { inp: "gq", box: "gres", sel: "ggrp", key: "goalGroup", groups: GROUPS, def: "inter", ph: "Choose anything to make, or type to search all…",
+    ok: () => true, add: m => addGoal(m), mark: (d, m) => { const g = d.goals.find(x => x.id === m.id); return g ? "goal ×" + g.n : ""; } },
+  b: { inp: "bq", box: "bres", sel: "bgrp", key: "pickGroup", groups: BGROUPS, def: "b:Production", ph: "Choose a building, or type to search these groups…",
+    ok: m => m.building && BGROUPS.some(g => inGroup(m, g.id)), add: m => addBuilding(m), mark: (d, m) => d.have[m.id.slice(2)] ? "×" + d.have[m.id.slice(2)] : "" },
+};
+const pickGroupOf = (k, d) => PK[k].groups.find(x => x.id === d[PK[k].key]) || PK[k].groups.find(x => x.id === PK[k].def) || PK[k].groups[0];
+function pickHtml(k, d) {
+  const P = PK[k], g = pickGroupOf(k, d), o = x => `<option value="${esc(x.id)}"${x === g ? " selected" : ""}>${esc(x.name)} (${x.count})</option>`;
+  const opts = k === "g" ? ["Intermediates", "Items", "Buildings"].map(sec => `<optgroup label="${sec}">${GROUPS.filter(x => x.sec === sec).map(o).join("")}</optgroup>`).join("") : BGROUPS.map(o).join("");
+  return `<div class="bpick"><select id="${P.sel}" data-pk="${k}" title="Group">${opts}</select>
+    <div class="chooser"><input id="${P.inp}" data-pk="${k}" placeholder="${P.ph}" autocomplete="off"><div id="${P.box}" class="bres" data-pk="${k}"></div></div></div>`;
+}
+const pk = { g: { hits: [], hi: 0 }, b: { hits: [], hi: 0 } };
+function pickSearch(k, typed) {
+  const P = PK[k], S = pk[k], d = design(state.base), inp = document.getElementById(P.inp), box = document.getElementById(P.box); if (!inp) return;
+  const g = (P.groups.find(x => x.id === document.getElementById(P.sel).value) || pickGroupOf(k, d)).id, s = typed ? inp.value.trim().toLowerCase() : "";
+  const row = (m, i, label) => { const mk = P.mark(d, m);
+    return `<div class="r${i === S.hi ? " hi" : ""}" data-bi="${i}">${m.icon ? `<img class="ico" src="${BASE + m.icon}" alt="" loading="lazy">` : ""}<span>${esc(m.name)}</span>${mk ? `<b class="hv">${mk}</b>` : ""}<small>${label}</small></div>`; };
+  S.hi = 0;
+  if (!s) {
+    S.hits = Object.values(MAKE).filter(m => P.ok(m) && inGroup(m, g))
+      .sort((a, b) => (subRank(subIn(a, g)) - subRank(subIn(b, g))) || subIn(a, g).localeCompare(subIn(b, g)) || a.name.localeCompare(b.name));
+    let last = "";
+    box.innerHTML = `<div class="grp">${esc(pgroup(g).label)}</div>` + S.hits.map((m, i) => { const sub = subIn(m, g), head = sub !== last ? `<div class="sub">${esc(last = sub)}</div>` : ""; return head + row(m, i, ""); }).join("");
+  } else {
+    S.hits = Object.values(MAKE).filter(m => P.ok(m) && m.name.toLowerCase().includes(s))
+      .sort((a, b) => (b.name.toLowerCase().startsWith(s) - a.name.toLowerCase().startsWith(s)) || a.name.localeCompare(b.name)).slice(0, 200);
+    const where = m => k === "b" ? BGROUPS.filter(x => inGroup(m, x.id)).map(x => x.label) : m.groups.map(x => groupById[x[0]].label);
+    box.innerHTML = S.hits.map((m, i) => row(m, i, esc(where(m).join(" / ")))).join("") || `<div class="grp">Nothing found</div>`;
+  }
+  box.classList.add("open");
+}
+const bsearch = typed => pickSearch("b", typed);   // (tests)
+function addBuilding(m) {
+  const d = design(state.base), b = m.id.slice(2);
+  d.have[b] = (d.have[b] || 0) + 1; saveDesigns(); rerender();
+  document.getElementById("bq")?.focus({ preventScroll: true });   // list stays open for the next one
+}
+function addGoal(m) {
+  const d = design(state.base), g = d.goals.find(x => x.id === m.id);
+  if (g) g.n += 1; else d.goals.push({ id: m.id, n: 1 });
+  saveDesigns(); rerender();
+  document.getElementById("gq")?.focus({ preventScroll: true });
+}
+
+function baseHtml(n) {
+  const d = design(n), M = baseModel(d), nm = id => esc(info(id).name), bname = b => esc(bldById[b]?.name || b);
+  const bicon = b => bldById[b]?.icon ? `<img class="ico" src="${BASE + bldById[b].icon}" alt="">` : "";
+  const blink = b => `<span class="it" data-id="b:${esc(b)}" title="Open ${bname(b)}: what it costs">${bicon(b)}<span>${bname(b)}</span></span>`;
+  const ph = (s, u) => { const x = refPal(s); return x ? `<span class="sp">${palImg(x.pal)}${u.kind === "ranch" ? "" : (SPEED[x.w] || SPD_STD)[Math.min(10, x.lv)] + "/s"}</span>` : ""; };
+  const slotsHtml = u => { const opts = slotOptions(u.works, u.only);
+    return u.slots.map((s, i) => `<span class="slot"><select data-slot="${esc(u.key)}" data-i="${i}">${s ? opts.replace(`value="${s}"`, `value="${s}" selected`) : opts}</select>${ph(s, u)}</span>`).join(""); };
+  const haveBtns = b => `<span class="ctl"><button data-have="${esc(b)}" data-d="-1"${!d.have[b] ? " disabled" : ""} title="One less">−</button><b>${d.have[b] || 0}</b><button data-have="${esc(b)}" data-d="1" title="One more ${bname(b)} in this base">+</button></span>`;
+  const spotsNote = u => `<small class="spots" title="${u.est ? "Our guess: this building's blueprint isn't in the export" : "Work spots, from the building's blueprint in the game files"}">${u.n} spot${u.n === 1 ? "" : "s"}${u.est ? " est." : ""}</small>`;
+  const notBuilt = b => `<span class="bad">not in the base</span> <button data-have="${esc(b)}" data-d="1">+ Add it</button>`;
+  const per = (r, h) => h ? `${fmt(Math.round(h * 10) / 10)}/h` : `<span class="bad">0/h</span>`;
+  const t = timesFor(M, M.p || { crafts: {}, raw: {} });
+
+  // ---- goals ----
+  const goalRows = d.goals.map((g, i) => {
+    if (!MAKE[g.id]) return "";
+    const tt = timesFor(M, plan(g.id, g.n));
+    return `<tr><td><span class="it" data-id="${esc(g.id)}">${img(g.id)}<span>${nm(g.id)}</span></span></td>
+      <td><input type="number" min="1" max="99999" value="${g.n}" data-goaln="${i}" class="num"></td>
+      <td class="n">${tt ? (isFinite(tt.s) ? fmtT(tt.s) : `<span class="bad">not yet</span>`) : ""}</td>
+      <td class="step">${tt ? (isFinite(tt.s) ? "slowest: " + esc(tt.name) : esc(tt.name) + ": " + tt.why) : ""}</td>
+      <td><button data-goaldel="${i}" title="Remove">✕</button></td></tr>`;
+  }).join("");
+  const T = M.T, techNote = T.by ? ` · raised to <b>${T.lv}</b> for ${nm(T.by)} (unlocked at ${T.lv + 1}): its parts use what you had before it` : "";
+  const goals = `${pickHtml("g", d)}
+    <table class="wide goals"><thead><tr><th>Make</th><th>How many</th><th class="n">Ready in</th><th></th><th></th></tr></thead><tbody>${goalRows ||
+      `<tr><td colspan="5" class="step">Nothing yet. Choose something above, or open any item (left) and press <b>+ Add to Base ${n}</b>.</td></tr>`}</tbody></table>
+    ${M.p ? `<p class="note2">Stations are picked for tech level <b>${T.own}</b> (${T.from === "set" ? "set in Settings" : T.from === "save" ? "your level in the loaded save" : "default: High-Quality Workbench unlocked"})${techNote}.
+      Each item uses the best station that needs no power (High-Quality Workbench, Improved Furnace …), else the lowest powered one. Swap any item to another building with its dropdown below.</p>` : ""}`;
+
+  // ---- what the goals need built (worked out from the goals; never added to the base by itself) ----
+  const needRows = [];
+  const needRow = (b, works, spots, makes) => { const h = d.have[b] || 0;
+    needRows.push(`<tr class="${h ? "" : "miss"}"><td>${blink(b)}</td><td>${esc(works)}</td><td class="n">${spots}</td><td>${makes}</td>
+      <td class="n">${h || ""}</td><td>${h ? `<span style="color:var(--glow)">✓ in base</span>` : `<span class="bad">build it</span> <button data-have="${esc(b)}" data-d="1" title="I've built it: add it to the base">+ Add</button>`}</td></tr>`); };
+  const spotTxt = b => { const s = spotsOf(b); return s.n + (s.est ? " est." : ""); };
+  const mk = ids => ids.map(id => `<span class="mk it" data-id="${esc(id)}" title="Open ${nm(id)}">${img(id)}<span>${nm(id)}</span></span>`).join("");
+  // which building makes this item: every building that can, with what the base has, power and tech
+  const swapSel = id => { const m = recipeOf(id); if (m.stations.length < 2) return "";
+    return `<select class="tier swap" data-btier="${esc(id)}" title="Swap: which building makes ${nm(id)}">${[...m.stations].sort((a, b) => techOf(a) - techOf(b)).map(b =>
+      `<option value="${esc(b)}"${b === M.where[id] ? " selected" : ""}>${bname(b)}${stPower(b) ? " ⚡" + stPower(b) : ""}${d.have[b] ? " · " + d.have[b] + " in base" : ""}${techOf(b) > T.lv ? " · tech " + techOf(b) : ""}</option>`).join("")}</select>`; };
+  // production buildings: one row per item, each with its own building (#1, #2 … of that kind)
+  for (const s of M.stations.filter(s => s.needed && s.items.length)) {
+    const h = d.have[s.b] || 0, works = esc(stWork(s.b).map(x => WORKNAME[x] || x).join(" + "));
+    s.items.forEach((id, k) => {
+      const ok = k < h, first = k === 0;
+      needRows.push(`<tr class="${ok ? "" : "miss"}${first ? "" : " cont"}"><td>${first ? blink(s.b) : ""}<small class="step"> #${k + 1}${s.items.length > 1 ? " of " + s.items.length : ""}</small></td>
+        <td>${first ? works : ""}</td><td class="n">${first ? spotTxt(s.b) : ""}</td><td>${mk([id])}${swapSel(id)}</td>
+        <td class="n">${first ? `${h} / ${s.items.length}` : ""}</td><td>${ok ? `<span style="color:var(--glow)">✓ in base</span>`
+          : `<span class="bad">build it</span>${k === h ? ` <button data-have="${esc(s.b)}" data-d="1" title="I've built another ${bname(s.b)}: add it to the base">+ Add</button>` : ""}`}</td></tr>`);
+    });
+  }
+  const seenB = {};
+  for (const r of M.res.filter(r => !r.other && r.q && (r.kind === "site" || r.kind === "crop"))) {
+    const b = r.site?.b || r.farm;
+    if (seenB[b]) { seenB[b].push(r.id); continue; } seenB[b] = [r.id];
+  }
+  for (const b in seenB) { const s = SITES.find(x => x.b === b); needRow(b, s ? (s.auto ? "none (works by itself)" : WORKNAME[s.pal] || s.pal) : "Planting + Watering + Gathering", s?.auto ? "–" : s ? spotTxt(b) : "2 per job", mk(seenB[b])); }
+  if (M.ranchRes.length) needRow("MonsterFarm", WORKNAME.farming || "Farming", spotTxt("MonsterFarm"), mk(M.ranchRes.map(r => r.id)));
+  if (M.use) { const g = GENS.find(x => d.have[x]) || GENS[0]; needRow(g, WORKNAME.electricity || "Electricity", spotTxt(g), `<span class="step">power ⚡${fmt(M.use)}</span>`); }
+  const missing = M.missing;
+  const needHtml = M.p ? `<p class="note2">Every item and part gets <b>its own building</b>, so they're all made at once. With fewer, they take turns (slower).</p>
+    ${missing ? `<p class="note2"><b class="over">${missing} to build</b> · press <b>+ Add</b> once it's built. Click a building to see what it costs, or an item to open it.</p>` : `<p class="note2" style="color:var(--glow)">The base has every building these goals need.</p>`}
+    <table class="wide btab need"><thead><tr><th>Building</th><th>Pal work</th><th class="n">Spots</th><th>Makes (for the goals)</th><th class="n">In base</th><th></th></tr></thead><tbody>${needRows.join("")}</tbody></table>
+    ${M.hand.length ? `<p class="note2">You build / hand craft: ${M.hand.map(nm).join(", ")}</p>` : ""}`
+    : `<p class="note2">Add a goal: the buildings it needs show here.</p>`;
+
+  // ---- buildings in the base ----
+  const had = Object.keys(d.have).filter(b => d.have[b] > 0 && bldById[b]);
+  const haveHtml = `${pickHtml("b", d)}
+    <div class="havelist">${had.map(b => `<span class="hb">${blink(b)}${haveBtns(b)}</span>`).join("") || `<span class="step">No buildings yet: add the ones this base has (or will have).</span>`}</div>`;
+
+  // ---- settings ----
+  const settings = `<div class="opts">
+    <label title="Decides which station each item uses by default. Empty: ${T.save ? `your level in the loaded save (${T.save})` : `${TECH_DEFAULT} (load a save to use your own level)`}">Your tech level <input type="number" min="1" max="80" data-bcfg="tech" value="${d.tech || ""}" placeholder="${T.save || TECH_DEFAULT}"></label>
+    <label>Base Pal limit <input type="number" min="1" max="50" data-bcfg="limit" value="${d.limit}"></label>
+    <label title="Unticked: food comes from another base"><input type="checkbox" data-bcfg="food"${d.food ? " checked" : ""}>Include farming to feed the base</label>
+    <label title="Some raw materials come from other bases through the Guild Chest"><input type="checkbox" data-bcfg="guild"${d.guild ? " checked" : ""}>Use the Guild Chest</label></div>`;
+
+  // ---- Pals ----
+  const over = M.total > d.limit, own = ownedCount();
+  const empty = M.units.filter(u => u.kind !== "auto" && u.kind !== "helper" && u.slots.length && !u.spd).length;
+  const chips = Object.values(M.who).sort((a, b) => b.n - a.n || a.pal.name.localeCompare(b.pal.name)).map(o => {
+    const tooMany = o.mine && o.n > (own[o.pal.id] || 0);
+    const shared = o.craftUnits.length > 1 ? ` <small>shared ×${o.craftUnits.length}</small>` : "";
+    return `<span class="${tooMany ? "badchip" : ""}" title="${esc(o.units.map(u => bldById[u.b]?.name || (u.kind === "helper" ? "Carrying" : u.b)).join(", "))}${tooMany ? ` · you have only ${own[o.pal.id] || 0}` : ""}">${palImg(o.pal)}${o.n > 1 ? o.n + "× " : ""}${esc(o.pal.name)}${shared}</span>`;
+  }).join("");
+  const pals = `<div class="summary"><div class="pl">${chips || `<span class="step" style="border:0;background:none">No Pals yet: pick them in the buildings' work spots below.</span>`}</div>
+    <div class="tot">Total <b class="${over ? "over" : ""}">${M.total} Pals</b> · limit <b>${d.limit}</b>${over ? ` <span class="over">· too many: raise the limit (world settings) or move a resource to another base</span>` : ""}
+      ${empty ? ` · <span class="over">${empty} building${empty === 1 ? "" : "s"} without a Pal</span>` : ""}
+      ${Object.values(M.who).some(o => o.mine && o.n > (own[o.pal.id] || 0)) ? ` · <span class="over">some Pals are used more times than you have them</span>` : ""}</div>
+    <div class="row"><button data-fill="min" title="The minimum: one Pal in every building that has none (your best for the job, or a level 3 Pal if no save is loaded)">Fill: 1 Pal per building</button><button data-fill="all" title="Your best Pals in every empty work spot">Fill every spot</button><button data-clearpals>Empty all spots</button>
+      ${t ? `<span class="bottle2">${isFinite(t.s) ? `Everything ready in about <b>${fmtT(t.s)}</b> · slowest: <b>${esc(t.name)}</b>` : `Not yet: <b>${esc(t.name)}</b> (${t.why})`}</span>` : ""}</div></div>`;
+
+  // ---- production buildings (table) ----
+  const stRows = M.stations.map(s => {
+    const wI = s.inst.map(() => 0);   // work per building: item k is made in building k (round robin if fewer)
+    s.items.forEach((id, k) => { const i = s.at(k); if (i >= 0) wI[i] += (recipeOf(id).work || 0) * M.p.crafts[id]; });
+    const items = s.items.map((id, k) => { const m = recipeOf(id), i = s.at(k), u = s.inst[i], h = m.work && u?.spd ? 3600 * u.spd / m.work * m.amount : 0;
+      return `<span class="mk" title="${h ? "Per hour in its own building with its Pals" : ""}">${s.inst.length > 1 ? `<small class="iname">#${i + 1}</small>` : ""}<span class="it" data-id="${esc(id)}" title="Open ${nm(id)}">${img(id)}<span>${nm(id)}</span></span> <b>${fmt(M.p.need[id])}</b>${h ? ` <small>${fmt(Math.round(h * 10) / 10)}/h</small>` : ""}${m.stations.length > 1 ? `<select class="tier" data-btier="${esc(id)}" title="Which building makes it in this base">${m.stations.map(b => `<option value="${esc(b)}"${b === M.where[id] ? " selected" : ""}>${bname(b)}${d.have[b] ? "" : " (not in base)"}</option>`).join("")}</select>` : ""}</span>`; }).join("");
+    const tI = s.inst.map((u, i) => wI[i] ? (u.spd ? wI[i] / u.spd : Infinity) : 0), tMax = Math.max(0, ...tI);   // the slowest of its buildings
+    const time = !s.needed ? `<span class="step">not needed</span>` : !s.inst.length ? "—" : isFinite(tMax) ? fmtT(tMax) : `<span class="bad">no Pal</span>`;
+    const spots = s.inst.length ? s.inst.map((u, i) => `<div class="inst">${s.inst.length > 1 ? `<span class="iname">#${i + 1}</span>` : ""}${slotsHtml(u)}${s.inst.length > 1 && s.items.length ? `<small class="step"> ${esc(s.items.filter((_, k) => s.at(k) === i).map(id => info(id).name).join(", ") || "spare")}</small>` : ""}</div>`).join("") + spotsNote(s.inst[0]) : notBuilt(s.b);
+    return `<tr class="${!s.inst.length ? "miss" : s.needed && !s.spd ? "warn" : ""}"><td>${blink(s.b)}${s.food ? ` <small class="step">(food)</small>` : ""}</td><td>${s.inst.length ? haveBtns(s.b) : ""}${s.needed && s.inst.length < s.need ? `<small class="bad"> need ${s.need}</small>` : ""}</td>
+      <td>${esc(stWork(s.b).map(x => WORKNAME[x] || x).join(" + "))}</td><td>${spots}</td><td>${items || (s.food ? `<span class="step">Salad for the base</span>` : "")}</td>
+      <td class="n">${time}</td><td class="n">${stPower(s.b) ? `<span class="pw">⚡${stPower(s.b)}${s.inst.length > 1 ? " each" : ""}</span>` : ""}</td></tr>`;
+  }).join("");
+  const stHtml = M.stations.length ? `<table class="wide btab"><thead><tr><th>Building</th><th>In base</th><th>Pal work</th><th>Pals (work spots)</th><th>Makes (need · per hour)</th><th class="n">Time</th><th class="n">Power</th></tr></thead><tbody>${stRows}</tbody></table>
+    <p class="note2">Work spots are read from each building's blueprint in the game files. Each item has its own building (#1, #2 …) so all of them work at once; several Pals in one building share its work (our assumption: their speeds add). A crafting Pal in several stations counts once and works them in turn.
+      Since 1.1 every station has a <b>Production Queue</b>: queue the whole amount before the materials are in, and it starts by itself as they arrive, so the times assume everything is queued. The buildings' own speed bonus isn't in the game's tables ${EST("Work amounts and Pal speeds are from the game files.")}.</p>`
+    : `<p class="note2">Add a goal, or buildings to the base.</p>`;
+
+  // ---- resource sites (table) ----
+  const resRow = r => {
+    const b = r.site?.b || r.farm || "MonsterFarm";
+    let src, spots;
+    if (r.kind === "site") {
+      src = r.opts.length > 1 ? `${bicon(b)}<select data-bsite="${esc(r.id)}">${r.opts.map(s => `<option value="${s.b}"${s === r.site ? " selected" : ""}>${bname(s.b)}${d.have[s.b] ? ` (×${d.have[s.b]})` : ""}</option>`).join("")}</select>` : blink(b);
+      spots = !r.count ? notBuilt(b) : r.units.map((u, i) => `<div class="inst">${r.count > 1 ? `<span class="iname">#${i + 1}</span>` : ""}${u.kind === "auto" ? `<span class="step">works by itself, no Pal · ${fmt(Math.round(3600 * u.spd / r.site.work))}/h</span>` : slotsHtml(u)}</div>`).join("") + (r.units[0]?.kind === "site" ? spotsNote(r.units[0]) : "");
+    } else {
+      src = blink(b);
+      spots = !r.count ? notBuilt(b) : r.farms.map((jobs, i) => `<div class="inst">${r.count > 1 ? `<span class="iname">#${i + 1}</span>` : ""}${jobs.map(u => `<span class="job"><small>${esc(WORKNAME[u.job])}</small>${slotsHtml(u)}</span>`).join("")}</div>`).join("");
+    }
+    const time = !r.q ? `<span class="step">${r.food ? "food" : "not needed"}</span>` : r.rate ? fmtT(r.q / r.rate * 3600) : "—";
+    return `<tr class="${!r.count ? "miss" : r.q && !r.rate ? "warn" : ""}"><td><span class="it" data-id="${esc(r.id)}">${img(r.id)}<span>${nm(r.id)}</span></span></td><td class="n">${r.q ? fmt(r.q) : ""}</td>
+      <td>${src}</td><td>${r.count ? haveBtns(b) : ""}</td><td>${spots}</td><td class="n">${r.count ? per(r, r.rate) : ""}</td><td class="n">${time}</td>
+      <td class="n">${stPower(b) ? `<span class="pw">⚡${stPower(b)}</span>` : ""}</td></tr>`;
+  };
+  const rows = [...M.res.filter(r => !r.other && (r.kind === "site" || r.kind === "crop")), ...M.extra].map(resRow);
+  if (M.ranchRes.length || M.ranchU.length) {
+    const ru = M.ranchU;
+    rows.push(`<tr class="${!ru.length ? "miss" : M.ranchRes.some(r => !r.rate) ? "warn" : ""}"><td colspan="2">${M.ranchRes.map(r => `<span class="mk">${img(r.id)}${nm(r.id)} <b>${fmt(r.q)}</b></span>`).join("<br>") || `<span class="step">nothing needed</span>`}</td>
+      <td>${blink("MonsterFarm")} ${EST("About one drop a minute per Pal, from players; not in the game's tables.")}</td><td>${ru.length ? haveBtns("MonsterFarm") : ""}</td>
+      <td>${ru.length ? ru.map((u, i) => `<div class="inst">${ru.length > 1 ? `<span class="iname">#${i + 1}</span>` : ""}${slotsHtml(u)}</div>`).join("") + spotsNote(ru[0]) : notBuilt("MonsterFarm")}</td>
+      <td class="n">${M.ranchRes.map(r => r.rate ? `${r.rate}/h` : `<span class="bad" title="Pals that drop it: ${esc(r.ranch.map(x => x.name).join(", "))}">no Pal for it</span>`).join("<br>")}</td>
+      <td class="n">${M.ranchRes.map(r => r.rate ? fmtT(r.q / r.rate * 3600) : "—").join("<br>")}</td><td></td></tr>`);
+  }
+  const elsewhere = M.res.filter(r => r.other || !["site", "crop", "ranch"].includes(r.kind));
+  const elseRow = r => `<span class="mk">${img(r.id)}${nm(r.id)} <b>${fmt(r.q)}</b> <small>${r.other ? "from another base" : r.kind === "nature" ? "natural rocks / trees" : r.kind === "pal" ? "hunt Pals" : "chests, dungeons, bosses, merchants"}</small></span>`;
+  const guildTicks = d.guild ? `<div class="guild"><span class="step">From another base (Guild Chest): still counted in the totals, but no sites or Pals here</span>
+    ${M.res.filter(r => ["site", "crop", "ranch"].includes(r.kind) && !r.food).map(r => `<label><input type="checkbox" data-bguild="${esc(r.id)}"${r.other ? " checked" : ""}>${img(r.id)}${nm(r.id)}</label>`).join("")}</div>` : "";
+  const resHtml = (rows.length ? `<table class="wide btab"><thead><tr><th>Resource</th><th class="n">Need</th><th>From</th><th>In base</th><th>Pals (work spots)</th><th class="n">Per hour</th><th class="n">Time</th><th class="n">Power</th></tr></thead><tbody>${rows.join("")}</tbody></table>`
+      : `<p class="note2">No mining sites, farms or ranches needed.</p>`)
+    + (elsewhere.length ? `<div class="uo else"><span class="step">Not made in this base:</span> ${elsewhere.map(elseRow).join("")}</div>` : "") + guildTicks;
+
+  // ---- power (table) ----
+  const ok = M.made >= M.use;
+  const powRows = GENS.map(g => {
+    const us = M.gens.filter(u => u.b === g), out = us.reduce((a, u) => a + u.spd, 0);
+    return `<tr><td>${blink(g)}</td><td>${haveBtns(g)}</td><td>${us.map((u, i) => `<div class="inst">${us.length > 1 ? `<span class="iname">#${i + 1}</span>` : ""}${slotsHtml(u)}</div>`).join("")}${us.length ? spotsNote(us[0]) : ""}</td><td class="n">${us.length ? `⚡${fmt(out)}` : ""}</td></tr>`;
+  }).join("");
+  const powHtml = `<p class="note2">Uses <b class="pw">⚡${fmt(M.use)}</b> with everything working at once · makes <b style="color:${ok ? "var(--glow)" : "#ff8a7a"}">⚡${fmt(M.made)}</b> ${EST("Power made = the Electricity Pal's work speed (250 / 325 / 400 / 500 / 750 … for level 1–5) × the generator's rate per Pal (Power Generator 1, Large Power Generator 3; wiki). Our reading: check it in game.")}
+      ${!ok ? `<span class="over"> · not enough: add a generator or a better Electricity Pal</span>` : ""}</p>
+    <table class="wide btab"><thead><tr><th>Generator</th><th>In base</th><th>Pals (work spots)</th><th class="n">Makes</th></tr></thead><tbody>${powRows}</tbody></table>`;
+
+  // ---- helpers ----
+  const helper = M.units.find(u => u.kind === "helper");
+  const helpHtml = `<table class="wide btab"><tbody><tr><td><b>Carrying</b> <small class="step">Transporting · takes things to the chests</small></td>
+    <td><span class="ctl"><button data-helpers="-1"${helper.n <= 1 ? " disabled" : ""}>−</button><b>${helper.n}</b><button data-helpers="1"${helper.n >= 10 ? " disabled" : ""}>+</button></span></td><td>${slotsHtml(helper)}</td></tr></tbody></table>
+    ${d.food ? `<p class="note2">Food: a Cooking Pot (in Production buildings) and a Tomato + a Lettuce plantation (in Resource sites) make about 25 Salads an hour with Planting/Gathering 5 and Watering 3 Pals ${EST("How fast Pals get hungry isn't in the game files.")}</p>` : ""}`;
+
+  return `<div class="title"><img class="ico" src="${BASE}icons/buildings/T_icon_buildObject_PalBoxV2.png" alt=""><div><h2>Base ${n}${d.name ? " · " + esc(d.name) : ""}</h2>
+      <p>A base design (a plan, not one of your real bases): what it should make, what it has, and which Pal works where. <input class="bname" data-bcfg="name" value="${esc(d.name)}" placeholder="Name (optional)"></p></div></div>
+    ${sec("b-goals", "Goals <span class=\"step\">· what this base should make</span>", goals)}
+    ${sec("b-need", `Buildings these goals need <span class="step">· worked out from the goals${M.p ? ` · ${M.missing} to build` : ""}</span>`, needHtml)}
+    ${sec("b-have", `Buildings in this base <span class="step">· ${had.reduce((a, b) => a + d.have[b], 0)}</span>`, haveHtml)}
+    ${sec("b-set", "Settings", settings)}
+    ${sec("b-pals", `Base Pals <span class="step">· ${M.total} / ${d.limit}</span>`, pals)}
+    ${sec("b-st", `Production buildings <span class="step">· for the goals, and the others in the base</span>`, stHtml)}
+    ${sec("b-res", `Resource sites <span class="step">· a site with no Pal makes nothing</span>`, resHtml)}
+    ${sec("b-pow", "Power", powHtml)}
+    ${sec("b-help", "Helpers", helpHtml)}`;
+}
+
 // ---------------- state ----------------
 const state = { target: null, n: 1, raw: null, group: localStorage.getItem("palworldHelper.makeGroup") || "inter",
   oreFirst: localStorage.getItem("palworldHelper.oreFirst") === "1" };
 if (!groupById[state.group]) state.group = "inter";
 function readHash() {
   const h = new URLSearchParams(location.hash.slice(1));
-  const t = h.get("make"), r = h.get("raw");
+  const t = h.get("make"), r = h.get("raw"), b = h.get("base");
+  state.base = !t && !r && b && /^([1-9]|10)$/.test(b) ? b : null;
   state.target = t && MAKE[t] ? t : null;
   state.n = Math.max(1, parseInt(h.get("n")) || 1);
   state.raw = !state.target && r && usedIn[r] ? r : null;
+  const f = h.get("from"); state.from = !state.base && f && /^([1-9]|10)$/.test(f) ? f : null;
 }
+// Leaving a base for an item adds a history entry (so the browser's Back returns to the base) and remembers the base
+// ("from=1" in the hash) for the "← Back to Base 1" button; everything else just replaces the address.
+let pushNext = false;
 function writeHash() {
-  const h = state.target ? `make=${encodeURIComponent(state.target)}${state.n > 1 ? "&n=" + state.n : ""}` : state.raw ? `raw=${encodeURIComponent(state.raw)}` : "";
-  history.replaceState(null, "", h ? "#" + h : location.pathname);
+  const from = !state.base && state.from ? "&from=" + state.from : "";
+  const h = state.base ? `base=${state.base}` : state.target ? `make=${encodeURIComponent(state.target)}${state.n > 1 ? "&n=" + state.n : ""}${from}` : state.raw ? `raw=${encodeURIComponent(state.raw)}${from}` : "";
+  const url = h ? "#" + h : location.pathname + location.search;
+  if (pushNext) history.pushState(null, "", url); else history.replaceState(null, "", url);
+  pushNext = false;
 }
+const leaveBase = () => { if (state.base) { state.from = state.base; pushNext = true; } };
 function setTarget(id, n) {
   if (!MAKE[id]) { if (usedIn[id]) return setRaw(id); return; }
-  state.target = id; state.raw = null; if (n) state.n = n;
+  leaveBase(); state.target = id; state.raw = null; state.base = null; if (n) state.n = n;
   followGroup();
   render();
 }
-function setRaw(id) { state.raw = id; state.target = null; render(); }
+function setRaw(id) { leaveBase(); state.raw = id; state.target = null; state.base = null; render(); }
+function setBase(b) { state.base = b; state.from = null; render(); out.scrollTop = 0; }
+const backBtn = () => state.from ? `<button class="addbase back" data-backbase="${state.from}" title="Back to the base design you came from">← Back to Base ${state.from}</button>` : "";
 
 // ---------------- left: raw list ----------------
 const rawsEl = document.getElementById("raws");
@@ -669,6 +1243,7 @@ rawsEl.addEventListener("click", e => { const b = e.target.closest("[data-raw]")
 // ---------------- right ----------------
 const out = document.getElementById("out");
 function renderOut(p) {
+  if (state.base) { out.innerHTML = baseHtml(state.base); return; }
   if (state.target) {
     const t = MAKE[state.target], made = p.crafts[state.target] * t.amount;
     const steps = Object.keys(p.crafts).filter(id => id !== state.target).sort((a, b) => p.depth[b] - p.depth[a] || info(a).name.localeCompare(info(b).name));
@@ -695,22 +1270,20 @@ function renderOut(p) {
       ...(A.food ? ["kindling"] : []), ...(A.power ? ["electricity"] : []), "transporting"])].sort((a, b) => WORK_ORDER.indexOf(a) - WORK_ORDER.indexOf(b));
     out.innerHTML = `
       <div class="title">${img(state.target)}<div><h2>${state.n > 1 ? fmt(state.n) + " × " : ""}${esc(t.name)}</h2>
-        <p>${t.building ? "Building" : esc(t.kind)} · ${t.amount > 1 ? `one craft makes ${t.amount} · ${p.crafts[state.target]} craft${p.crafts[state.target] === 1 ? "" : "s"} make ${made}` : `${p.crafts[state.target]} craft${p.crafts[state.target] === 1 ? "" : "s"}`} · ${stationHtml(t)}</p></div></div>
-      <h3>Raw materials needed</h3>
-      <div class="chips">${rawIds.map(id => `<span class="chip" data-id="${esc(id)}" title="What else uses ${esc(info(id).name)}?">${img(id)}<span>${esc(info(id).name)}</span><b>${fmt(p.raw[id])}</b></span>`).join("")}</div>
-      <h3>Direct ingredients (for ${fmt(state.n)})</h3>
-      <div class="chips">${Object.entries(t.inputs).map(([k, v]) => `<span class="chip small" data-id="${esc(k)}">${img(k)}<span>${esc(info(k).name)}</span><b>${fmt(v * p.crafts[state.target])}</b></span>`).join("")}</div>
-      <h3>Pals doing the work <span class="step">· times on this page use the Pal picked for each kind of work</span></h3>
-      ${workersHtml(works)}
-      <h3>Make these first <span class="step">(top to bottom: each row only needs rows above it and raw materials)</span></h3>
+        <p>${t.building ? "Building" : esc(t.kind)} · ${t.amount > 1 ? `one craft makes ${t.amount} · ${p.crafts[state.target]} craft${p.crafts[state.target] === 1 ? "" : "s"} make ${made}` : `${p.crafts[state.target]} craft${p.crafts[state.target] === 1 ? "" : "s"}`} · ${stationHtml(t)}</p></div>
+        ${(() => { const g = design("1").goals.find(x => x.id === state.target);
+          return backBtn() + `<button class="addbase" data-addbase="1" title="${g ? `Base 1 makes ${g.n}: click to add ${fmt(state.n)} more` : `Add ${fmt(state.n)} × ${esc(t.name)} to the things Base 1 makes`}">+ Add to Base 1${g ? ` <small>(has ${g.n})</small>` : ""}</button>`; })()}</div>
+      ${sec("raw", "Raw materials needed", `<div class="chips">${rawIds.map(id => `<span class="chip" data-id="${esc(id)}" title="What else uses ${esc(info(id).name)}?">${img(id)}<span>${esc(info(id).name)}</span><b>${fmt(p.raw[id])}</b></span>`).join("")}</div>`)}
+      ${sec("ing", `Direct ingredients (for ${fmt(state.n)})`, `<div class="chips">${Object.entries(t.inputs).map(([k, v]) => `<span class="chip small" data-id="${esc(k)}">${img(k)}<span>${esc(info(k).name)}</span><b>${fmt(v * p.crafts[state.target])}</b></span>`).join("")}</div>`)}
+      ${sec("pals", `Pals doing the work <span class="step">· times on this page use the Pal picked for each kind of work</span>`, workersHtml(works))}
+      ${sec("first", `Make these first <span class="step">(top to bottom: each row only needs rows above it and raw materials)</span>`, `
       <table class="wide"><thead><tr><th>Item</th><th class="n">Need</th><th class="n">Crafts</th><th>Uses</th><th>Made at</th><th class="n">Work · time</th><th>Raw materials</th></tr></thead>
         <tbody>${cantRaw.length ? `<tr class="sec"><td colspan="7">Can't be automated <span class="step">· only from chests, dungeons, bosses or merchants: bring these in yourself</span></td></tr>${cantRaw.map(cantRow).join("")}` : ""}
         ${palRaw.length ? `<tr class="sec"><td colspan="7">From Pals <span class="step">· hunt them (drops) or keep them at a Ranch. Point at a Pal for the drop chance, click to open it.</span></td></tr>${palRaw.map(palRow).join("")}` : ""}
-        <tr class="sec"><td colspan="7">Crafted</td></tr>${[...steps, state.target].map(row).join("")}</tbody></table>
-      <h3>Production tree <label title="Turn the tree upside down: raw materials first, the finished item last"><input type="checkbox" id="oreFirst"${state.oreFirst ? " checked" : ""}>Ore first</label></h3>
-      ${state.oreFirst ? stagesHtml(p) : `<ul class="tree">${treeHtml(state.target, state.n, [state.target])}</ul>`}
-      <h3>Base automation <span class="step">· what a base needs to make this by itself</span></h3>
-      ${autoHtml(p, A)}`;
+        <tr class="sec"><td colspan="7">Crafted</td></tr>${[...steps, state.target].map(row).join("")}</tbody></table>`)}
+      ${sec("tree", `Production tree <label title="Turn the tree upside down: raw materials first, the finished item last"><input type="checkbox" id="oreFirst"${state.oreFirst ? " checked" : ""}>Ore first</label>`,
+        state.oreFirst ? stagesHtml(p) : `<ul class="tree">${treeHtml(state.target, state.n, [state.target])}</ul>`)}
+      ${sec("auto", `Base automation <span class="step">· what a base needs to make this by itself</span>`, autoHtml(p, A))}`;
     return;
   }
   if (state.raw) {
@@ -726,7 +1299,7 @@ function renderOut(p) {
     const chip = id => `<span class="chip" data-id="${esc(id)}">${img(id)}<span>${esc(info(id).name)}</span></span>`;
     out.innerHTML = `
       <div class="title">${img(state.raw)}<div><h2>${esc(info(state.raw).name)}</h2>
-        <p>Raw material · used directly in ${usedIn[state.raw].length} recipe${usedIn[state.raw].length === 1 ? "" : "s"} · ${total} things can be made from it in the end</p></div></div>
+        <p>Raw material · used directly in ${usedIn[state.raw].length} recipe${usedIn[state.raw].length === 1 ? "" : "s"} · ${total} things can be made from it in the end</p></div>${backBtn()}</div>
       ${i?.desc ? `<p style="color:var(--muted);max-width:700px;white-space:pre-line">${esc(i.desc)}</p>` : ""}
       ${levels.map((lv, n) => {
         const items = lv.filter(id => !MAKE[id].building).sort((a, b) => info(a).name.localeCompare(info(b).name));
@@ -744,11 +1317,18 @@ function renderOut(p) {
 }
 PS.wire(out);
 out.addEventListener("click", e => {
+  const sh = e.target.closest(".sech");
+  if (sh && !e.target.closest("input, label, select, button")) {
+    const s = sh.parentElement, k = s.dataset.sec; s.classList.toggle("shut");
+    if (s.classList.contains("shut")) secShut[k] = 1; else delete secShut[k];
+    localStorage.setItem(SECKEY, JSON.stringify(secShut)); return;
+  }
+  if (baseClick(e)) return;
   if (e.target.closest(".morebtn, a.pal, select, input")) return;
   if (e.target.closest("[data-loadpals]")) { loadPals(); return; }
   if (e.target.closest("[data-forgetpals]")) {
-    if (!confirm("Forget your Pal list in this browser?")) return;
-    LoadSave.forgetPals(); Object.keys(cfg.pal).forEach(w => { if (cfg.pal[w].startsWith("m:")) delete cfg.pal[w]; }); saveCfg(); rerender(); return;
+    if (!confirm("Forget the loaded save (your Pals and bases, on every page of the site) in this browser?")) return;
+    LoadSave.forget(); Object.keys(cfg.pal).forEach(w => { if (cfg.pal[w].startsWith("m:")) delete cfg.pal[w]; }); saveCfg(); rerender(); return;
   }
   const tg = e.target.closest(".tog");
   if (tg) { tg.parentElement.classList.toggle("shut"); return; }
@@ -763,15 +1343,97 @@ async function loadPals() {
   const file = files.find(f => /^level\.sav$/i.test(f.name)) || files[0];
   saveMsg = "Reading " + file.name + "…"; rerender();
   try {
-    const r = await LoadSave.read(file);
-    if (!r.pals.length) throw new Error("no Pals in " + file.name + ". Pick the world's Level.sav.");
-    LoadSave.storePals(file.name, r.pals); saveMsg = "";
+    await LoadSave.load(file); saveMsg = "";   // the site's one save: Pals + bases, for every page
     Object.keys(cfg.pal).forEach(w => delete cfg.pal[w]); saveCfg();   // pick from your own Pals from now on
   } catch (err) { saveMsg = "!Couldn't read it: " + err.message; }
   rerender();
 }
+// ---- base design: buttons and fields ----
+function baseClick(e) {
+  const b = e.target.closest("button"); if (!b) return false;
+  const ds = b.dataset;
+  if (ds.backbase) { setBase(ds.backbase); return true; }
+  if (ds.addbase) {
+    const d = design(ds.addbase), g = d.goals.find(x => x.id === state.target);
+    if (g) g.n += state.n; else d.goals.push({ id: state.target, n: state.n });
+    saveDesigns(); rerender(); return true;
+  }
+  if (!state.base) return false;
+  const d = design(state.base), save = () => { saveDesigns(); rerender(); return true; };
+  if (ds.goaldel !== undefined) { d.goals.splice(+ds.goaldel, 1); return save(); }
+  if (ds.have) { d.have[ds.have] = Math.max(0, (d.have[ds.have] || 0) + +ds.d); if (!d.have[ds.have]) delete d.have[ds.have]; return save(); }
+  if (ds.helpers) { d.helpers = Math.max(1, Math.min(10, (d.helpers || 1) + +ds.helpers)); return save(); }
+  if (b.hasAttribute("data-clearpals")) { if (!confirm(`Empty every Pal work spot in Base ${state.base}?`)) return true; d.slots = {}; return save(); }
+  if (ds.fill) { fillSlots(d, ds.fill === "all"); return save(); }
+  return false;
+}
+// empty work spots get your best Pal for the job (one you still have spare for fixed jobs), else a level 3 Pal.
+// Ranch spots go to Pals that drop something still missing. Only spots are filled: buildings are never added.
+function fillSlots(d, every) {
+  const M = baseModel(d), own = ownedCount(), used = {};
+  for (const o of Object.values(M.who)) used[o.pal.id] = o.n;
+  const put = (u, i, ref) => { const a = d.slots[u.key] = (d.slots[u.key] || []).slice(0, u.n); a[i] = ref; };
+  for (const u of M.units) {
+    if (u.kind === "auto" || u.kind === "ranch") continue;
+    for (let i = 0; i < u.n; i++) {
+      if (u.slots[i] || (!every && u.slots.some(Boolean))) continue;   // minimum: one Pal per building
+      let best = null;
+      for (const w of u.works) for (const o of myPalsFor(w)) {
+        const spare = (own[o.pal.id] || 0) - (used[o.pal.id] || 0);
+        if (spare <= 0 && !(u.kind === "station" && M.who[o.pal.id]?.craftUnits.length)) continue;
+        if (!best || o.lv > best.lv) best = { ref: `m:${o.pal.id}:${w}:${o.lv}`, lv: o.lv, id: o.pal.id };
+      }
+      if (!best) {
+        const w = u.works[0], all = allPalsFor(w), p = all.find(x => x.work[w] === 3) || all[all.length - 1];
+        if (p) best = { ref: `a:${p.id}:${w}`, id: p.id };
+      }
+      if (best) { put(u, i, best.ref); u.slots[i] = best.ref; if (u.kind !== "station" || !M.who[best.id]) used[best.id] = (used[best.id] || 0) + 1; }
+    }
+  }
+  const spots = M.ranchU.flatMap(u => u.slots.map((s, i) => s ? null : [u, i]).filter(Boolean));
+  for (const r of M.ranchRes) {
+    if (!spots.length) break;
+    const ids = r.ranch.map(x => x.id);
+    if (M.ranchU.some(u => u.slots.some(s => ids.includes(refPal(s)?.id)))) continue;
+    const o = myPalsFor("farming").find(x => ids.includes(x.pal.id) && (own[x.pal.id] || 0) > (used[x.pal.id] || 0));
+    const a = allPalsFor("farming").find(p => ids.includes(p.id));
+    const ref = o ? `m:${o.pal.id}:farming:${o.lv}` : a ? `a:${a.id}:farming` : null; if (!ref) continue;
+    const [u, i] = spots.shift(); put(u, i, ref); const pid = ref.split(":")[1]; used[pid] = (used[pid] || 0) + 1;
+  }
+}
+// the base pickers (Goals and Buildings). Adding redraws the page: the old box's "close in a moment" timer must
+// not close the new list, so it's cancelled when a box gets focus, and only closes a list whose box lost focus.
+let pickTimer = 0;
+const isPick = t => t.tagName === "INPUT" && t.dataset.pk;
+out.addEventListener("focusin", e => { if (isPick(e.target)) { clearTimeout(pickTimer); e.target.select(); pickSearch(e.target.dataset.pk, false); } });
+out.addEventListener("input", e => { if (isPick(e.target)) pickSearch(e.target.dataset.pk, true); });
+out.addEventListener("focusout", e => { if (isPick(e.target)) pickTimer = setTimeout(() => {
+  for (const k in PK) if (document.activeElement?.id !== PK[k].inp) {
+    document.getElementById(PK[k].box)?.classList.remove("open"); const i = document.getElementById(PK[k].inp); if (i) i.value = ""; }
+}, 150); });
+out.addEventListener("keydown", e => {
+  if (!isPick(e.target)) return;
+  const k = e.target.dataset.pk, S = pk[k], box = document.getElementById(PK[k].box);
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); S.hi = Math.max(0, Math.min(S.hits.length - 1, S.hi + (e.key === "ArrowDown" ? 1 : -1)));
+    box.querySelectorAll(".r").forEach(r => r.classList.toggle("hi", +r.dataset.bi === S.hi)); box.querySelector(".r.hi")?.scrollIntoView({ block: "nearest" }); }
+  if (e.key === "Enter" && S.hits[S.hi]) PK[k].add(S.hits[S.hi]);
+  if (e.key === "Escape") e.target.blur();
+});
+out.addEventListener("mousedown", e => { const r = e.target.closest(".bres .r"); if (r) { e.preventDefault(); const k = r.parentElement.dataset.pk; PK[k].add(pk[k].hits[+r.dataset.bi]); } });
 out.addEventListener("change", e => {
   const t = e.target, d = t.dataset;
+  if (state.base) {
+    const b = design(state.base), save = () => { saveDesigns(); rerender(); };
+    if (d.slot) { const a = b.slots[d.slot] = b.slots[d.slot] || []; a[+d.i] = t.value; return save(); }
+    if (d.goaln !== undefined) { b.goals[+d.goaln].n = Math.max(1, Math.min(99999, Math.round(+t.value) || 1)); return save(); }
+    if (d.bcfg === "tech") { const v = Math.round(+t.value); b.tech = t.value.trim() && v >= 1 ? Math.min(80, v) : null; return save(); }   // empty = from the save (or 11)
+    if (d.bcfg) { b[d.bcfg] = t.type === "checkbox" ? t.checked : d.bcfg === "name" ? t.value.trim().slice(0, 40) : Math.max(1, Math.min(50, +t.value || 15)); return save(); }
+    if (d.bguild) { b.fromGuild[d.bguild] = t.checked; return save(); }
+    if (d.bsite) { b.site[d.bsite] = t.value; return save(); }
+    if (d.btier) { b.tier[d.btier] = t.value; return save(); }
+    if (t.tagName === "SELECT" && d.pk) { b[PK[d.pk].key] = t.value; saveDesigns(); const inp = document.getElementById(PK[d.pk].inp); inp.value = ""; inp.focus(); pickSearch(d.pk, false); return; }
+    if (isPick(t)) return;
+  }
   if (d.tier) { cfg.tier[d.tier] = t.value; saveCfg(); rerender(); return; }
   if (d.pal) { if (t.value) cfg.pal[d.pal] = t.value; else delete cfg.pal[d.pal]; saveCfg(); rerender(); return; }
   if (d.site) { cfg.site[d.site] = t.value; saveCfg(); rerender(); return; }
@@ -854,6 +1516,9 @@ document.getElementById("plus").onclick = () => setN(state.n + 1);
 nIn.addEventListener("change", () => setN(+nIn.value));
 
 // ---------------- render ----------------
+const baseBtns = [...document.querySelectorAll("header [data-base]")];
+// a Base button opens that design; clicking it again goes back to the item you had open
+baseBtns.forEach(b => b.onclick = () => { if (state.base === b.dataset.base) { state.base = null; render(); } else setBase(b.dataset.base); });
 const saveBtn = document.getElementById("savebtn");
 saveBtn.onclick = () => loadPals();
 function render() {
@@ -862,7 +1527,9 @@ function render() {
   saveBtn.textContent = sp ? `✓ ${sp.pals.length} Pals` : "Load save";
   saveBtn.classList.toggle("on", !!sp);
   saveBtn.title = sp ? `Your Pals from ${sp.file} (${new Date(sp.at).toLocaleDateString()}). Click to load another save.` : "Load your Level.sav to pick from your own Pals (read in your browser, nothing is uploaded)";
-  const p = state.target ? plan(state.target, state.n) : null;
+  baseBtns.forEach(b => b.classList.toggle("on", b.dataset.base === state.base));
+  const bd = state.base && design(state.base).goals.filter(g => MAKE[g.id]);
+  const p = state.base ? (bd.length ? planMany(bd.map(g => [g.id, g.n])) : null) : state.target ? plan(state.target, state.n) : null;
   q.value = state.target ? MAKE[state.target].name : "";
   nIn.value = state.n;
   document.getElementById("qtyNote").textContent = state.target && MAKE[state.target].amount > 1 ? `(${MAKE[state.target].amount} per craft)` : "";
@@ -870,6 +1537,7 @@ function render() {
 }
 out.addEventListener("mouseleave", () => out.querySelector(".stages")?.classList.remove("hov"));
 window.addEventListener("hashchange", () => { readHash(); if (state.target) followGroup(); render(); });
+window.addEventListener("popstate", () => { readHash(); if (state.target) followGroup(); render(); });   // Back / Forward
 readHash(); if (state.target) followGroup(); render();
 </script>
 </body>

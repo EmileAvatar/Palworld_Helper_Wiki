@@ -150,7 +150,19 @@ const saveGrp = { id: "save", name: "From my save", layers: [] };
 const basesGrp = { id: "bases", name: "My bases", layers: [] };
 M.groups.unshift(saveGrp, basesGrp);
 let saveMsg = "";
-function storedSave() { try { return JSON.parse(localStorage.getItem(SAVESTORE) || "null"); } catch { return null; } }
+// The site's one loaded save (LoadSave.stored(), shared with production and Breeding) has the bases in world
+// units; here they're turned into map pixels. SAVESTORE is the older map-only copy, used if that's all there is.
+let svCache;
+function storedSave() {
+  if (svCache !== undefined) return svCache;
+  const s = LoadSave.stored();
+  if (s && s.bases && s.bases.length) {
+    const k = 1448800 / M.size, pts = [];
+    for (const b of s.bases) pts.push(Math.round((b.y + 724400) / k * 10) / 10, Math.round((349400 - b.x) / k * 10) / 10);
+    return (svCache = { file: s.file, at: s.at, pts, bases: s.bases });
+  }
+  try { return (svCache = JSON.parse(localStorage.getItem(SAVESTORE) || "null")); } catch { return (svCache = null); }
+}
 function applyStoredSave() {
   const sv = storedSave();
   basesGrp.layers = sv ? [{ id: "save_bases", name: "Show my bases on the map", icon: "icons/buildings/T_icon_buildObject_PalBoxV2.png",
@@ -207,8 +219,8 @@ side.addEventListener("click", e => {
   if (spotClick(b) || baseClick(b)) return;
   if (b.hasAttribute("data-loadsave")) { loadSave(); return; }
   if (b.hasAttribute("data-forget")) {
-    if (!confirm("Forget the loaded save (your bases and Pals) in this browser? Your saved base spots are kept.")) return;
-    localStorage.removeItem(SAVESTORE); LoadSave.forgetPals(); applyStoredSave(); grpOpen.save = true; baseOpen.clear();
+    if (!confirm("Forget the loaded save (your bases and Pals, on every page of the site) in this browser? Your saved base spots are kept.")) return;
+    localStorage.removeItem(SAVESTORE); LoadSave.forget(); svCache = undefined; applyStoredSave(); grpOpen.save = true; baseOpen.clear();
     on.delete("save_bases"); relayer(); save(); saveMsg = ""; rerenderSide(); hideTip(); draw(); return;
   }
   if (b.closest("form")) return;
@@ -359,51 +371,17 @@ function saveBox() {
     ${saveMsg ? `<p class="${saveMsg.startsWith("!") ? "err" : ""}">${esc(saveMsg.replace(/^!/, ""))}</p>` : ""}
     <p>Pick <b>Level.sav</b> from <code>${esc(LoadSave.SAVE_FOLDER)}\\&lt;id&gt;\\&lt;world&gt;</code>. It's read in your browser, nothing is uploaded, and only your base positions, mining sites and Pal list are kept (in this browser).</p></div>`;
 }
-// base positions out of the save: every placed object has a "MapObjectId" tag; Palboxes are "PalBox...", and the
-// first 3 doubles after the tag that fall inside the world are its position.
-async function readSaveBases(b) {   // b = the unpacked save (LoadSave.gvas)
-  const dv = new DataView(b.buffer, b.byteOffset, b.byteLength);
-  const fstr = s => { const u = new Uint8Array(5 + s.length); new DataView(u.buffer).setInt32(0, s.length + 1, true); for (let i = 0; i < s.length; i++) u[4 + i] = s.charCodeAt(i); return u; };
-  const find = (n, from = 0) => { const f = n[0]; outer: for (let i = b.indexOf(f, from); i !== -1; i = b.indexOf(f, i + 1)) { for (let j = 1; j < n.length; j++) if (b[i + j] !== n[j]) continue outer; return i; } return -1; };
-  const str = p => { const n = dv.getInt32(p, true); return n > 0 ? [String.fromCharCode(...b.subarray(p + 4, p + 3 + n)), p + 4 + n] : ["", p + 4]; };
-  const start = find(fstr("MapObjectSaveData")), end = find(fstr("ItemContainerSaveData"), Math.max(0, start));
-  if (start < 0 || end < 0) throw new Error("no placed objects in this file. Pick Level.sav (not a player or Pal storage file).");
-  const key = fstr("MapObjectId"), marks = [];
-  for (let i = find(key, start); i !== -1 && i < end; i = find(key, i + 1)) marks.push(i);
-  const k = 1448800 / M.size, pts = [], mines = [];
-  marks.forEach((a, m) => {
-    let [, p] = str(a); [, p] = str(p); p += 8 + 1;              // name, type, size, hasGuid
-    const [id] = str(p);
-    const box = id.startsWith("PalBox");
-    if (!box && !MINES[id]) return;
-    const z = Math.min(marks[m + 1] ?? end, a + 3000);
-    for (let q = a; q + 24 <= z; q++) {
-      const X = dv.getFloat64(q, true), Y = dv.getFloat64(q + 8, true), Z = dv.getFloat64(q + 16, true);
-      if (X > -1.2e6 && X < 4e5 && Y > -8e5 && Y < 8e5 && Z > -3e4 && Z < 9e4 && Math.abs(X) > 500 && Math.abs(Y) > 500) {
-        const px = Math.round((Y + 724400) / k * 10) / 10, py = Math.round((349400 - X) / k * 10) / 10;
-        box ? pts.push(px, py) : mines.push([id, px, py]); break;
-      }
-    }
-  });
-  // each mining site belongs to the nearest Palbox within reach of its base area
-  const bases = Array.from({ length: pts.length / 2 }, () => ({ sites: {} }));
-  for (const [id, x, y] of mines) {
-    let best = -1, bd = BASE_R * 1.5;
-    for (let i = 0; i < bases.length; i++) { const d = Math.hypot(pts[2 * i] - x, pts[2 * i + 1] - y); if (d < bd) { bd = d; best = i; } }
-    if (best >= 0) bases[best].sites[id] = (bases[best].sites[id] || 0) + 1;
-  }
-  return { pts, bases };
-}
 async function loadSave() {
   const files = await LoadSave.pick();
   if (!files.length) return;
   const file = files.find(f => /^level\.sav$/i.test(f.name)) || files[0];
   saveMsg = "Reading " + file.name + "…"; rerenderSide();
   try {
-    const b = await LoadSave.gvas(file), { pts, bases } = await readSaveBases(b);
-    try { LoadSave.storePals(file.name, LoadSave.palsOf(b)); } catch { }   // "My Pals" for production.html
-    if (!pts.length) throw new Error("no Palbox found in " + file.name + ". Pick the world's Level.sav.");
-    localStorage.setItem(SAVESTORE, JSON.stringify({ file: file.name, at: Date.now(), pts, bases }));   // replaces the old one
+    const s = await LoadSave.load(file);   // the site's save: Pals + bases, replaces the old one on every page
+    svCache = undefined;
+    if (!s.bases) throw new Error("no placed objects in " + file.name + ". Pick Level.sav (not a player or Pal storage file).");
+    if (!s.bases.length) throw new Error("no Palbox found in " + file.name + ". Pick the world's Level.sav.");
+    const { pts } = storedSave();
     saveMsg = ""; applyStoredSave(); relayer(); on.add("save_bases"); save();
     grpOpen.save = false; grpOpen.bases = true; baseOpen.clear();   // done with "From my save": fold it away
     if (pts.length >= 2) { const x = pts[0], y = pts[1]; view.s = Math.max(view.s, 0.6); view.x = W / 2 - x * view.s; view.y = H / 2 - y * view.s; clampView(); }
