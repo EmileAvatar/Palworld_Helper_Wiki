@@ -13,6 +13,10 @@
  * API: LoadSave.pick()            -> File[] (opens the file dialog; remembers the save folder)
  *      LoadSave.read(file)         -> { file, pals: [{ id, gender: "m"|"f"|null, level }] }
  *      LoadSave.gvas(file)         -> Uint8Array, the unpacked save (for reading other fields)
+ *      LoadSave.palsOf(gvasBytes)  -> the same Pal list as read(), from bytes you already unpacked
+ *                                     (each Pal may have add: { kindling: 1, ... } = work levels from items)
+ *      LoadSave.storePals(file, pals) / storedPals() / forgetPals()
+ *                                  -> "My Pals" in localStorage, shared by map.html and production.html
  *      LoadSave.SAVE_FOLDER        -> where the saves are, to paste into the file dialog
  */
 (function () {
@@ -93,6 +97,8 @@
       }
       return out;
     };
+    const tagCache = {};
+    tags.cache = name => tagCache[name] || (tagCache[name] = tags(name));
     const ids = tags("CharacterID").filter(t => t.type === "NameProperty");
     const gs = tags("Gender").filter(t => t.type === "EnumProperty"), lvs = tags("Level").filter(t => t.type === "ByteProperty");
     // fields of one Pal sit between its CharacterID and the next one (or just before it)
@@ -100,6 +106,16 @@
       const a = ids[k].at, z = ids[k + 1]?.at ?? b.length, prev = ids[k - 1]?.at ?? 0;
       return list.find(t => t.at > a && t.at < z) || [...list].reverse().find(t => t.at < a && t.at > prev);
     };
+    // work levels a Pal got on top of its species' (work-skill items): GotWorkSuitabilityAddRankList =
+    // array of { WorkSuitability (enum), Rank (int) }. It sits after the Pal's CharacterID.
+    const adds = tags("GotWorkSuitabilityAddRankList").filter(t => t.type === "ArrayProperty").map(t => {
+      const end = t.p + v.getInt32(t.p - 8, true) + 64, add = {}, ws = [], rk = [];
+      const inRange = (name, type) => tags.cache(name).filter(x => x.type === type && x.at > t.at && x.at < end);
+      for (const e of inRange("WorkSuitability", "EnumProperty")) { const [, p] = readStr(e.p); ws.push(readStr(p + 1)[0].split("::").pop()); }
+      for (const r of inRange("Rank", "IntProperty")) rk.push(v.getInt32(r.p + 1, true));
+      ws.forEach((w, i) => { const k = WORK_KEY[w]; if (k && rk[i]) add[k] = (add[k] || 0) + rk[i]; });
+      return { at: t.at, add };
+    });
     const pals = [];
     ids.forEach((t, k) => {
       const id = readStr(t.p + 1)[0];
@@ -108,10 +124,15 @@
       const g = near(gs, k), l = near(lvs, k);
       if (g) { const [, p] = readStr(g.p); const s = readStr(p + 1)[0]; gender = /Female/.test(s) ? "f" : /Male/.test(s) ? "m" : null; }
       if (l) { const [, p] = readStr(l.p); level = b[p + 1]; }
-      pals.push({ id, gender, level });
+      const z = ids[k + 1]?.at ?? b.length, a = adds.find(x => x.at > t.at && x.at < z);
+      pals.push(a && Object.keys(a.add).length ? { id, gender, level, add: a.add } : { id, gender, level });
     });
     return pals;
   }
+  // the save's work names -> the keys data.js uses for Pal work (kindling, handiwork, ...)
+  const WORK_KEY = { EmitFlame: "kindling", Watering: "watering", Seeding: "planting", GenerateElectricity: "electricity",
+    Handcraft: "handiwork", Collection: "gathering", Deforest: "lumbering", Mining: "mining", ProductMedicine: "medicine",
+    Cool: "cooling", Transport: "transporting", MonsterFarm: "farming", OilExtraction: "oil" };
 
   async function read(file) {
     const buf = new Uint8Array(await file.arrayBuffer());
@@ -126,5 +147,28 @@
     return unpack(buf);
   }
 
-  window.LoadSave = { pick, read, gvas, SAVE_FOLDER };
+  // "My Pals", shared by the pages (map.html and production.html): kept in this browser only, and loading
+  // another save replaces it. Only what the pages use is kept: species, level and extra work levels.
+  // (not "palworldHelper.myPals": index.html's Breeding page keeps its own tick list of species there)
+  const PALSTORE = "palworldHelper.savePals";
+  function storePals(file, pals) {
+    localStorage.setItem(PALSTORE, JSON.stringify({ file, at: Date.now(),
+      pals: pals.map(p => p.add ? { id: p.id, level: p.level, add: p.add } : { id: p.id, level: p.level }) }));
+  }
+  function storedPals() {
+    try { const s = JSON.parse(localStorage.getItem(PALSTORE) || "null"); return s && Array.isArray(s.pals) ? s : null; }
+    catch { return null; }
+  }
+  function forgetPals() { localStorage.removeItem(PALSTORE); }
+  // Clean-up: an early test build saved {file, at, pals} under "palworldHelper.myPals", which breaks the
+  // Breeding page (it expects an array). Move it to the right key.
+  try {
+    const OLD = "palworldHelper.myPals", o = JSON.parse(localStorage.getItem(OLD) || "null");
+    if (o && !Array.isArray(o)) {
+      if (Array.isArray(o.pals) && !storedPals()) localStorage.setItem(PALSTORE, JSON.stringify(o));
+      localStorage.removeItem(OLD);
+    }
+  } catch { }
+
+  window.LoadSave = { pick, read, gvas, palsOf: parse, storePals, storedPals, forgetPals, SAVE_FOLDER };
 })();

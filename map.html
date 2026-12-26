@@ -207,8 +207,8 @@ side.addEventListener("click", e => {
   if (spotClick(b) || baseClick(b)) return;
   if (b.hasAttribute("data-loadsave")) { loadSave(); return; }
   if (b.hasAttribute("data-forget")) {
-    if (!confirm("Forget the loaded save (your bases) in this browser? Your saved base spots are kept.")) return;
-    localStorage.removeItem(SAVESTORE); applyStoredSave(); grpOpen.save = true; baseOpen.clear();
+    if (!confirm("Forget the loaded save (your bases and Pals) in this browser? Your saved base spots are kept.")) return;
+    localStorage.removeItem(SAVESTORE); LoadSave.forgetPals(); applyStoredSave(); grpOpen.save = true; baseOpen.clear();
     on.delete("save_bases"); relayer(); save(); saveMsg = ""; rerenderSide(); hideTip(); draw(); return;
   }
   if (b.closest("form")) return;
@@ -357,12 +357,12 @@ function saveBox() {
   return `<div class="savebox"><div class="row"><button data-loadsave>${sv ? "Load another save" : "Load my save (Level.sav)"}</button>${sv ? `<button class="forget" data-forget title="Remove the loaded save data from this browser">Forget</button>` : ""}</div>
     ${sv ? `<p>Loaded <b>${esc(sv.file)}</b> · ${new Date(sv.at).toLocaleString()} · ${sv.pts.length / 2} base${sv.pts.length === 2 ? "" : "s"}</p>` : ""}
     ${saveMsg ? `<p class="${saveMsg.startsWith("!") ? "err" : ""}">${esc(saveMsg.replace(/^!/, ""))}</p>` : ""}
-    <p>Pick <b>Level.sav</b> from <code>${esc(LoadSave.SAVE_FOLDER)}\\&lt;id&gt;\\&lt;world&gt;</code>. It's read in your browser, nothing is uploaded, and only your base positions and mining sites are kept (in this browser).</p></div>`;
+    <p>Pick <b>Level.sav</b> from <code>${esc(LoadSave.SAVE_FOLDER)}\\&lt;id&gt;\\&lt;world&gt;</code>. It's read in your browser, nothing is uploaded, and only your base positions, mining sites and Pal list are kept (in this browser).</p></div>`;
 }
 // base positions out of the save: every placed object has a "MapObjectId" tag; Palboxes are "PalBox...", and the
 // first 3 doubles after the tag that fall inside the world are its position.
-async function readSaveBases(file) {
-  const b = await LoadSave.gvas(file), dv = new DataView(b.buffer, b.byteOffset, b.byteLength);
+async function readSaveBases(b) {   // b = the unpacked save (LoadSave.gvas)
+  const dv = new DataView(b.buffer, b.byteOffset, b.byteLength);
   const fstr = s => { const u = new Uint8Array(5 + s.length); new DataView(u.buffer).setInt32(0, s.length + 1, true); for (let i = 0; i < s.length; i++) u[4 + i] = s.charCodeAt(i); return u; };
   const find = (n, from = 0) => { const f = n[0]; outer: for (let i = b.indexOf(f, from); i !== -1; i = b.indexOf(f, i + 1)) { for (let j = 1; j < n.length; j++) if (b[i + j] !== n[j]) continue outer; return i; } return -1; };
   const str = p => { const n = dv.getInt32(p, true); return n > 0 ? [String.fromCharCode(...b.subarray(p + 4, p + 3 + n)), p + 4 + n] : ["", p + 4]; };
@@ -400,7 +400,8 @@ async function loadSave() {
   const file = files.find(f => /^level\.sav$/i.test(f.name)) || files[0];
   saveMsg = "Reading " + file.name + "…"; rerenderSide();
   try {
-    const { pts, bases } = await readSaveBases(file);
+    const b = await LoadSave.gvas(file), { pts, bases } = await readSaveBases(b);
+    try { LoadSave.storePals(file.name, LoadSave.palsOf(b)); } catch { }   // "My Pals" for production.html
     if (!pts.length) throw new Error("no Palbox found in " + file.name + ". Pick the world's Level.sav.");
     localStorage.setItem(SAVESTORE, JSON.stringify({ file: file.name, at: Date.now(), pts, bases }));   // replaces the old one
     saveMsg = ""; applyStoredSave(); relayer(); on.add("save_bases"); save();
