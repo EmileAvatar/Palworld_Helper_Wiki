@@ -246,13 +246,31 @@
   .slots, .inst { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
   .inst { padding-top: 6px; border-top: 1px solid #2c3d4a; }
   .inst .iname { color: var(--muted); font-size: 12px; min-width: 22px; }
-  .slot { display: inline-flex; align-items: center; gap: 4px; }
-  .slot select { width: 220px; text-overflow: ellipsis; }
-  .slot .sp { display: inline-flex; align-items: center; gap: 3px; color: var(--muted); font-size: 11px; }
+  /* work spots: one Pal list (1 spot) or one button per building that opens its spots (2+ spots). Fixed widths, and
+     the icon / speed space is always kept, so filled and empty rows line up. */
+  .slot { display: inline-flex; align-items: center; gap: 6px; position: relative; }
+  .slot select, #out button.spbtn { width: 250px; text-overflow: ellipsis; }
+  .slot .sp { display: inline-flex; align-items: center; gap: 3px; width: 84px; color: var(--muted); font-size: 11px; white-space: nowrap; }
   .slot .sp img { width: 22px; height: 22px; }
+  #out button.spbtn { display: inline-flex; align-items: center; gap: 6px; padding: 3px 8px; text-align: left; color: var(--text); }
+  #out button.spbtn img { width: 20px; height: 20px; }
+  .spbtn .nm { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .spbtn small { color: var(--muted); }
+  .spbtn .car { color: var(--muted); font-size: 10px; }
+  #out button.spbtn.none { border-color: #b8664f; color: var(--muted); }
+  #out .spk.open button.spbtn { border-color: var(--glow); }
+  .sppanel { position: absolute; top: 100%; left: 0; z-index: 25; margin-top: 4px; padding: 8px 10px; display: flex; flex-direction: column; gap: 6px;
+    background: var(--bg2); border: 1px solid var(--glow); border-radius: 6px; box-shadow: 0 6px 16px rgba(0,0,0,.5); }
+  .sprow { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .sprow > small { width: 44px; color: var(--muted); font-size: 11px; }
+  .sprow.end { justify-content: flex-end; gap: 8px; }
+  .btab .inst { position: relative; padding-left: 28px; }
+  .btab .inst .iname { position: absolute; left: 0; top: 4px; }
   .job { display: inline-flex; flex-direction: column; gap: 2px; }
   .job small { color: var(--muted); font-size: 11px; }
-  .job .slot select { width: 170px; }
+  .job .slot select, #out .job button.spbtn { width: 170px; }
+  .job .slot .sp { width: 70px; }
+  @media (max-width: 700px) { .sppanel { position: fixed; left: 8px; right: 8px; top: auto; bottom: 8px; } .sprow select { flex: 1; min-width: 0; } }
   .uo { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; font-size: 13px; }
   .uo img { width: 22px; height: 22px; }
   .uo.else { margin-top: 10px; }
@@ -562,6 +580,7 @@ const palById = Object.fromEntries(D.pals.map(p => [p.id, p]));
 const REAL = p => p.kind === "dex" || (!/^(BOSS_|Quest_|GYM_|RAID_|PREDATOR_|SUMMON_)/i.test(p.id) && !p.unreleased);
 const allPalsFor = w => D.pals.filter(p => REAL(p) && p.work?.[w]).sort((a, b) => b.work[w] - a.work[w] || a.name.localeCompare(b.name));
 let palCache = {};   // cleared on every render
+let openSpk = null;  // the work-spot panel that's open (a building's slot key), if any
 const myPals = () => "sp" in palCache ? palCache.sp : (palCache.sp = LoadSave.storedPals());
 function myPalsFor(w) {
   if (palCache[w]) return palCache[w];
@@ -1020,9 +1039,45 @@ function baseHtml(n) {
   const d = design(n), M = baseModel(d), nm = id => esc(info(id).name), bname = b => esc(bldById[b]?.name || b);
   const bicon = b => bldById[b]?.icon ? `<img class="ico" src="${BASE + bldById[b].icon}" alt="">` : "";
   const blink = b => `<span class="it" data-id="b:${esc(b)}" title="Open ${bname(b)}: what it costs">${bicon(b)}<span>${bname(b)}</span></span>`;
-  const ph = (s, u) => { const x = refPal(s); return x ? `<span class="sp">${palImg(x.pal)}${u.kind === "ranch" ? "" : (SPEED[x.w] || SPD_STD)[Math.min(10, x.lv)] + "/s"}</span>` : ""; };
-  const slotsHtml = u => { const opts = slotOptions(u.works, u.only);
-    return u.slots.map((s, i) => `<span class="slot"><select data-slot="${esc(u.key)}" data-i="${i}">${s ? opts.replace(`value="${s}"`, `value="${s}" selected`) : opts}</select>${ph(s, u)}</span>`).join(""); };
+  const spdOf = x => (SPEED[x.w] || SPD_STD)[Math.min(10, x.lv)] || 0;
+  const ph = (s, u) => { const x = refPal(s); return `<span class="sp">${x ? palImg(x.pal) + (u.kind === "ranch" ? "" : fmt(spdOf(x)) + "/s") : ""}</span>`; };
+  // top of every Pal list: the Pals already in this base (that can do the work), best first
+  const baseOptCache = {}, inBase = Object.values(M.who);
+  const baseOpts = u => {
+    const k = u.works.join("+") + (u.only ? ":" + [...u.only].join(",") : "");
+    if (k in baseOptCache) return baseOptCache[k];
+    const rows = [];
+    for (const o of inBase) {
+      const id = o.pal.id; if (u.only && !u.only.has(id)) continue;
+      let best = null;
+      for (const w of u.works) {
+        if (o.mine) { const m = myPalsFor(w).find(x => x.pal.id === id); if (m && (!best || m.lv > best.lv)) best = { v: `m:${id}:${w}:${m.lv}`, lv: m.lv, w, lvl: ` Lv ${m.level}` }; }
+        else { const lv = o.pal.work?.[w]; if (lv && (!best || lv > best.lv)) best = { v: `a:${id}:${w}`, lv, w, lvl: "" }; }
+      }
+      if (best) rows.push({ o, ...best });
+    }
+    rows.sort((a, b) => b.lv - a.lv || a.o.pal.name.localeCompare(b.o.pal.name));
+    return (baseOptCache[k] = rows.length ? `<optgroup label="In this base">${rows.map(r =>
+      `<option value="${r.v}">${esc(r.o.pal.name)}${r.lvl} · ${esc(WORKNAME[r.w] || r.w)} ${r.lv} · ${r.o.n}× in base</option>`).join("")}</optgroup>` : "");
+  };
+  const EMPTY = `<option value="">— empty —</option>`;
+  const optsFor = u => EMPTY + baseOpts(u) + slotOptions(u.works, u.only).replace(EMPTY, "");
+  const sel = (u, i, opts) => { const s = u.slots[i];
+    return `<select data-slot="${esc(u.key)}" data-i="${i}">${s ? opts.replace(`value="${s}"`, `value="${s}" selected`) : opts}</select>`; };
+  // one spot: its Pal list. Two or more: one button (Pals in it, total speed, filled / spots) that opens a panel
+  // with a Pal list per spot.
+  const slotsHtml = u => {
+    const opts = optsFor(u);
+    if (u.slots.length === 1) return `<span class="slot">${sel(u, 0, opts)}${ph(u.slots[0], u)}</span>`;
+    const got = u.slots.map(refPal).filter(Boolean), cnt = {};
+    got.forEach(x => { cnt[x.pal.name] = (cnt[x.pal.name] || 0) + 1; });
+    const names = Object.entries(cnt).map(([nmx, c]) => c > 1 ? `${nmx} ×${c}` : nmx).join(", ");
+    const open = openSpk === u.key, sum = got.reduce((a, x) => a + spdOf(x), 0);
+    const btn = `<button class="spbtn${got.length ? "" : " none"}" data-spk="${esc(u.key)}" title="${esc(names || "No Pals yet")}: click to pick a Pal for each work spot">${got[0] ? palImg(got[0].pal) : ""}<span class="nm">${names ? esc(names) : "— empty —"}</span><small>${got.length}/${u.slots.length}</small><span class="car">▾</span></button>`;
+    const panel = open ? `<div class="sppanel">${u.slots.map((s, i) => `<div class="sprow"><small>Spot ${i + 1}</small>${sel(u, i, opts)}${ph(s, u)}</div>`).join("")}
+      <div class="sprow end"><button data-spclear="${esc(u.key)}" title="Empty every spot of this building">Clear</button><button data-spk="${esc(u.key)}">Done</button></div></div>` : "";
+    return `<span class="slot spk${open ? " open" : ""}">${btn}<span class="sp">${got.length && u.kind !== "ranch" ? fmt(sum) + "/s" : ""}</span>${panel}</span>`;
+  };
   const haveBtns = b => `<span class="ctl"><button data-have="${esc(b)}" data-d="-1"${!d.have[b] ? " disabled" : ""} title="One less">−</button><b>${d.have[b] || 0}</b><button data-have="${esc(b)}" data-d="1" title="One more ${bname(b)} in this base">+</button></span>`;
   const spotsNote = u => `<small class="spots" title="${u.est ? "Our guess: this building's blueprint isn't in the export" : "Work spots, from the building's blueprint in the game files"}">${u.n} spot${u.n === 1 ? "" : "s"}${u.est ? " est." : ""}</small>`;
   const notBuilt = b => `<span class="bad">not in the base</span> <button data-have="${esc(b)}" data-d="1">+ Add it</button>`;
@@ -1118,7 +1173,7 @@ function baseHtml(n) {
       return `<span class="mk" title="${h ? "Per hour in its own building with its Pals" : ""}">${s.inst.length > 1 ? `<small class="iname">#${i + 1}</small>` : ""}<span class="it" data-id="${esc(id)}" title="Open ${nm(id)}">${img(id)}<span>${nm(id)}</span></span> <b>${fmt(M.p.need[id])}</b>${h ? ` <small>${fmt(Math.round(h * 10) / 10)}/h</small>` : ""}${m.stations.length > 1 ? `<select class="tier" data-btier="${esc(id)}" title="Which building makes it in this base">${m.stations.map(b => `<option value="${esc(b)}"${b === M.where[id] ? " selected" : ""}>${bname(b)}${d.have[b] ? "" : " (not in base)"}</option>`).join("")}</select>` : ""}</span>`; }).join("");
     const tI = s.inst.map((u, i) => wI[i] ? (u.spd ? wI[i] / u.spd : Infinity) : 0), tMax = Math.max(0, ...tI);   // the slowest of its buildings
     const time = !s.needed ? `<span class="step">not needed</span>` : !s.inst.length ? "—" : isFinite(tMax) ? fmtT(tMax) : `<span class="bad">no Pal</span>`;
-    const spots = s.inst.length ? s.inst.map((u, i) => `<div class="inst">${s.inst.length > 1 ? `<span class="iname">#${i + 1}</span>` : ""}${slotsHtml(u)}${s.inst.length > 1 && s.items.length ? `<small class="step"> ${esc(s.items.filter((_, k) => s.at(k) === i).map(id => info(id).name).join(", ") || "spare")}</small>` : ""}</div>`).join("") + spotsNote(s.inst[0]) : notBuilt(s.b);
+    const spots = s.inst.length ? s.inst.map((u, i) => `<div class="inst">${s.inst.length > 1 ? `<span class="iname">#${i + 1}</span>` : ""}${slotsHtml(u)}</div>`).join("") + spotsNote(s.inst[0]) : notBuilt(s.b);
     return `<tr class="${!s.inst.length ? "miss" : s.needed && !s.spd ? "warn" : ""}"><td>${blink(s.b)}${s.food ? ` <small class="step">(food)</small>` : ""}</td><td>${s.inst.length ? haveBtns(s.b) : ""}${s.needed && s.inst.length < s.need ? `<small class="bad"> need ${s.need}</small>` : ""}</td>
       <td>${esc(stWork(s.b).map(x => WORKNAME[x] || x).join(" + "))}</td><td>${spots}</td><td>${items || (s.food ? `<span class="step">Salad for the base</span>` : "")}</td>
       <td class="n">${time}</td><td class="n">${stPower(s.b) ? `<span class="pw">⚡${stPower(s.b)}${s.inst.length > 1 ? " each" : ""}</span>` : ""}</td></tr>`;
@@ -1323,6 +1378,14 @@ out.addEventListener("click", e => {
     if (s.classList.contains("shut")) secShut[k] = 1; else delete secShut[k];
     localStorage.setItem(SECKEY, JSON.stringify(secShut)); return;
   }
+  // work-spot panels: the button opens / closes one, Clear empties that building, a click outside closes it
+  const spk = e.target.closest("[data-spk]");
+  if (spk) { openSpk = openSpk === spk.dataset.spk ? null : spk.dataset.spk; rerender(); return; }
+  const spc = e.target.closest("[data-spclear]");
+  if (spc && state.base) { design(state.base).slots[spc.dataset.spclear] = []; saveDesigns(); rerender(); return; }
+  if (openSpk && !e.target.closest(".sppanel")) {   // close it without a re-draw, so this click still does its own job
+    openSpk = null; out.querySelector(".sppanel")?.remove(); out.querySelector(".spk.open")?.classList.remove("open");
+  }
   if (baseClick(e)) return;
   if (e.target.closest(".morebtn, a.pal, select, input")) return;
   if (e.target.closest("[data-loadpals]")) { loadPals(); return; }
@@ -1411,6 +1474,7 @@ out.addEventListener("focusout", e => { if (isPick(e.target)) pickTimer = setTim
   for (const k in PK) if (document.activeElement?.id !== PK[k].inp) {
     document.getElementById(PK[k].box)?.classList.remove("open"); const i = document.getElementById(PK[k].inp); if (i) i.value = ""; }
 }, 150); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && openSpk) { openSpk = null; rerender(); } });
 out.addEventListener("keydown", e => {
   if (!isPick(e.target)) return;
   const k = e.target.dataset.pk, S = pk[k], box = document.getElementById(PK[k].box);
