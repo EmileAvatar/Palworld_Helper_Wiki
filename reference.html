@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>References · Palworld Helper Wiki (unofficial)</title>
+<meta name="description" content="Unofficial, non-commercial fan tool for Palworld: lookup tables for base boosters, partner skills, attacks, passive skills, power and Pal work.">
+<link rel="icon" type="image/png" href="assets/icons/pals/T_SheepBall_icon_normal.png">
+<!-- assets/data.js is made by tools/export_data.py from the game's own files -->
+<script src="assets/data.js"></script>
+<script src="assets/OodleDecode.js"></script><!-- GPL-3.0-or-later (ooz-wasm): reads Oodle-packed saves -->
+<script src="assets/LoadSave.js"></script>
+<style>
+  :root {
+    --bg: #18222b; --bg2: #1f2d38; --box: #283a48; --box2: #314757; --line: #43596b;
+    --glow: #5fd4c4; --text: #e2ebf0; --muted: #91a6b5; --warn: #f2b84b; --raw: #d4a25e;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.4 "Segoe UI", system-ui, sans-serif;
+    display: grid; grid-template-rows: auto 1fr auto; overflow: hidden; }
+  button, input, select { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  a { color: var(--glow); }
+
+  header { display: flex; align-items: center; gap: 10px; padding: 10px 16px; background: var(--bg2); border-bottom: 1px solid var(--line); }
+  header h1 { font-size: 16px; margin: 0; font-weight: 600; white-space: nowrap; display: flex; align-items: center; gap: 8px; }
+  header h1 img { width: 30px; height: 30px; }
+  header h1 span { color: var(--muted); font-weight: 400; }
+  header nav { margin-left: auto; display: flex; gap: 8px; }
+  header nav a, header nav button { text-decoration: none; padding: 5px 12px; background: none; border: 1px solid var(--line); border-radius: 4px; color: var(--text); }
+  header nav a:hover, header nav button:hover { border-color: var(--glow); }
+  header nav button.on { border-color: var(--glow); color: var(--glow); }
+
+  main { display: grid; grid-template-columns: 240px 1fr; min-height: 0; }
+
+  /* ---------- left: the boxes ---------- */
+  #side { overflow-y: auto; background: var(--bg2); border-right: 1px solid var(--line); padding: 8px 10px 16px; }
+  #side .grp { margin: 12px 2px 6px; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  #side .grp:first-child { margin-top: 4px; }
+  #side a.box { display: flex; align-items: center; gap: 8px; padding: 7px 10px; margin-bottom: 5px; background: var(--box); border: 1px solid var(--line);
+    border-radius: 6px; color: var(--text); text-decoration: none; }
+  #side a.box img { width: 24px; height: 24px; object-fit: contain; }
+  #side a.box:hover { border-color: var(--glow); }
+  #side a.box.on { border-color: var(--glow); background: var(--box2); color: var(--glow); }
+  #mnav { display: none; }
+
+  /* ---------- right: the table ---------- */
+  #out { overflow: auto; padding: 14px 18px 30px; min-width: 0; }
+  #out h2 { margin: 0 0 2px; font-size: 20px; font-weight: 600; }
+  #out h3 { margin: 22px 0 4px; font-size: 15px; font-weight: 600; color: var(--glow); }
+  .lead { margin: 0 0 10px; color: var(--muted); max-width: 900px; }
+  .note { color: var(--muted); font-size: 12px; max-width: 1000px; margin: 8px 0; }
+  .tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 8px 0 10px; }
+  .tools input[type=search], .tools select, .calc select, .calc input { padding: 5px 8px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; }
+  .tools input[type=search] { width: 260px; }
+  .tools input:focus, .tools select:focus { outline: none; border-color: var(--glow); }
+  .tools label { display: inline-flex; align-items: center; gap: 5px; color: var(--muted); cursor: pointer; }
+  .tools .count { color: var(--muted); font-size: 12px; }
+  .est { color: var(--warn); font-size: 11px; cursor: help; border-bottom: 1px dotted var(--warn); }
+
+  table.t { border-collapse: collapse; width: 100%; max-width: 1400px; }
+  .t th { position: sticky; top: -14px; background: var(--bg2); text-align: left; font-size: 12px; font-weight: 600; color: var(--muted);
+    padding: 6px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; cursor: pointer; user-select: none; z-index: 1; }
+  .t th:hover { color: var(--text); }
+  .t th.n, .t td.n { text-align: right; }
+  .t th .ar { color: var(--glow); }
+  .t td { padding: 5px 8px; border-bottom: 1px solid #2c3d4a; vertical-align: top; }
+  .t tr:hover td { background: rgba(255,255,255,.02); }
+  .t td.n { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .t td.desc { max-width: 520px; }
+  .t .dim { color: var(--muted); }
+  .t tr.mine td:first-child { box-shadow: inset 3px 0 0 var(--glow); }
+  a.pal { display: inline-flex; align-items: center; gap: 6px; color: var(--text); text-decoration: none; white-space: nowrap; }
+  a.pal:hover span { color: var(--glow); text-decoration: underline; }
+  a.pal img { width: 26px; height: 26px; object-fit: contain; border-radius: 50%; background: var(--box); }
+  .pals { display: flex; flex-wrap: wrap; gap: 4px 10px; }
+  .t td.icons { min-width: 300px; }
+  .picons { display: flex; flex-wrap: wrap; gap: 3px; }
+  #out button { padding: 3px 10px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; font-size: 12px; }
+  #out button:hover { border-color: var(--glow); }
+  .pill { display: inline-block; padding: 0 7px; border-radius: 9px; font-size: 11px; background: var(--box2); color: var(--text); margin: 1px 3px 1px 0; white-space: nowrap; }
+  .el-Fire { background: #6b2f22; } .el-Water { background: #22476b; } .el-Grass { background: #2f5a2c; } .el-Electric, .el-Electricity { background: #6b5a1c; }
+  .el-Ice { background: #2d5f6b; } .el-Ground, .el-Earth { background: #5e4426; } .el-Dark { background: #3d2d55; } .el-Dragon { background: #4a2d6b; }
+  .el-Neutral, .el-Normal { background: #4a5560; } .el-Leaf { background: #2f5a2c; }
+  .own { color: var(--glow); white-space: nowrap; }
+  .lv { display: inline-block; min-width: 22px; padding: 0 5px; border-radius: 4px; background: var(--box2); text-align: center; font-weight: 600; }
+
+  .calc { display: grid; grid-template-columns: minmax(320px, 520px) minmax(280px, 1fr); gap: 18px; max-width: 1200px; align-items: start; }
+  .calc .card { border: 1px solid var(--line); border-radius: 6px; background: var(--box); padding: 10px 12px; }
+  .calc .card h4 { margin: 0 0 8px; font-size: 13px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+  .calc .bl { display: grid; grid-template-columns: 1fr 60px 70px; gap: 4px 8px; align-items: center; max-height: 60vh; overflow-y: auto; padding-right: 14px; }
+  .calc .bl input { width: 60px; text-align: right; padding: 2px 4px; }
+  .calc .bl .p { color: var(--warn); font-size: 12px; text-align: right; }
+  .calc .opt { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-bottom: 10px; }
+  .calc .opt label { display: flex; flex-direction: column; gap: 3px; font-size: 12px; color: var(--muted); }
+  .calc .big { font-size: 28px; font-weight: 600; color: var(--glow); }
+  .calc .res p { margin: 4px 0; }
+  .calc .bad { color: #ff8a7a; }
+
+  footer { padding: 6px 16px; background: var(--bg2); border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  footer .links { display: flex; gap: 14px; margin-left: auto; }
+
+  @media (max-width: 760px) {
+    main { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+    #side { display: none; }
+    #mnav { display: block; padding: 8px 10px; background: var(--bg2); border-bottom: 1px solid var(--line); }
+    #mnav select { width: 100%; padding: 7px 8px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; }
+    header { flex-wrap: wrap; } header nav { margin-left: 0; flex-wrap: wrap; } header nav a, header nav button { padding: 4px 8px; }
+    #out { padding: 10px; } .tools input[type=search] { width: 100%; }
+    .calc { grid-template-columns: 1fr; }
+    footer .links { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1><img src="assets/icons/pals/T_SheepBall_icon_normal.png" alt="">Palworld Helper Wiki <span>· references · unofficial</span></h1>
+  <nav><button id="savebtn">Load save</button><a href="production.html">Production</a><a href="map.html">Map</a><a href="farm.html">Farm</a><a href="index.html">← Wiki</a></nav>
+</header>
+<main>
+  <aside id="side"></aside>
+  <div id="mnav"><select id="msel" aria-label="Table"></select></div>
+  <section id="out"></section>
+</main>
+<footer><span><b>Unofficial fan tool</b>, not affiliated with Pocketpair · <i>Palworld</i> © Pocketpair, Inc. · Tables are read from the game's own files.</span>
+  <span class="links"><a href="https://palworld.wiki.gg/" target="_blank" rel="noopener">Palworld Wiki</a><a href="https://www.pocketpair.jp/palworld" target="_blank" rel="noopener">Official site</a></span></footer>
+
+<script>
+const D = window.PAL_DATA;
+if (!D) { document.body.innerHTML = "<p style='padding:20px'>Couldn't load assets/data.js. Run tools/export_data.py first.</p>"; throw new Error("no data"); }
+const BASE = "assets/";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const fmt = n => (Math.round(n * 100) / 100).toLocaleString();
+const EST = t => `<span class="est" title="${esc(t)}">estimate</span>`;
+const $ = s => document.querySelector(s);
+
+// ---------------- data ----------------
+const DEX = D.pals.filter(p => p.kind === "dex").sort((a, b) => a.no.localeCompare(b.no, undefined, { numeric: true }));
+const palById = Object.fromEntries(D.pals.map(p => [p.id, p]));
+const itemById = Object.fromEntries(D.items.map(i => [i.id, i]));
+const bldById = Object.fromEntries(D.buildings.map(b => [b.id, b]));
+const WORKNAME = Object.fromEntries((D.work || []).map(w => [w.key, w.name]));
+const GROUP_NAME = Object.fromEntries((D.skillGroups || []).map(g => [g.key, g.name]));
+const palLink = p => `<a class="pal" href="index.html#${esc(p.id)}" title="Open ${esc(p.name)} in the wiki">${p.icon ? `<img src="${BASE + p.icon}" alt="" loading="lazy">` : ""}<span>${esc(p.name)}</span></a>`;
+const palIcon = p => `<a class="pal" href="index.html#${esc(p.id)}" title="${esc(p.name)}">${p.icon ? `<img src="${BASE + p.icon}" alt="${esc(p.name)}" loading="lazy">` : esc(p.name)}</a>`;
+const elPills =els => (els || []).map(e => `<span class="pill el-${esc(e)}">${esc(e)}</span>`).join("");
+
+// Work per second at each work level (game: BP_PalGameSetting WorkSuitabilityDefineDataMap). Same table as production.html.
+const SPD_FAST = [0, 50, 80, 140, 240, 400, 680, 1100, 1900, 3200, 5400], SPD_STD = [0, 50, 70, 100, 140, 190, 260, 370, 510, 720, 1000];
+const SPEED = { kindling: SPD_FAST, handiwork: SPD_FAST, medicine: SPD_FAST, cooling: SPD_FAST,
+  watering: SPD_STD, planting: SPD_STD, gathering: SPD_STD, mining: SPD_STD, lumbering: SPD_STD, oil: SPD_STD,
+  electricity: [0, 250, 325, 400, 500, 750, 1000, 1500, 2000, 3000, 4000], transporting: [0, 2, 5, 10, 20, 40, 70, 120, 200, 320, 500],
+  farming: [10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30] };
+const WORK_ORDER = ["kindling", "handiwork", "cooling", "medicine", "mining", "lumbering", "electricity", "planting", "watering", "gathering", "farming", "transporting"];
+// Generators: rate per working Pal (wiki "rate per worker"), Pal spots, lowest Electricity level, power stored.
+const GENS = [
+  { id: "ManualElectricGenerator", rate: 0.2, spots: 1, min: 0, store: 50000 },
+  { id: "ElectricGenerator", rate: 1, spots: 1, min: 1, store: 250000 },
+  { id: "ElectricGenerator_Large", rate: 3, spots: 2, min: 1, store: 1000000 },
+  { id: "AncientElectricGenerator", rate: 20, spots: 2, min: 6, store: 2000000 },
+].filter(g => bldById[g.id]);
+const GEN_NOTE = "Power per second = the Pal's Electricity work speed × the generator's rate per Pal (Power Generator 1, Large 3, Ancient 20, Human-Powered 0.2; rates from the wiki). The speeds are in the game files; how they combine with the rate is our reading, so check it in game.";
+// Work spots: counted from each building's blueprint (same numbers as production.html); "est." = our guess.
+const SPOTS = {"CookingStove":1,"ElectricKitchen":1,"HugeKitchen":4,"AncientCookingStove":2,"WorkBench":1,"WorkBench_SkillUnlock":1,"Factory_Hard_01":1,"Factory_Hard_02":3,"Factory_Hard_03":4,"AncientWorkBench":2,"Factory_Money":3,"SphereFactory_Black_02":3,"SphereFactory_Black_03":4,"SphereFactory_Black_04":4,"WeaponFactory_Dirty_02":3,"WeaponFactory_Dirty_03":4,"StationDeforest2":3,"StationDeforest3":3,"StonePit":3,"CopperPit":3,"CopperPit_2":3,"CoalPit":3,"SulfurPit":3,"QuartzPit":3,"CrystalPit":3,"SkyIslandOrePit":3,"BlastFurnace":1,"BlastFurnace3":1,"BlastFurnace4":4,"AncientBlastFurnace":2,"FlourMill":1,"Crusher":1,"IceCrusher":1,"MedicineFacility_01":1,"MedicineFacility_02":1,"MedicineFacility_03":1,
+  "ElectricGenerator":1,"ElectricGenerator_Large":2,"ManualElectricGenerator":1,"AncientElectricGenerator":2,"MonsterFarm":4};
+const SPOTS_GUESS = { Factory_Hard_04: 4, WeaponFactory_Dirty_04: 4, BlastFurnace2: 1, SphereFactory_Black_01: 1, WeaponFactory_Dirty_01: 1 };
+
+// ---------------- your save (optional): how many of each Pal you own ----------------
+let OWN = null;   // pal id -> { n, lv }
+function readOwned() {
+  const s = LoadSave.stored(); OWN = null; if (!s?.pals) return;
+  OWN = {};
+  for (const m of s.pals) { const id = String(m.id).replace(/^BOSS_/i, ""), o = OWN[id] || (OWN[id] = { n: 0, lv: 0 }); o.n++; o.lv = Math.max(o.lv, m.level || 0); }
+}
+const ownCell = p => !OWN ? "" : OWN[p.id] ? `<span class="own" title="You have ${OWN[p.id].n}, best level ${OWN[p.id].lv}">${OWN[p.id].n} · Lv ${OWN[p.id].lv}</span>` : `<span class="dim">0</span>`;
+const ownSort = p => OWN?.[p.id]?.n || 0;
+
+// ---------------- base boosters (from the partner skills' text) ----------------
+const PLUS1 = /increases the (.+?) Work Suitability Level for all other Base Pals by \+?(\d+)/i;
+const ATBASE = /\bwhile (at|in) (a|your) base\b|\bare in your base\b/i;
+const gearOf = p => (p.partner?.gear || []).map(g => itemById[g]?.name || g).join(" / ");
+const BOOST1 = [], BOOST2 = [];
+for (const p of DEX) {
+  const ps = p.partner; if (!ps?.desc) continue;
+  const m = ps.desc.match(PLUS1);
+  if (m) BOOST1.push({ p, work: m[1], add: +m[2] }); else if (ATBASE.test(ps.desc)) BOOST2.push({ p });
+}
+
+// ---------------- attacks: who learns each ----------------
+const LEARN = {};
+for (const p of DEX) for (const s of p.skills || []) (LEARN[s.id] || (LEARN[s.id] = [])).push({ p, lv: s.lv });
+const PASSIVE_PALS = {};
+for (const p of DEX) for (const id of p.passives || []) (PASSIVE_PALS[id] || (PASSIVE_PALS[id] = [])).push(p);
+
+// ---------------- a sortable, searchable table ----------------
+// cols: [{ k: label, v: row => sort value, h: row => html, n: number column, cls }]; state per table in TS.
+const TS = {};
+function table(id, cols, rows, opt = {}) {
+  const st = TS[id] || (TS[id] = { sort: opt.sort ?? null, dir: opt.dir ?? 1 });
+  let r = rows;
+  if (st.sort != null) { const c = cols[st.sort]; r = [...rows].sort((a, b) => { const x = c.v(a), y = c.v(b);
+    return (typeof x === "number" && typeof y === "number" ? x - y : String(x).localeCompare(String(y), undefined, { numeric: true })) * st.dir; }); }
+  const th = cols.map((c, i) => `<th class="${c.n ? "n" : ""}" data-t="${id}" data-c="${i}" data-num="${c.n ? 1 : ""}" title="Sort">${esc(c.k)}${st.sort === i ? ` <span class="ar">${st.dir > 0 ? "▲" : "▼"}</span>` : ""}</th>`).join("");
+  const body = r.map(x => `<tr class="${opt.mine?.(x) ? "mine" : ""}">${cols.map(c => `<td class="${c.n ? "n" : ""} ${c.cls || ""}">${c.h(x)}</td>`).join("")}</tr>`).join("");
+  return `<table class="t"><thead><tr>${th}</tr></thead><tbody>${body || `<tr><td colspan="${cols.length}" class="dim">Nothing matches.</td></tr>`}</tbody></table>`;
+}
+const UI = { q: "", mine: false, group: "", el: "", gen: "ElectricGenerator_Large", lv: 8, pals: 2, calc: {} };
+const hit = (...parts) => !UI.q || parts.join(" ").toLowerCase().includes(UI.q.toLowerCase());
+const searchBox = ph => `<input type="search" id="q" placeholder="${esc(ph)}" value="${esc(UI.q)}" autocomplete="off">`;
+const mineBox = () => OWN ? `<label title="Only Pals you have in the loaded save"><input type="checkbox" id="mine"${UI.mine ? " checked" : ""}>Only mine</label>` : `<span class="count">Load save to see which you own</span>`;
+const count = (n, all) => `<span class="count">${n === all ? all : `${n} of ${all}`} shown</span>`;
+const palOk = p => !UI.mine || !OWN || OWN[p.id];
+const genSpeed = lv => SPEED.electricity[Math.min(10, lv)] || 0;
+
+// ---------------- the boxes ----------------
+const icon = id => { const b = bldById[id], i = itemById[id], p = palById[id]; const x = (b || i || p)?.icon; return x ? BASE + x : ""; };
+const SECTIONS = [
+  { grp: "Pal skills" },
+  { id: "base-boosters", name: "Base boosters", ico: icon("ElecPomeranian"), html: boostersHtml },
+  { id: "partner-skills", name: "Partner skills", ico: icon("SheepBall"), html: partnerHtml },
+  { id: "attacks", name: "Attacks", ico: icon("Jetragon") || icon("FlameBuffalo"), html: attacksHtml },
+  { id: "passive-skills", name: "Passive skills", ico: icon("Anubis"), html: passivesHtml },
+  { grp: "Power" },
+  { id: "power-by-level", name: "Power by level", ico: icon("ElectricGenerator_Large"), html: powerLevelHtml },
+  { id: "power-use", name: "Power use", ico: icon("ElectricGenerator"), html: powerUseHtml },
+  { id: "how-many-generators", name: "How many generators?", ico: icon("EnergyStorage_Electric"), html: calcHtml },
+  { grp: "Work" },
+  { id: "work-speed", name: "Work speed", ico: icon("WorkBench"), html: workSpeedHtml },
+  { id: "work-spots", name: "Work spots", ico: icon("Factory_Hard_03"), html: workSpotsHtml },
+];
+const SEC = SECTIONS.filter(s => s.id);
+let cur = SEC[0].id;
+
+function boostersHtml() {
+  const rows1 = BOOST1.filter(x => palOk(x.p) && hit(x.p.name, x.work, x.p.partner.name, x.p.partner.desc));
+  const rows2 = BOOST2.filter(x => palOk(x.p) && hit(x.p.name, x.p.partner.name, x.p.partner.desc));
+  const pal = { k: "Pal", v: x => x.p.name, h: x => palLink(x.p) };
+  const skill = { k: "Partner skill", v: x => x.p.partner.name, h: x => esc(x.p.partner.name) };
+  const what = { k: "What it does (game text)", v: x => x.p.partner.desc, h: x => esc(x.p.partner.desc), cls: "desc" };
+  const needs = { k: "Needs", v: x => gearOf(x.p), h: x => gearOf(x.p) ? `<span class="dim" title="The partner skill needs this gear. Whether the base effect needs it too: check in game.">${esc(gearOf(x.p))}</span>` : "" };
+  const own = { k: "You own", n: 1, v: x => ownSort(x.p), h: x => ownCell(x.p) };
+  const cols1 = [{ k: "Work boosted", v: x => x.work, h: x => `<b>${esc(x.work)}</b> <span class="dim">+${x.add}</span>` }, pal, skill, needs, ...(OWN ? [own] : [])];
+  const cols2 = [pal, skill, what, needs, ...(OWN ? [own] : [])];
+  return `<h2>Base boosters</h2>
+    <p class="lead">Pals that help the whole base just by being in it, so they're worth a base slot even with weak work skills. Each kind counts once per base ("does not stack"), but different boosters add up.</p>
+    <div class="tools">${searchBox("Search Pal, work or effect…")}${mineBox()}</div>
+    <h3>+1 work level for every other Pal at the base</h3>${count(rows1.length, BOOST1.length)}
+    ${table("b1", cols1, rows1, { mine: x => OWN?.[x.p.id] })}
+    <p class="note">Their own level doesn't matter for the +1. Example: with Puffolt at the base, an Electricity 8 Orserk works at level 9 (2,000 → 3,000 power a second).</p>
+    <h3>Other base effects</h3>${count(rows2.length, BOOST2.length)}
+    ${table("b2", cols2, rows2, { mine: x => OWN?.[x.p.id] })}
+    <p class="note">The ranges (e.g. 20–50%) are partner-skill rank 1 to 5: condensing a Pal raises its rank.</p>`;
+}
+
+function partnerHtml() {
+  const rows = DEX.filter(p => p.partner && palOk(p) && (!UI.group || (p.partner.groups || []).includes(UI.group)) && hit(p.name, p.partner.name, p.partner.desc));
+  const cols = [{ k: "No", v: p => p.no, h: p => `<span class="dim">${esc(p.no)}</span>` }, { k: "Pal", v: p => p.name, h: palLink },
+    { k: "Element", v: p => (p.elements || []).join(), h: p => elPills(p.elements) },
+    { k: "Partner skill", v: p => p.partner.name, h: p => `<b>${esc(p.partner.name)}</b>` },
+    { k: "What it does (game text)", v: p => p.partner.desc, h: p => esc(p.partner.desc), cls: "desc" },
+    { k: "Kind", v: p => (p.partner.groups || []).map(g => GROUP_NAME[g] || g).join(), h: p => (p.partner.groups || []).map(g => `<span class="pill">${esc(GROUP_NAME[g] || g)}</span>`).join("") },
+    ...(OWN ? [{ k: "You own", n: 1, v: ownSort, h: ownCell }] : [])];
+  return `<h2>Partner skills</h2><p class="lead">Every Pal's partner skill, from the game's own text. Numbers like 10–30% are partner-skill rank 1 to 5.</p>
+    <div class="tools">${searchBox("Search Pal or skill…")}
+      <select id="group" title="Kind of partner skill"><option value="">All kinds</option>${(D.skillGroups || []).map(g => `<option value="${esc(g.key)}"${UI.group === g.key ? " selected" : ""}>${esc(g.name)}</option>`).join("")}</select>
+      ${mineBox()}${count(rows.length, DEX.filter(p => p.partner).length)}</div>
+    ${table("ps", cols, rows, { mine: p => OWN?.[p.id] })}`;
+}
+
+function attacksHtml() {
+  const all = Object.entries(D.activeSkills).map(([id, s]) => ({ id, ...s, who: (LEARN[id] || []).sort((a, b) => a.lv - b.lv) }));
+  const els = [...new Set(all.map(s => s.element))].sort();
+  const rows = all.filter(s => (!UI.el || s.element === UI.el) && hit(s.name, s.element, s.desc, s.who.map(w => w.p.name).join(" ")));
+  const cols = [{ k: "Skill", v: s => s.name, h: s => `<b>${esc(s.name)}</b>` }, { k: "Element", v: s => s.element, h: s => elPills([s.element]) },
+    { k: "Kind", v: s => s.category, h: s => esc(s.category) }, { k: "Power", n: 1, v: s => s.power || 0, h: s => s.power ?? "" },
+    { k: "Cooldown", n: 1, v: s => s.cooldown || 0, h: s => s.cooldown != null ? fmt(s.cooldown) + " s" : "" },
+    { k: "Learned by (level)", v: s => s.who.length, h: s => s.who.length ? `<div class="pals">${s.who.slice(0, 6).map(w => `${palLink(w.p)} <span class="dim">${w.lv}</span>`).join("")}${s.who.length > 6 ? ` <span class="dim">+${s.who.length - 6} more</span>` : ""}</div>` : `<span class="dim">only from skill fruit</span>` },
+    { k: "Description", v: s => s.desc, h: s => esc(s.desc), cls: "desc" }];
+  return `<h2>Attacks</h2><p class="lead">Every active skill: power, cooldown and the Pals that learn it by levelling up (Paldeck Pals).</p>
+    <div class="tools">${searchBox("Search skill, element or Pal…")}<select id="el" title="Element"><option value="">All elements</option>${els.map(e => `<option${UI.el === e ? " selected" : ""}>${esc(e)}</option>`).join("")}</select>${count(rows.length, all.length)}</div>
+    ${table("at", cols, rows, { sort: 3, dir: -1 })}`;
+}
+
+function passivesHtml() {
+  const all = Object.entries(D.passiveSkills).map(([id, s]) => ({ id, ...s, pals: PASSIVE_PALS[id] || [] }));
+  const rows = all.filter(s => hit(s.name, s.desc, s.pals.map(p => p.name).join(" ")));
+  const cols = [{ k: "Passive", v: s => s.name, h: s => `<b>${esc(s.name)}</b>` }, { k: "Rank", n: 1, v: s => s.rank ?? 0, h: s => s.rank ?? "" },
+    { k: "Effect", v: s => s.desc, h: s => esc(s.desc) || `<span class="dim">no text in the game files</span>`, cls: "desc" },
+    { k: "Always on", v: s => s.pals.length, h: s => `<div class="pals">${s.pals.map(palLink).join("")}</div>` }];
+  return `<h2>Passive skills</h2><p class="lead">The passive skills in our data: the ones some Pals always have. Rank below 0 is a bad passive.</p>
+    <div class="tools">${searchBox("Search passive or Pal…")}${count(rows.length, all.length)}</div>${table("pa", cols, rows, { sort: 1, dir: -1 })}`;
+}
+
+function powerLevelHtml() {
+  const lvls = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], gname = id => esc(bldById[id].name);
+  const head = GENS.flatMap(g => g.spots > 1 ? [[g, 1], [g, 2]] : [[g, 1]]);
+  const wild = lv => DEX.filter(p => (p.work?.electricity || 0) === lv);
+  const cols = [{ k: "Electricity level", n: 1, v: l => l, h: l => `<span class="lv">${l}</span>` }, { k: "Pal speed", n: 1, v: genSpeed, h: l => fmt(genSpeed(l)) },
+    ...head.map(([g, n]) => ({ k: `${bldById[g.id].name.replace(/ Power Generator$| Generator$/, "")}${g.spots > 1 ? ` · ${n} Pal${n > 1 ? "s" : ""}` : ""}`, n: 1, v: l => l < g.min ? 0 : genSpeed(l) * g.rate * n,
+      h: l => l < g.min ? `<span class="dim">–</span>` : `<b>${fmt(genSpeed(l) * g.rate * n)}</b>` })),
+    { k: "Pals with this level (wild)", cls: "icons", v: l => wild(l).length, h: l => { const w = wild(l); return w.length ? `<div class="picons">${w.map(palIcon).join("")}</div>` : `<span class="dim">only with work-suitability items${l > 5 ? " or a base booster" : ""}</span>`; } }];
+  return `<h2>Power by level</h2><p class="lead">Power per second one generator makes, by the Electricity level of the Pal in it ${EST(GEN_NOTE)}.</p>
+    ${table("pl", cols, lvls, { sort: 0, dir: 1 })}
+    <p class="note">The Ancient Power Generator needs an Electricity 6+ Pal and a Watering Pal to cool it. Generators stop at full and start again at 80%.
+      Storage: ${GENS.map(g => `${gname(g.id)} ${fmt(g.store)}`).join(" · ")} · Accumulator 1,000,000.
+      A Pal's level can be raised by work-suitability items and by a base booster (Puffolt: +1 Electricity for every other Pal at the base, see <a href="#base-boosters">Base boosters</a>).</p>`;
+}
+
+const POWERED = D.buildings.filter(b => b.electric && b.power > 0);
+function powerUseHtml() {
+  const rows = POWERED.filter(b => hit(b.name, b.catName, b.typeName));
+  const cols = [{ k: "Power", n: 1, v: b => b.power, h: b => `<b style="color:var(--warn)">⚡${fmt(b.power)}</b>` },
+    { k: "Building", v: b => b.name, h: b => `<a class="pal" href="index.html?buildings#${esc(b.id)}">${b.icon ? `<img src="${BASE + b.icon}" alt="" loading="lazy">` : ""}<span>${esc(b.name)}</span></a>` },
+    { k: "Kind", v: b => b.typeName || b.catName, h: b => esc(b.typeName || b.catName) },
+    { k: "Tech", n: 1, v: b => b.tech?.lv || 0, h: b => b.tech?.lv ? `${b.tech.lv}${b.tech.ancient ? " <span class=dim>ancient</span>" : ""}` : "" }];
+  return `<h2>Power use</h2><p class="lead">Electricity each building uses while it's working ${EST("Read as the same unit per second as generator output; no source confirms it.")}.</p>
+    <div class="tools">${searchBox("Search building…")}${count(rows.length, POWERED.length)}</div>${table("pu", cols, rows, { sort: 0, dir: -1 })}
+    <p class="note">Add up everything that works at the same time, then see <a href="#how-many-generators">How many generators?</a>. An Accumulator stores what's left over for busy moments.</p>`;
+}
+
+function calcHtml() {
+  const list = POWERED.filter(b => b.power >= 50).sort((a, b) => a.power - b.power || a.name.localeCompare(b.name));
+  const use = list.reduce((a, b) => a + (UI.calc[b.id] || 0) * b.power, 0);
+  const g = GENS.find(x => x.id === UI.gen) || GENS[0], pals = Math.min(UI.pals, g.spots), ok = UI.lv >= g.min;
+  const one = ok ? genSpeed(UI.lv) * g.rate * pals : 0, need = one ? Math.ceil(use / one) : 0;
+  return `<h2>How many generators?</h2><p class="lead">Pick what's in your base, then the generator and the Pal level ${EST(GEN_NOTE)}.</p>
+    <div class="calc"><div class="card"><h4>Buildings working at once</h4><div class="bl">${list.map(b => `<span>${esc(b.name)}</span>
+      <input type="number" min="0" max="99" data-calc="${esc(b.id)}" value="${UI.calc[b.id] || ""}" placeholder="0"><span class="p">⚡${fmt(b.power)}</span>`).join("")}</div>
+      <p class="note"><button id="calcclear">Clear</button> Lamps and small decorations (under 50) are left out.</p></div>
+    <div class="card res"><h4>Result</h4>
+      <div class="opt"><label>Generator<select id="cgen">${GENS.map(x => `<option value="${x.id}"${x.id === g.id ? " selected" : ""}>${esc(bldById[x.id].name)}</option>`).join("")}</select></label>
+        <label>Pal Electricity level<select id="clv">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(l => `<option${l === UI.lv ? " selected" : ""}>${l}</option>`).join("")}</select></label>
+        ${g.spots > 1 ? `<label>Pals in each<select id="cpals">${[1, 2].map(n => `<option${n === pals ? " selected" : ""}>${n}</option>`).join("")}</select></label>` : ""}</div>
+      <p>Uses <b style="color:var(--warn)">⚡${fmt(use)}</b> · one ${esc(bldById[g.id].name)} makes <b>⚡${fmt(one)}</b></p>
+      ${!ok ? `<p class="bad">${esc(bldById[g.id].name)} needs Electricity ${g.min} or higher.</p>` : !use ? `<p class="dim">Enter how many of each building on the left.</p>`
+        : `<p class="big">${need} × ${esc(bldById[g.id].name)}</p><p class="dim">${need * pals} Electricity Pal${need * pals === 1 ? "" : "s"} · spare ⚡${fmt(need * one - use)}</p>`}
+    </div></div>`;
+}
+
+function workSpeedHtml() {
+  const works = WORK_ORDER.filter(w => SPEED[w]);
+  const cols = [{ k: "Level", n: 1, v: l => l, h: l => `<span class="lv">${l}</span>` }, ...works.map(w => ({ k: WORKNAME[w] || w, n: 1, v: l => SPEED[w][l], h: l => fmt(SPEED[w][l]) }))];
+  return `<h2>Work speed</h2><p class="lead">Work a Pal does per second at each work level, from the game files (every Pal has the same base speed, so the level alone decides it).</p>
+    ${table("ws", cols, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], { sort: 0, dir: 1 })}
+    <p class="note">Kindling, Handiwork, Cooling and Medicine use the faster table. Electricity is power per second (see <a href="#power-by-level">Power by level</a>).
+      Transporting and Farming use their own scales. Work-speed passives, condition and buildings' own bonuses aren't included.</p>`;
+}
+
+function workSpotsHtml() {
+  const ids = Object.keys({ ...SPOTS, ...SPOTS_GUESS }).filter(id => bldById[id]);
+  const rows = ids.map(id => ({ b: bldById[id], n: SPOTS[id] ?? SPOTS_GUESS[id], est: !(id in SPOTS) }))
+    .concat(D.buildings.filter(b => /^FarmBlockV2_/.test(b.id)).map(b => ({ b, n: 2, job: true })))
+    .filter(r => hit(r.b.name, (r.b.palWork || []).map(w => WORKNAME[w]).join(" ")));
+  const work = r => r.job ? "Planting + Watering + Gathering" : r.b.id === "MonsterFarm" ? "Farming" : /Generator/.test(r.b.id) ? (r.b.id === "ManualElectricGenerator" ? "any Pal" : "Generating Electricity") : (r.b.palWork || []).map(w => WORKNAME[w] || w).join(" + ");
+  const cols = [{ k: "Building", v: r => r.b.name, h: r => `<a class="pal" href="index.html?buildings#${esc(r.b.id)}">${r.b.icon ? `<img src="${BASE + r.b.icon}" alt="" loading="lazy">` : ""}<span>${esc(r.b.name)}</span></a>` },
+    { k: "Pal spots", n: 1, v: r => r.n, h: r => r.job ? `<b>2</b> <span class="dim">per job</span>` : `<b>${r.n}</b>${r.est ? ` <span class="est" title="Our guess: this building's blueprint isn't in the export">est.</span>` : ""}` },
+    { k: "Pal work", v: work, h: r => esc(work(r)) },
+    { k: "Power", n: 1, v: r => r.b.electric ? r.b.power : 0, h: r => r.b.electric && r.b.power ? `<span style="color:var(--warn)">⚡${fmt(r.b.power)}</span>` : "" },
+    { k: "Tech", n: 1, v: r => r.b.tech?.lv || 0, h: r => r.b.tech?.lv || "" }];
+  return `<h2>Work spots</h2><p class="lead">How many Pals can work a building at once. Counted from each building's blueprint in the game files (generators and the Ranch: the game's worker table).</p>
+    <div class="tools">${searchBox("Search building or work…")}${count(rows.length, ids.length + 7)}</div>${table("sp", cols, rows, { sort: 4, dir: 1 })}
+    <p class="note">More Pals in one building share its work (their speeds add, our reading). Crude Oil Extractors work by themselves, with no Pal.</p>`;
+}
+
+// ---------------- page ----------------
+const side = $("#side"), out = $("#out"), msel = $("#msel"), saveBtn = $("#savebtn");
+side.innerHTML = SECTIONS.map(s => s.grp ? `<div class="grp">${esc(s.grp)}</div>`
+  : `<a class="box" href="#${s.id}" data-sec="${s.id}">${s.ico ? `<img src="${s.ico}" alt="">` : ""}<span>${esc(s.name)}</span></a>`).join("");
+msel.innerHTML = SECTIONS.reduce((a, s, i) => s.grp ? a + (i ? "</optgroup>" : "") + `<optgroup label="${esc(s.grp)}">` : a + `<option value="${s.id}">${esc(s.name)}</option>`, "") + "</optgroup>";
+function render(keepFocus) {
+  const s = SEC.find(x => x.id === cur) || SEC[0];
+  side.querySelectorAll("a.box").forEach(a => a.classList.toggle("on", a.dataset.sec === s.id));
+  msel.value = s.id;
+  const st = LoadSave.stored();
+  saveBtn.textContent = st ? `✓ ${st.pals.length} Pals` : "Load save";
+  saveBtn.classList.toggle("on", !!st);
+  saveBtn.title = st ? `Your Pals from ${st.file} (${new Date(st.at).toLocaleDateString()}). Click to load another save.` : "Load your Level.sav to see which Pals you own (read in your browser, nothing is uploaded)";
+  const pos = keepFocus && document.activeElement?.id === "q" ? document.activeElement.selectionStart : null;
+  out.innerHTML = s.html();
+  document.title = `${s.name} · References · Palworld Helper Wiki (unofficial)`;
+  if (pos != null) { const q = $("#q"); q.focus(); q.setSelectionRange(pos, pos); }
+}
+function go(id) { if (!SEC.some(s => s.id === id)) id = SEC[0].id; if (id !== cur) { cur = id; UI.q = ""; UI.mine = UI.mine; } render(); out.scrollTop = 0; }
+window.addEventListener("hashchange", () => go(location.hash.slice(1)));
+msel.addEventListener("change", () => { location.hash = msel.value; });
+out.addEventListener("click", e => {
+  const th = e.target.closest("th[data-t]");
+  if (th) { const st = TS[th.dataset.t], c = +th.dataset.c; if (st.sort === c) st.dir = -st.dir; else { st.sort = c; st.dir = th.dataset.num ? -1 : 1; } render(); return; }   // numbers: biggest first
+  if (e.target.id === "calcclear") { UI.calc = {}; render(); }
+});
+out.addEventListener("input", e => {
+  const t = e.target;
+  if (t.id === "q") { UI.q = t.value; render(true); }
+  else if (t.dataset.calc) { const v = Math.max(0, Math.min(99, Math.round(+t.value) || 0)); if (v) UI.calc[t.dataset.calc] = v; else delete UI.calc[t.dataset.calc];
+    const id = t.dataset.calc, top = out.querySelector(".bl")?.scrollTop || 0; render();
+    const bl = out.querySelector(".bl"); if (bl) bl.scrollTop = top; out.querySelector(`[data-calc="${id}"]`)?.focus(); }
+});
+out.addEventListener("change", e => {
+  const t = e.target;
+  if (t.id === "mine") UI.mine = t.checked; else if (t.id === "group") UI.group = t.value; else if (t.id === "el") UI.el = t.value;
+  else if (t.id === "cgen") UI.gen = t.value; else if (t.id === "clv") UI.lv = +t.value; else if (t.id === "cpals") UI.pals = +t.value; else return;
+  render();
+});
+saveBtn.onclick = async () => {
+  const files = await LoadSave.pick(); if (!files.length) return;
+  const file = files.find(f => /^level\.sav$/i.test(f.name)) || files[0];
+  saveBtn.textContent = "Reading…";
+  try { await LoadSave.load(file); } catch (err) { alert("Couldn't read it: " + err.message); }
+  readOwned(); render();
+};
+readOwned();
+cur = SEC.some(s => s.id === location.hash.slice(1)) ? location.hash.slice(1) : SEC[0].id;
+render();
+</script>
+</body>
+</html>

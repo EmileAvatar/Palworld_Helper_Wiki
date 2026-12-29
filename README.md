@@ -31,6 +31,7 @@ Technology and a Map are planned.
 ## Links
 
 - [Palworld Wiki](https://palworld.wiki.gg/): the main community wiki for the game
+- [Palworld Tools](https://www.palworld.tools/): community tools for the game
 - [Palworld on Steam](https://store.steampowered.com/app/1623730/Palworld/): buy and play the game
 - [Official site](https://www.pocketpair.jp/palworld)
 
